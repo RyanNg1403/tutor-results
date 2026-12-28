@@ -78,7 +78,7 @@ async function list(L) {
     h("form.filters", {onsubmit: e => e.preventDefault()},
       h("label.grow", {}, t("Tìm trong câu hỏi", "Search the questions"), h("input", {type: "search", value: param("q"), oninput: change("q")})),
       select("type", t("Loại câu hỏi", "Question type"), [["", t("Tất cả", "All")], ...Object.entries(L.types).map(([k, v]) => [k, say(v)])], param("type")),
-      select("course", t("Lớp", "Class"), [["", t("Tất cả", "All")], ...courses.map(c => [c, c])], param("course")),
+      select("course", page === "samples" ? t("Lớp", "Class") : t("Môn", "Course"), [["", t("Tất cả", "All")], ...courses.map(c => [c, c])], param("course")),
       select(T3.name, say(T3.label), Object.entries(T3.options).map(([k, v]) => [k, say(v)]), param(T3.name, T3.first), T3.first)),
     body);
   draw();
@@ -101,7 +101,7 @@ const maths = () => {
   if (!document.querySelector("link[href*=katex]")) document.head.append(h("link", {rel: "stylesheet", href: "site/vendor/katex/katex.min.css"}));
   return Promise.all(["katex/katex.min", "marked.min", "purify.min"].map(x => script(`site/vendor/${x}.js`)));
 };
-const PIECES = /(```[\s\S]*?(?:```|$)|`[^`\n]+`)|\$\$([\s\S]+?)\$\$|(?<!\[)\\\[((?=[^\]]*[\\=^+<>])[\s\S]+?)\\\]|\\\(([\s\S]+?)\\\)|\$(?!\s)([^$\n]+?)(?<![\s\\])\$(?!\d)/g;
+const PIECES = /(```[\s\S]*?(?:```|$)|`[^`\n]+`)|\$\$([\s\S]+?)\$\$|(?<![\[\\])\\\[((?=[^\]]*[\\=^+<>])[\s\S]+?)(?<!\\)\\\]|\\\(([\s\S]+?)\\\)|\$(?!\s)([^$\n]+?)(?<![\s\\])\$(?!\d)/g;
 const formula = (s, display) => katex.renderToString(s, {displayMode: display, throwOnError: false});
 const inline = (s, after = "") => `<span${s.length < 30 ? ' class="keep"' : ""}>${formula(s, false)}${after}</span>`;  // short formulas stay on one line with the punctuation after them
 const tex = text => {  // plain text that may hold formulas
@@ -217,7 +217,7 @@ async function sample() {
       h("dl.facts", {}, fact("F1", num(r.f1, 1)), fact("Precision", num(r.precision, 1)), fact("Recall", num(r.recall, 1)), fact(t("Trích dẫn đúng", "Correct citations"), `${r.right} / ${r.cited}`),
         fact(t("Input token", "Input tokens"), num(r.input)), fact(t("Output token", "Output tokens"), num(r.output)), fact(t("Lần gọi LLM", "LLM calls"), num(r.calls)), fact("USD", num(r.usd, 4))),
       h("section.answer", {}, h("h2", {}, t("Câu trả lời", "Answer")), cited(markdown(log.reply), r.links, d.sources, log.link_handles)),
-      h("section.log", {}, h("div.bartop", {}, h("h2", {}, t("Từng bước", "Step by step")), h("a.csv", {href: file, download: `${run}-${id}.json.gz`}, t("Tải log (JSON)", "Download the log (JSON)"))), h("ol.steps", {}, steps(log))));
+      h("section.log", {}, h("div.bartop", {}, h("h2", {}, t("Từng bước", "Step by step")), h("a.csv", {href: file, download: `${run}-${id}.json.gz`}, t("Tải log (.json.gz)", "Download the log (.json.gz)"))), h("ol.steps", {}, steps(log))));
   };
   app.replaceChildren(
     crumbs([t("Dẫn chứng học liệu", "Citing course materials"), "citations.html"], [t("500 mẫu", "500 samples"), backTo("samples")], [id]),

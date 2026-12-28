@@ -172,6 +172,9 @@ def usage():
             f'<ul class="key"><li class="light">{T("Input token đọc từ cache", "Input tokens read from cache")}</li><li>{T("Input token không đọc từ cache", "Input tokens not read from cache")}</li></ul>')
 
 
+QUESTION_TYPE = {"Giải thích": "way_of_explaining", "Thuật ngữ": "terminology", "Ví dụ": "examples_and_analogies", "Điểm cần nhấn mạnh": "emphasis"}
+
+
 def style():
     sets = defaultdict(list)
     for r in read("so-sanh-dien-dat"):
@@ -192,7 +195,10 @@ def style():
             counts = [int(r[k]) for k in ("thang", "hoa", "thua")]
             stack = "".join(f'<i style="--v:{100 * c / n:.2f}"></i>' for c in counts)
             cls = {"Tất cả": " class=sum", "Giải thích": " class=gap"}.get(g, "")
-            cells = "".join(f'<td class="num">{v}</td>' for v in [n, *counts, vi(r["diem"], 1), interval(r)])
+            part = f"course={g}" if g in ("CS116", "CS431", "IT001") else f"type={QUESTION_TYPE[g]}" if g in QUESTION_TYPE else ""
+            query = "&amp;".join(x for x in (part, ["", "set=other-course", "set=lecturer"][i]) if x)
+            link = f'<a href="questions.html{"?" if query else ""}{query}">{n}</a>'
+            cells = "".join(f'<td class="num">{v}</td>' for v in [link, *counts, vi(r["diem"], 1), interval(r)])
             body += f'<tr{cls}><th scope="row">{T(g)}</th><td><span class="bar stack wtl">{stack}</span></td>{cells}</tr>'
         out.append(f'<div class="scroll" data-set="{i}" tabindex="0" role="region" aria-label="{caption}"><table class="wtl-table"><thead><tr><th scope="col">{T("Nhóm câu hỏi", "Question group")}</th><th scope="col">{T("Tỷ lệ thắng, hòa, thua", "Share of wins, ties, losses")}</th>{ths}</tr></thead><tbody>{body}</tbody></table></div>')
     out.append(f'</div><ul class="key"><li class="win">{win}</li><li class="light">{tie}</li><li class="loss">{loss}</li></ul>')

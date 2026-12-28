@@ -21,7 +21,7 @@
     const [g, f] = state, guide = guides[g], frame = guide.frames[f], [src, x, y, w, high] = say(frame.shot), last = f === guide.frames.length - 1;
     dialog.className = "tour";
     dialog.replaceChildren(
-      h("div.dh", {}, h("h2", {}, `${g + 1}. ${say(guide)[0]}`), close()),
+      h("div.dh", {}, h("h2", {}, `${g + 1}. ${say(guide)[0]}`), h("button.all", {type: "button", onclick: () => go(null)}, t("Tất cả hướng dẫn", "All guides")), close()),
       h("div.stage", {},
         h("div.shot", {}, h("img", {src: "site/tour/" + src, alt: t("Ảnh chụp trang", "Screenshot of the page")}), h("div.spot", {style: `left:${x}%;top:${y}%;width:${w}%;height:${high}%`})),
         h("div.say-panel", {}, h("h3", {}, say(frame)[0]), h("p", {"aria-live": "polite"}, say(frame)[1]),
