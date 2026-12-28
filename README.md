@@ -63,17 +63,3 @@ Tutor và agentic RAG gọi công cụ trong lúc trả lời, nên chạy lại
 System prompt của Tutor nằm trong `code/tutor/infrastructure/configs/v1.json`, của agentic RAG nằm trong `code/benchmark/grounding_run.py`. Log của RAG truyền thống có sẵn toàn bộ prompt.
 
 Xem một log bằng lệnh `gunzip -c runs/tutor/rqa-0003.json.gz | python3 -m json.tool`. Tệp slide gốc nằm trong mục [Releases](https://github.com/RyanNg1403/tutor-results/releases/tag/slides).
-
-## Dựng lại trang
-
-```bash
-python3 site/make_data.py
-python3 site/build.py
-python3 -m http.server
-```
-
-Lệnh đầu tạo dữ liệu cho trang từ `runs/` và `style/`, lệnh thứ hai tạo các tệp HTML. Trang mở tại http://localhost:8000.
-
-## Giấy phép của thư viện
-
-Phông chữ Be Vietnam Pro dùng SIL Open Font License. KaTeX và marked dùng MIT. DOMPurify dùng Apache 2.0 hoặc MPL 2.0. Giấy phép nằm cạnh từng thư viện trong `site/fonts/` và `site/vendor/`.

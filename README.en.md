@@ -64,16 +64,6 @@ Tutor's system prompt is in `code/tutor/infrastructure/configs/v1.json` and agen
 
 To read a log: `gunzip -c runs/tutor/rqa-0003.json.gz | python3 -m json.tool`. The original slide files are under [Releases](https://github.com/RyanNg1403/tutor-results/releases/tag/slides).
 
-## Rebuild the page
-
-```bash
-python3 site/make_data.py
-python3 site/build.py
-python3 -m http.server
-```
-
-The first command makes the page's data from `runs/` and `style/`, and the second writes the HTML files. The page opens at http://localhost:8000.
-
 ## CSV columns
 
 | File | Columns |
@@ -87,7 +77,3 @@ The first command makes the page's data from `runs/` and `style/`, and the secon
 | `so-sanh-dien-dat.csv` | answer being scored, question group, questions, wins, ties, losses, score, lower and upper 95% bounds |
 | `ho-so-giang-vien.csv` | course, videos, video hours, hours read by the LLM, slide pages, traits extracted, traits kept, estimated USD |
 | `dac-diem-theo-khia-canh.csv` | course, aspect, traits extracted, traits kept |
-
-## Library licences
-
-The Be Vietnam Pro font uses the SIL Open Font License. KaTeX and marked use MIT. DOMPurify uses Apache 2.0 or MPL 2.0. Each licence is next to its library in `site/fonts/` and `site/vendor/`.
