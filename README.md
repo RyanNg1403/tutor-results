@@ -9,6 +9,16 @@ Repository này chứa số liệu, dữ liệu, log và mã nguồn của hai t
 - **Dẫn chứng học liệu (mục 5.1):** tám cấu hình trả lời 500 mẫu của bộ dữ liệu gốc.
 - **Cách diễn đạt theo giảng viên (mục 5.3):** Tutor có và không có hồ sơ giảng viên trả lời 136 câu hỏi.
 
+## Hai thực nghiệm
+
+**Dẫn chứng học liệu.** Ba hệ thống nhận cùng một tin nhắn nhưng tìm học liệu theo ba cách khác nhau. Trích dẫn trong câu trả lời được đối chiếu với ground truth để tính precision, recall và F1.
+
+![RAG truyền thống tìm một lần, agentic RAG tìm vector qua nhiều vòng, Tutor dùng đồ thị tri thức, bài thi đã chấm và tìm kiếm BM25](site/figures/ba-he-thong.png)
+
+**Cách diễn đạt theo giảng viên.** LLM đọc hai câu trả lời cho cùng một câu hỏi rồi chọn câu gần cách giảng của giảng viên hơn. Mỗi cặp được chấm hai lần, lần sau đảo thứ tự hai câu.
+
+![Hai câu trả lời đặt cạnh nhau và lý do LLM chọn câu của Tutor có hồ sơ](site/figures/so-sanh-dien-dat.png)
+
 ## Tính lại mọi số liệu
 
 Chỉ cần Python 3.10 trở lên, không cần API key.
@@ -17,6 +27,14 @@ Chỉ cần Python 3.10 trở lên, không cần API key.
 git clone --depth 1 https://github.com/RyanNg1403/tutor-results
 cd tutor-results
 python3 reproduce.py
+```
+
+```mermaid
+flowchart LR
+  A["500 mẫu<br><code>data/dataset/</code>"] -->|tám cấu hình trả lời| B["4.000 câu trả lời và log<br><code>runs/</code>"]
+  C["136 câu hỏi<br><code>style/questions/</code>"] -->|LLM so từng cặp câu trả lời| D["720 lượt so sánh<br><code>style/judgments/</code>"]
+  B -->|chấm trích dẫn| E["Chín bảng kết quả<br><code>data/*.csv</code>"]
+  D -->|đếm thắng, hòa, thua| E
 ```
 
 Lệnh cuối chấm lại 4.000 câu trả lời đã lưu, đếm lại 720 lượt so sánh rồi đối chiếu với chín tệp CSV trong `data/`. Riêng chi phí tạo ba hồ sơ giảng viên là số ước tính ghi sẵn trong `reproduce.py`.

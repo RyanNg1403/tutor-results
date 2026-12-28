@@ -9,6 +9,16 @@ This repository holds the figures, data, logs and code of two experiments in the
 - **Citing course materials (section 5.1):** eight configurations answer the 500 samples of the Source Grounding dataset.
 - **Matching the lecturer's style (section 5.3):** Tutor with and without a lecturer profile answers 136 questions.
 
+## The two experiments
+
+**Citing course materials.** Three systems get the same message but look for materials in three different ways. The citations in each answer are checked against the ground truth to give precision, recall and F1. (The figures are in Vietnamese, as in the thesis.)
+
+![Traditional RAG searches once, agentic RAG runs vector searches over several rounds, Tutor uses the knowledge graph, graded exams and BM25 search](site/figures/ba-he-thong.png)
+
+**Matching the lecturer's style.** An LLM reads two answers to the same question and picks the one closer to how the lecturer teaches. Each pair is judged twice, with the order swapped the second time.
+
+![Two answers side by side and why the LLM picked the one from Tutor with a profile](site/figures/so-sanh-dien-dat.png)
+
 ## Recompute every figure
 
 This needs only Python 3.10 or newer, no API key.
@@ -17,6 +27,14 @@ This needs only Python 3.10 or newer, no API key.
 git clone --depth 1 https://github.com/RyanNg1403/tutor-results
 cd tutor-results
 python3 reproduce.py
+```
+
+```mermaid
+flowchart LR
+  A["500 samples<br><code>data/dataset/</code>"] -->|eight configurations answer| B["4,000 answers and logs<br><code>runs/</code>"]
+  C["136 questions<br><code>style/questions/</code>"] -->|an LLM compares each pair| D["720 judgments<br><code>style/judgments/</code>"]
+  B -->|score the citations| E["Nine result tables<br><code>data/*.csv</code>"]
+  D -->|count wins, ties, losses| E
 ```
 
 The last command scores the 4,000 saved answers again, counts the 720 judgments and compares the results with the nine CSV files in `data/`. The one exception is the cost of building the three lecturer profiles, an estimate written in `reproduce.py`.
