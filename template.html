@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kết quả đánh giá khả năng dẫn chứng học liệu của Tutor</title>
+<meta name="description" content="Điểm trích dẫn, số token và chi phí của Tutor và các hệ thống RAG trên bộ dữ liệu gốc gồm 500 mẫu.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='3' y='9' width='26' height='15' rx='3' fill='%23ffe45c'/%3E%3Crect x='7' y='15' width='18' height='4' fill='%232438c9'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+<header class="intro">
+  <h1>Tutor dẫn chứng học liệu đúng và đủ đến đâu?</h1>
+  <p>Đây là kết quả chi tiết của mục 5.1 trong khóa luận. Tutor, hai hệ thống RAG và ba phiên bản thay đổi của Tutor cùng trả lời 500 mẫu trong bộ dữ liệu gốc. Trang chỉ công bố số tổng và số trung bình, không có tin nhắn hay kết quả của từng sinh viên.</p>
+  <nav aria-label="Nội dung">
+    <a href="#trich-dan">Chất lượng trích dẫn</a>
+    <a href="#thanh-phan">Đóng góp của từng thành phần</a>
+    <a href="#minh-chung">Minh chứng tìm thấy và dẫn đúng</a>
+    <a href="#chi-phi">Token và chi phí</a>
+    <a href="#cach-cham">Cách chấm và thiết lập</a>
+    <a href="#du-lieu">Tải dữ liệu</a>
+  </nav>
+</header>
+<main>
+<section class="part" id="trich-dan">
+  <div class="note"><h2>Chất lượng trích dẫn</h2>
+    <p>Trung bình trên các mẫu của từng loại câu hỏi, tính theo phần trăm. Thanh dài hết ô là 100%.</p>
+    <p><mark>Tô vàng</mark> là điểm cao nhất trong hàng.</p></div>
+  <div>{{SCORES}}</div>
+</section>
+<section class="part" id="thanh-phan">
+  <div class="note"><h2>Đóng góp của từng thành phần</h2>
+    <p>Mỗi phiên bản bỏ hoặc thay một thành phần của Tutor, rồi chạy lại trên cùng 500 mẫu.</p>
+    <p>Phiên bản cuối dùng cặp mô hình Nemotron thay cho BM25 khi tìm học liệu.</p></div>
+  <div>{{ABLATION}}{{DIFF}}</div>
+</section>
+<section class="part" id="minh-chung">
+  <div class="note"><h2>Minh chứng tìm thấy và dẫn đúng</h2>
+    <p>Bảng đầu đếm số minh chứng trong ground truth có ít nhất một trích dẫn đúng. <mark>Tô vàng</mark> là số cao nhất trong cột.</p>
+    <p>Bảng sau so số vị trí học liệu mà hệ thống tìm thấy với số vị trí được dẫn đúng. Nhóm “Hỏi về bài thi” gồm ba loại: tìm phần cần ôn, giải thích lý do mất điểm và giải thích lỗi theo khái niệm.</p>
+    <p>Với nhóm này, 444 trong 589 vị trí Tutor dẫn đúng đến từ liên kết học liệu có sẵn trong bài thi.</p></div>
+  <div>{{EVIDENCE}}{{RETRIEVAL}}</div>
+</section>
+<section class="part" id="chi-phi">
+  <div class="note"><h2>Token và chi phí LLM</h2>
+    <p>Trung bình mỗi mẫu, riêng cột cuối là tổng của 500 mẫu.</p>
+    <p>Chi phí tính theo bảng giá của <span translate="no">gpt-6-luna</span>, không gồm chuẩn bị dữ liệu, embedding và rerank.</p></div>
+  <div>{{USAGE}}</div>
+</section>
+<section class="part" id="cach-cham">
+  <div class="note"><h2>Cách chấm và thiết lập</h2></div>
+  <div class="prose">
+    <h3>Trích dẫn được tính là đúng khi nào</h3>
+    <p>Chương trình lấy các liên kết trong câu trả lời cuối cùng và đối chiếu với ground truth theo quy tắc cố định, không dùng LLM chấm.</p>
+    <ul>
+      <li>Học liệu: thuộc cùng tài liệu và trùng ít nhất một phần với trang slide, đoạn video hoặc các ô trong notebook mà ground truth yêu cầu.</li>
+      <li>Chủ đề và câu trả lời của sinh viên: dẫn đến đúng chủ đề, hoặc đúng lần thi và câu hỏi.</li>
+    </ul>
+    <h3>Tính điểm từng mẫu</h3>
+    <p class="formula"><span>P = h / |C|</span><span>R = g / |G|</span><span>F1 = 2PR / (P + R)</span></p>
+    <p>C là danh sách trích dẫn trong câu trả lời, G là tập minh chứng trong ground truth, h là số trích dẫn đúng và g là số minh chứng có ít nhất một trích dẫn đúng. Nếu không có trích dẫn nào đúng, cả ba độ đo bằng 0. Điểm công bố là trung bình của điểm từng mẫu.</p>
+    <h3>Thiết lập</h3>
+    <ul>
+      <li>LLM: <span translate="no">gpt-6-luna</span>, mức suy luận trung bình, dùng cho mọi cấu hình.</li>
+      <li>Agentic RAG và Tutor được gọi công cụ tối đa sáu vòng.</li>
+      <li>Nemotron: Nemotron 3.5 Embed 8B và Nemotron 3.5 Rerank 8B.</li>
+      <li>Qwen3-VL: Qwen3-VL-Embedding-8B và Qwen3-VL-Reranker-8B.</li>
+      <li>Mỗi lần tìm của RAG xếp hạng lại tối đa 50 đoạn và giữ tối đa 20 đoạn.</li>
+      <li>Khoảng tin cậy 95% lấy từ 5.000 lần bootstrap trên chênh lệch F1 của từng mẫu.</li>
+    </ul>
+    <h3>Bộ dữ liệu gốc</h3>
+    <p>500 mẫu tiếng Việt, xây dựng từ học liệu và bài thi của 183 sinh viên ở năm lớp thuộc ba môn: Lập trình Python cho máy học (182 mẫu), Các kỹ thuật học sâu và ứng dụng (218 mẫu) và Nhập môn lập trình (100 mẫu).</p>
+  </div>
+</section>
+<section class="part" id="du-lieu">
+  <div class="note"><h2>Tải dữ liệu</h2><p>Các tệp CSV chứa mọi số liệu trên trang và phần chia theo loại câu hỏi.</p></div>
+  <ul class="files">
+    <li><a href="data/diem-trich-dan.csv" download>diem-trich-dan.csv</a><span>Precision, recall và F1 theo loại câu hỏi</span></li>
+    <li><a href="data/chenh-lech-f1.csv" download>chenh-lech-f1.csv</a><span>Chênh lệch F1 so với Tutor và khoảng tin cậy 95%</span></li>
+    <li><a href="data/minh-chung-dan-dung.csv" download>minh-chung-dan-dung.csv</a><span>Số minh chứng dẫn đúng theo loại minh chứng</span></li>
+    <li><a href="data/log-truy-xuat.csv" download>log-truy-xuat.csv</a><span>Số vị trí học liệu tìm thấy và dẫn đúng theo loại câu hỏi</span></li>
+    <li><a href="data/so-trich-dan.csv" download>so-trich-dan.csv</a><span>Số trích dẫn và số trích dẫn sai theo loại câu hỏi</span></li>
+    <li><a href="data/token-va-chi-phi.csv" download>token-va-chi-phi.csv</a><span>Token, số lần gọi LLM và chi phí theo loại câu hỏi</span></li>
+  </ul>
+</section>
+</main>
+<footer>Mã nguồn của trang và dữ liệu nằm trong <a href="{{REPO}}">Github repository</a>.</footer>
+</div>
+<div class="tip" role="presentation" hidden></div>
+<script>
+const vi = n => (+n).toFixed(1).replace(".", ",");
+const names = {f1: "F1", precision: "Precision", recall: "Recall"};
+document.querySelectorAll(".switch").forEach(sw => {
+  const table = document.getElementById(sw.dataset.for);
+  const show = k => table.querySelectorAll("tbody tr").forEach(tr => {
+    const cells = [...tr.querySelectorAll("td")];
+    const best = Math.max(...cells.map(c => +(+c.dataset[k]).toFixed(1)));
+    cells.forEach(c => {
+      const v = (+c.dataset[k]).toFixed(1), el = document.createElement(+v === best ? "mark" : "span");
+      el.textContent = vi(c.dataset[k]);
+      c.firstElementChild.replaceWith(el);
+      c.querySelector("i").style.setProperty("--v", c.dataset[k]);
+    });
+  });
+  sw.addEventListener("change", e => show(e.target.value));
+  show(sw.querySelector("input:checked").value);
+});
+const tip = document.querySelector(".tip");
+document.querySelectorAll(".scores td").forEach(c => {
+  c.addEventListener("pointermove", e => {
+    if (e.pointerType === "touch") return;
+    tip.replaceChildren(Object.assign(document.createElement("b"), {textContent: c.dataset.name}),
+      Object.entries(names).map(([k, n]) => `${n} ${vi(c.dataset[k])}%`).join(",  "));
+    tip.hidden = false;
+    tip.style.left = Math.min(e.clientX + 14, innerWidth - tip.offsetWidth - 12) + "px";
+    tip.style.top = e.clientY + 18 + "px";
+  });
+  c.addEventListener("pointerleave", () => tip.hidden = true);
+});
+addEventListener("scroll", () => tip.hidden = true, {passive: true});
+</script>
+</body>
+</html>

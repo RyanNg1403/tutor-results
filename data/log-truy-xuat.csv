@@ -1,0 +1,26 @@
+cau_hinh,loai_cau_hoi,vi_tri_hoc_lieu_can_dan,tim_thay,dan_dung
+RAG truyền thống (Nemotron),Tìm phần cần ôn,556,284,159
+RAG truyền thống (Nemotron),Giải thích lý do mất điểm,503,275,125
+RAG truyền thống (Nemotron),Giải thích lỗi theo khái niệm,438,297,132
+RAG truyền thống (Nemotron),Nhận diện khái niệm,143,119,85
+RAG truyền thống (Nemotron),Giải thích chuyên sâu,161,152,110
+RAG truyền thống (Qwen3-VL),Tìm phần cần ôn,556,181,96
+RAG truyền thống (Qwen3-VL),Giải thích lý do mất điểm,503,173,94
+RAG truyền thống (Qwen3-VL),Giải thích lỗi theo khái niệm,438,234,107
+RAG truyền thống (Qwen3-VL),Nhận diện khái niệm,143,83,74
+RAG truyền thống (Qwen3-VL),Giải thích chuyên sâu,161,119,97
+Agentic RAG (Nemotron),Tìm phần cần ôn,556,457,212
+Agentic RAG (Nemotron),Giải thích lý do mất điểm,503,413,181
+Agentic RAG (Nemotron),Giải thích lỗi theo khái niệm,438,380,142
+Agentic RAG (Nemotron),Nhận diện khái niệm,143,127,89
+Agentic RAG (Nemotron),Giải thích chuyên sâu,161,146,116
+Agentic RAG (Qwen3-VL),Tìm phần cần ôn,556,446,221
+Agentic RAG (Qwen3-VL),Giải thích lý do mất điểm,503,411,171
+Agentic RAG (Qwen3-VL),Giải thích lỗi theo khái niệm,438,385,153
+Agentic RAG (Qwen3-VL),Nhận diện khái niệm,143,127,92
+Agentic RAG (Qwen3-VL),Giải thích chuyên sâu,161,148,114
+Tutor,Tìm phần cần ôn,556,344,235
+Tutor,Giải thích lý do mất điểm,503,329,196
+Tutor,Giải thích lỗi theo khái niệm,438,268,158
+Tutor,Nhận diện khái niệm,143,123,104
+Tutor,Giải thích chuyên sâu,161,140,110

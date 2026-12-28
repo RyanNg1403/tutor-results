@@ -1,0 +1,31 @@
+cau_hinh,loai_cau_hoi,so_trich_dan,trich_dan_sai
+RAG truyền thống (Nemotron),Xác định điểm yếu,327,279
+RAG truyền thống (Nemotron),Tìm phần cần ôn,453,130
+RAG truyền thống (Nemotron),Giải thích lý do mất điểm,403,111
+RAG truyền thống (Nemotron),Giải thích lỗi theo khái niệm,378,60
+RAG truyền thống (Nemotron),Nhận diện khái niệm,230,116
+RAG truyền thống (Nemotron),Giải thích chuyên sâu,305,154
+RAG truyền thống (Qwen3-VL),Xác định điểm yếu,367,355
+RAG truyền thống (Qwen3-VL),Tìm phần cần ôn,403,167
+RAG truyền thống (Qwen3-VL),Giải thích lý do mất điểm,389,125
+RAG truyền thống (Qwen3-VL),Giải thích lỗi theo khái niệm,384,123
+RAG truyền thống (Qwen3-VL),Nhận diện khái niệm,199,92
+RAG truyền thống (Qwen3-VL),Giải thích chuyên sâu,275,130
+Agentic RAG (Nemotron),Xác định điểm yếu,565,413
+Agentic RAG (Nemotron),Tìm phần cần ôn,471,72
+Agentic RAG (Nemotron),Giải thích lý do mất điểm,415,55
+Agentic RAG (Nemotron),Giải thích lỗi theo khái niệm,385,42
+Agentic RAG (Nemotron),Nhận diện khái niệm,257,140
+Agentic RAG (Nemotron),Giải thích chuyên sâu,355,204
+Agentic RAG (Qwen3-VL),Xác định điểm yếu,514,365
+Agentic RAG (Qwen3-VL),Tìm phần cần ôn,486,66
+Agentic RAG (Qwen3-VL),Giải thích lý do mất điểm,400,38
+Agentic RAG (Qwen3-VL),Giải thích lỗi theo khái niệm,380,28
+Agentic RAG (Qwen3-VL),Nhận diện khái niệm,260,143
+Agentic RAG (Qwen3-VL),Giải thích chuyên sâu,370,218
+Tutor,Xác định điểm yếu,438,218
+Tutor,Tìm phần cần ôn,425,68
+Tutor,Giải thích lý do mất điểm,353,29
+Tutor,Giải thích lỗi theo khái niệm,295,26
+Tutor,Nhận diện khái niệm,189,75
+Tutor,Giải thích chuyên sâu,253,117

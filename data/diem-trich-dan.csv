@@ -1,0 +1,57 @@
+cau_hinh,loai_cau_hoi,so_mau,precision,recall,f1
+RAG truyền thống (Nemotron),Xác định điểm yếu,67,16.6294,17.1642,14.7355
+RAG truyền thống (Nemotron),Tìm phần cần ôn,108,72.1076,46.9516,54.6401
+RAG truyền thống (Nemotron),Giải thích lý do mất điểm,108,72.6653,43.9328,52.8527
+RAG truyền thống (Nemotron),Giải thích lỗi theo khái niệm,83,85.7984,49.1349,60.1382
+RAG truyền thống (Nemotron),Nhận diện khái niệm,67,52.1393,63.7811,54.5970
+RAG truyền thống (Nemotron),Giải thích chuyên sâu,67,51.4428,77.6368,58.5407
+RAG truyền thống (Nemotron),Tổng thể,500,61.6218,49.0374,50.3364
+RAG truyền thống (Qwen3-VL),Xác định điểm yếu,67,3.1793,4.4776,3.5504
+RAG truyền thống (Qwen3-VL),Tìm phần cần ôn,108,58.3664,35.4307,42.4342
+RAG truyền thống (Qwen3-VL),Giải thích lý do mất điểm,108,67.7623,38.1741,46.3314
+RAG truyền thống (Qwen3-VL),Giải thích lỗi theo khái niệm,83,66.9677,42.1680,49.8204
+RAG truyền thống (Qwen3-VL),Nhận diện khái niệm,67,54.3828,61.0697,53.1276
+RAG truyền thống (Qwen3-VL),Giải thích chuyên sâu,67,56.6777,68.3706,57.9627
+RAG truyền thống (Qwen3-VL),Tổng thể,500,53.6686,40.8435,42.8054
+Agentic RAG (Nemotron),Xác định điểm yếu,67,35.3571,53.3706,38.1491
+Agentic RAG (Nemotron),Tìm phần cần ôn,108,85.6143,52.3128,62.3405
+Agentic RAG (Nemotron),Giải thích lý do mất điểm,108,87.9233,55.6434,65.3822
+Agentic RAG (Nemotron),Giải thích lỗi theo khái niệm,83,89.6808,48.5160,60.7710
+Agentic RAG (Nemotron),Nhận diện khái niệm,67,51.3966,68.5323,54.6533
+Agentic RAG (Nemotron),Giải thích chuyên sâu,67,48.9396,77.7488,56.6192
+Agentic RAG (Nemotron),Tổng thể,500,70.5540,58.1255,57.6986
+Agentic RAG (Qwen3-VL),Xác định điểm yếu,67,35.1371,51.3184,39.0757
+Agentic RAG (Qwen3-VL),Tìm phần cần ôn,108,86.8485,52.9448,63.6048
+Agentic RAG (Qwen3-VL),Giải thích lý do mất điểm,108,91.3713,53.0418,65.1912
+Agentic RAG (Qwen3-VL),Giải thích lỗi theo khái niệm,83,92.7577,52.0181,64.1197
+Agentic RAG (Qwen3-VL),Nhận diện khái niệm,67,49.7690,66.9154,53.0814
+Agentic RAG (Qwen3-VL),Giải thích chuyên sâu,67,47.0437,74.7015,53.9612
+Agentic RAG (Qwen3-VL),Tổng thể,500,71.5745,57.3814,58.0437
+Tutor,Xác định điểm yếu,67,55.7441,85.8831,64.3185
+Tutor,Tìm phần cần ôn,108,84.3827,59.4625,67.2439
+Tutor,Giải thích lý do mất điểm,108,90.8179,57.4855,68.0873
+Tutor,Giải thích lỗi theo khái niệm,83,91.3855,55.4086,66.6516
+Tutor,Nhận diện khái niệm,67,64.8827,77.0149,66.8382
+Tutor,Giải thích chuyên sâu,67,56.1763,78.0597,61.6813
+Tutor,Tổng thể,500,76.7049,66.7469,66.1360
+Không có đồ thị tri thức,Xác định điểm yếu,67,41.9749,64.2768,48.0542
+Không có đồ thị tri thức,Tìm phần cần ôn,108,87.2994,44.5328,56.5469
+Không có đồ thị tri thức,Giải thích lý do mất điểm,108,91.2809,44.3518,57.1480
+Không có đồ thị tri thức,Giải thích lỗi theo khái niệm,83,93.4739,41.8156,54.9138
+Không có đồ thị tri thức,Nhận diện khái niệm,67,55.4620,57.6617,53.2688
+Không có đồ thị tri thức,Giải thích chuyên sâu,67,59.0050,69.4527,60.1689
+Không có đồ thị tri thức,Tổng thể,500,75.0532,51.7869,55.3137
+Không có progressive disclosure,Xác định điểm yếu,67,54.6912,88.3209,65.1464
+Không có progressive disclosure,Tìm phần cần ôn,108,84.3364,51.5438,61.6916
+Không có progressive disclosure,Giải thích lý do mất điểm,108,92.3765,55.0875,66.6355
+Không có progressive disclosure,Giải thích lỗi theo khái niệm,83,92.6391,55.5012,67.4138
+Không có progressive disclosure,Nhận diện khái niệm,67,59.5558,74.6269,61.6301
+Không có progressive disclosure,Giải thích chuyên sâu,67,58.3191,74.2413,61.3879
+Không có progressive disclosure,Tổng thể,500,76.6720,64.0289,64.1234
+Dùng embedding và rerank,Xác định điểm yếu,67,56.2950,91.3060,66.5508
+Dùng embedding và rerank,Tìm phần cần ôn,108,89.0201,58.7120,68.1106
+Dùng embedding và rerank,Giải thích lý do mất điểm,108,92.0525,56.1295,67.7530
+Dùng embedding và rerank,Giải thích lỗi theo khái niệm,83,90.3337,55.1509,66.1894
+Dùng embedding và rerank,Nhận diện khái niệm,67,56.5091,73.1095,60.2151
+Dùng embedding và rerank,Giải thích chuyên sâu,67,53.7846,75.7214,59.9708
+Dùng embedding và rerank,Tổng thể,500,76.4300,66.1391,65.3567

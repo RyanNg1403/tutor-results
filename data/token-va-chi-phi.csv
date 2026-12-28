@@ -1,0 +1,57 @@
+cau_hinh,loai_cau_hoi,so_mau,input_token_tb,doc_tu_cache_tb,output_token_tb,so_lan_goi_llm_tb,usd_moi_mau,usd_tong
+RAG truyền thống (Nemotron),Xác định điểm yếu,67,12615.22,0.00,745.10,1.00,0.00194938,0.130608
+RAG truyền thống (Nemotron),Tìm phần cần ôn,108,12695.01,0.00,750.05,1.00,0.00196182,0.211877
+RAG truyền thống (Nemotron),Giải thích lý do mất điểm,108,11203.55,0.00,719.61,1.00,0.00176017,0.190099
+RAG truyền thống (Nemotron),Giải thích lỗi theo khái niệm,83,13029.34,0.00,925.06,1.00,0.00209112,0.173563
+RAG truyền thống (Nemotron),Nhận diện khái niệm,67,12988.79,0.00,456.01,1.00,0.00185153,0.124053
+RAG truyền thống (Nemotron),Giải thích chuyên sâu,67,13934.60,0.00,632.34,1.00,0.00205792,0.137881
+RAG truyền thống (Nemotron),Tổng thể,500,12623.13,0.00,716.69,1.00,0.00193616,0.968081
+RAG truyền thống (Qwen3-VL),Xác định điểm yếu,67,8779.07,0.00,739.25,1.00,0.00146694,0.098285
+RAG truyền thống (Qwen3-VL),Tìm phần cần ôn,108,9494.22,0.00,721.15,1.00,0.00154728,0.167106
+RAG truyền thống (Qwen3-VL),Giải thích lý do mất điểm,108,8984.96,0.00,740.86,1.00,0.00149348,0.161295
+RAG truyền thống (Qwen3-VL),Giải thích lỗi theo khái niệm,83,9437.98,0.00,952.87,1.00,0.00165611,0.137457
+RAG truyền thống (Qwen3-VL),Nhận diện khái niệm,67,9125.79,0.00,448.93,1.00,0.00136511,0.091462
+RAG truyền thống (Qwen3-VL),Giải thích chuyên sâu,67,10244.76,0.00,641.93,1.00,0.00160148,0.107299
+RAG truyền thống (Qwen3-VL),Tổng thể,500,9330.26,0.00,719.20,1.00,0.00152581,0.762905
+Agentic RAG (Nemotron),Xác định điểm yếu,67,111871.81,42035.09,1777.94,3.57,0.01002324,0.671557
+Agentic RAG (Nemotron),Tìm phần cần ôn,108,70424.06,13415.69,1038.91,2.31,0.00776360,0.838468
+Agentic RAG (Nemotron),Giải thích lý do mất điểm,108,58666.12,6594.66,991.49,2.32,0.00705449,0.761885
+Agentic RAG (Nemotron),Giải thích lỗi theo khái niệm,83,53245.90,4691.19,1161.13,2.17,0.00668048,0.554480
+Agentic RAG (Nemotron),Nhận diện khái niệm,67,46508.84,3024.22,658.57,2.13,0.00577916,0.387204
+Agentic RAG (Nemotron),Giải thích chuyên sâu,67,58962.63,10160.27,891.60,2.31,0.00663172,0.444325
+Agentic RAG (Nemotron),Tổng thể,500,65846.30,12500.40,1077.28,2.43,0.00731584,3.657919
+Agentic RAG (Qwen3-VL),Xác định điểm yếu,67,102968.06,36003.28,1746.33,3.66,0.00958811,0.642404
+Agentic RAG (Qwen3-VL),Tìm phần cần ôn,108,61155.03,9260.73,1010.66,2.26,0.00706867,0.763416
+Agentic RAG (Qwen3-VL),Giải thích lý do mất điểm,108,51457.25,4745.49,959.07,2.28,0.00634983,0.685782
+Agentic RAG (Qwen3-VL),Giải thích lỗi theo khái niệm,83,52100.88,3809.90,1177.05,2.13,0.00664666,0.551673
+Agentic RAG (Qwen3-VL),Nhận diện khái niệm,67,44635.13,2903.55,661.94,2.12,0.00556051,0.372554
+Agentic RAG (Qwen3-VL),Giải thích chuyên sâu,67,54854.81,7986.73,892.00,2.27,0.00636840,0.426683
+Agentic RAG (Qwen3-VL),Tổng thể,500,60102.37,9941.53,1063.09,2.41,0.00688502,3.442511
+Tutor,Xác định điểm yếu,67,64872.46,54315.97,2048.00,5.93,0.00288502,0.193297
+Tutor,Tìm phần cần ôn,108,66506.88,55837.98,1964.48,6.08,0.00287311,0.310296
+Tutor,Giải thích lý do mất điểm,108,70224.37,59589.13,1783.11,6.27,0.00281529,0.304052
+Tutor,Giải thích lỗi theo khái niệm,83,68706.45,58410.45,2203.82,6.35,0.00297144,0.246629
+Tutor,Nhận diện khái niệm,67,51448.43,43350.09,1388.13,5.43,0.00213899,0.143312
+Tutor,Giải thích chuyên sâu,67,55453.73,46441.21,1700.00,5.58,0.00244013,0.163489
+Tutor,Tổng thể,500,63957.02,53938.76,1863.56,5.99,0.00272215,1.361074
+Không có đồ thị tri thức,Xác định điểm yếu,67,78536.33,63853.90,2826.54,5.96,0.00388566,0.260339
+Không có đồ thị tri thức,Tìm phần cần ôn,108,50531.71,39972.32,1732.25,4.84,0.00258510,0.279191
+Không có đồ thị tri thức,Giải thích lý do mất điểm,108,59651.15,48127.96,1873.87,5.12,0.00285785,0.308648
+Không có đồ thị tri thức,Giải thích lỗi theo khái niệm,83,52953.02,41027.70,2139.89,4.57,0.00297049,0.246551
+Không có đồ thị tri thức,Nhận diện khái niệm,67,33645.04,28020.12,1101.07,4.12,0.00153344,0.102740
+Không có đồ thị tri thức,Giải thích chuyên sâu,67,36882.63,29675.04,1308.88,4.27,0.00185153,0.124053
+Không có đồ thị tri thức,Tổng thể,500,52564.28,42127.83,1835.83,4.83,0.00264304,1.321521
+Không có progressive disclosure,Xác định điểm yếu,67,70543.40,47910.69,1986.73,4.52,0.00430101,0.288168
+Không có progressive disclosure,Tìm phần cần ôn,108,64722.30,44931.84,1757.72,4.51,0.00380136,0.410547
+Không có progressive disclosure,Giải thích lý do mất điểm,108,77615.99,56282.88,1843.85,5.25,0.00415047,0.448250
+Không có progressive disclosure,Giải thích lỗi theo khái niệm,83,65996.90,48122.12,2096.42,4.75,0.00376331,0.312355
+Không có progressive disclosure,Nhận diện khái niệm,67,45061.19,30955.97,1094.94,3.48,0.00261989,0.175532
+Không có progressive disclosure,Giải thích chuyên sâu,67,49818.84,34639.19,1298.15,3.81,0.00289260,0.193804
+Không có progressive disclosure,Tổng thể,500,63867.30,45060.44,1712.84,4.48,0.00365731,1.828656
+Dùng embedding và rerank,Xác định điểm yếu,67,63154.10,52956.18,2089.76,5.85,0.00284778,0.190801
+Dùng embedding và rerank,Tìm phần cần ôn,108,64649.30,54514.76,1931.82,6.06,0.00277660,0.299873
+Dùng embedding và rerank,Giải thích lý do mất điểm,108,68676.56,58825.44,1827.88,6.38,0.00273188,0.295043
+Dùng embedding và rerank,Giải thích lỗi theo khái niệm,83,65731.13,56223.34,2306.73,6.35,0.00290224,0.240886
+Dùng embedding và rerank,Nhận diện khái niệm,67,50634.34,43134.79,1400.61,5.48,0.00206808,0.138561
+Dùng embedding và rerank,Giải thích chuyên sâu,67,51937.84,43464.58,1706.82,5.51,0.00234633,0.157204
+Dùng embedding và rerank,Tổng thể,500,61917.07,52515.00,1891.44,6.00,0.00264474,1.322369

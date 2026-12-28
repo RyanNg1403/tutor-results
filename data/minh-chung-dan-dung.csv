@@ -1,0 +1,41 @@
+cau_hinh,loai_minh_chung,dan_dung,tong_trong_ground_truth
+RAG truyền thống (Nemotron),Chủ đề chưa đạt,7,127
+RAG truyền thống (Nemotron),Câu trả lời đã chấm,328,421
+RAG truyền thống (Nemotron),Slide,267,647
+RAG truyền thống (Nemotron),Video,300,836
+RAG truyền thống (Nemotron),Notebook,44,318
+RAG truyền thống (Qwen3-VL),Chủ đề chưa đạt,8,127
+RAG truyền thống (Qwen3-VL),Câu trả lời đã chấm,298,421
+RAG truyền thống (Qwen3-VL),Slide,61,647
+RAG truyền thống (Qwen3-VL),Video,337,836
+RAG truyền thống (Qwen3-VL),Notebook,70,318
+Agentic RAG (Nemotron),Chủ đề chưa đạt,15,127
+Agentic RAG (Nemotron),Câu trả lời đã chấm,387,421
+Agentic RAG (Nemotron),Slide,385,647
+Agentic RAG (Nemotron),Video,317,836
+Agentic RAG (Nemotron),Notebook,38,318
+Agentic RAG (Qwen3-VL),Chủ đề chưa đạt,13,127
+Agentic RAG (Qwen3-VL),Câu trả lời đã chấm,380,421
+Agentic RAG (Qwen3-VL),Slide,384,647
+Agentic RAG (Qwen3-VL),Video,320,836
+Agentic RAG (Qwen3-VL),Notebook,47,318
+Tutor,Chủ đề chưa đạt,91,127
+Tutor,Câu trả lời đã chấm,399,421
+Tutor,Slide,375,647
+Tutor,Video,378,836
+Tutor,Notebook,50,318
+Không có đồ thị tri thức,Chủ đề chưa đạt,45,127
+Không có đồ thị tri thức,Câu trả lời đã chấm,291,421
+Không có đồ thị tri thức,Slide,299,647
+Không có đồ thị tri thức,Video,318,836
+Không có đồ thị tri thức,Notebook,36,318
+Không có progressive disclosure,Chủ đề chưa đạt,96,127
+Không có progressive disclosure,Câu trả lời đã chấm,383,421
+Không có progressive disclosure,Slide,336,647
+Không có progressive disclosure,Video,385,836
+Không có progressive disclosure,Notebook,45,318
+Dùng embedding và rerank,Chủ đề chưa đạt,106,127
+Dùng embedding và rerank,Câu trả lời đã chấm,406,421
+Dùng embedding và rerank,Slide,385,647
+Dùng embedding và rerank,Video,341,836
+Dùng embedding và rerank,Notebook,62,318
