@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer to the lecturer’s conversational, repetitive pacing: it restates the question, uses cues like “Rồi,” “đúng không?” and “Đó,” then walks through the heads and their combined output step by step, much like the transcripts.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 9987,
+  "input_tokens_details": {
+   "cache_write_tokens": 9984,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 9984
+   }
+  },
+  "output_tokens": 722,
+  "output_tokens_details": {
+   "reasoning_tokens": 652
+  },
+  "total_tokens": 10709
+ }
+}

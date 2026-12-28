@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely matches the lecturer’s conversational, example-led style: it walks through a small array, uses check-in phrases like “đúng không?” and “đó,” and compares parameter forms, including the 2D-array column requirement—a distinction the lecturer also emphasizes.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 15022,
+  "input_tokens_details": {
+   "cache_write_tokens": 15019,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 15019
+   }
+  },
+  "output_tokens": 539,
+  "output_tokens_details": {
+   "reasoning_tokens": 467
+  },
+  "total_tokens": 15561
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "text": "Rồi, khi mình xếp loại điểm bằng if, elif, else thì các bạn nhìn cái thứ tự kiểm tra trước nha. Đầu tiên mình hỏi: điểm có từ 8 trở lên không? Nếu có thì xếp loại tương ứng luôn, và chương trình không kiểm tra tiếp các nhánh còn lại nữa. Còn nếu không, tức là điểm đã nhỏ hơn 8 rồi. Đó, đây là chỗ quan trọng. Lúc này mình chỉ cần hỏi tiếp điểm có từ 6 trở lên không. Nếu có thì điểm nằm từ 6 đến dưới 8, chứ không phải cứ từ 6 trở lên nói chung, vì cái trường hợp từ 8 trở lên mình đã lấy ở nhánh đầu tiên rồi. Ừm, nói lại cho rõ: điều kiện elif được xét trên những trường hợp còn sót lại. Còn nếu điểm cũng không từ 6 trở lên thì sao? Thì rơi vào else, tức là nhỏ hơn 6. Else gom hết các trường hợp chưa thỏa điều kiện trước đó, các bạn nhớ vậy ha.",
+ "words": 173,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 1609,
+   "input_tokens_details": {
+    "cache_write_tokens": 151,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 151
+    }
+   },
+   "output_tokens": 415,
+   "output_tokens_details": {
+    "reasoning_tokens": 184
+   },
+   "total_tokens": 2024
+  }
+ ]
+}

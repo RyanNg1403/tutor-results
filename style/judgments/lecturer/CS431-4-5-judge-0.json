@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer to the lecturer’s habit of walking through a concrete word-pair example, repeating the comparison, and naming the vectors and similarity score as he goes. B is more polished and adds several hypothetical examples and cautions that are not characteristic of the transcripts.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 5851,
+  "input_tokens_details": {
+   "cache_write_tokens": 5848,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5848
+   }
+  },
+  "output_tokens": 241,
+  "output_tokens_details": {
+   "reasoning_tokens": 171
+  },
+  "total_tokens": 6092
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer to the lecturer’s repeated “Rồi”/“thì” transitions and step-by-step pattern of posing a question, giving an example, explaining the implication, and summarizing. B is more compact and adds a side note about context length that is less like the lecturer’s usual worked-through explanations.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 7780,
+  "input_tokens_details": {
+   "cache_write_tokens": 7777,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 7777
+   }
+  },
+  "output_tokens": 566,
+  "output_tokens_details": {
+   "reasoning_tokens": 485
+  },
+  "total_tokens": 8346
+ }
+}

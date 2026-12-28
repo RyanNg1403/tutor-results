@@ -1,0 +1,21 @@
+{
+ "reason": "A better matches the lecturer’s step-by-step use of “Rồi,” “đúng không?” and “Như vậy,” and its explanation of separate heads followed by concatenation and transformation echoes the transcript’s teaching sequence. B is more smoothly framed around imagined examples of specific head roles, a style less evident in the transcripts.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 9978,
+  "input_tokens_details": {
+   "cache_write_tokens": 9975,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 9975
+   }
+  },
+  "output_tokens": 462,
+  "output_tokens_details": {
+   "reasoning_tokens": 379
+  },
+  "total_tokens": 10440
+ }
+}

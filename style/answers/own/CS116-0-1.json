@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, câu hỏi là vì sao thay sigmoid bằng ReLU có thể giúp cái mô hình giảm loss nhanh hơn khi huấn luyện, đúng không? Đầu tiên mình nhìn vào đạo hàm, vì lúc train thì gradient, tức là tín hiệu cho biết cần chỉnh các cái trọng số theo hướng nào, nó đi ngược qua từng lớp. Sigmoid thì có một điểm hơi bất lợi: khi đầu vào rất lớn hoặc rất nhỏ, đầu ra gần 1 hoặc gần 0, đường cong nó bẹt lại, nên đạo hàm gần bằng 0. Tức là gradient truyền về các lớp trước bị nhỏ đi, có khi nhỏ xíu luôn, và các cái trọng số cập nhật rất chậm. ReLU thì sao? ReLU cho đầu vào dương đi qua gần như nguyên vẹn, đạo hàm bằng 1 ở vùng đó, nên gradient thường truyền tốt hơn, nhất là trong mạng có nhiều lớp. Rồi, ReLU còn tính đơn giản nữa, nên việc tính toán cũng nhẹ hơn. Nhưng lưu ý ha, không phải cứ thay là loss chắc chắn giảm nhanh hơn. Nếu neuron nhận toàn đầu vào âm thì ReLU cho 0, gradient cũng bằng 0, neuron có thể “chết”. Như vậy thì ReLU thường giúp tránh gradient biến mất ở vùng dương, nhưng kết quả vẫn tùy dữ liệu, cách khởi tạo và cách train của mình.",
+ "words": 227,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "way_of_explaining",
+    "limit": 10
+   },
+   "returned": 10
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1584,
+   "input_tokens_details": {
+    "cache_write_tokens": 126,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 126
+    }
+   },
+   "output_tokens": 78,
+   "output_tokens_details": {
+    "reasoning_tokens": 41
+   },
+   "total_tokens": 1662
+  },
+  {
+   "input_tokens": 2879,
+   "input_tokens_details": {
+    "cache_write_tokens": 1295,
+    "cached_tokens": 1581,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 1295
+    }
+   },
+   "output_tokens": 422,
+   "output_tokens_details": {
+    "reasoning_tokens": 125
+   },
+   "total_tokens": 3301
+  }
+ ]
+}

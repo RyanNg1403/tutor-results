@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s repeated “Rồi… ở đây chúng ta…” transitions, conversational “ha” and “đó,” and step-by-step explanation of each pooling region; it also echoes the lecturer’s emphasis on pooling separately across feature-map channels.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 12708,
+  "input_tokens_details": {
+   "cache_write_tokens": 12705,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 12705
+   }
+  },
+  "output_tokens": 318,
+  "output_tokens_details": {
+   "reasoning_tokens": 248
+  },
+  "total_tokens": 13026
+ }
+}

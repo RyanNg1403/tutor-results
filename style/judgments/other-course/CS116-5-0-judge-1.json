@@ -1,0 +1,21 @@
+{
+ "reason": "B better matches the lecturer’s repeated spoken transitions—“Rồi,” “ở đây,” and “chúng ta”—and walks through the condition step by step with a concrete grade example, like the transcripts. A is clear, but its more polished reminders sound less like the lecturer’s conversational, repetitive style.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 5405,
+  "input_tokens_details": {
+   "cache_write_tokens": 5402,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5402
+   }
+  },
+  "output_tokens": 328,
+  "output_tokens_details": {
+   "reasoning_tokens": 249
+  },
+  "total_tokens": 5733
+ }
+}

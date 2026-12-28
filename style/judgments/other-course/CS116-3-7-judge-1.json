@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s step-by-step explanations, repeated “Rồi” transitions, and habit of pairing English technical terms with Vietnamese explanations, as in the transcripts’ discussions of cross-validation and model evaluation.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 12160,
+  "input_tokens_details": {
+   "cache_write_tokens": 12157,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 12157
+   }
+  },
+  "output_tokens": 247,
+  "output_tokens_details": {
+   "reasoning_tokens": 187
+  },
+  "total_tokens": 12407
+ }
+}

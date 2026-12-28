@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, khi thiết kế cái CNN, các bạn hình dung đầu tiên mình có lớp convolution, lớp này trích xuất các cái đặc trưng từ ảnh, rồi ngay sau đầu ra của convolution thì thường mình đặt ReLU, tức là convolution xong thì kích hoạt ReLU, rồi mới đi tiếp, ví dụ như pooling hoặc lớp kế tiếp. ReLU làm gì? Nó giữ các giá trị dương, còn giá trị âm thì đưa về không, nhờ vậy mạng học được những cái quan hệ phi tuyến, chứ không chỉ cộng trừ tuyến tính với nhau. Lưu ý cái vị trí này nha: ReLU áp dụng lên từng giá trị trong feature map do convolution tạo ra, chứ không phải đợi tới cuối mạng mới kích hoạt. Còn nếu mình chọn sigmoid thay cho ReLU ở các lớp ẩn thì đầu ra bị ép vào khoảng không đến một. Khi giá trị đi vào sigmoid quá lớn hoặc quá âm, hàm gần như bão hòa, gradient nhỏ xíu, tức là tín hiệu cập nhật truyền ngược yếu đi, việc học có thể chậm. Nên thường các lớp convolution dùng ReLU, còn sigmoid thì có thể hợp hơn ở đầu ra bài toán phân loại nhị phân.",
+ "words": 205,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "way_of_explaining",
+    "limit": 4
+   },
+   "returned": 4
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1594,
+   "input_tokens_details": {
+    "cache_write_tokens": 136,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 136
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1629
+  },
+  {
+   "input_tokens": 2101,
+   "input_tokens_details": {
+    "cache_write_tokens": 507,
+    "cached_tokens": 1591,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 507
+    }
+   },
+   "output_tokens": 418,
+   "output_tokens_details": {
+    "reasoning_tokens": 157
+   },
+   "total_tokens": 2519
+  }
+ ]
+}

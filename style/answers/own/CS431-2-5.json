@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, hôm nay mình cùng xem fine-tuning trong transfer learning khi dữ liệu mới còn ít thì làm thế nào. Đầu tiên, chúng ta lấy một mô hình đã huấn luyện trước trên dữ liệu lớn, vì nó đã học được các đặc trưng hữu ích rồi. Rồi mình thay lớp đầu ra cho phù hợp với số nhãn của bài toán mới. Nếu dữ liệu rất ít, khoan mở toàn bộ mạng nha; trước hết đóng băng các lớp nền, tức là không cập nhật trọng số của chúng, rồi chỉ huấn luyện lớp đầu ra. Tại sao làm vậy? Vì dữ liệu nhỏ dễ khiến mô hình ghi nhớ ví dụ thay vì học quy luật chung. Sau đó, nếu kết quả trên tập validation còn ổn, chúng ta mở khóa một vài lớp cuối và huấn luyện tiếp với learning rate nhỏ. Nhỏ hơn, nhỏ hơn nhiều so với lúc train lớp đầu ra. Mỗi lần chỉ mở thêm một ít, rồi kiểm tra xem kết quả có cải thiện thật không. Rồi dùng data augmentation, regularization và early stopping để hạn chế overfitting. Lưu ý là tập validation dùng để theo dõi, còn tập test giữ riêng để đánh giá cuối cùng. Như vậy, mình bắt đầu từ cách ít rủi ro, rồi fine-tune sâu hơn khi kết quả cho phép.",
+ "words": 225,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1462,
+   "input_tokens_details": {
+    "cache_write_tokens": 121,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 121
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1497
+  },
+  {
+   "input_tokens": 2091,
+   "input_tokens_details": {
+    "cache_write_tokens": 629,
+    "cached_tokens": 1459,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 629
+    }
+   },
+   "output_tokens": 1361,
+   "output_tokens_details": {
+    "reasoning_tokens": 1076
+   },
+   "total_tokens": 3452
+  }
+ ]
+}

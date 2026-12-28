@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, các em hình dung mình có một đoạn chương trình C++ nhỏ, mình muốn máy tính thực hiện nó. Với trình biên dịch, thì nó đọc và dịch toàn bộ chương trình sang mã máy trước, thường tạo ra một tệp chạy được rồi mình mới chạy tệp đó. Nghĩa là, nếu có lỗi cú pháp, thường mình sẽ được báo khi biên dịch, trước lúc chương trình chạy. Còn trình thông dịch thì nó đọc chương trình rồi dịch, thực thi từng câu lệnh lần lượt, tới đâu xử lý tới đó. Ví dụ đang chạy mà gặp lỗi ở một câu lệnh, nó có thể báo ngay tại chỗ đó, các câu phía sau chưa thực hiện. Nhưng bạn nhớ, đây là cách hình dung chung nha, thực tế còn tùy ngôn ngữ và công cụ. Tóm lại, biên dịch là dịch trước rồi chạy; thông dịch là dịch và chạy từng phần, gần như đi cùng nhau đó.",
+ "words": 162,
+ "reads": [
+  {
+   "args": {
+    "class_code": "IT001",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1335,
+   "input_tokens_details": {
+    "cache_write_tokens": 125,
+    "cached_tokens": 1207,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 125
+    }
+   },
+   "output_tokens": 75,
+   "output_tokens_details": {
+    "reasoning_tokens": 38
+   },
+   "total_tokens": 1410
+  },
+  {
+   "input_tokens": 2132,
+   "input_tokens_details": {
+    "cache_write_tokens": 797,
+    "cached_tokens": 1332,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 797
+    }
+   },
+   "output_tokens": 370,
+   "output_tokens_details": {
+    "reasoning_tokens": 162
+   },
+   "total_tokens": 2502
+  }
+ ]
+}

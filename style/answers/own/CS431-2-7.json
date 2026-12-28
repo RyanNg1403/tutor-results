@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, khi có một feature mới, tức là một mẫu dữ liệu chưa biết nhãn, thì đầu tiên chúng ta cần so sánh nó với các mẫu đã có nhãn trong tập dữ liệu. Rồi, so sánh bằng cách nào? Chúng ta tính khoảng cách, distance, giữa feature mới này với từng mẫu, chẳng hạn dùng Euclidean distance nếu các feature là dạng số. Lưu ý là nếu các feature có thang đo rất khác nhau thì nên chuẩn hóa trước, không thì feature có giá trị lớn dễ chi phối khoảng cách của mình. Sau đó, mình chọn k mẫu có khoảng cách nhỏ nhất, tức là k láng giềng gần nhất. Nghĩa là sao? Nghĩa là mình lấy ra những mẫu giống mẫu mới nhất theo thước đo khoảng cách đã chọn. Rồi, với bài toán phân loại, chúng ta nhìn nhãn của các láng giềng đó và voting, tức là bỏ phiếu. Ví dụ k bằng 5, có ba mẫu thuộc lớp A, hai mẫu thuộc lớp B, thì lớp A thắng, mình dự đoán feature mới mang nhãn A. Như vậy, nhãn được chọn theo đa số láng giềng. Nếu phiếu hòa thì có thể tăng k, chọn k lẻ khi có hai lớp, hoặc dùng khoảng cách để ưu tiên láng giềng gần hơn. Tóm lại, KNN không học một ranh giới phức tạp; nó dựa vào các mẫu gần nhất để quyết định nhãn cho mình.",
+ "words": 242,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1475,
+   "input_tokens_details": {
+    "cache_write_tokens": 134,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 134
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1510
+  },
+  {
+   "input_tokens": 2104,
+   "input_tokens_details": {
+    "cache_write_tokens": 629,
+    "cached_tokens": 1472,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 629
+    }
+   },
+   "output_tokens": 408,
+   "output_tokens_details": {
+    "reasoning_tokens": 82
+   },
+   "total_tokens": 2512
+  }
+ ]
+}

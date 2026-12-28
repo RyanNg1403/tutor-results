@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer: it uses the lecturer’s conversational “ví dụ như chúng ta” framing, lists shared and subtle distinguishing features, and explains why a quick or poor view makes recognition harder. A is more like a tidy standalone classroom analogy with a concluding rule.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 11186,
+  "input_tokens_details": {
+   "cache_write_tokens": 11183,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 11183
+   }
+  },
+  "output_tokens": 307,
+  "output_tokens_details": {
+   "reasoning_tokens": 238
+  },
+  "total_tokens": 11493
+ }
+}

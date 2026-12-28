@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely follows the lecturer’s step-by-step style: it uses a “Tại sao?” prompt, explains the point through vector behavior, and ends by moving to word embeddings for comparison, much like the transcripts’ repeated explanations and rhetorical questions. B adds a compact list of properties instead.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 5720,
+  "input_tokens_details": {
+   "cache_write_tokens": 5717,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5717
+   }
+  },
+  "output_tokens": 492,
+  "output_tokens_details": {
+   "reasoning_tokens": 416
+  },
+  "total_tokens": 6212
+ }
+}

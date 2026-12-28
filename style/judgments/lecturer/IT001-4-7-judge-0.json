@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer: it repeats a concrete n = 1, n < 10 loop example, explains that the variable moves away from the stopping condition, and ties this to the algorithm’s “tính dừng,” much like the lecturer’s explanation in Transcript 4. B is more neatly structured and adds a checklist not reflected as strongly in the transcripts.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 7985,
+  "input_tokens_details": {
+   "cache_write_tokens": 7982,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 7982
+   }
+  },
+  "output_tokens": 349,
+  "output_tokens_details": {
+   "reasoning_tokens": 260
+  },
+  "total_tokens": 8334
+ }
+}

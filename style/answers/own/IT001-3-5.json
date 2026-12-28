@@ -1,0 +1,72 @@
+{
+ "text": "Rồi, mình lấy một cái ví dụ nhỏ nè. Mình có biến x, giá trị của x là 10, và khai báo int *p = &x;. Cái dấu & đặt trước biến x có tác dụng lấy địa chỉ của x, chứ không phải lấy giá trị 10 của nó nha. Cho nên là &x nghĩa là địa chỉ ô nhớ đang chứa x. Còn p là biến con trỏ, nó giữ cái địa chỉ đó, nghĩa là p đang trỏ tới x. Rồi, bây giờ mình dùng dấu * trước p, viết *p, thì mình đang đi tới cái địa chỉ mà p giữ để truy cập giá trị nằm ở đó. Ở đây *p chính là giá trị của x, hiện tại là 10, đúng không? Hay nói cách khác, dấu & đi từ biến để lấy địa chỉ, còn dấu * đi từ con trỏ để lấy giá trị tại địa chỉ nó trỏ tới. Lưu ý nè, nếu mình viết *p = 20 thì mình không đổi cái địa chỉ trong p, mà mình đổi giá trị ở ô nhớ đó, cho nên x cũng thành 20. Còn &p là địa chỉ của chính biến con trỏ p, khác với địa chỉ x mà p đang giữ đó các bạn.",
+ "words": 214,
+ "reads": [
+  {
+   "args": {
+    "class_code": "IT001",
+    "aspect": "terminology",
+    "limit": 10
+   },
+   "returned": 10
+  },
+  {
+   "args": {
+    "class_code": "IT001",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1346,
+   "input_tokens_details": {
+    "cache_write_tokens": 136,
+    "cached_tokens": 1207,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 136
+    }
+   },
+   "output_tokens": 78,
+   "output_tokens_details": {
+    "reasoning_tokens": 44
+   },
+   "total_tokens": 1424
+  },
+  {
+   "input_tokens": 2757,
+   "input_tokens_details": {
+    "cache_write_tokens": 1411,
+    "cached_tokens": 1343,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 1411
+    }
+   },
+   "output_tokens": 52,
+   "output_tokens_details": {
+    "reasoning_tokens": 15
+   },
+   "total_tokens": 2809
+  },
+  {
+   "input_tokens": 3531,
+   "input_tokens_details": {
+    "cache_write_tokens": 774,
+    "cached_tokens": 2682,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 774
+    }
+   },
+   "output_tokens": 730,
+   "output_tokens_details": {
+    "reasoning_tokens": 454
+   },
+   "total_tokens": 4261
+  }
+ ]
+}

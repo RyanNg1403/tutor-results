@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely echoes the lecturer’s repeated spoken scaffolding—“Rồi,” “thì,” and “tức là”—and explicitly defines a technical term before walking through an example. B is more compressed and adds a polished checklist-like recommendation about a confusion matrix, a teaching move not evident in the transcripts.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 5393,
+  "input_tokens_details": {
+   "cache_write_tokens": 5390,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5390
+   }
+  },
+  "output_tokens": 438,
+  "output_tokens_details": {
+   "reasoning_tokens": 358
+  },
+  "total_tokens": 5831
+ }
+}

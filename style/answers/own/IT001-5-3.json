@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, mình lấy cái ví dụ nhỏ nè các em. Giả sử mình viết một dòng lệnh mà quên dấu chấm phẩy. Cái lỗi này thì trình biên dịch nhìn thấy ngay lúc biên dịch chương trình, trước khi chương trình được chạy, cho nên là nó báo lỗi và thường mình chưa chạy được chương trình đó. Đó là lỗi biên dịch. Còn runtime error, lỗi lúc chạy, thì khác nha: chương trình đã qua bước biên dịch rồi, mình bấm chạy, nó mới gặp vấn đề trong lúc thực hiện. Ví dụ mình truy cập phần tử thứ mười của một cái mảng chỉ có năm phần tử, thì chương trình có thể bị dừng hoặc cho kết quả sai. Nghĩa là lỗi biên dịch được phát hiện trước khi chạy, còn runtime error được phát hiện khi chương trình đang chạy, thường là khi nó đi tới đúng chỗ gây lỗi đó. À, nói “được phát hiện” không có nghĩa là máy lúc nào cũng báo thật rõ nguyên nhân nha; có khi chương trình chỉ dừng đột ngột. Tóm lại, các bạn nhớ phân biệt thời điểm: chưa chạy là lỗi biên dịch, đang chạy mới gặp vấn đề là runtime error. Rồi, đúng không?",
+ "words": 209,
+ "reads": [
+  {
+   "args": {
+    "class_code": "IT001",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1334,
+   "input_tokens_details": {
+    "cache_write_tokens": 124,
+    "cached_tokens": 1207,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 124
+    }
+   },
+   "output_tokens": 98,
+   "output_tokens_details": {
+    "reasoning_tokens": 61
+   },
+   "total_tokens": 1432
+  },
+  {
+   "input_tokens": 2154,
+   "input_tokens_details": {
+    "cache_write_tokens": 820,
+    "cached_tokens": 1331,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 820
+    }
+   },
+   "output_tokens": 543,
+   "output_tokens_details": {
+    "reasoning_tokens": 270
+   },
+   "total_tokens": 2697
+  }
+ ]
+}

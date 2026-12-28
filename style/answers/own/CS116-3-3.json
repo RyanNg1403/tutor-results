@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, ở đây chúng ta phân biệt hai cái khái niệm hơi dễ bị gọi lẫn nhau ha: feature, tức là đặc trưng, và feature map, tức là bản đồ đặc trưng. Feature là cái mẫu mà filter học cách nhận ra trong ảnh, ví dụ như một cạnh nằm ngang, một góc, hay một họa tiết nào đó. Nhưng lưu ý, mình không nhất thiết biết chính xác filter đang nhận ra cái gì; qua quá trình train thì các trọng số của filter được học, và nó phản ứng mạnh với một số kiểu mẫu nhất định. Còn feature map là cái kết quả mình thu được khi đưa filter đó trượt qua ảnh. Ở mỗi vị trí, filter tính một giá trị, thường là tích chập rồi cộng bias, sau đó có thể đi qua hàm kích hoạt. Gom các giá trị theo vị trí lại thành một ma trận thì đó là feature map. Nói ngắn gọn lại một chút: feature là cái đặc trưng được phát hiện, còn feature map là cái bản đồ cho mình thấy đặc trưng đó xuất hiện mạnh hay yếu ở đâu trong ảnh. Ví dụ mình có một filter nhận ra cạnh ngang, thì ở chỗ nào ảnh có cạnh ngang phù hợp, giá trị trong feature map có thể cao hơn. Rồi, nếu dùng một filter thì thường lớp convolution tạo ra một feature map tương ứng. Nếu dùng nhiều filter, ví dụ 32 filter, thì mỗi filter có bộ trọng số riêng, có thể học cách phản ứng với những mẫu khác nhau, và tạo ra một feature map riêng. Sau đó chúng ta xếp 32 cái feature map này chồng theo chiều kênh, tức là đầu ra có 32 kênh. Chú ý là không nên hiểu cứng nhắc rằng filter số một chắc chắn là cạnh, filter số hai chắc chắn là góc; mình chỉ biết chúng học ra các đặc trưng khác nhau qua dữ liệu. Và với ảnh màu hay đầu vào nhiều kênh, mỗi filter thường trải sâu theo toàn bộ số kênh đầu vào, nhưng vẫn tạo ra một feature map cho filter đó. Như vậy thì một filter thường cho một map, nhiều filter cho nhiều map, còn feature là cái mẫu mà chúng ta muốn nói tới.",
+ "words": 387,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "terminology",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1585,
+   "input_tokens_details": {
+    "cache_write_tokens": 127,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 127
+    }
+   },
+   "output_tokens": 32,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1617
+  },
+  {
+   "input_tokens": 2036,
+   "input_tokens_details": {
+    "cache_write_tokens": 451,
+    "cached_tokens": 1582,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 451
+    }
+   },
+   "output_tokens": 660,
+   "output_tokens_details": {
+    "reasoning_tokens": 184
+   },
+   "total_tokens": 2696
+  }
+ ]
+}

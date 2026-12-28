@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely matches the lecturer’s repeated, step-by-step pattern: it defines each term, walks through a concrete example, contrasts the two directions, and closes with a “Như vậy” recap. The transcripts often use this explicit repetition and recap, while B is more conversational and adds a chatbot workflow detail.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 9958,
+  "input_tokens_details": {
+   "cache_write_tokens": 9955,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 9955
+   }
+  },
+  "output_tokens": 301,
+  "output_tokens_details": {
+   "reasoning_tokens": 221
+  },
+  "total_tokens": 10259
+ }
+}

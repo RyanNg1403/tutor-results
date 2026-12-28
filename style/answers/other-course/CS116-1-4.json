@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, hôm nay mình sẽ đi từ một câu hỏi rất thực tế: mình đã thử vài bộ siêu tham số rồi, vậy lần thử kế tiếp chọn kiểu gì để không phí công? Đầu tiên, chúng ta lưu lại những gì đã thử: mỗi bộ siêu tham số, chẳng hạn learning rate với số tầng, đi kèm một kết quả, ví dụ validation loss. Rồi, cái chỗ quan trọng là Bayesian Optimization không nhìn lần thử tiếp theo như một cú đoán hoàn toàn mới. Nó dùng toàn bộ lịch sử đó để dựng một mô hình xấp xỉ, hay còn gọi là surrogate model, tức là mô hình dự đoán kết quả ở những chỗ mình chưa thử. Một lựa chọn phổ biến là Gaussian Process. Nghĩa là sao? Ở mỗi bộ siêu tham số, mô hình này ước lượng hai thứ: kết quả có thể tốt cỡ nào, và mình còn chưa chắc về dự đoán đó tới mức nào. Rồi, chúng ta dùng hai thông tin đó để chọn điểm tiếp theo. Nếu chỉ chọn nơi mô hình dự đoán loss thấp nhất, thì có thể mình cứ quanh quẩn ở một vùng đã biết, bỏ lỡ một vùng khác tốt hơn. Còn nếu chỉ thử nơi chưa biết nhiều, thì lại tốn lượt thử vào những chỗ có thể dở. Vậy nên có một cái acquisition function, hàm chọn điểm thử, cân bằng giữa khai thác và khám phá. Khai thác là thử vùng đang có vẻ tốt; khám phá là thử vùng còn nhiều bất định. Ví dụ expected improvement sẽ hỏi: ở điểm này, mức cải thiện kỳ vọng so với kết quả tốt nhất hiện tại là bao nhiêu? Điểm nào có khả năng cải thiện đáng kể thì được ưu tiên, nhưng điểm còn bất định cũng có cơ hội, đúng không? Rồi, ta chọn điểm có acquisition cao nhất, chạy huấn luyện thật để đo validation loss, thêm kết quả mới vào lịch sử, rồi cập nhật surrogate model. Cứ như vậy, lại chọn điểm mới. Mình nói lại chỗ này: mô hình surrogate không thay việc huấn luyện mô hình chính; nó giúp mình quyết định nên tốn lượt huấn luyện tiếp theo ở đâu. Ban đầu, khi dữ liệu còn ít, vài lượt thử ngẫu nhiên thường giúp phủ các vùng khác nhau. Sau đó Bayesian Optimization tận dụng kết quả đã có tốt hơn để tập trung. Tóm lại, nó học từ các lần thử trước bằng cách dự đoán cả chất lượng lẫn độ bất định, rồi chọn lượt thử kế tiếp để cân bằng giữa cải thiện và tìm hiểu.",
+ "words": 445,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1465,
+   "input_tokens_details": {
+    "cache_write_tokens": 1462,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 1462
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1500
+  },
+  {
+   "input_tokens": 2094,
+   "input_tokens_details": {
+    "cache_write_tokens": 629,
+    "cached_tokens": 1462,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 629
+    }
+   },
+   "output_tokens": 787,
+   "output_tokens_details": {
+    "reasoning_tokens": 234
+   },
+   "total_tokens": 2881
+  }
+ ]
+}

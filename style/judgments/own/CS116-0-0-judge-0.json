@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely matches the lecturer’s repeated “Rồi”/“thì” transitions, rhetorical questions, and step-by-step defining and explaining of terms; the transcripts often revisit points in much the same way.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 8727,
+  "input_tokens_details": {
+   "cache_write_tokens": 8724,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8724
+   }
+  },
+  "output_tokens": 798,
+  "output_tokens_details": {
+   "reasoning_tokens": 738
+  },
+  "total_tokens": 9525
+ }
+}

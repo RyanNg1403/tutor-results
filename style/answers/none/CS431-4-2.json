@@ -1,0 +1,23 @@
+{
+ "text": "Ừ, mình hình dung thế này nhé: one-hot vector là một cách biểu diễn một đối tượng bằng một dãy số, trong đó chỉ có một vị trí mang giá trị 1, còn tất cả vị trí khác đều là 0. Ví dụ mình có ba loại trái cây: táo, cam, chuối. Nếu quy ước táo ở vị trí đầu tiên thì táo được biểu diễn là [1, 0, 0]. Cái số 1 ở đây, ờ, không phải là số lượng quả táo, cũng không nhất thiết là xác suất. Nó báo rằng vị trí này chính là loại đang được chọn, đang được biểu diễn. Nói đơn giản là: có mặt ở đây, còn các vị trí kia thì không.",
+ "words": 121,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 159,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 228,
+   "output_tokens_details": {
+    "reasoning_tokens": 62
+   },
+   "total_tokens": 387
+  }
+ ]
+}

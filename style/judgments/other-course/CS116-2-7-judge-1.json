@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely follows the lecturer’s habit of framing the question, explaining with “for example” cases, and then summarizing with “so” and a caution. Its repeated “Rồi” and feature-transformation terminology also echo the transcripts; A is more conversational and introduces KNN and gradients, which the transcripts do not use.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 9080,
+  "input_tokens_details": {
+   "cache_write_tokens": 9077,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 9077
+   }
+  },
+  "output_tokens": 240,
+  "output_tokens_details": {
+   "reasoning_tokens": 156
+  },
+  "total_tokens": 9320
+ }
+}

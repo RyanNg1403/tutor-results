@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, các bạn tưởng tượng chúng ta đang chọn learning rate và độ sâu cây, tức là hai hyperparameter. Ban đầu mình thử learning rate 0.001, 0.01, 0.1 với vài độ sâu khác nhau. Rồi nhìn kết quả, mình thấy ở mức 0.1 mô hình đều có validation error cao, hiệu năng kém, bất kể độ sâu thế nào. Như vậy thì mình không cần thử thêm các mức lân cận quanh 0.1 nữa, mà tập trung thử chi tiết hơn quanh 0.01, nơi kết quả tốt hơn. Rồi, kết quả thử trước giúp mình thu hẹp vùng cần tìm, tiết kiệm thời gian và tài nguyên. Lưu ý là Grid Search thuần túy vẫn thử toàn bộ tổ hợp đã định sẵn; muốn tận dụng kết quả để loại bớt lượt thử thì mình điều chỉnh lưới ở vòng sau.",
+ "words": 141,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "examples_and_analogies",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1473,
+   "input_tokens_details": {
+    "cache_write_tokens": 132,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 132
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1508
+  },
+  {
+   "input_tokens": 2180,
+   "input_tokens_details": {
+    "cache_write_tokens": 707,
+    "cached_tokens": 1470,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 707
+    }
+   },
+   "output_tokens": 686,
+   "output_tokens_details": {
+    "reasoning_tokens": 485
+   },
+   "total_tokens": 2866
+  }
+ ]
+}

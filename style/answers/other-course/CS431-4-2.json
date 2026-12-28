@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, các bạn, one-hot vector là gì? Thì đây là cách mình biểu diễn một nhãn phân loại bằng cái vector gồm toàn số 0, chỉ có đúng một vị trí mang số 1. Ví dụ như mình có ba màu đỏ, xanh dương, xanh lá; theo thứ tự đó, màu xanh dương là [0, 1, 0]. Cái số 1 ở vị trí thứ hai báo rằng giá trị đang xét là xanh dương, còn hai số 0 thì cho biết hai màu kia không được chọn. Lưu ý nha, số 1 không có nghĩa màu đó lớn hơn hay quan trọng hơn; nó chỉ đánh dấu lựa chọn đang có mặt thôi. Như vậy thì mô hình biết nhãn nào mình đang biểu diễn.",
+ "words": 125,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1579,
+   "input_tokens_details": {
+    "cache_write_tokens": 121,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 121
+    }
+   },
+   "output_tokens": 110,
+   "output_tokens_details": {
+    "reasoning_tokens": 73
+   },
+   "total_tokens": 1689
+  },
+  {
+   "input_tokens": 2291,
+   "input_tokens_details": {
+    "cache_write_tokens": 712,
+    "cached_tokens": 1576,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 712
+    }
+   },
+   "output_tokens": 1536,
+   "output_tokens_details": {
+    "reasoning_tokens": 1368
+   },
+   "total_tokens": 3827
+  }
+ ]
+}

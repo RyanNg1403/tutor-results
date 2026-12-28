@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s step-by-step, signposted style: it uses transitions like “Rồi” and “Như vậy,” explicitly flags a distinction, then restates the takeaway. That resembles the transcripts’ repeated clarifications and summaries more than A’s denser, more conversational string of caveats.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 9937,
+  "input_tokens_details": {
+   "cache_write_tokens": 9934,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 9934
+   }
+  },
+  "output_tokens": 359,
+  "output_tokens_details": {
+   "reasoning_tokens": 278
+  },
+  "total_tokens": 10296
+ }
+}

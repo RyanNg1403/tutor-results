@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s habit of introducing a point with a rhetorical question, then walking through a compact example using repeated transitions like “thì chúng ta lấy một cái ví dụ” and “trong khi ở đây.” The lecturer uses this same question-and-contrast pattern when explaining why word order matters in Transcript 2; A is more polished and adds a separate instruction-like example.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 11158,
+  "input_tokens_details": {
+   "cache_write_tokens": 11155,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 11155
+   }
+  },
+  "output_tokens": 280,
+  "output_tokens_details": {
+   "reasoning_tokens": 184
+  },
+  "total_tokens": 11438
+ }
+}

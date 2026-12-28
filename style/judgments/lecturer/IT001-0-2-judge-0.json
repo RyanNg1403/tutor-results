@@ -1,0 +1,21 @@
+{
+ "reason": "A matches the lecturer’s conversational, example-led style: it walks through concrete array cases, asks and answers whether to insert, and repeats the condition in a recap. B is more neatly organized and adds a compact summary, unlike the lecturer’s looser step-by-step explanation.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 10548,
+  "input_tokens_details": {
+   "cache_write_tokens": 10545,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 10545
+   }
+  },
+  "output_tokens": 194,
+  "output_tokens_details": {
+   "reasoning_tokens": 122
+  },
+  "total_tokens": 10742
+ }
+}

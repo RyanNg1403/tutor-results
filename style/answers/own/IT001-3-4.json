@@ -1,0 +1,23 @@
+{
+ "text": "Rồi, các em tưởng tượng mình cần tính tổng hai số nhé. Trên lưu đồ, mình bắt đầu bằng hình bầu dục ghi “Bắt đầu”, rồi mũi tên đi tới hình bình hành để nhập hai số a và b. Nhập xong, mình nối mũi tên sang hình chữ nhật, ở đây ghi phép tính s = a + b. À, nghĩa là máy cộng hai giá trị vừa nhập rồi lưu vào s. Rồi từ đó mũi tên đi tới hình bình hành “Xuất s”, để hiện tổng ra màn hình. Cuối cùng, mũi tên dẫn tới hình bầu dục “Kết thúc”. Các bạn để ý nha, mình theo mũi tên từng bước, không nhảy cóc: bắt đầu, nhập dữ liệu, xử lý, xuất kết quả, rồi kết thúc. Cái quy trình này mình cứ đi lần lượt như vậy đó, đúng không? Đó là cách lưu đồ biểu diễn thuật toán tuần tự.",
+ "words": 155,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 1344,
+   "input_tokens_details": {
+    "cache_write_tokens": 134,
+    "cached_tokens": 1207,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 134
+    }
+   },
+   "output_tokens": 1391,
+   "output_tokens_details": {
+    "reasoning_tokens": 1177
+   },
+   "total_tokens": 2735
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely echoes the lecturer’s step-by-step, example-led delivery, with cues like “Rồi” and “Lấy ví dụ,” then a recap. The transcripts also repeatedly explain transformations by contrasting specific data and model cases, as A does with scale, log transforms, and decision trees.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 9098,
+  "input_tokens_details": {
+   "cache_write_tokens": 9095,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 9095
+   }
+  },
+  "output_tokens": 497,
+  "output_tokens_details": {
+   "reasoning_tokens": 420
+  },
+  "total_tokens": 9595
+ }
+}

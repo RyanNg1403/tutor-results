@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, trong DeepLabV3 thì ý tưởng các bạn cần chú ý nhất là ASPP, viết tắt của Atrous Spatial Pyramid Pooling, tức là gom thông tin ở nhiều phạm vi không gian bằng các nhánh tích chập song song. Mình nói lại nha: không phải cứ nhìn một điểm ảnh sát bên cạnh nó là đủ để đoán điểm đó thuộc lớp gì. Muốn phân đoạn ảnh tốt, mô hình còn cần biết cái ngữ cảnh rộng hơn xung quanh điểm đó. Ví dụ như một vùng màu xanh nhỏ, nếu chỉ nhìn thật gần thì mình chưa biết là lá cây hay là một phần của nền; nhưng nhìn rộng ra, có thể thấy cả cái cây và bối cảnh xung quanh. Đó, DeepLabV3 cố gắng lấy được cả cái thông tin gần và cái thông tin rộng như vậy.\n\nĐầu tiên, ảnh đi qua backbone, tức là phần mạng trích xuất đặc trưng, và tạo ra một feature map, một bản đồ đặc trưng có kích thước nhỏ hơn ảnh ban đầu. Tiếp theo, ở đây ASPP nhận cái feature map đó rồi đưa nó qua nhiều nhánh cùng lúc. Có nhánh dùng tích chập 1×1, có các nhánh dùng atrous convolution với những dilation rate khác nhau, và thường có thêm một nhánh image pooling. Atrous convolution, hay tích chập giãn, là gì? Nghĩa là mình đặt các điểm lấy mẫu của bộ lọc cách xa nhau hơn, giống như bộ lọc đang nhìn thưa ra, chứ không phải cứ tăng kích thước bộ lọc lên. Nhờ vậy, nó nhìn được vùng rộng hơn mà không cần hạ độ phân giải feature map thêm nữa.\n\nVí dụ cho dễ hình dung, các bạn cứ tưởng tượng một bộ lọc nhìn quanh một điểm. Với rate nhỏ thì nó lấy thông tin ở phạm vi gần; rate lớn hơn thì các điểm nó lấy cách xa hơn, nên trường tiếp nhận, receptive field, cũng rộng hơn. Tại sao cần nhiều rate? Tại vì vật thể trong ảnh có cái nhỏ, có cái lớn, và cùng một vật thể cũng cần cả chi tiết gần lẫn ngữ cảnh xa. Nếu chỉ dùng một phạm vi thôi thì có thể mình bắt được chi tiết nhưng bỏ mất bối cảnh, hoặc ngược lại, thấy bối cảnh mà mất chi tiết nhỏ. Đó thì các nhánh song song giúp mô hình nhìn cùng một feature map theo nhiều mức khác nhau.\n\nCòn nhánh image pooling thì lấy thông tin tổng quát của toàn bộ feature map, kiểu như cung cấp cho các vị trí biết bức ảnh này nhìn chung đang có bối cảnh gì. Rồi đầu ra của các nhánh được nối lại với nhau, thường gọi là concatenation, sau đó đưa qua một lớp tích chập để kết hợp và điều chỉnh số kênh. Cuối cùng, phần dự đoán tạo ra nhãn cho từng vị trí, rồi được phóng lại lên kích thước ảnh để mình có bản đồ phân đoạn.\n\nLưu ý, DeepLabV3 không phải là cứ tăng dilation rate thật lớn thì lúc nào cũng tốt; lấy mẫu quá thưa có thể bỏ qua chi tiết, nên cần phối hợp các phạm vi. Như vậy thì điểm cốt lõi là ASPP dùng nhiều nhánh atrous convolution với rate khác nhau, cộng thêm ngữ cảnh toàn cục, để kết hợp thông tin ở nhiều phạm vi. Đó là cách DeepLabV3 vừa giữ được feature map có độ phân giải hữu ích, vừa phân đoạn vật thể lớn nhỏ tốt hơn.",
+ "words": 592,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1588,
+   "input_tokens_details": {
+    "cache_write_tokens": 1585,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 1585
+    }
+   },
+   "output_tokens": 97,
+   "output_tokens_details": {
+    "reasoning_tokens": 60
+   },
+   "total_tokens": 1685
+  },
+  {
+   "input_tokens": 2287,
+   "input_tokens_details": {
+    "cache_write_tokens": 699,
+    "cached_tokens": 1585,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 699
+    }
+   },
+   "output_tokens": 1030,
+   "output_tokens_details": {
+    "reasoning_tokens": 274
+   },
+   "total_tokens": 3317
+  }
+ ]
+}

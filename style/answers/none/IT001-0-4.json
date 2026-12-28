@@ -1,0 +1,23 @@
+{
+ "text": "Rồi, mình lấy số 4827 nhé. Ý tưởng là mỗi lần mình tách chữ số hàng đơn vị ra, xử lý nó, rồi gọi lại chính cách làm ấy với phần số còn lại. Với 4827, chữ số hàng đơn vị là 7; 7 là số lẻ nên mình chưa cộng gì, bỏ nó đi, còn 482. Bây giờ tách 482, hàng đơn vị là 2; số chẵn, vậy cộng 2, rồi tiếp tục với 48. Tách 48, được 8; chẵn nữa, cộng thêm 8, còn 4. Tách 4, chữ số này cũng chẵn, cộng thêm 4, rồi còn 0. Khi số còn lại bằng 0 thì mình dừng đệ quy và trả về 0. Vậy tổng là 2 cộng 8 cộng 4, bằng 14. Nói gọn lại, mỗi bước nhìn chữ số cuối để quyết định cộng hay bỏ, rồi chia nguyên cho 10 để thu nhỏ số. À, cứ lặp như vậy đến khi hết số nhé.",
+ "words": 159,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 177,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 1087,
+   "output_tokens_details": {
+    "reasoning_tokens": 849
+   },
+   "total_tokens": 1264
+  }
+ ]
+}

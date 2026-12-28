@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer: it uses the lecturer’s recurring “Rồi,” step-by-step contrast, paired English/Vietnamese technical terms, a clarifying “Nghĩa là sao?”, and a concluding recap. A is more conversational and compact, with phrasing like “mình hình dung thế này nhé” that is less characteristic of the transcripts.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 11251,
+  "input_tokens_details": {
+   "cache_write_tokens": 11248,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 11248
+   }
+  },
+  "output_tokens": 249,
+  "output_tokens_details": {
+   "reasoning_tokens": 161
+  },
+  "total_tokens": 11500
+ }
+}

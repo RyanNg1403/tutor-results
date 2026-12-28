@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer to the lecturer’s repeated, conversational explanations: it uses transitions like “Rồi,” clarifies a point with “tức là,” gives a concrete example, and ends with a checking question like the lecturer’s frequent “đúng không?” B is more compact and adds a checklist-like recommendation about the confusion matrix, a habit less evident in the transcripts.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 5418,
+  "input_tokens_details": {
+   "cache_write_tokens": 5415,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5415
+   }
+  },
+  "output_tokens": 446,
+  "output_tokens_details": {
+   "reasoning_tokens": 355
+  },
+  "total_tokens": 5864
+ }
+}

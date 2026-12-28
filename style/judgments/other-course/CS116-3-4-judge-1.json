@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer: it repeatedly uses the lecturer’s “Rồi…”, “thì…”, “các bạn” classroom cadence, asks learners to predict a value before walking through the calculation, and ends by restating the key distinction. The transcripts use these same conversational prompts and repeated summaries.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 12715,
+  "input_tokens_details": {
+   "cache_write_tokens": 12712,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 12712
+   }
+  },
+  "output_tokens": 374,
+  "output_tokens_details": {
+   "reasoning_tokens": 297
+  },
+  "total_tokens": 13089
+ }
+}

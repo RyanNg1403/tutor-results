@@ -1,0 +1,23 @@
+{
+ "text": "Rồi, các em hình dung thế này nhé: mình có một bộ dữ liệu để dự đoán, chẳng hạn dự đoán sinh viên có qua môn hay không. Trong dữ liệu có những đặc trưng hữu ích như điểm bài tập, số buổi đi học, nhưng cũng có thể có đặc trưng trùng lặp, hoặc đặc trưng chẳng liên quan mấy, ví dụ mã số sinh viên. Khi đưa tất cả vào mô hình, mình tưởng là càng nhiều thông tin thì mô hình càng tốt. Nhưng không hẳn đâu. Nếu hai đặc trưng gần như nói cùng một điều, thì đặc trưng này có thể dư thừa, không giúp mô hình hiểu thêm bao nhiêu. Còn đặc trưng nhiễu thì chứa thông tin ngẫu nhiên, hoặc sai lệch, khiến mô hình chú ý nhầm vào những thứ không có ý nghĩa.\n\nThế chuyện gì xảy ra? Mô hình có quá nhiều thứ để xem xét, trong đó có cả tín hiệu thật lẫn nhiễu. Nó có thể học nhầm những mẫu tình cờ xuất hiện trong dữ liệu huấn luyện. Ví dụ, năm nay một nhóm sinh viên nào đó tình cờ có mã số bắt đầu bằng số 3 và điểm cao, mô hình lại tưởng số 3 là dấu hiệu quan trọng. Nhưng sang dữ liệu mới, mối liên hệ đó không còn đúng. Đấy là một biểu hiện của overfitting: mô hình học rất sát dữ liệu đã thấy, kể cả những chi tiết ngẫu nhiên, nên dự đoán kém hơn với dữ liệu chưa gặp.\n\nKhi mình loại bớt đặc trưng dư thừa hoặc nhiễu, mô hình có thể tập trung hơn vào các yếu tố thực sự liên quan. Việc học cũng đơn giản hơn, ít cơ hội ghi nhớ những mẫu ngẫu nhiên hơn, nên khả năng khái quát hóa thường tốt lên. Nói nôm na là mình bớt “đưa chuyện bên lề” vào cho mô hình nghe, để nó chú ý vào nội dung chính. Tuy nhiên, lưu ý giúp thầy: không phải cứ bỏ nhiều đặc trưng là tốt. Nếu bỏ nhầm một đặc trưng có ích, độ chính xác lại giảm. Mình cần đánh giá bằng dữ liệu kiểm tra hoặc kiểm định, chứ không chỉ nhìn kết quả trên dữ liệu huấn luyện. Tóm lại, chọn đặc trưng hợp lý giúp giảm nhiễu, giảm độ phức tạp không cần thiết, và thường giúp mô hình dự đoán tốt hơn trên dữ liệu mới, chứ không phải cứ càng ít đặc trưng thì lúc nào cũng càng tốt.",
+ "words": 428,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 170,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 626,
+   "output_tokens_details": {
+    "reasoning_tokens": 66
+   },
+   "total_tokens": 796
+  }
+ ]
+}

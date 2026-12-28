@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely matches the lecturer’s live, incremental walkthrough: it uses a running variable and stopping point, with repeated checks like “đúng không?” and “thấy không?” and the same conversational “rồi/đó” transitions. B is more polished and self-contained, with a neat numerical example and extra summary framing not typical of the transcripts.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 15835,
+  "input_tokens_details": {
+   "cache_write_tokens": 15832,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 15832
+   }
+  },
+  "output_tokens": 295,
+  "output_tokens_details": {
+   "reasoning_tokens": 206
+  },
+  "total_tokens": 16130
+ }
+}

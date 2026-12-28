@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, khi mình xây dựng cái mô hình thì có hai câu hỏi nghe gần giống nhau, nhưng mà không phải là một. Câu thứ nhất là mô hình học như thế nào, tức là trong lúc train, mình dùng cái hàm loss, hay còn gọi là hàm độ lỗi, để nó cập nhật các cái tham số. Câu thứ hai là mô hình làm tốt tới đâu, thì cái đó mình xem bằng độ đo đánh giá, ví dụ như accuracy, precision, recall, hay RMSE. Đó, hai cái này có liên quan, nhưng mình không nên mặc định là phải chọn y chang nhau, tại vì một cái phục vụ việc học, còn một cái phục vụ việc mình đánh giá cái kết quả.\n\nVí dụ như bài toán phân loại, mình có thể dùng cross-entropy làm hàm loss. Hàm này đưa ra một tín hiệu học được, nó phạt mô hình dựa trên xác suất mà mô hình gán cho nhãn đúng, chứ không chỉ nhìn xem dự đoán cuối cùng đúng hay sai. Còn accuracy thì sao? Nó chỉ tính tỉ lệ dự đoán đúng, mà một dự đoán sai một chút hay sai rất xa thì accuracy cũng vẫn tính là sai, đúng không? Với lại accuracy thì không liên tục theo thay đổi nhỏ của tham số, nên thường không tiện để mình dùng trực tiếp làm cái tín hiệu cập nhật trong quá trình huấn luyện. Vậy nên loss và metric có thể khác nhau, và điều đó là bình thường.\n\nNhưng lưu ý, khác nhau không có nghĩa là chọn tùy ý nha. Mình phải nhìn cái bài toán và cái mục tiêu thực tế. Ví dụ dữ liệu bị lệch lớp, nếu chỉ nhìn accuracy thì mô hình đoán toàn lớp phổ biến vẫn có thể được điểm cao, trong khi bỏ sót lớp quan trọng. Lúc đó mình cần xem thêm recall, precision, F1, hoặc một độ đo phù hợp với chi phí của từng loại lỗi. Còn nếu bài toán hồi quy mà có vài giá trị ngoại lệ lớn, MSE sẽ phạt những lỗi lớn rất mạnh; MAE thì ít nhạy hơn. Chọn loss nào thì cũng ảnh hưởng mô hình sẽ ưu tiên sửa loại lỗi nào.\n\nRồi, thêm một cái nữa, metric đôi khi phụ thuộc vào ngưỡng phân loại. Mình train bằng cross-entropy, nhưng lúc đánh giá recall chẳng hạn, thì mình vẫn cần chọn ngưỡng phù hợp; không phải cứ mặc định ngưỡng 0,5 là đúng cho mọi bài toán. Và nhớ là mình chọn những cái loss, metric đó dựa trên tập validation, không dựa vào tập test để thử đi thử lại, vì như vậy mình vô tình tối ưu theo tập test mất rồi. Như vậy thì loss giúp mô hình học, metric giúp mình đánh giá theo mục tiêu, hai cái có thể khác nhau, miễn là mình hiểu cái khác nhau đó và kiểm tra xem chúng có phục vụ đúng bài toán của mình hay không.",
+ "words": 507,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "emphasis",
+    "limit": 10
+   },
+   "returned": 8
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1597,
+   "input_tokens_details": {
+    "cache_write_tokens": 139,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 139
+    }
+   },
+   "output_tokens": 32,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1629
+  },
+  {
+   "input_tokens": 2600,
+   "input_tokens_details": {
+    "cache_write_tokens": 1003,
+    "cached_tokens": 1594,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 1003
+    }
+   },
+   "output_tokens": 738,
+   "output_tokens_details": {
+    "reasoning_tokens": 111
+   },
+   "total_tokens": 3338
+  }
+ ]
+}

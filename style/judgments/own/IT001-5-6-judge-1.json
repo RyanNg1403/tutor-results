@@ -1,0 +1,21 @@
+{
+ "reason": "B uses the lecturer’s conversational “Rồi… các em” style and explains the point through a concrete function parameter and why `n` need not be a reference. A is more polished and abstract, with broader terminology and a textbook-like summary.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 14907,
+  "input_tokens_details": {
+   "cache_write_tokens": 14904,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 14904
+   }
+  },
+  "output_tokens": 221,
+  "output_tokens_details": {
+   "reasoning_tokens": 154
+  },
+  "total_tokens": 15128
+ }
+}

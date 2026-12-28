@@ -1,0 +1,11 @@
+Phận đoạn ngữnghĩa đối tượng
+
+
+•  Khái niệm: là bài toán xác định vịtrí của các đối tượng cần quan tâm
+   chính xác đến cấp độđiểm ảnh (pixel)
+
+
+
+
+
+                                                                                                                                                                                                                                19

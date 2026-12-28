@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, Python comprehension loop, hay list comprehension, là cách mình viết gọn một cái vòng lặp để tạo ra một cái danh sách mới. Nghĩa là sao? Bình thường mình tạo danh sách rỗng, chạy for, rồi append từng kết quả vào; còn ở đây thì chúng ta gom các bước đó vào một dòng. Ví dụ, từ cái danh sách numbers, mình viết [x * x for x in numbers if x % 2 == 0]. Thì nó lấy từng x, chỉ giữ số chẵn, rồi bình phương số đó để đưa vào danh sách mới. Lưu ý, cái danh sách ban đầu vẫn còn nguyên. Như vậy thì comprehension giúp code gọn, dễ nhìn hơn, nhất là khi mình biến đổi hoặc lọc dữ liệu.",
+ "words": 127,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1581,
+   "input_tokens_details": {
+    "cache_write_tokens": 123,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 123
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1616
+  },
+  {
+   "input_tokens": 2218,
+   "input_tokens_details": {
+    "cache_write_tokens": 637,
+    "cached_tokens": 1578,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 637
+    }
+   },
+   "output_tokens": 298,
+   "output_tokens_details": {
+    "reasoning_tokens": 129
+   },
+   "total_tokens": 2516
+  }
+ ]
+}

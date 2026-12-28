@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s habit of guiding listeners conversationally (“Các em hình dung nhé”), pausing to clarify (“nói chính xác hơn”), and restating the example’s takeaway. The transcripts often use this kind of step-by-step, repetitive explanation; A is more compact and polished.",
+ "winner": "B",
+ "first": "A",
+ "usage": {
+  "input_tokens": 8978,
+  "input_tokens_details": {
+   "cache_write_tokens": 8975,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8975
+   }
+  },
+  "output_tokens": 251,
+  "output_tokens_details": {
+   "reasoning_tokens": 174
+  },
+  "total_tokens": 9229
+ }
+}

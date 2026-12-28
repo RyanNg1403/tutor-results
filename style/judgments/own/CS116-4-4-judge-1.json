@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s habit of setting up an example with “ở đây,” then walking through the input, API call, and result using repeated “thì” explanations. A is more conversational and neatly compressed, with a tailored churn example and caveats that are less characteristic of the transcripts.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 10677,
+  "input_tokens_details": {
+   "cache_write_tokens": 10674,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 10674
+   }
+  },
+  "output_tokens": 352,
+  "output_tokens_details": {
+   "reasoning_tokens": 274
+  },
+  "total_tokens": 11029
+ }
+}

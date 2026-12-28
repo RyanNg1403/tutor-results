@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s habit of explaining a distinction through concrete examples, restating the key contrast, and using conversational cues such as “ha” and “tức là.” A is more compact and neatly organized by comparison.",
+ "winner": "B",
+ "first": "A",
+ "usage": {
+  "input_tokens": 11011,
+  "input_tokens_details": {
+   "cache_write_tokens": 11008,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 11008
+   }
+  },
+  "output_tokens": 388,
+  "output_tokens_details": {
+   "reasoning_tokens": 324
+  },
+  "total_tokens": 11399
+ }
+}

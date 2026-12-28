@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely echoes the lecturer’s spoken habits: it repeatedly uses transitions like “Rồi,” rhetorical checks such as “đúng không?”, and step-by-step contrasts followed by a concrete example. The transcripts use those same repetitions and conversational prompts, while A is more polished and formally organized.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 11927,
+  "input_tokens_details": {
+   "cache_write_tokens": 11924,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 11924
+   }
+  },
+  "output_tokens": 330,
+  "output_tokens_details": {
+   "reasoning_tokens": 255
+  },
+  "total_tokens": 12257
+ }
+}

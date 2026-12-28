@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, đầu tiên chúng ta hỏi một câu là tại sao phải biến đổi đặc trưng, tức là thay đổi cách biểu diễn dữ liệu đầu vào? Bởi vì mỗi mô hình có một cái giả định nhất định về phân bố hoặc tỷ lệ của dữ liệu. Ví dụ, một số mô hình hoạt động tốt hơn khi các đặc trưng có thang đo tương tự nhau; nếu một cột là tuổi từ 0 đến 100, còn một cột là thu nhập đến hàng triệu, thì cột thu nhập có thể lấn át các cột khác. Rồi, chúng ta dùng chuẩn hóa để đưa các giá trị về cùng một thang đo. Còn nếu dữ liệu bị lệch mạnh, có vài giá trị cực lớn, mình có thể dùng phép biến đổi log để làm phân bố bớt lệch. Như vậy, mô hình dễ học hơn và giả định của nó hợp lý hơn với dữ liệu của mình. Nhưng lưu ý là không phải cứ biến đổi là tốt; chúng ta cần xem dữ liệu và hiểu mô hình đang giả định điều gì. Rồi, các phép biến đổi cũng phải được tính từ tập huấn luyện thôi, để tránh rò rỉ thông tin.",
+ "words": 206,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "way_of_explaining",
+    "limit": 3
+   },
+   "returned": 3
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1473,
+   "input_tokens_details": {
+    "cache_write_tokens": 132,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 132
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1508
+  },
+  {
+   "input_tokens": 1889,
+   "input_tokens_details": {
+    "cache_write_tokens": 416,
+    "cached_tokens": 1470,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 416
+    }
+   },
+   "output_tokens": 384,
+   "output_tokens_details": {
+    "reasoning_tokens": 127
+   },
+   "total_tokens": 2273
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely echoes the lecturer’s habit of pausing to unpack the relation (“Nghĩa là sao?”), then restating how the known man-to-woman relation is applied to king and how the nearest word is selected. B is more streamlined and adds advice to verify the result, which is not a teaching emphasis in the transcripts.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 8820,
+  "input_tokens_details": {
+   "cache_write_tokens": 8817,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8817
+   }
+  },
+  "output_tokens": 898,
+  "output_tokens_details": {
+   "reasoning_tokens": 812
+  },
+  "total_tokens": 9718
+ }
+}

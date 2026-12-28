@@ -1,0 +1,23 @@
+{
+ "text": "Rồi, mình hình dung thế này nhé: decoder đang tạo câu đích, còn encoder đã đọc câu nguồn và tạo ra một dãy biểu diễn cho các từ trong câu đó. Trong cross-attention, query, tức là Q, được lấy từ biểu diễn hiện tại của decoder. Nói cụ thể hơn, sau khi decoder xử lý các từ đã sinh ra bằng masked self-attention, những biểu diễn ấy được chiếu qua các ma trận học được để thành query. Còn key với value, K và V, thì lấy từ đầu ra của encoder; chúng cũng được chiếu qua các ma trận riêng. Chỗ này dễ nhầm, nên nhắc lại: Q đến từ decoder, còn K và V đến từ encoder. Rồi mỗi query của một vị trí trong decoder sẽ đem so với các key của những vị trí bên câu nguồn, thường là tính tích vô hướng, chia cho căn bậc hai của số chiều, rồi qua softmax. Kết quả là một dãy trọng số, cho biết vị trí decoder đó nên chú ý nhiều hay ít đến từng vị trí nguồn. Sau đó, các trọng số này dùng để trộn, hay tổng hợp, các value tương ứng: value nào có trọng số cao thì đóng góp nhiều hơn vào thông tin ngữ cảnh. Ta thu được một vector ngữ cảnh cho vị trí decoder đang xét. Nói nôm na, query hỏi “trong câu nguồn, chỗ nào giúp mình tiếp tục?”, key giúp đo mức độ liên quan, còn value mang thông tin được gom lại. À, không phải key tự nó trở thành câu trả lời; nó chủ yếu dùng để tính điểm. Vector đã tổng hợp được ghép vào phần xử lý tiếp theo của decoder, qua các lớp projection, residual và feed-forward, để mô hình dự đoán từ kế tiếp. Vậy nên cross-attention là cầu nối để decoder tra cứu thông tin từ encoder.",
+ "words": 317,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 171,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 561,
+   "output_tokens_details": {
+    "reasoning_tokens": 160
+   },
+   "total_tokens": 732
+  }
+ ]
+}

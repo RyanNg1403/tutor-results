@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, cô lấy một cái ví dụ nha. Ta có hàm int tong(int a, int b) { return a + b; }. Khi mình khai báo hàm, a với b viết trong ngoặc là tham số hình thức. Hình thức nghĩa là nó chỉ là chỗ nhận dữ liệu thôi, lúc này chưa biết cụ thể sẽ nhận số nào. Rồi khi gọi hàm như tong(3, x), thì 3 với x ở đây là đối số, hay còn gọi là tham số thực. Nó là giá trị hoặc biểu thức mình đưa vào cho hàm dùng. Chạy tới lời gọi này thì 3 được truyền vô a, còn giá trị của x được truyền vô b, đúng không? Ở ví dụ này, đối số thứ nhất ứng với tham số hình thức thứ nhất, đối số thứ hai ứng với cái thứ hai; kiểu dữ liệu cũng cần phù hợp.\n\nLưu ý nè, a không cần trùng tên với x. Hai cái ở hai phía khác vai trò: một bên là chỗ nhận trong phần khai báo, một bên là cái mình đưa vào khi gọi hàm. Vậy tại sao đôi khi người ta gọi chung chúng là tham số? Tại vì trong cách nói thông thường, người ta dùng chữ tham số theo nghĩa rộng, nói về các thành phần liên quan tới việc truyền dữ liệu vào hàm, không nhất thiết phân biệt đang nói bên khai báo hay bên lời gọi. Nhưng nếu mình cần nói chính xác thì nhớ nha: tham số hình thức nằm trong định nghĩa hàm, còn đối số nằm ở lời gọi hàm. Hay nói cách khác, một cái là chỗ nhận, một cái là thứ được đưa vào. Rồi, phân biệt được hai vai trò đó thì đọc tài liệu hay viết hàm mình sẽ không bị lẫn, ha?",
+ "words": 308,
+ "reads": [
+  {
+   "args": {
+    "class_code": "IT001",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1341,
+   "input_tokens_details": {
+    "cache_write_tokens": 131,
+    "cached_tokens": 1207,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 131
+    }
+   },
+   "output_tokens": 116,
+   "output_tokens_details": {
+    "reasoning_tokens": 79
+   },
+   "total_tokens": 1457
+  },
+  {
+   "input_tokens": 2179,
+   "input_tokens_details": {
+    "cache_write_tokens": 838,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 838
+    }
+   },
+   "output_tokens": 2194,
+   "output_tokens_details": {
+    "reasoning_tokens": 1810
+   },
+   "total_tokens": 4373
+  }
+ ]
+}

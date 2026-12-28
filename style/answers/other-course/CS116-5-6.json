@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, đầu tiên chúng ta nhìn vào giả định của logistic regression, tức là hồi quy logistic. Mô hình này tạo ra một đường biên quyết định tuyến tính theo các đặc trưng, rồi biến kết quả thành xác suất. Tại sao đây là hạn chế? Nếu dữ liệu có quan hệ phi tuyến, ví dụ hai lớp nằm thành vòng tròn lồng vào nhau, thì một đường thẳng không thể chia chúng tốt được. Mình nói là không thể chia tốt, chứ không phải là mô hình không chạy được ha. Khi đó, các bạn có thể tạo thêm đặc trưng như bình phương của biến, hoặc dùng mô hình có khả năng học đường biên cong hơn. Rồi, điểm nhiễu thì sao? Một vài điểm bị gán nhãn sai, hoặc có giá trị đặc trưng rất khác thường, có thể kéo các hệ số của mô hình lệch đi, làm đường biên phân loại kém hơn. Đặc biệt, logistic regression dùng log-loss, nên dự đoán sai mà lại quá tự tin thì bị phạt nặng. Như vậy, cần kiểm tra dữ liệu, cân nhắc regularization để hạn chế hệ số quá lớn, và đánh giá trên dữ liệu chưa dùng để huấn luyện. Tóm lại, tuyến tính là một giả định, nhiễu là thứ mình cần kiểm tra, đúng không?",
+ "words": 222,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "way_of_explaining",
+    "limit": 3
+   },
+   "returned": 3
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1471,
+   "input_tokens_details": {
+    "cache_write_tokens": 130,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 130
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1506
+  },
+  {
+   "input_tokens": 1887,
+   "input_tokens_details": {
+    "cache_write_tokens": 416,
+    "cached_tokens": 1468,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 416
+    }
+   },
+   "output_tokens": 436,
+   "output_tokens_details": {
+    "reasoning_tokens": 144
+   },
+   "total_tokens": 2323
+  }
+ ]
+}

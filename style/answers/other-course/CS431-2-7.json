@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, mình có một feature mới, tức là một điểm dữ liệu chưa biết nhãn, thì trong KNN chúng ta sẽ nhìn xem nó gần với những điểm nào đã có nhãn trong tập huấn luyện. Đầu tiên, mình biểu diễn điểm mới bằng các giá trị feature của nó, rồi tính khoảng cách từ điểm đó đến từng điểm đã biết. Lưu ý, nếu các feature có thang đo rất khác nhau thì nên chuẩn hóa trước, tại vì feature có giá trị lớn quá có thể chi phối khoảng cách. Tiếp theo, mình chọn k, ví dụ k bằng 5, rồi lấy ra 5 láng giềng gần nhất. Nghĩa là sao? Ví dụ trong 5 điểm đó có 3 điểm mang nhãn A và 2 điểm mang nhãn B, thì voting, tức là bỏ phiếu, sẽ chọn nhãn A vì nhãn A có nhiều láng giềng hơn. Đó là cách đơn giản nhất, mỗi láng giềng có một phiếu như nhau. Còn nếu muốn điểm gần có ảnh hưởng lớn hơn, chúng ta có thể dùng voting có trọng số, tức là láng giềng càng gần thì phiếu càng nặng. Cuối cùng, nhãn được chọn từ kết quả bỏ phiếu đó. Nếu hòa phiếu thì mình có thể chọn k lẻ hoặc đặt thêm quy tắc xử lý, ha.",
+ "words": 221,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1592,
+   "input_tokens_details": {
+    "cache_write_tokens": 134,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 134
+    }
+   },
+   "output_tokens": 92,
+   "output_tokens_details": {
+    "reasoning_tokens": 55
+   },
+   "total_tokens": 1684
+  },
+  {
+   "input_tokens": 2286,
+   "input_tokens_details": {
+    "cache_write_tokens": 694,
+    "cached_tokens": 1589,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 694
+    }
+   },
+   "output_tokens": 447,
+   "output_tokens_details": {
+    "reasoning_tokens": 148
+   },
+   "total_tokens": 2733
+  }
+ ]
+}

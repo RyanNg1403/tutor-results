@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, khi quyết định tự huấn luyện Word2Vec hay dùng mô hình đã huấn luyện sẵn thì đầu tiên chúng ta xem cái dữ liệu của mình nha. Nếu mình có nhiều văn bản chất lượng, đúng lĩnh vực, ví dụ như tài liệu y khoa, thì tự train có thể học được cái nghĩa từ chuyên ngành tốt hơn. Nhưng mà dữ liệu ít, hoặc máy tính và thời gian có hạn, thì mô hình có sẵn thường tiện hơn, vì nó đã học từ một kho văn bản lớn rồi. Tiếp theo là xem ngôn ngữ và mục tiêu của mình có khớp không: mô hình có sẵn học tiếng Anh thì chưa chắc dùng tốt cho tiếng Việt. Cuối cùng, mình so sánh kết quả trên bài toán cụ thể, và nhớ kiểm tra giấy phép sử dụng. Như vậy thì không có lựa chọn nào luôn tốt hơn, mình cân nhắc dữ liệu, tài nguyên và kết quả nha.",
+ "words": 163,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1589,
+   "input_tokens_details": {
+    "cache_write_tokens": 131,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 131
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1624
+  },
+  {
+   "input_tokens": 2226,
+   "input_tokens_details": {
+    "cache_write_tokens": 637,
+    "cached_tokens": 1586,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 637
+    }
+   },
+   "output_tokens": 298,
+   "output_tokens_details": {
+    "reasoning_tokens": 94
+   },
+   "total_tokens": 2524
+  }
+ ]
+}

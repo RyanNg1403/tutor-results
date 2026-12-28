@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer to the lecturer’s step-by-step style: it defines the matrix dimensions, explains the lookup through a one-hot multiplication, then illustrates it with a word-index example and adds a convention caveat. That resembles the transcripts’ repeated explanations, examples, and explicit “lưu ý” clarifications.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 8908,
+  "input_tokens_details": {
+   "cache_write_tokens": 8905,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8905
+   }
+  },
+  "output_tokens": 595,
+  "output_tokens_details": {
+   "reasoning_tokens": 516
+  },
+  "total_tokens": 9503
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "text": "Ừ, chỗ này mình hình dung đơn giản thế này nhé: máy chủ web với máy chủ mô hình đang làm hai việc khác nhau. Máy chủ web nhận yêu cầu, kiểm tra người dùng, chuẩn bị dữ liệu rồi trả kết quả về. Còn máy chủ mô hình mới là nơi chạy phép dự đoán, mà phần này thường tốn CPU hoặc GPU, tốn bộ nhớ, và có thể mất thời gian hơn nhiều. Nếu mình để cả hai việc chung một máy, cứ người dùng gửi yêu cầu dự đoán nhiều lên là mình phải nâng cả máy đó lên, dù phần web có khi vẫn còn dư sức. Thành ra mua thêm tài nguyên cho web nhưng chủ yếu lại để gánh phần mô hình, hơi phí.\n\nKhi tách riêng ra, mình có thể tăng số máy mô hình, hoặc thêm GPU cho cụm mô hình, mà không cần tăng tương ứng số máy web. Máy web vẫn nhận và chuyển yêu cầu như cũ; nhiều máy mô hình phía sau chia nhau xử lý. Nói cách khác, mình mở rộng đúng chỗ đang nghẽn. Nếu lượng truy cập web tăng mà dự đoán không tăng nhiều, mình chỉ mở rộng cụm web; còn nếu dự đoán tăng, mình tăng cụm mô hình. Hai bên cũng có thể được cấp tài nguyên và triển khai riêng, nên dùng máy phù hợp với từng việc hơn. Tất nhiên vẫn có chi phí gọi qua mạng, rồi phải theo dõi hàng đợi, nhưng nhìn chung cách tách này giúp tăng năng lực dự đoán mà không phải phình tài nguyên web theo cùng tỷ lệ.",
+ "words": 276,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 171,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 509,
+   "output_tokens_details": {
+    "reasoning_tokens": 169
+   },
+   "total_tokens": 680
+  }
+ ]
+}

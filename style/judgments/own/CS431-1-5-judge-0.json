@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely follows the lecturer’s step-by-step prompting explanations: it gives labeled examples, adds an unlabeled sentiment case, and explains how the model continues the pattern in context, while repeating terms like “prompt” and “ngữ cảnh.”",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 7927,
+  "input_tokens_details": {
+   "cache_write_tokens": 7924,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 7924
+   }
+  },
+  "output_tokens": 354,
+  "output_tokens_details": {
+   "reasoning_tokens": 287
+  },
+  "total_tokens": 8281
+ }
+}

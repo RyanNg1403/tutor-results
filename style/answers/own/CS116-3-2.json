@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, thì mình phân biệt hai cái này trước ha. Tham số chính, hay còn gọi là parameter, là những giá trị mà cái mô hình tự học từ dữ liệu trong lúc train, tức là huấn luyện. Ví dụ như ở mô hình hồi quy, mô hình học các cái trọng số để kết hợp những đặc trưng đầu vào và đưa ra dự đoán. Còn siêu tham số, tên tiếng Anh là hyperparameter, thì mình chọn hoặc đặt trước khi train, nó không phải là cái giá trị mô hình trực tiếp học từ dữ liệu. Ví dụ như tốc độ học, hay là learning rate, hoặc độ sâu tối đa của cây quyết định. Mấy cái này thì, à, nó quy định cách mô hình học và độ phức tạp của mô hình. Vậy tại sao cần tinh chỉnh? Tại vì nếu chọn chưa hợp lý thì mô hình có thể học quá ít, dự đoán kém, hoặc học quá sát dữ liệu train, gọi là overfitting, rồi gặp dữ liệu mới thì lại làm không tốt. Mình thử các mức siêu tham số khác nhau, thường dựa trên tập validation, để xem mức nào cho kết quả tốt hơn trên dữ liệu chưa dùng để train. Lưu ý, mình không nên chọn siêu tham số theo tập test, vì như vậy thì cái đánh giá cuối cùng không còn khách quan nữa. Như vậy, siêu tham số định hướng cách học, còn tham số chính là cái mô hình học được, và tinh chỉnh giúp mình tìm cấu hình phù hợp hơn.",
+ "words": 266,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "terminology",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1590,
+   "input_tokens_details": {
+    "cache_write_tokens": 132,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 132
+    }
+   },
+   "output_tokens": 32,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1622
+  },
+  {
+   "input_tokens": 2041,
+   "input_tokens_details": {
+    "cache_write_tokens": 451,
+    "cached_tokens": 1587,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 451
+    }
+   },
+   "output_tokens": 430,
+   "output_tokens_details": {
+    "reasoning_tokens": 100
+   },
+   "total_tokens": 2471
+  }
+ ]
+}

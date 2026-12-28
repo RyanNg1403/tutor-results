@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, khi mình chọn cách tinh chỉnh tiết kiệm tài nguyên thì cần so sánh cái chi phí của fine-tuning toàn bộ với adapter, chứ không phải chỉ nhìn mỗi con số tiền chạy máy nha. Fine-tuning toàn bộ là mình cập nhật gần như toàn bộ tham số của mô hình, tức là trong lúc train thì cần bộ nhớ để giữ các tham số, gradient, rồi trạng thái của bộ tối ưu; thành ra GPU tốn bộ nhớ hơn, thời gian train thường dài hơn, và mỗi phiên bản mô hình đã tinh chỉnh cũng có thể cần lưu trữ khá lớn. Adapter thì khác, mình đóng băng cái mô hình nền, chỉ train một phần nhỏ được gắn thêm vào, nên số tham số cần cập nhật ít hơn, thường giảm được bộ nhớ, thời gian và chi phí huấn luyện. Nhưng lưu ý, adapter không làm cho mọi chi phí biến mất đâu. Tại vì lúc chạy dự đoán thì mình vẫn cần nạp mô hình nền, tức là vẫn cần tài nguyên để phục vụ cái mô hình lớn đó. Với lại, nếu mình phục vụ nhiều adapter cùng lúc thì việc quản lý, triển khai cũng có thể phức tạp hơn một chút. Ví dụ như có một mô hình nền dùng cho nhiều tác vụ, thì adapter giúp mình lưu riêng từng phần tinh chỉnh nhỏ, đỡ phải lưu nhiều bản đầy đủ. Đổi lại, fine-tuning toàn bộ có thể linh hoạt hơn khi tác vụ rất khác, nhưng chi phí cao hơn đáng kể. Như vậy thì mình cân nhắc tài nguyên, số tác vụ, chất lượng mong muốn, rồi mới chọn; adapter thường tiết kiệm, chứ không có nghĩa là miễn phí.",
+ "words": 291,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1589,
+   "input_tokens_details": {
+    "cache_write_tokens": 131,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 131
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1624
+  },
+  {
+   "input_tokens": 2226,
+   "input_tokens_details": {
+    "cache_write_tokens": 637,
+    "cached_tokens": 1586,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 637
+    }
+   },
+   "output_tokens": 499,
+   "output_tokens_details": {
+    "reasoning_tokens": 141
+   },
+   "total_tokens": 2725
+  }
+ ]
+}

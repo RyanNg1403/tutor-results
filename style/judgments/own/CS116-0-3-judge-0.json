@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely follows the lecturer’s step-by-step pattern: it names the term, explains it with “Nghĩa là sao?”, adds a concrete example, then restates the takeaway with “Như vậy thì.”",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 8271,
+  "input_tokens_details": {
+   "cache_write_tokens": 8268,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8268
+   }
+  },
+  "output_tokens": 446,
+  "output_tokens_details": {
+   "reasoning_tokens": 383
+  },
+  "total_tokens": 8717
+ }
+}

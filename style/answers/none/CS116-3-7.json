@@ -1,0 +1,23 @@
+{
+ "text": "Khi tinh chỉnh siêu tham số, các em nhớ điều đầu tiên là chia dữ liệu cho đúng nhé. Thường mình có tập huấn luyện, tập kiểm định và tập kiểm tra. Tập huấn luyện dùng để mô hình học, tập kiểm định dùng để thử các cấu hình, còn tập kiểm tra thì giữ kín, chưa đụng vào trong lúc lựa chọn. Nếu cứ nhìn kết quả trên tập kiểm tra rồi sửa mô hình, sửa tiếp, thì… ờ, tập đó không còn khách quan nữa, mình đã vô tình tinh chỉnh theo nó rồi. Nhớ tránh để dữ liệu bị rò rỉ giữa các tập; chẳng hạn, nếu dữ liệu có nhiều mẫu từ cùng một người thì đừng chia mẫu của người đó sang cả hai phía. Dữ liệu mất cân bằng thì cân nhắc chia có phân tầng; dữ liệu theo thời gian thì chia theo thứ tự thời gian, không xáo trộn tùy tiện. Khi dữ liệu ít, có thể dùng kiểm định chéo để kết quả đỡ phụ thuộc vào một lần chia. Sau khi chọn cấu hình tốt nhất bằng tập kiểm định, mình thường huấn luyện lại với cấu hình ấy trên dữ liệu huấn luyện cộng kiểm định, rồi đánh giá đúng một lần trên tập kiểm tra. Báo cáo thêm chỉ số phù hợp, không chỉ mỗi độ chính xác, và nêu rõ cách chia dữ liệu nhé.",
+ "words": 238,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 170,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 402,
+   "output_tokens_details": {
+    "reasoning_tokens": 105
+   },
+   "total_tokens": 572
+  }
+ ]
+}

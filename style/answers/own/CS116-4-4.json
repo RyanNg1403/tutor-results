@@ -1,0 +1,48 @@
+{
+ "text": "Ví dụ như ở đây chúng ta có một cái dịch vụ dự đoán giá nhà. Một công ty bất động sản gửi diện tích, vị trí, số phòng ngủ, rồi dịch vụ trả về mức giá dự đoán. Công ty khác cũng muốn dự đoán giá nhà thì không cần tự xây lại cái mô hình từ đầu; họ gọi cùng cái dịch vụ qua API, gửi dữ liệu rồi nhận kết quả. Miễn là dữ liệu đầu vào đúng định dạng thì một cái dịch vụ có thể phục vụ nhiều tổ chức khác nhau. À, lưu ý nha, mỗi công ty cần có quyền truy cập riêng, và không được xem dữ liệu của bên khác. Như vậy thì các tổ chức cùng tái sử dụng một cái mô hình, giảm công sức triển khai. Bên cung cấp cập nhật dịch vụ một lần thì các bên có thể dùng bản mới. Đó, dịch vụ dự đoán được dùng lại là như vậy.",
+ "words": 166,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "examples_and_analogies",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1589,
+   "input_tokens_details": {
+    "cache_write_tokens": 131,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 131
+    }
+   },
+   "output_tokens": 106,
+   "output_tokens_details": {
+    "reasoning_tokens": 69
+   },
+   "total_tokens": 1695
+  },
+  {
+   "input_tokens": 2331,
+   "input_tokens_details": {
+    "cache_write_tokens": 742,
+    "cached_tokens": 1586,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 742
+    }
+   },
+   "output_tokens": 2329,
+   "output_tokens_details": {
+    "reasoning_tokens": 2130
+   },
+   "total_tokens": 4660
+  }
+ ]
+}

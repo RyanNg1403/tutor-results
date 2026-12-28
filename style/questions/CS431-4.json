@@ -1,0 +1,180 @@
+{
+ "course": "CS431",
+ "videos": [
+  "e9ae7869-3a39-42fb-9e54-ee30fc153812",
+  "46ed5df1-2b57-474f-9c26-3d72f2c86820",
+  "55e3db2d-c394-4f76-82f3-d57e8b857695"
+ ],
+ "transcripts": [
+  "Trong bài hướng dẫn này thì chúng ta sẽ cùng tìm hiểu về phương pháp biểu diễn từ với mô hình Word2Vec. Ở đây thì chúng ta sẽ có hai phần. Phần đầu tiên đó là biểu diễn từ và tính toán cái sự tương đồng giữa hai từ với nhau. Tiếp theo đó là chúng ta sẽ cùng khai thác một số cái quan hệ về mặt ngữ nghĩa mà mô hình biểu diễn từ như là Word2Vec có khả năng thực hiện được. Thì đối với phần về biểu diễn từ và sự tính toán cái sự tương đồng giữa hai cái từ với nhau thì chúng ta sẽ sử dụng thư viện là Gensim. Thế thì nếu như chúng ta sử dụng Google Collab thì mặc nhiên là chúng ta đã cài trước Google Collab đã cài trước thư viện Gensim rồi, do đó thì chúng ta không cần phải cài đặt lại. Nếu như chúng ta sử dụng trên máy tính cá nhân của mình thì mình sẽ phải cài bằng một trong hai cách sau. Một đó là chúng ta có thể sử dụng lệnh pip install Gensim và hai đó là chúng ta, nếu sử dụng Conda, Miniconda thì chúng ta sẽ dùng lệnh Conda install trừ C Anaconda Gensim và để có thể sử dụng được cái thư viện Gensim này thì chúng ta sẽ khai báo là import Gensim và thời gian để mà chúng ta khởi động và import Gensim thì có thể tốn khoảng vài giây. Rồi, thế thì cái thư viện Gensim này thì nó sẽ không có chứa sẵn cái mô hình đã được huấn luyện sẵn, do đó thì chúng ta sẽ phải download từ các cái trang web mà đã được cung cấp bởi các cái nhóm nghiên cứu ở trên thế giới, ví dụ như là ở đây có một cái nơi là rất là nổi tiếng để chứa các cái mô hình huấn luyện sẵn cho cái việc biểu diễn từ Word2Vec đó chính là fasttext.cc thì đây là cái trang web của Facebook của nhóm nghiên cứu trong Facebook họ đã huấn luyện sẵn các cái mô hình cho các cái ngôn ngữ tiếng Anh, tiếng Việt, rồi tiếng Trung v.v rất nhiều thứ tiếng ở trên thế giới nổi tiếng phổ biến. Và ở đây thì chúng ta chỉ việc lên đây để tải cái mô hình về thì ở trong cái codeblock này chúng ta đã có sẵn một cái đường link để có thể tải được cái mô hình Word2Vec cho tiếng Anh thì tên của cái mô hình này nó là Vector English tức là cái gọi là biểu diễn từ cho các cái từ của ngôn ngữ tiếng Anh và tập dữ liệu này thì được huấn luyện từ Wikipedia và tổng số token của mình hay tổng số từ của mình đã là một triệu từ, một triệu token Và sau khi chúng ta đã biến về cái vector biểu diễn thì cái vector biểu diễn của mình sẽ là 300 chiều 300D ở đây có nghĩa là mỗi một cái token, mỗi một từ sẽ biểu diễn dạng một cái vector 300 chiều Và sau khi chúng ta tải và giải nén thì nó sẽ có được một cái file là wikinews300D1M.vec Và cái file này thì sẽ được import ở trong cái đoạn code ở dưới đây Thì cái thời gian để tải và giải nén thì nó có thể tốn của mình là khoảng 1 phút Thì cũng nói luôn đó là cái mô hình Word2Vec này thì được train trên hàng tỷ, hàng trăm triệu cái tài liệu Ở đây thì chúng ta sẽ tranh thủ thời gian thì chúng ta sẽ chạy cái lệnh này, lệnh này thì có thể tốn từ 3 cho đến 4 phút đó là load cái mô hình lên thôi. \n[...]\n Có thể nói ví dụ như là bài toán phân loại văn bản, bài toán dịch máy, bài toán tóm tắt văn bản v.v Thì tất cả những cái bài toán đó thì cái mô hình deep learning mà sử dụng cho các cái bài toán đó thì đều phải có một cái bước nó gọi là embedding gọi là word embedding Tức là các cái từ của mình thay vì chúng ta xử lý dưới dạng chuỗi thì chúng ta sẽ đưa nó về cái vector biểu diễn\nThì Word2Vec là một trong những cái phương pháp biểu diễn phổ biến và được sử dụng rất là nhiều trong các cái môn học sau. Rồi, thì ở đây chúng ta sẽ chờ thêm hai phút nữa để có thể mô hình có thể load được. \n[...]\n. Thì trong đây chúng ta thấy là cái file của mình nó nặng khi đã nén thì nó là khoảng sáu trăm M, khoảng sáu trăm M. Và đương nhiên cái thời gian để mà load cái mô hình này lên thì cũng tốn rất là lâu, cụ thể ở đây là từ ba cho đến bốn phút. rồi chúng ta đã đi được khoảng một nửa đường. Rồi thì tranh thủ thời gian thì chúng ta sẽ nói luôn các cái đoạn code phía sau thì để cái mô hình này có thể sử dụng thì chúng ta sử dụng cái cái tử đó là chỉ mục bỏ vào hình vuông, đóng vào vuông. Và ở đây thì chúng ta sẽ truyền vào cái từ mà chúng ta muốn biểu diễn. Rồi thì ví dụ như trong đây chúng ta muốn biểu diễn cái từ King tức là vua thì chúng ta sẽ truyền vào cái chuỗi là King. Sau đây ví dụ như nếu chúng ta muốn truyền cái chuỗi khác ví dụ như là Queen gửi hoàng thì chúng ta chỉ việc thay cái chuỗi King và chữ Queen rất là đơn giản. Và cái kết quả trả về của cái model King này đó chính là cái vector biểu diễn của từ King và vector này cái King vector này nó sẽ là một cái vector ba trăm chiều và việc so sánh tất cả các cái từ với nhau thì nó sẽ tương đương với cái việc là chúng ta sẽ đi so sánh các cái vector biểu diễn của các cái từ này. Ví dụ nếu chúng ta có cái từ Queen ở dưới đây này chúng ta thấy là có từ Queen chúng ta có cái Queen vector chúng ta có cái từ K thì chúng ta sẽ có K vector và muốn so sánh hai cái từ Queen với K với nhau thì chúng ta sẽ sử dụng là Queen vector chấm dot K vector thì ở đây đó chính là cái thao tác tích vô hướng tích vô hướng tức là chúng ta sẽ tính cái sự tương đồng giữa hai cái vector thì nếu mà cái độ tương đồng này mà càng cao thì cái giá trị tích vô hướng này sẽ càng cao còn nếu như độ tương đồng mà thấp thì hai thì cái tích vô hướng này nó sẽ thấp tức là hai cái từ này nó không có tương đồng nhau bên cạnh đó thì chúng ta cũng hoàn toàn có thể sử dụng những cái độ đo khác cái độ đo về độ tương đồng ví dụ như là chúng ta có thể sử dụng độ đo cosine cosine hoặc là sử dụng những cái độ đo thông thuộc nhóm similarity độ tương như là độ đọc lệnh cch rồi thì ở đây chúng ta thấy là nó đã tốn hết bốn phút để load cái mô hình này lên và bây giờ chúng ta sẽ tiến hành chạy thử rồi chúng ta sẽ in ra cái King vector này là gì và chúng ta thấy là nó sẽ ra một cái vector thì nếu như bằng mắt thường chúng ta nhìn vô đây chúng ta sẽ không thể hiểu được cái ý nghĩa của cái vector này đúng không? vậy thì ở đây chúng ta sẽ thử quan sát xem là cái kích thước của King vector này là gì thì đó là một cái vector ba trăm chiều rồi và như vậy thì hồi nãy chúng ta có đề cập đến cái việc đó là để so sánh giữa hai cái từ với nhau thì chúng ta sẽ tính cái vector biểu diễn của nó và sau đó chúng ta sẽ tính tích vô hướng thì ở đây chúng ta đã có sạu là Queen và K thì chúng ta sẽ xem Queen và K nó như thế nào Đó thì nó sẽ ra là sự tương đồng giữa từ Queen và từ K là một phẩy năm một một phẩy năm một Thế thì nếu như chúng ta nhìn vô một phẩy năm một chúng ta không thể biết được rằng đây là hai cái từ có cái sự tương đồng cao hay không \n[...]\n. Thì điều này nó cũng thể hiện đó là hai từ Queen và nữ hoàng nó có sự tương đồng cao hơn so với lại nữ hoàng và xe. Đó thì cái này cũng khá là dễ hiểu tại vì Queen và King nếu mà chúng ta xét trong cái phạm vi về đời sống của mình đúng không? thì đây là hai từ thường được sử dụng đi chung với nhau. Trong khi đó Queen và K thì hai cái từ này nó ít đi chung với nhau nên cái độ tương đồng của nó thấp hơn. Thì nhắc lại đó là cái sự tương đồng giữa hai từ nó sẽ thể hiện bởi cái chức năng ngữ pháp. Ví dụ như Queen, những cái câu nào mà chúng ta dùng cái từ Queen thì đều có thể thay thế, không phải đều có thể thay thế mà là chúng ta có thể thay thế với từ King mà nó vẫn đảm bảo được cái yếu tố về mặt ngữ pháp và ý nghĩa của cái câu. Thế thì bây giờ chúng ta sẽ thử xét trên ba cái từ đặc biệt đó là từ Love, từ Like và từ Hate để minh họa cái vai trò về mặt ngữ pháp thì chúng ta sẽ có ba cái vector đó là Love Rồi, Like và Hate Rồi, thì bây giờ nếu như về mặt cảm quan thì chắc chắn các bạn sẽ cảm nhận là Love và Like nó đều dịch sang tiếng Việt nó đều là thích, iu thích thì hai cái từ này nó sẽ có cái mối quan tương đồng cao hơn so với lại Love và Hate. Đúng không? Iu một cái iu một cái ghét thì hai cái từ này các bạn cảm nhận được là nó sẽ gọi là đối nghịch nhau về mặt ngữ nghĩa. Thế thì bây giờ chúng ta sẽ cùng xem cái điều đó nó có đúng hay không. Rồi, thì ở đây sẽ là Love Rồi, giữa Love và Hate thì nếu như chúng ta sử dụng ngữ nghĩa thì chúng ta sẽ xem Love và Hate rõ ràng là độ tương đồng nó sẽ không cao bằng Love và Hate, đúng không? Thì bây giờ chúng ta sẽ chạy ra thử nè. à Love weight, mình chưa chạy cái lệnh này. Rồi, thì giữa Love và Like chúng ta thấy là độ tương đồng thấp trong khi đó Love và Hate thì lại độ tương đồng cao hơn nó mâu thuẫn về mặt ý nghĩa tại vì hồi nãy chúng ta cảm nhận, chúng ta đoán rằng là Love và Hate nó đối nghịch nhau về mặt ngữ nghĩa thì lẽ ra độ tương đồng phải thấp hơn. Thế thì điều này sẽ giải thích như thế nào? Ở đây thì chúng ta sẽ thấy Love và Hate ở trong cái mô hình Word embedding thì nó sẽ không quan tâm về mặt ngữ nghĩa mà nó quan tâm về mặt vai trò ngữ pháp trong cái câu nào mà cái từ A có thể thay được cho từ B một cách dễ dàng và không thay đổi về mà cấu trúc ngữ pháp cũng như là về mặt ngữ nghĩa ý nghĩa không phải thay đổi về mặt ý nghĩa mà là có thể thay đổi và không có vi phạm những cái nguyên tắc về mặt ngữ pháp thì hai cái từ đó có độ tương đồng cao. \n[...]\nRồi thì đây là một cái ví dụ và cho các bạn cảm nhận được là hai cái từ love, hate và like nó có cái mối quan hệ về mặt ngữ pháp như thế nào. Love và hate có cái mối quan hệ ngữ pháp giống nhau nhiều hơn so với lại là love và like nên cái sự tương đồng của nó sẽ cao hơn.",
+  "Trong phần tiếp theo thì chúng ta sẽ cùng tìm hiểu về việc biểu diễn từ với vector thì biểu diễn từ bằng vector là có một cái vai trò cực kỳ quan trọng trong các cái mô hình máy học. Tại sao? Tất cả các cái mô hình máy học hiện nay đều phải xử lý tính toán dưới dạng là các cái con số và các cái con số này thì nó sẽ có thể tính toán như là vector nhân vector, vector nhân ma trận hoặc là ma trận nhân ma trận và thậm chí là chúng ta có thể tính toán trên cái khối lượng lớn ví dụ như là tensor nhân với lại tensor. Như vậy thì cái nhu cầu là làm sao biểu diễn được một cái từ dưới dạng các cái vector đó là một trong những cái nhu cầu rất là cần thiết. Và các cái kỹ thuật hiện nay thường được sử dụng đó chính là đầu tiên là chúng ta có thể biểu diễn dưới dạng one-hot vector. Tức là một cái từ của mình trong cái tập từ điển nó xuất hiện ở vị trí nào thì tương ứng là trong cái vector của mình cái vị trí đó sẽ bật lên là một và những cái phần còn lại sẽ bật là không. Thì chút nữa chúng ta sẽ nói rõ hơn những cái ví dụ này. Cái thứ hai đó là chúng ta có thể sử dụng cái mô hình backpropagation, tức là cái vector của mình nó có thể biểu diễn cho một câu hoặc là một đoạn văn. Rồi, và thứ ba tiếp theo đó chính là chúng ta có thể biểu diễn từ bằng ngữ cảnh. Tức là một từ nếu như đứng một mình nó thì nó sẽ không có được cái ý nghĩa trọn vẹn mà chúng ta phải đối chiếu nó trong cái ngữ cảnh xung quanh. Ví dụ như cái từ ông già hồi nãy đó, trong cái từ tiếng Việt á, cái từ ông già này nếu mà mình để một nghĩa thông thường thì mình sẽ hiểu đó là một cái người lớn tuổi. Đúng không? Nhưng mà nếu như mình đang nói về hai người bạn thân với nhau đang trao đổi về chuyện gia đình thì có thể là chúng ta hiểu ông già này hàm ý là cái người cha của mình. Như vậy thì muốn biết cái ý nghĩa của cái từ ông già này như thế nào thì chúng ta phải xem cái bối cảnh xung quanh để biết được cái ý nghĩa thực sự của cái từ này. Rồi, và chúng ta sẽ đến với cái cách biểu diễn đầu tiên đó là one-hot vector. Thì trước đây chúng ta xem một cái từ thì được xem là một phần tử trong một cái từ điển, đúng không? \n[...]\n. Ví dụ như ở đây chúng ta sẽ có hai từ là motel và hotel thì cái vị trí của cái từ mô-tel là nó xuất hiện ở đây trong tập từ điển còn vị trí của từ hotel thì nó xuất hiện ở đây nên ở đây nó sẽ bật là một. Tất cả những cái vị trí còn lại sẽ để là số không thì đây là một cái cách biểu diễn rất là đơn giản và dễ hiểu. Tuy nhiên, với cái cách biểu diễn này thì nó vẫn chứa trong đó những cái vấn đề. Vấn đề đầu tiên đó là khi chúng ta tìm kiếm với từ khóa trên mạng internet đi ví dụ vậy và chúng ta tìm kiếm với từ là Sài Gòn Hotel chúng ta tìm kiếm với từ là Sài Gòn Hotel thì như vậy thì cái từ khóa Sài Gòn Hotel lẽ ra nó sẽ phải trả về các cái văn bản hoặc là các cái trang web mà có chứa cả hai từ khóa là Sài Gòn Hotel và Sài Gòn Hotel. \n[...]\n. Mà một cái hệ hai cái từ khóa mà có cái độ tương đồng bằng không tức là khi chúng ta tìm kiếm thì rõ ràng là cái kết quả trả về những cái từ Motel nó sẽ không được trả về. ờ nếu như chúng ta search với từ khóa là hotel Rồi, như vậy thì với những cái điểm yếu của cái cách biểu diễn one-hot encoding thì các cái từ nó đã xem như là độc lập nhau, Hotel và Motel nó xem như là độc lập nhau nó không xem xét đến cái ý nghĩa của cái từ đó là gì thì chúng ta sẽ nảy sinh ra cái cách biểu diễn thứ hai đó là biểu diễn từ bằng ngữ cảnh.\n[...]\n. Và như vậy thì một cái vector khi biểu diễn thì nó sẽ gọi là Word Vector. Vector biểu diễn cho một từ thì nó gọi là Word Vector. Và đó là cái vector biểu diễn cho từ, trong đó các cái từ có cùng ngữ cảnh thì được biểu diễn tương đồng nhau. Nghĩa là sao? Những cái từ nào mà có thể thay thế cho nhau trong cùng một ngữ cảnh thì nó có khả năng là phải có cái tính tương đồng. Và để đo được cái sự tương đồng của hai cái vector thì chúng ta sẽ sử dụng cái công thức đó là tích vô hướng hay tạm tên tiếng Anh là Đot Product và chúng ta sẽ có một cái ví dụ như sau Hai cái vector Hotel và Motel thì hai cái vector này chúng ta sẽ thấy nó có cái sự tương đồng. Tại sao? Tại vì ở cái phần tử đầu tiên chúng ta thấy nó là một cái giá trị dương 0.028 thì ở đây cũng là một cái giá trị dương 0.4. Ở đây là một cái giá trị dương là 0.79 thì ở đây là một cái giá trị dương 0.58. Như vậy là có cái sự tương đồng. Và khi đến cái giá trị thứ ba nó rớt xuống còn là giá trị âm, đúng không? Thì ở đây nó cũng ra giá trị âm. Riêng cái phần tử thứ tư thì nó sẽ khác nhau. Đây là dương, còn đây là âm. Thì điều này cũng dễ hiểu thôi, tại vì bản chất là hai từ Hotel và Motel mặc dù nó giống nhau, nó có một số chỗ giống nhau về mặt ý nghĩa nhưng nó cũng sẽ có những cái điểm khác biệt. Chứ không thể nào mà hai vector này nó tương đồng nhau hoàn toàn. Rồi thành phần thứ năm cũng là các con số du 0.1 và đây là 0.2 và đây là con số âm thì đây cũng là con số âm. Như vậy là hai vector này có cái tính tương đồng tương đối là cao. Xét về cái cách biểu diễn theo ngữ cảnh này và Word Vector nó còn một cái tên gọi khác trong các thuật ngữ tiếng Anh đó chính là Word Embedding hoặc là Word Representation thì nếu như sau này chúng ta xem các cái tài liệu thì chúng ta thấy là khi nói về Word Vector hoặc là khi nói về Word Embedding hoặc là khi nói về Word Representation thì tất cả đều có chung một cái ý nghĩa đó chính là làm sao có thể biểu diễn một cái từ dưới dạng một cái vector. Và để trực quan hóa cái không gian embedding ở đây chúng ta đang sử dụng đến cái khái niệm ở đây ha, sử dụng cái các dụng từ ở đây ha để trực quan hóa một cái từ trong một cái không gian embedding thì chúng ta sẽ có cái ví dụ như sau Ví dụ như các cái từ pink, white, blue thì đây là những cái từ mà đều có cái vai trò những cảnh giống nhau. Ví dụ như là mình thích màu vàng, I like pink với lại mình thích màu à xin lỗi, mình thích màu vàng I like yellow, I like pink, I like white, I like blue thì tất cả những cái từ pink, white, blue nó đều có thể thay thế được cho nhau trong cái ngữ cảnh đó. Do đó thì cái từ pink, white và blue nó sẽ nằm gần nhau trong cái không gian embedding. Tương tự như vậy, các cái động từ, am, is, are, động từ to be, am, is, are, was, were thì nằm gần nhau. Rồi từ hotel và motel sẽ nằm gần nhau. Và những cái từ nào mà nó khác biệt nhau về mặt ngữ cảnh thì chúng ta sẽ thấy là cái vị trí của nó trong không gian cũng cách xa nhau. Ví dụ như pink, white, blue thì nó sẽ rất là xa so với lại các cái động từ to be ở đây. Tuy chúng nó có cái mối quan hệ về mặt ngữ cảnh rất là khác nhau.",
+  "Chào các bạn, hôm nay chúng ta sẽ cùng đến với bài Transformer và một số ứng dụng của Transformer trong xử lý ngôn ngữ tự nhiên thì đây có thể nói là một trong những bài rất là quan trọng. Nó sẽ là nền tảng cho chúng ta để có thể học tiếp những cái thành tựu của Transformer trong các cái lĩnh vực khác, không phải chỉ trong lĩnh vực về xử lý ngôn ngữ tự nhiên mà cũng có thể là dùng trong lĩnh vực về hình ảnh, về xử lý âm thanh, v.v. thì nội dung của bài hôm nay chúng ta sẽ cùng đầu tiên đó là chúng ta sẽ ôn tập về một số cái khái niệm ví dụ như là Attention là gì, rồi chúng ta sẽ tính cái Attention score, Attention distribution và Attention output nó là gì. thì trong cái hình ở đây chúng ta thấy đó là các cái trạng thái ẩn là S1, S2 cho đến Sn của mình thì nó sẽ được gọi là value, còn các cái vector truy vấn thì chúng ta sẽ gọi là query, như khát ở đây thì được gọi là query và chúng ta sẽ đi lần lượt tính cái giá trị trọng số của cái query với lại cái vector output này để từ đó là chúng ta biết là tại cái vị trí hiện tại chúng ta sẽ quan tâm đến cái từ nào trong cái chuỗi input của mình. Và sau đó chúng ta sẽ cùng tổng hợp cái Attention output để lấy cái trạng thái ẩn của cái từ nào mà chúng ta đang quan tâm nhiều, còn những cái từ nào mà chúng ta không có quan tâm nhiều thì cái trọng số của nó sẽ thấp hơn. Thì từ cái Attention output này chúng ta sẽ được sử dụng để đi tính toán các cái giá trị output ở cái bước decoder thì đây chính là cái ý tưởng của Attention. Và ngoài ra thì chúng ta cũng ôn tập về một số cái mô hình về cái cách thức mà chúng ta sử dụng mô hình của hồi quy cho bài toán NLP thì đầu tiên đó là cái chuỗi input của mình nó sẽ được encode hai chiều, Bidirectional có nghĩa là hai chiều để đảm bảo cho cái đầu vào của mình mình có thể đọc theo trình tự từ trái sang phải và từ phải sang trái chúng ta có đầy đủ được cái thông tin về mặt ngữ cảnh của từ của cái input một cách đầy đủ. Và trong cái mô hình hồi quy mà khi chưa có cái Transformer ra đời thì chúng ta sẽ sử dụng cái kiến trúc RNN với cái cell là LSTM, Long Short Term Memory. Thì đây chính là cái ý tưởng chung của những cái kiến trúc chung cho các cái mô hình hồi quy sử dụng cho các cái bài toán NLP. Và ở trong hình đây thì chúng ta thấy đó là cái bước encoder thì nó sẽ được thực hiện tính toán đó là hai chiều Bidirectional và ở đây chúng ta ký hiệu bằng các cái trạng thái ẩn là bằng các cái vector màu xanh tương ứng là encoder. Rồi để tính toán cho cái output thì chúng ta cũng sẽ biểu diễn output dưới dạng chuỗi. Input của mình nó đã là chuỗi rồi thì output của mình nó cũng sẽ dạng chuỗi và chúng ta sử dụng LSTM, chúng ta cũng sử dụng LSTM để sinh ra kết quả. Tuy nhiên ở đây chúng ta có một cái nhận xét đó là cái LSTM này thì nó sẽ đi theo một chiều chứ nó không có đi hai chiều. Tại vì về nguyên tắc là ở cái quá trình output chúng ta sẽ không thấy trước cái kết quả của mình. Và ví dụ như trong trường hợp encoder chúng ta có thể đi theo chiều ngược lại là vì chúng ta được phép thấy cái dữ kiện của mình ở phía sau truyền lên phía trước và phía trước truyền phía sau. Nhưng mà khi chúng ta tính cái giá trị output chúng ta không được phép thấy những cái giá trị phía sau. Chúng ta chỉ phải lần lượt suy đoán từ từng cái từ một đúng không? Chúng ta suy đoán ở đây rồi sau đó mới đến đến đây rồi sau đó mới đến đây chứ không có chuyện là chúng ta nhận được thông tin từ cái giá trị cuối truyền lên đầu. Tại vì lúc đó chúng ta chưa có biết cái đáp án. Thì đó là lý do tại sao cái phần output chúng ta sẽ ký hiệu bằng một cái màu ghi đó là màu đỏ và chúng ta chỉ có một chiều, một chiều thay vì là hai chiều giống như trên đây. Ở trên đây là hai chiều. Cuối cùng đó là các cái mô hình hồi quy cho bài toán NLP có sử dụng một cái kỹ thuật đó là Attention.\n[...]\n."
+ ],
+ "items": [
+  {
+   "type": "way_of_explaining",
+   "video": "55e3db2d-c394-4f76-82f3-d57e8b857695",
+   "question": "Vì sao Attention giúp bộ giải mã lấy thông tin từ những từ ở xa với ít bước biến đổi hơn so với cách truyền trạng thái tuần tự?",
+   "passage": "linh hoạt truy xuất cái bộ nhớ của mình để linh hoạt truy xuất bộ nhớ của mình. Thì ở đây chúng ta sẽ xét đến cái quá trình là chúng ta decode tại cái vị trí này. Đúng không? Thì tại đây nếu như không có cái Attention module này á, thì các cái thông tin của những cái từ ở rất là xa nó sẽ tương tác được nhưng mà phải thông qua cái số bước di chuyển rất là dài. Trong khi đó, nếu như cái Attention module này thì chúng ta có thể linh hoạt truy xuất được các cái thông tin từ đầu của những cái từ ở đầu tiên và chúng ta có thể truy xuất được những cái từ đầu tiên một cách dễ dàng và với cái số bước rất là ngắn. Mình ví dụ trong cái hình này, trong cái quá trình này tại cái vị trí này, chúng ta có thể truy xuất cái từ đầu tiên chỉ thông qua một phép biến đổi. Đó là tại đây, một phép biến đổi. Trong khi đó, nếu như chúng ta thực hiện tại đây theo không có cái Attention output, chúng ta sẽ phải đi một lần, hai lần, ba lần, bốn lần, năm lần, chúng ta phải mất năm lần xử lý, năm lần biến đổi thì mới đến được đến cái vị trí mà chúng ta cần phải xử lý. Trong khi đó, với cái output, với cái Attention output thì tại đây chúng ta kết nối trực tiếp rồi sau đó chúng ta sẽ đưa ra cái giá trị tính toán tiếp theo. Thì đây chính là cái ý tưởng của Attention và cái điểm mạnh của Attention đó là cho phép mình có thể linh hoạt truy xuất đến cái bộ nhớ của mình.",
+   "words": 307,
+   "edits": 0,
+   "edit_rate": 0.0,
+   "start": 857,
+   "end": 1164
+  },
+  {
+   "type": "way_of_explaining",
+   "video": "e9ae7869-3a39-42fb-9e54-ee30fc153812",
+   "question": "Vì sao mô hình Word2Vec có thể xem Love và Hate giống nhau hơn Love và Like dù nghĩa từ điển của chúng trái ngược?",
+   "passage": "Thế thì cái từ Love và cái từ Like từ Hate thì nó có cái vai trò ngữ pháp giống nhau nó là điều là động từ nhưng mà riêng cái từ Like nếu như các bạn tra trên từ điển thì cái từ Like này có rất nhiều vai trò like này có thể vừa là adverb vừa có thể là verb vừa có thể là các cái loại rất nhiều những cái loại từ khác rồi thì tính từ. Như vậy thì nếu mà nói về mặt ngữ pháp thì cái từ Love nó không có tương đồng với từ Like nhiều như là từ Love với từ Hate.",
+   "words": 111,
+   "edits": 1,
+   "edit_rate": 0.0089,
+   "start": 2494,
+   "end": 2606
+  },
+  {
+   "type": "terminology",
+   "video": "46ed5df1-2b57-474f-9c26-3d72f2c86820",
+   "question": "One-hot vector là gì, và con số 1 trong vector biểu thị điều gì?",
+   "passage": "Trước đây ví dụ như chúng ta có cái cách biểu diễn dưới dạng one-hot vector như sau. Cái ý nghĩa của one-hot đó là cái từ one-hot chính là có một cái con số một chia sang tiếng Việt nó gọi là gọi là vector đơn trội, tiếng Việt của mình gọi là vector đơn trội, tức là chỉ có một hàng trội lên thôi là còn lại là sẽ là số không. Và ý nghĩa của cái số một này đó chính là cái vị trí của cái từ trong cái từ điển của mình là vị trí của từ trong từ điển.",
+   "words": 105,
+   "edits": 0,
+   "edit_rate": 0.0,
+   "start": 488,
+   "end": 596
+  },
+  {
+   "type": "terminology",
+   "video": "e9ae7869-3a39-42fb-9e54-ee30fc153812",
+   "question": "Các ký hiệu 300D và một triệu trong mô hình Word2Vec mô tả kích thước biểu diễn ra sao?",
+   "passage": "Thì bản chất của cái mô hình này đó chính là một cái ma trận. Thì nếu như ở đây chúng ta thấy có hai cái thông số là ba trăm D, một triệu thì ý đó là đây sẽ là một cái ma trận có kích thước là một triệu nhân ba trăm. Một triệu nhân ba trăm tức là khoảng ba trăm triệu. Đây là một cái mô hình tham số là một cái ma trận có kích thước là một triệu nhân ba trăm triệu. Thì chúng ta thấy là một cái file này nó rất là nặng.",
+   "words": 101,
+   "edits": 0,
+   "edit_rate": 0.0,
+   "start": 919,
+   "end": 1020
+  },
+  {
+   "type": "examples_and_analogies",
+   "video": "46ed5df1-2b57-474f-9c26-3d72f2c86820",
+   "question": "Hãy nêu một ví dụ cho thấy các từ có thể được coi là cùng ngữ cảnh khi thay thế được cho nhau trong một câu.",
+   "passage": "Chúng ta có một cái câu nói rất là nổi tiếng của ông Firth vào năm 1957, đó là bạn sẽ biết được một cái từ bằng cách là những cái từ xung quanh nó. Bằng những cái từ xung quanh nó. Lấy ví dụ ha, chúng ta sẽ lấy ví dụ là có một cái câu tiếng Anh là I love so much. I love so much thì cái từ mà chúng ta có thể điền vô ở đây được á, thì nó sẽ có cùng cái ngữ cảnh với nhau. Nó sẽ có cùng ngữ cảnh với nhau. Ví dụ, I love you so much, I love him so much và I love her so much thì các cái từ you, him, her đều có thể thay thế để điền vô cái vị trí ở giữa này. Do đó chúng ta có thể nói rằng là từ you, him, her nó sẽ có cùng cái mối quan hệ về mặt ngữ cảnh. Tức là từ này có thể thay thế được cho từ kia.",
+   "words": 176,
+   "edits": 0,
+   "edit_rate": 0.0,
+   "start": 1019,
+   "end": 1195
+  },
+  {
+   "type": "examples_and_analogies",
+   "video": "e9ae7869-3a39-42fb-9e54-ee30fc153812",
+   "question": "Có thể so sánh những cặp từ nào và dựa vào điểm số nào để minh họa cách diễn giải độ tương đồng tương đối giữa các từ?",
+   "passage": "Vậy thì muốn so sánh được thì chúng ta sẽ phải có thêm một cái từ khác thì ở đây chúng ta sẽ có thêm một từ nữa là từ King. Từ King thì chúng ta đã khai báo ở đây rồi, do đó thì chúng ta sẽ tính thêm là Queen và King vector thì để xem coi Queen và K, tức là nữ hoàng và xe hơi, với lại nữ hoàng và vua thì từ nào nó sẽ cái cặp từ nào nó có cái sự tương đồng hơn. Ở đây thì chúng ta sẽ in ra là similarity của Queen và K là bằng. Rồi. Ở đây thì chúng ta sẽ có là similarity của Queen và King để xem coi cái giá trị này sẽ là bằng bao nhiêu. Và ở đây thì chúng ta sẽ kiểm tra cái sự tương đối. Đó thì ở đây chúng ta thấy giữa Queen và King chúng ta thấy là độ tương đồng là 3,2 cao gấp đôi, hơn gấp đôi so với lại Queen và K.",
+   "words": 178,
+   "edits": 0,
+   "edit_rate": 0.0,
+   "start": 1732,
+   "end": 1911
+  },
+  {
+   "type": "emphasis",
+   "video": "46ed5df1-2b57-474f-9c26-3d72f2c86820",
+   "question": "Khi dùng one-hot vector để tìm những từ gần nghĩa, điều gì cần đặc biệt lưu ý?",
+   "passage": "Tại vì xét về mặt ý nghĩa là chúng ta đang tìm một cái nơi để mà mình dừng chân, mình nghỉ ngơi thì Sài Gòn Hotel và Motel thì nó cũng sẽ giống nhau về mặt ý nghĩa thì lẽ ra cái kết quả nó sẽ phải trả về nhưng nếu như chúng ta sử dụng hai cái từ đó và dưới dạng là cái vector one-hot nếu như chúng ta biểu diễn hai cái từ Motel và Hotel dưới dạng là cái one-hot vector thì cả hai cái vector này nó sẽ có cái tính chất trực giao với nhau nên cái sự tương đồng là bằng không.",
+   "words": 110,
+   "edits": 0,
+   "edit_rate": 0.0,
+   "start": 780,
+   "end": 892
+  },
+  {
+   "type": "emphasis",
+   "video": "e9ae7869-3a39-42fb-9e54-ee30fc153812",
+   "question": "Điều gì cần cân nhắc khi quyết định tự huấn luyện Word2Vec thay vì dùng mô hình đã huấn luyện sẵn?",
+   "passage": "Thì cái tập dữ liệu wikinews này á 300D 1 triệu M một triệu token này thì được train trên hàng tỷ cái văn bản và nó cần sử dụng đến rất nhiều những cái GPU và train trong khoảng thời gian là vài tuần. Thế thì với cái tài nguyên tính toán của chúng ta, của những cái người dùng cá nhân thì rất khó để mà chúng ta có thể train được cái mô hình Word2Vec này. Do đó thì cái việc sử dụng một cái pre-trained model cho một cái mô hình đã huấn luyện sẵn trước đó đó là khả thi hơn và chúng ta sẽ khai thác cái Word2Vec này để giải quyết một số cái bài toán về sau.",
+   "words": 125,
+   "edits": 0,
+   "edit_rate": 0.0,
+   "start": 656,
+   "end": 782
+  }
+ ],
+ "log": [
+  {
+   "attempt": 0,
+   "number": 1,
+   "type": "way_of_explaining",
+   "words": 307,
+   "problem": null
+  },
+  {
+   "attempt": 0,
+   "number": 2,
+   "type": "way_of_explaining",
+   "words": 111,
+   "problem": null
+  },
+  {
+   "attempt": 0,
+   "number": 3,
+   "type": "terminology",
+   "words": 105,
+   "problem": null
+  },
+  {
+   "attempt": 0,
+   "number": 4,
+   "type": "terminology",
+   "words": 101,
+   "problem": null
+  },
+  {
+   "attempt": 0,
+   "number": 5,
+   "type": "examples_and_analogies",
+   "words": 176,
+   "problem": null
+  },
+  {
+   "attempt": 0,
+   "number": 6,
+   "type": "examples_and_analogies",
+   "words": 178,
+   "problem": null
+  },
+  {
+   "attempt": 0,
+   "number": 7,
+   "type": "emphasis",
+   "words": 110,
+   "problem": null
+  },
+  {
+   "attempt": 0,
+   "number": 8,
+   "type": "emphasis",
+   "words": 125,
+   "problem": null
+  },
+  {
+   "attempt": 0,
+   "usage": {
+    "input_tokens": 7048,
+    "input_tokens_details": {
+     "cache_write_tokens": 7045,
+     "cached_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 7045
+     }
+    },
+    "output_tokens": 25198,
+    "output_tokens_details": {
+     "reasoning_tokens": 23443
+    },
+    "total_tokens": 32246
+   }
+  }
+ ]
+}

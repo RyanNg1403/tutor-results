@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s spoken, visual walk-through style: it repeatedly guides the listener with “we see” and “notice,” then links a changing image to the feature map’s bright spot, position, and size, much like Transcript 2’s demonstrations. A is more compact and neatly structured, with a map analogy and added technical summary not characteristic of the excerpts.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 8257,
+  "input_tokens_details": {
+   "cache_write_tokens": 8254,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8254
+   }
+  },
+  "output_tokens": 219,
+  "output_tokens_details": {
+   "reasoning_tokens": 126
+  },
+  "total_tokens": 8476
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely follows the lecturer’s conversational “Rồi/đúng không/ha” progression, uses a simple example, and connects tiny likelihood products to taking logs and minimizing a negative average log-likelihood, as in Transcript 1.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 10266,
+  "input_tokens_details": {
+   "cache_write_tokens": 10263,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 10263
+   }
+  },
+  "output_tokens": 1291,
+  "output_tokens_details": {
+   "reasoning_tokens": 1226
+  },
+  "total_tokens": 11557
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s step-by-step style: it introduces a simple example, tests a substitution, then explains the point using “ngữ cảnh” and adds a qualification. Its repeated “Rồi” and “chúng ta/các bạn” also echo the transcripts more than A’s conversational “Ừm, để mình…”.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 5936,
+  "input_tokens_details": {
+   "cache_write_tokens": 5933,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5933
+   }
+  },
+  "output_tokens": 526,
+  "output_tokens_details": {
+   "reasoning_tokens": 438
+  },
+  "total_tokens": 6462
+ }
+}

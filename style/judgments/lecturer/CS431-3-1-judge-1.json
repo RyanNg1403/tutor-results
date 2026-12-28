@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s spoken, step-by-step style: it uses repeated “Rồi” and “thì,” gives a concrete index example, and walks from the dictionary index to the corresponding row of W, as in the transcripts. A is more polished and adds a one-hot explanation and caveats that are less characteristic of the lecturer here.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 8838,
+  "input_tokens_details": {
+   "cache_write_tokens": 8835,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8835
+   }
+  },
+  "output_tokens": 349,
+  "output_tokens_details": {
+   "reasoning_tokens": 260
+  },
+  "total_tokens": 9187
+ }
+}

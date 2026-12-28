@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, bây giờ chúng ta thử xem một cái mô hình suy ra nhãn cảm xúc từ ngữ cảnh prompting như thế nào ha. Ở đây mình đưa vào prompt một vài ví dụ đã có nhãn, ví dụ “The plot was dull and predictable”, sentiment: negative; rồi “I loved the acting; it was moving”, sentiment: positive. Rồi, kế tiếp mình đưa trường hợp mới: “The movie was terribly exciting”, sentiment: … Các bạn để ý là mô hình nhìn thấy một cái khuôn lặp lại: sau câu nhận xét thì mình ghi nhãn cảm xúc, đúng không? Rồi nó đối chiếu câu mới với các ví dụ trong ngữ cảnh. “Exciting” thường gợi ý rằng người viết thích bộ phim, còn “terribly” ở đây không làm câu thành tiêu cực; nó nhấn mạnh mức độ, kiểu rất là hào hứng. Như vậy, mô hình có thể tiếp tục theo cái khuôn mình vừa cho và trả về “positive”. Tức là nó suy ra nhãn dựa trên nội dung của câu, đồng thời dựa trên cách các ví dụ trước nối câu văn với nhãn. Chú ý là mình chưa huấn luyện lại mô hình ở bước này; mình chỉ cung cấp prompt, cung cấp ngữ cảnh để nó dự đoán trường hợp mới. Nếu đổi ví dụ hoặc trình bày nhãn không nhất quán thì kết quả cũng có thể đổi, các bạn lưu ý cái này. Rồi, tóm lại, mô hình học cái mẫu ngay trong ngữ cảnh prompt và áp dụng mẫu đó cho câu chưa có nhãn.",
+ "words": 261,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "examples_and_analogies",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1475,
+   "input_tokens_details": {
+    "cache_write_tokens": 134,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 134
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1510
+  },
+  {
+   "input_tokens": 2182,
+   "input_tokens_details": {
+    "cache_write_tokens": 707,
+    "cached_tokens": 1472,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 707
+    }
+   },
+   "output_tokens": 678,
+   "output_tokens_details": {
+    "reasoning_tokens": 332
+   },
+   "total_tokens": 2860
+  }
+ ]
+}

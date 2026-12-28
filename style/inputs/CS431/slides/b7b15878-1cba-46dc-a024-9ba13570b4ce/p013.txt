@@ -1,0 +1,19 @@
+Nhắc lại: Trực quan hóa mạng CNN
+
+
+•  Deep Visualization Toolbox
+    ▪  Feature map bất biến trình tựkhông gian và tỉlệ
+
+
+
+
+
+                                                         Khai thác feature
+                                           map cho các bài toán
+                                                          phát hiện đối tượng
+
+
+
+
+
+                                                                                                                                                                                                                                13

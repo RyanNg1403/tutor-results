@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, khi dùng Wrapper, tức là phương pháp chọn đặc trưng bằng cách thử các tập đặc trưng rồi đánh giá mô hình, chúng ta cần lưu ý một số nhược điểm. Đầu tiên là chi phí tính toán, tính toán rất lớn. Tại sao? Vì mỗi lần chúng ta đổi một cái tập đặc trưng, mình lại phải huấn luyện và đánh giá mô hình một lần nữa; mà nếu số đặc trưng nhiều thì các cái tập con cần thử có thể tăng lên rất nhanh. Rồi, nhược điểm thứ hai là Wrapper phụ thuộc vào mô hình mình chọn. Tức là tập đặc trưng tốt cho một cái mô hình chưa chắc tốt cho mô hình khác, đúng không? Với lại, nếu dùng cách tìm kiếm tham lam thì mình có thể dừng ở một nghiệm chưa tốt, vì mình không thử hết mọi khả năng. Rồi còn chuyện overfitting nữa. Nếu mình cứ chọn đặc trưng dựa trên cùng một tập validation, thì lựa chọn có thể hợp với tập đó quá mức, nhưng ra dữ liệu mới lại không tốt. Chú ý là việc chọn đặc trưng phải được thực hiện bên trong từng lượt cross-validation, chứ không làm trước trên toàn bộ dữ liệu, nếu không sẽ rò rỉ thông tin. Tóm lại, Wrapper thường cho kết quả sát với mô hình đang xét, nhưng tốn thời gian, dễ overfit và phụ thuộc vào cách tìm kiếm.",
+ "words": 243,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1464,
+   "input_tokens_details": {
+    "cache_write_tokens": 123,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 123
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1499
+  },
+  {
+   "input_tokens": 2093,
+   "input_tokens_details": {
+    "cache_write_tokens": 629,
+    "cached_tokens": 1461,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 629
+    }
+   },
+   "output_tokens": 463,
+   "output_tokens_details": {
+    "reasoning_tokens": 158
+   },
+   "total_tokens": 2556
+  }
+ ]
+}

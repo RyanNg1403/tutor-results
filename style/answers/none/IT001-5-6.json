@@ -1,0 +1,23 @@
+{
+ "text": "Ờ, chỗ này mình phân biệt kiểu dữ liệu của tham số trước nhé. Nếu “số lượng phần tử” là một số nguyên, chẳng hạn `int` hay `size_t`, thì thường truyền tham trị là hợp lý. Hàm nhận một bản sao của con số đó, đọc thoải mái, mà có sửa nhầm bản sao thì biến bên ngoài vẫn không đổi. Với kiểu số nhỏ như vậy, việc sao chép gần như không đáng kể. Còn nếu tham số thực ra là một đối tượng lớn, hoặc một cấu trúc chứa nhiều dữ liệu, thì mình thường truyền bằng tham chiếu hằng, tức `const` reference. Vì sao? Vì truyền tham chiếu tránh phải sao chép cả đối tượng, còn `const` báo rõ rằng hàm chỉ được đọc, không được sửa nội dung qua tham số đó. À, nhưng nhớ là “chỉ đọc” không có nghĩa lúc nào cũng phải dùng tham chiếu hằng nhé; với một con số đơn giản thì truyền giá trị thường dễ hiểu hơn. Nói gọn lại, chọn cách truyền dựa vào kiểu dữ liệu và chi phí sao chép, rồi dùng `const` khi muốn ngăn hàm sửa dữ liệu mà nó chỉ cần xem thôi.",
+ "words": 200,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 170,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 466,
+   "output_tokens_details": {
+    "reasoning_tokens": 200
+   },
+   "total_tokens": 636
+  }
+ ]
+}

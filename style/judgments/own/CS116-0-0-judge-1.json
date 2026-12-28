@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely echoes the lecturer’s repeated “Rồi… thì…” transitions, inclusive “chúng ta” phrasing, and step-by-step explanation of a term through an example. A is clear, but its “nói nôm na” analogy and direct “thầy” address are less characteristic of the transcripts.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 8727,
+  "input_tokens_details": {
+   "cache_write_tokens": 8724,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8724
+   }
+  },
+  "output_tokens": 411,
+  "output_tokens_details": {
+   "reasoning_tokens": 329
+  },
+  "total_tokens": 9138
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "text": "Các em nhìn nhé, mình lấy đúng một nhóm từ thôi: con mèo, đuổi, con chuột. Khi xếp thành “Con mèo đuổi con chuột”, mình hiểu con mèo là bên chủ động, còn con chuột là bên bị đuổi. Bây giờ giữ nguyên những từ ấy, chỉ đổi thứ tự thành “Con chuột đuổi con mèo”, thì ý nghĩa đảo ngược: con chuột lại là bên đuổi, mèo là bên bị đuổi. Thấy không, từ vẫn y nguyên, nhưng vị trí của chúng làm người nghe xác định ai làm hành động, ai nhận hành động. À, nếu mình nói “Đuổi con mèo, con chuột”, thì câu nghe còn khác nữa, có thể là lời bảo ai đó đuổi mèo. Cho nên khi đọc hay viết, đừng chỉ nhìn từng từ riêng lẻ nhé; hãy để ý thứ tự của chúng.",
+ "words": 141,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 172,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 726,
+   "output_tokens_details": {
+    "reasoning_tokens": 516
+   },
+   "total_tokens": 898
+  }
+ ]
+}

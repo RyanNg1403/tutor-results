@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s repeated “Rồi… thì ở đây” explanations, rhetorical questions, and pattern of defining a term through a concrete example before linking it to BERT, GPT, and downstream tasks. A is smoother and adds broader qualifications not characteristic of the transcripts.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 7723,
+  "input_tokens_details": {
+   "cache_write_tokens": 7720,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 7720
+   }
+  },
+  "output_tokens": 216,
+  "output_tokens_details": {
+   "reasoning_tokens": 142
+  },
+  "total_tokens": 7939
+ }
+}

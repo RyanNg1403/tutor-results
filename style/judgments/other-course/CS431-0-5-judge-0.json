@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer to the lecturer’s repeated, step-by-step spoken style: it uses familiar transitions like “Rồi” and “Như vậy thì,” checks “đúng không?”, and works through a concrete numerical example before restating the takeaway. B is more compact and polished.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 11604,
+  "input_tokens_details": {
+   "cache_write_tokens": 11601,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 11601
+   }
+  },
+  "output_tokens": 370,
+  "output_tokens_details": {
+   "reasoning_tokens": 296
+  },
+  "total_tokens": 11974
+ }
+}

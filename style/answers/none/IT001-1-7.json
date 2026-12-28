@@ -1,0 +1,23 @@
+{
+ "text": "Rồi, mình hiểu đơn giản thế này nhé: `label` là một cái tên mình đặt để đánh dấu một vị trí cụ thể trong chương trình. Ví dụ `ketthuc:` thì đó là nhãn tên “ketthuc”, đặt trước một câu lệnh. Còn `goto ketthuc;` nghĩa là chương trình nhảy thẳng tới vị trí có nhãn `ketthuc`, bỏ qua những câu lệnh nằm giữa. Vậy hai cái này đi với nhau: `label` đánh dấu nơi đến, còn `goto` gọi tên nơi đó để nhảy tới. À, lưu ý là nhãn phải nằm trong cùng một hàm. Dùng được, nhưng mình hạn chế thôi, vì dùng nhiều thì luồng chạy khó theo dõi, dễ thành rối.",
+ "words": 113,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 160,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 272,
+   "output_tokens_details": {
+    "reasoning_tokens": 100
+   },
+   "total_tokens": 432
+  }
+ ]
+}

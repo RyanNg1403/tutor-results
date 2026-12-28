@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely matches the lecturer’s informal, step-by-step style: it uses “mình,” “Rồi,” and “đúng không,” then walks through an example and contrasts training with actual decoding. B is more polished and adds a curtain analogy that is less characteristic of the transcripts’ explanations.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 9276,
+  "input_tokens_details": {
+   "cache_write_tokens": 9273,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 9273
+   }
+  },
+  "output_tokens": 543,
+  "output_tokens_details": {
+   "reasoning_tokens": 465
+  },
+  "total_tokens": 9819
+ }
+}

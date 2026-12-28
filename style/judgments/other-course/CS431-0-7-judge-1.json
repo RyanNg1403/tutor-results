@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s style: it uses conversational transitions like “Rồi” and “thì,” introduces a term, then restates the idea in steps (“Nghĩa là sao?”), much like the transcripts’ repeated unpacking of concepts. A is more compact and polished.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 11449,
+  "input_tokens_details": {
+   "cache_write_tokens": 11446,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 11446
+   }
+  },
+  "output_tokens": 284,
+  "output_tokens_details": {
+   "reasoning_tokens": 206
+  },
+  "total_tokens": 11733
+ }
+}

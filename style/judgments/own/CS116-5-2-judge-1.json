@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s step-by-step, conversational style, with cues like “Rồi,” “ha,” and “ở đây,” plus a concrete 2×2 example and a recap. A is more compact and less like the lecturer’s repeated explanatory rhythm.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 5210,
+  "input_tokens_details": {
+   "cache_write_tokens": 5207,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5207
+   }
+  },
+  "output_tokens": 205,
+  "output_tokens_details": {
+   "reasoning_tokens": 133
+  },
+  "total_tokens": 5415
+ }
+}

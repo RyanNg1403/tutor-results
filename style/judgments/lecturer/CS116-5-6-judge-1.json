@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer: like the lecturer, it uses repeated “thì/đó” transitions and explains noisy points through a visual, step-by-step contrast between a boundary being pulled aside and a more suitable line. A instead gives a tidy list of practical remedies and metrics that are not characteristic of the transcripts.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 5327,
+  "input_tokens_details": {
+   "cache_write_tokens": 5324,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5324
+   }
+  },
+  "output_tokens": 244,
+  "output_tokens_details": {
+   "reasoning_tokens": 165
+  },
+  "total_tokens": 5571
+ }
+}

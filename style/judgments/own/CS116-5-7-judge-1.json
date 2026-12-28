@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s recurring spoken pattern of “thì,” “đó,” and “rồi,” and its step-by-step explanation links the numeric labels to training and the loss function, as the transcripts often do. A is clearer and more polished, but less like that lecturer’s characteristic phrasing and pacing.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 5499,
+  "input_tokens_details": {
+   "cache_write_tokens": 5496,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5496
+   }
+  },
+  "output_tokens": 257,
+  "output_tokens_details": {
+   "reasoning_tokens": 174
+  },
+  "total_tokens": 5756
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s classroom style: it opens with “Rồi, các bạn,” uses “thì” to walk through a definition, and demonstrates the vector by assigning an item to a position and explaining the other entries. That resembles the transcripts’ step-by-step explanations and examples more than A’s conversational “mình hình dung thế này nhé” framing.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 5694,
+  "input_tokens_details": {
+   "cache_write_tokens": 5691,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5691
+   }
+  },
+  "output_tokens": 363,
+  "output_tokens_details": {
+   "reasoning_tokens": 271
+  },
+  "total_tokens": 6057
+ }
+}

@@ -1,0 +1,11 @@
+Truy vấn ảnh với DELF
+
+
+• Ý tưởng: Sửdụng CNN như là bộrút trích đặc trưng, sau đó chọn lựa
+  những vùng đặc trưng quan trọng
+
+
+
+
+
+                                                                                                                                                                                                                                11

@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely matches the lecturer’s repeated, conversational explanations, with phrases like “rõ ràng” and a direct contrast between sampling methods before stressing that Random Search does not guarantee finding the global optimum. B is more neatly structured and adds practical recommendations not characteristic of the transcript passages.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 5378,
+  "input_tokens_details": {
+   "cache_write_tokens": 5375,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5375
+   }
+  },
+  "output_tokens": 249,
+  "output_tokens_details": {
+   "reasoning_tokens": 175
+  },
+  "total_tokens": 5627
+ }
+}

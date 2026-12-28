@@ -1,0 +1,282 @@
+"""Build the HTML pages at the repository root from data/*.csv. Usage: python3 site/build.py"""
+import csv
+import re
+from collections import defaultdict
+from decimal import ROUND_HALF_UP, Decimal
+from html import escape
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parent
+REPO = "https://github.com/RyanNg1403/tutor-results"
+SYSTEMS = ["RAG truyền thống (Nemotron)", "RAG truyền thống (Qwen3-VL)", "Agentic RAG (Nemotron)", "Agentic RAG (Qwen3-VL)", "Tutor"]
+VERSIONS = ["Tutor", "Không có đồ thị tri thức", "Không có progressive disclosure", "Dùng embedding và rerank"]
+ALL = SYSTEMS + VERSIONS[1:]
+EXAM = {"Tìm phần cần ôn", "Giải thích lý do mất điểm", "Giải thích lỗi theo khái niệm"}
+
+
+TYPE = {"Xác định điểm yếu": 1, "Tìm phần cần ôn": 2, "Giải thích lý do mất điểm": 3, "Giải thích lỗi theo khái niệm": 6, "Nhận diện khái niệm": 7, "Giải thích chuyên sâu": 8}
+LANG = "vi"
+EN = {
+    "RAG truyền thống": "Traditional RAG", "Không có đồ thị tri thức": "No knowledge graph",
+    "Không có progressive disclosure": "No progressive disclosure", "Dùng embedding và rerank": "Embedding and reranking",
+    "Xác định điểm yếu": "Identifying weak topics", "Tìm phần cần ôn": "Finding what to review",
+    "Giải thích lý do mất điểm": "Explaining lost points", "Giải thích lỗi theo khái niệm": "Explaining a mistake by concept",
+    "Nhận diện khái niệm": "Recognising a concept", "Giải thích chuyên sâu": "In-depth explanation", "Tổng thể": "Overall",
+    "Chủ đề chưa đạt": "Weak topics", "Câu trả lời đã chấm": "Graded answers", "Slide": "Slides", "Video": "Videos", "Notebook": "Notebooks",
+    "Hỏi về bài thi": "About an exam",
+    "Tutor dùng hồ sơ của chính môn học": "Course’s own profile", "Tutor dùng hồ sơ môn khác của cùng giảng viên": "Same lecturer’s other course",
+    "Lời giảng thật của giảng viên": "Lecturer’s real words",
+    "Tất cả": "All questions", "Giải thích": "Explanation", "Thuật ngữ": "Terminology", "Ví dụ": "Example", "Điểm cần nhấn mạnh": "Emphasis",
+    "Cách giao tiếp": "Communication", "Cách dùng thuật ngữ": "Use of terminology", "Cách giải thích": "Way of explaining",
+    "Ví dụ và phép so sánh": "Examples and analogies",
+}
+
+
+def T(vi_text, en_text=None):
+    """Vietnamese text, or its English version when building the English view."""
+    if LANG == "vi":
+        return vi_text
+    return en_text if en_text is not None else EN.get(vi_text, vi_text)
+
+
+def ID(name):
+    return name + ("" if LANG == "vi" else "-en")
+
+
+def read(name):
+    with open(ROOT / "data" / f"{name}.csv", encoding="utf-8") as f:
+        return list(csv.DictReader(f))
+
+
+def vi(x, digits=0):
+    s = f"{Decimal(str(x)).quantize(Decimal(1).scaleb(-digits), ROUND_HALF_UP):,.{digits}f}"
+    if float(s.replace(",", "")) == 0:
+        s = s.lstrip("-")
+    if LANG == "en":
+        return s.replace("-", "−")
+    return s.replace(",", " ").replace(".", ",").replace(" ", ".").replace("-", "−")
+
+
+def bar(v, cls=""):
+    return f'<span class="bar {cls}"><i style="--v:{float(v):.2f}"></i></span>'
+
+
+def marked(text, best):
+    return f"<b>{text}</b>" if best else f"<span>{text}</span>"
+
+
+def head(name):
+    base, _, rest = name.partition(" (")
+    base = T(base)
+    return escape(base) + (f"<small>{escape(rest.rstrip(')'))}</small>" if rest else "")
+
+
+def full_name(name):
+    base, sep, rest = name.partition(" (")
+    return T(base) + sep + rest
+
+
+def scores(systems, key):
+    rows = defaultdict(dict)
+    for r in read("diem-trich-dan"):
+        if r["cau_hinh"] in systems:
+            rows[r["loai_cau_hoi"]][r["cau_hinh"]] = r
+    out = [f'<fieldset class="switch" data-key="{key}" data-for="{ID(key)}" aria-label="{T("Chọn độ đo", "Choose a metric")}">']
+    for i, (k, label) in enumerate([("f1", "F1"), ("precision", "Precision"), ("recall", "Recall")]):
+        out.append(f'<label><input type="radio" name="{ID(key)}" value="{k}"{" checked" if not i else ""}><span>{label}</span></label>')
+    out.append(f'</fieldset><div class="scroll" tabindex="0" role="region" aria-label="{T("Bảng điểm", "Scores")}"><table id="{ID(key)}" class="scores"><thead><tr><th scope="col">{T("Loại câu hỏi", "Question type")}</th>')
+    out += [f'<th scope="col"{" class=own" if s == "Tutor" else ""}>{head(s)}</th>' for s in systems]
+    out.append("</tr></thead><tbody>")
+    for t, cells in rows.items():
+        n = cells[systems[0]]["so_mau"]
+        top = max(vi(c["f1"], 1).rjust(6) for c in cells.values()).strip()
+        out.append(f'<tr{" class=sum" if t == "Tổng thể" else ""}><th scope="row">{T(t)}<small><a href="samples.html{f"?type={TYPE[t]}" if t in TYPE else ""}">{n} {T("mẫu", "samples")}</a></small></th>')
+        for s in systems:
+            c = cells[s]
+            data = " ".join(f'data-{k}="{float(c[k]):.4f}"' for k in ("f1", "precision", "recall"))
+            f = vi(c["f1"], 1)
+            out.append(f'<td{" class=own" if s == "Tutor" else ""} data-name="{escape(full_name(s))}" {data}>{marked(f, f == top)}{bar(c["f1"])}</td>')
+        out.append("</tr>")
+    return "".join(out) + "</tbody></table></div>"
+
+
+def row(name, cells):
+    cls = {"Tutor": "own", ALL[5]: "gap"}.get(name)
+    return f'<tr{f" class={cls}" if cls else ""}><th scope="row">{head(name)}</th>{"".join(cells)}</tr>'
+
+
+def interval(r):
+    lo, hi = vi(r["can_duoi_95"], 1), vi(r["can_tren_95"], 1)
+    return T(f"từ {lo} đến {hi}", f"{lo} to {hi}")
+
+
+def differences():
+    body = "".join(
+        f'<tr><th scope="row">{T(r["phien_ban"])}</th><td class="num">{vi(r["chenh_lech_f1"], 1)}</td><td class="num">{interval(r)}</td></tr>'
+        for r in read("chenh-lech-f1"))
+    return f'<div class="scroll"><table class="narrow"><thead><tr><th scope="col">{T("Phiên bản", "Version")}</th><th scope="col" class="num">{T("Chênh lệch", "Difference")}</th><th scope="col" class="num">{T("Khoảng tin cậy 95%", "95% confidence interval")}</th></tr></thead><tbody>{body}</tbody></table></div>'
+
+
+def evidence():
+    d, total = defaultdict(dict), {}
+    for r in read("minh-chung-dan-dung"):
+        d[r["cau_hinh"]][r["loai_minh_chung"]] = int(r["dan_dung"])
+        total[r["loai_minh_chung"]] = int(r["tong_trong_ground_truth"])
+    ths = "".join(f'<th scope="col">{T(k)}<small>{T("trên", "of")} {vi(n)}</small></th>' for k, n in total.items())
+    best = {k: max(x[k] for x in d.values()) for k in total}
+    body = "".join(row(s, [f"<td>{marked(vi(d[s][k]), d[s][k] == best[k])}{bar(100 * d[s][k] / n)}</td>" for k, n in total.items()]) for s in ALL)
+    return f'<div class="scroll" tabindex="0" role="region" aria-label="{T("Minh chứng dẫn đúng", "Evidence cited correctly")}"><table><thead><tr><th scope="col">{T("Cấu hình", "Configuration")}</th>{ths}</tr></thead><tbody>{body}</tbody></table></div>'
+
+
+def retrieval():
+    groups = ["Hỏi về bài thi", "Nhận diện khái niệm", "Giải thích chuyên sâu"]
+    d = defaultdict(lambda: [0, 0, 0])
+    for r in read("log-truy-xuat"):
+        g = groups[0] if r["loai_cau_hoi"] in EXAM else r["loai_cau_hoi"]
+        for i, k in enumerate(("vi_tri_hoc_lieu_can_dan", "tim_thay", "dan_dung")):
+            d[r["cau_hinh"], g][i] += int(r[k])
+    c = defaultdict(lambda: [0, 0])
+    for r in read("so-trich-dan"):
+        c[r["cau_hinh"]][0] += int(r["so_trich_dan"])
+        c[r["cau_hinh"]][1] += int(r["trich_dan_sai"])
+    ths = "".join(f'<th scope="col">{T(g)}<small>{T("trên", "of")} {vi(d["Tutor", g][0])}</small></th>' for g in groups)
+    body = ""
+    for s in SYSTEMS:
+        cells = []
+        for g in groups:
+            n, found, hit = d[s, g]
+            cells.append(f'<td>{vi(found)} / {vi(hit)}<span class="bar two"><i style="--v:{100 * found / n:.2f}"></i><i style="--v:{100 * hit / n:.2f}"></i></span></td>')
+        body += row(s, cells + [f'<td class="num">{vi(x)}</td>' for x in c[s]])
+    return (f'<div class="scroll" tabindex="0" role="region" aria-label="{T("Log truy xuất", "Retrieval log")}"><table>'
+            f'<thead><tr><th scope="col">{T("Cấu hình", "Configuration")}</th>{ths}<th scope="col" class="num">{T("Số trích dẫn", "Citations")}<small>{T("cả 500 mẫu", "all 500 samples")}</small></th><th scope="col" class="num">{T("Trích dẫn sai", "Wrong citations")}<small>{T("cả 500 mẫu", "all 500 samples")}</small></th></tr></thead><tbody>{body}</tbody></table></div>'
+            f'<ul class="key"><li class="light">{T("Tìm thấy trong log truy xuất", "Found, according to the retrieval log")}</li><li>{T("Dẫn đúng trong câu trả lời", "Cited correctly in the answer")}</li></ul>')
+
+
+def usage():
+    d = {r["cau_hinh"]: r for r in read("token-va-chi-phi") if r["loai_cau_hoi"] == "Tổng thể"}
+    top = max(float(r["input_token_tb"]) for r in d.values())
+    body = ""
+    for s in ALL:
+        r = d[s]
+        total, cached = float(r["input_token_tb"]), float(r["doc_tu_cache_tb"])
+        parts = [cached, total - cached] if cached else [total]
+        stack = "".join(f'<i style="--v:{100 * p / top:.2f}"></i>' for p in parts)
+        cells = [f'<td><span class="bar stack">{stack}</span></td>']
+        values = [vi(total), f"{vi(cached)}<small>{vi(100 * cached / total, 1)}%</small>", vi(total - cached), vi(r["output_token_tb"]), vi(r["so_lan_goi_llm_tb"], 2), vi(r["usd_moi_mau"], 5), vi(r["usd_tong"], 3)]
+        body += row(s, cells + [f'<td class="num">{v}</td>' for v in values])
+    heads = T(("Input token", "Đọc từ cache", "Không đọc từ&nbsp;cache", "Output token", "Số lần gọi&nbsp;LLM", "USD mỗi&nbsp;mẫu", "USD tổng"),
+              ("Input tokens", "Read from cache", "Not from cache", "Output tokens", "LLM calls", "USD per&nbsp;sample", "Total USD"))
+    ths = "".join(f'<th scope="col" class="num">{h}</th>' for h in heads)
+    return (f'<div class="scroll" tabindex="0" role="region" aria-label="{T("Token và chi phí", "Tokens and cost")}"><table class="usage"><thead><tr><th scope="col">{T("Cấu hình", "Configuration")}</th><th scope="col">{T("Input token mỗi mẫu", "Input tokens per sample")}</th>{ths}</tr></thead><tbody>{body}</tbody></table></div>'
+            f'<ul class="key"><li class="light">{T("Input token đọc từ cache", "Input tokens read from cache")}</li><li>{T("Input token không đọc từ cache", "Input tokens not read from cache")}</li></ul>')
+
+
+def style():
+    sets = defaultdict(list)
+    for r in read("so-sanh-dien-dat"):
+        sets[r["cau_tra_loi_duoc_tinh_diem"]].append(r)
+    short = T(["Hồ sơ của chính môn học", "Hồ sơ môn khác, cùng giảng viên", "Lời giảng thật"], [EN[k] for k in sets])
+    out = [f'<fieldset class="switch" data-kind="set" data-key="style" data-for="{ID("style")}" aria-label="{T("Chọn phép so sánh", "Choose a comparison")}">']
+    out += [f'<label><input type="radio" name="{ID("style-set")}" value="{i}"{"" if i else " checked"}><span>{t}</span></label>' for i, t in enumerate(short)]
+    win, tie, loss = T(["Thắng", "Hòa", "Thua"], ["Wins", "Ties", "Losses"])
+    out.append(f'</fieldset><div id="{ID("style")}">')
+    heads = [T("Số câu", "Questions"), win, tie, loss, T("Điểm (%)", "Score (%)"), T("Khoảng tin cậy 95%", "95% confidence interval")]
+    ths = "".join(f'<th scope="col" class="num">{h}</th>' for h in heads)
+    for i, (name, rows) in enumerate(sets.items()):
+        caption = T(f"{name} so với Tutor không có hồ sơ", ["Tutor with the course’s own profile", "Tutor with the profile of the same lecturer’s other course", "The lecturer’s real words"][i] + " vs Tutor without a profile")
+        body = ""
+        order = [r for r in rows if r["nhom_cau_hoi"] != "Tất cả"] + [r for r in rows if r["nhom_cau_hoi"] == "Tất cả"]
+        for r in order:
+            g, n = r["nhom_cau_hoi"], int(r["so_cau"])
+            counts = [int(r[k]) for k in ("thang", "hoa", "thua")]
+            stack = "".join(f'<i style="--v:{100 * c / n:.2f}"></i>' for c in counts)
+            cls = {"Tất cả": " class=sum", "Giải thích": " class=gap"}.get(g, "")
+            cells = "".join(f'<td class="num">{v}</td>' for v in [n, *counts, vi(r["diem"], 1), interval(r)])
+            body += f'<tr{cls}><th scope="row">{T(g)}</th><td><span class="bar stack wtl">{stack}</span></td>{cells}</tr>'
+        out.append(f'<div class="scroll" data-set="{i}" tabindex="0" role="region" aria-label="{caption}"><table class="wtl-table"><thead><tr><th scope="col">{T("Nhóm câu hỏi", "Question group")}</th><th scope="col">{T("Tỷ lệ thắng, hòa, thua", "Share of wins, ties, losses")}</th>{ths}</tr></thead><tbody>{body}</tbody></table></div>')
+    out.append(f'</div><ul class="key"><li class="win">{win}</li><li class="light">{tie}</li><li class="loss">{loss}</li></ul>')
+    return "".join(out)
+
+
+def table(caption, first, heads, rows, total=False):
+    ths = "".join(f'<th scope="col" class="num">{h}</th>' for h in heads)
+    body = "".join(f'<tr{" class=sum" if total and i == len(rows) - 1 else ""}><th scope="row">{n}</th>{"".join(f"<td class=num>{v}</td>" for v in vs)}</tr>' for i, (n, *vs) in enumerate(rows))
+    return f'<div class="scroll" tabindex="0" role="region" aria-label="{caption}"><table><thead><tr><th scope="col">{first}</th>{ths}</tr></thead><tbody>{body}</tbody></table></div>'
+
+
+def profiles():
+    d = read("ho-so-giang-vien")
+    labels = [("so_video", 0, "Số video", "Videos"), ("gio_video", 1, "Thời lượng video (giờ)", "Video length (hours)"),
+              ("gio_llm_da_doc", 1, "Thời lượng LLM đã đọc (giờ)", "Length read by the LLM (hours)"), ("so_trang_slide", 0, "Số trang slide", "Slide pages"),
+              ("dac_diem_trich_xuat", 0, "Đặc điểm được trích xuất", "Traits extracted"), ("dac_diem_giu_lai", 0, "Đặc điểm được giữ lại", "Traits kept"),
+              ("chi_phi_usd_uoc_tinh", 2, "Chi phí ước tính (USD)", "Estimated cost (USD)")]
+    rows = [[T(v, e), *[vi(r[k], p) for r in d], vi(sum(float(r[k]) for r in d), p)] for k, p, v, e in labels]
+    return table(T("Dữ liệu và kết quả tạo hồ sơ", "Inputs and results of building the profiles"), T("Nội dung", "Item"), [*[r["mon"] for r in d], T("Tổng", "Total")], rows)
+
+
+def aspects():
+    d = defaultdict(dict)
+    for r in read("dac-diem-theo-khia-canh"):
+        d[r["khia_canh"]][r["mon"]] = int(r["giu_lai"]), int(r["trich_xuat"])
+    courses = ["CS116", "CS431", "IT001"]
+    pair = lambda xs: f"{sum(x[0] for x in xs)} / {sum(x[1] for x in xs)}"
+    rows = [[T(a), *[pair([v[c]]) for c in courses], pair(v.values())] for a, v in d.items()]
+    rows.append([T("Tổng", "Total"), *[pair([v[c] for v in d.values()]) for c in courses], pair([x for v in d.values() for x in v.values()])])
+    return table(T("Đặc điểm giữ lại / trích xuất theo khía cạnh", "Traits kept / extracted, by aspect"), T("Khía cạnh", "Aspect"), [*courses, T("Tổng", "Total")], rows, total=True)
+
+
+def chart(rows, own):
+    out = []
+    for name, value in rows:
+        base, _, rest = name.partition(" (")
+        cls = ' class="own"' if name in own else ""
+        out.append(f'<dt{cls}>{T(base)}{f"<small>{rest.rstrip(')')}</small>" if rest else ""}</dt><dd{cls}><i style="--v:{float(value):.2f}"></i>{vi(value, 1)}</dd>')
+    return f'<dl>{"".join(out)}</dl>'
+
+
+def front_scores():
+    f1 = {r["cau_hinh"]: r["f1"] for r in read("diem-trich-dan") if r["loai_cau_hoi"] == "Tổng thể"}
+    return chart(sorted(((s, f1[s]) for s in SYSTEMS), key=lambda x: -float(x[1])), {"Tutor"})
+
+
+def front_style():
+    d = {r["cau_tra_loi_duoc_tinh_diem"]: r["diem"] for r in read("so-sanh-dien-dat") if r["nhom_cau_hoi"] == "Tất cả"}
+    return chart(d.items(), set(list(d)[:2]))
+
+
+PAGES = {
+    "index": ("", "Kết quả thực nghiệm của Tutor", "Tutor experiment results"),
+    "citations": ("citations", "Dẫn chứng học liệu", "Citing course materials"),
+    "style": ("style", "Cách diễn đạt theo giảng viên", "Matching the lecturer’s style"),
+    "samples": ("citations", "500 mẫu của bộ dữ liệu gốc", "The 500 Source Grounding samples"),
+    "sample": ("citations", "Log của từng mẫu", "Logs of one sample"),
+    "questions": ("style", "136 câu hỏi so sánh cách diễn đạt", "The 136 style questions"),
+    "question": ("style", "Câu trả lời và kết quả chấm", "Answers and judgments"),
+}
+TABLES = {"SCORES": lambda: scores(SYSTEMS, "cau-hinh"), "ABLATION": lambda: scores(VERSIONS, "phien-ban"), "DIFF": differences, "EVIDENCE": evidence,
+          "RETRIEVAL": retrieval, "USAGE": usage, "STYLE": style, "PROFILES": profiles, "ASPECTS": aspects, "FRONT_SCORES": front_scores, "FRONT_STYLE": front_style}
+
+
+def render(text):
+    """Both languages of a template; the page shows one."""
+    global LANG
+    out = []
+    for LANG in ("vi", "en"):
+        page = re.sub(r"\[\[(.*?)\|\|(.*?)\]\]", lambda m: m[1 if LANG == "vi" else 2], text, flags=re.S)
+        page = re.sub(r"\{\{([A-Z_]+)\}\}", lambda m: TABLES[m[1]]() if m[1] in TABLES else REPO, page)
+        assert "{{" not in page and "[[" not in page
+        out.append(f'<div class="{LANG}" lang="{LANG}">\n{page}</div>')
+    return "\n".join(out)
+
+
+shell = (HERE / "shell.html").read_text(encoding="utf-8")
+for name, (section, title_vi, title_en) in PAGES.items():
+    template = HERE / "pages" / f"{name}.html"
+    page = render(template.read_text(encoding="utf-8")) if template.exists() else '<div id="app" aria-live="polite"></div>'
+    for key, value in {"PAGE": name, "TITLE_VI": title_vi, "TITLE_EN": title_en, "MAIN": page, "REPO": REPO,
+                       "ON_CITATIONS": ' aria-current="page"' if section == "citations" else "", "ON_STYLE": ' aria-current="page"' if section == "style" else "",
+                       "SCRIPTS": "" if template.exists() else '<script src="site/browse.js" defer></script>'}.items():
+        shell_page = (shell if key == "PAGE" else shell_page).replace("{{" + key + "}}", value)
+    assert "{{" not in shell_page
+    (ROOT / f"{name}.html").write_text(shell_page, encoding="utf-8")

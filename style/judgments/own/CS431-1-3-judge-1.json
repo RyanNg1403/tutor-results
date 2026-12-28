@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer: it uses the lecturer’s recurring “Rồi” and “ha,” explains the contrast step by step, and echoes the transcript’s distinction between updating all or part of the parameters, including an adapter example.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 7820,
+  "input_tokens_details": {
+   "cache_write_tokens": 7817,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 7817
+   }
+  },
+  "output_tokens": 429,
+  "output_tokens_details": {
+   "reasoning_tokens": 367
+  },
+  "total_tokens": 8249
+ }
+}

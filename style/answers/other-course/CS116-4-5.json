@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, bây giờ mình thử một cái minh họa trực quan nha. Các bạn tưởng tượng trên màn hình có một nửa màu trắng, một nửa màu đen, ghép lại ở chính giữa thành một cái biên dọc. Ở đây, biên là dọc, nhưng độ sáng thay đổi theo chiều ngang, từ trái qua phải. Rồi, chúng ta có hai feature map, tức là hai bản đồ đặc trưng, cùng tìm loại biên dọc này, nhưng mỗi cái lại nhạy với một hướng chuyển sáng-tối khác nhau. Mình lấy một cái tờ giấy trắng đặt trước nền tối, cho mép giấy dựng thẳng lên. Khi mép giấy tạo ra chỗ chuyển từ tối sang sáng theo chiều ngang, feature map thứ nhất sẽ sáng lên ở vị trí đó. Rồi, mình đổi lại: nền sáng, tờ giấy hoặc vùng phía bên kia tối, để chỗ chuyển sáng-tối bị đảo ngược. Thì feature map thứ hai sáng lên, còn cái thứ nhất có thể tối đi, hoặc phản hồi yếu hơn. Nghĩa là sao? Nghĩa là cả hai cùng nhận ra biên dọc ở gần như một vị trí, nhưng một cái thích hướng tối sang sáng, cái còn lại thích hướng sáng sang tối. Chúng ta cũng có thể tưởng tượng như hai bộ lọc, một bộ lọc đặt trọng số dương theo một phía, âm theo phía kia; bộ còn lại thì đảo dấu. Rồi, lưu ý là “cùng nhận ra biên dọc” không có nghĩa là hai feature map cho giá trị giống nhau. Vị trí biên có thể giống, còn cường độ phản hồi khác, thậm chí một bên sáng thì bên kia tối. Như vậy, cái tờ giấy giúp mình thấy rõ cả hướng chuyển sáng-tối lẫn vị trí mà mỗi feature map phát sáng, đúng không?",
+ "words": 301,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "examples_and_analogies",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1480,
+   "input_tokens_details": {
+    "cache_write_tokens": 139,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 139
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1515
+  },
+  {
+   "input_tokens": 2187,
+   "input_tokens_details": {
+    "cache_write_tokens": 707,
+    "cached_tokens": 1477,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 707
+    }
+   },
+   "output_tokens": 745,
+   "output_tokens_details": {
+    "reasoning_tokens": 339
+   },
+   "total_tokens": 2932
+  }
+ ]
+}

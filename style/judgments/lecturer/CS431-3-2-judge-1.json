@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely echoes the lecturer’s spoken, repetitive walkthrough and uses the same Man/Woman/King example, ending by asking which word is nearest to the resulting vector. A adds a more polished cosine-similarity explanation and cautionary caveats that aren’t part of the lecturer’s style here.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 8761,
+  "input_tokens_details": {
+   "cache_write_tokens": 8758,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8758
+   }
+  },
+  "output_tokens": 284,
+  "output_tokens_details": {
+   "reasoning_tokens": 207
+  },
+  "total_tokens": 9045
+ }
+}

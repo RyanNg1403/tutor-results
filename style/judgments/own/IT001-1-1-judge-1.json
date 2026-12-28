@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s conversational teaching style: it uses cues like “Rồi các em” and “nè,” then walks through examples and contrasts aloud, much like the transcripts. A gives the same kind of rules but sounds more compact and list-like.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 6849,
+  "input_tokens_details": {
+   "cache_write_tokens": 6846,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 6846
+   }
+  },
+  "output_tokens": 304,
+  "output_tokens_details": {
+   "reasoning_tokens": 233
+  },
+  "total_tokens": 7153
+ }
+}

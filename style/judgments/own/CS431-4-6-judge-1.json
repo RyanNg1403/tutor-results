@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely echoes the lecturer’s conversational, step-by-step style: it asks “Tại sao?” and “đúng không?”, explains the one-hot limitation, then transitions to context-based word embeddings and comparing similarity, as the transcripts do. A is more compressed and adds a vector-length point not emphasized in the lecturer’s explanation.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 5720,
+  "input_tokens_details": {
+   "cache_write_tokens": 5717,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5717
+   }
+  },
+  "output_tokens": 408,
+  "output_tokens_details": {
+   "reasoning_tokens": 324
+  },
+  "total_tokens": 6128
+ }
+}

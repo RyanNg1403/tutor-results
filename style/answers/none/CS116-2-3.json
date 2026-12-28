@@ -1,0 +1,23 @@
+{
+ "text": "Các em hình dung nhé, mình cần tìm learning rate và số lớp ẩn cho mô hình. Ban đầu thử learning rate từ 0,1 đến 0,001. Thấy những lần thử ở mức 0,1 đều cho kết quả kém, thì mình ghi nhận kết quả đó, không cần cứ chia nhỏ rồi thử tiếp quanh vùng 0,1 nữa. À, nói chính xác hơn, Grid Search kiểu cơ bản vẫn thử mọi tổ hợp đã định trước; muốn tận dụng kết quả cũ thì mình dùng cách tìm kiếm thích nghi, chẳng hạn tìm thô trước rồi thu hẹp vùng có triển vọng. Ví dụ, nếu 0,01 tốt nhất, mình thử kỹ hơn quanh 0,01, còn vùng đã kém thì bỏ qua. Như vậy, kết quả thử trước giúp định hướng các lần sau, giảm những lần thử không cần thiết và tiết kiệm thời gian, chứ không phải chạy hết mọi tổ hợp một cách máy móc.",
+ "words": 156,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 170,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 305,
+   "output_tokens_details": {
+    "reasoning_tokens": 95
+   },
+   "total_tokens": 475
+  }
+ ]
+}

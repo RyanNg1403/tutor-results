@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer: like the lecturer’s worked examples, it traces digits one by one, updates the running total, and uses conversational prompts such as “Rồi,” “nè,” and “thấy chưa?”",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 8083,
+  "input_tokens_details": {
+   "cache_write_tokens": 8080,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8080
+   }
+  },
+  "output_tokens": 323,
+  "output_tokens_details": {
+   "reasoning_tokens": 262
+  },
+  "total_tokens": 8406
+ }
+}

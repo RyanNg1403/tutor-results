@@ -1,0 +1,44 @@
+{
+ "entries_kept": 102,
+ "entries_dropped": {},
+ "entries_per_aspect": {
+  "communication": 12,
+  "terminology": 21,
+  "way_of_explaining": 27,
+  "examples_and_analogies": 24,
+  "emphasis": 18
+ },
+ "summary_problems": [],
+ "refused": false,
+ "coverage": {
+  "videos_read": 62,
+  "videos_total": 62,
+  "hours_read": 6.57,
+  "hours_total": 13.5
+ },
+ "entries_verified": 80,
+ "entries_dropped_by_llm": {
+  "shows_habit": 16,
+  "teaching_habit": 6
+ },
+ "verified_per_aspect": {
+  "communication": 12,
+  "terminology": 20,
+  "way_of_explaining": 19,
+  "examples_and_analogies": 17,
+  "emphasis": 12
+ },
+ "sources_per_entry": {
+  "mean": 4.7,
+  "max": 84,
+  "single_source": 45
+ },
+ "summary_rewrites": {
+  "communication": 0,
+  "terminology": 0,
+  "way_of_explaining": 1,
+  "examples_and_analogies": 2,
+  "emphasis": 1
+ },
+ "summaries_unbacked": {}
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely matches the lecturer’s repeated, conversational definition of the term and its direct contrast with prediction done in advance, including the shared server/API terminology. B is smoother and adds polished, everyday examples that are unlike the lecturer’s more technical explanations.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 10909,
+  "input_tokens_details": {
+   "cache_write_tokens": 10906,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 10906
+   }
+  },
+  "output_tokens": 255,
+  "output_tokens_details": {
+   "reasoning_tokens": 188
+  },
+  "total_tokens": 11164
+ }
+}

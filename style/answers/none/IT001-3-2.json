@@ -1,0 +1,23 @@
+{
+ "text": "Khi mình dùng cout để xuất dữ liệu, các bạn có thể nối nhiều toán tử xuất liên tiếp trên cùng một dòng, chứ không cần gọi cout riêng cho từng giá trị. Ví dụ, mình viết cout << \"Tuoi: \" << tuoi << endl; thì trước tiên chuỗi \"Tuoi: \" được đưa ra, sau đó đến giá trị của biến tuoi, cuối cùng endl xuống dòng. À, nói chính xác hơn, toán tử << được kết hợp từ trái sang phải: cout << \"Tuoi: \" tạo ra một luồng xuất, rồi luồng đó tiếp tục nhận tuoi, rồi tiếp tục nhận endl. Vì vậy, mình có thể nối bao nhiêu giá trị cũng được, miễn là các phần đó xuất được. Còn câu hỏi C++ biết xuất kiểu dữ liệu thế nào thì là thế này: nó dựa vào kiểu của biểu thức đứng bên phải toán tử << để chọn cách xử lý phù hợp. Với số nguyên thì dùng cách xuất số nguyên, với số thực thì dùng cách xuất số thực, còn chuỗi ký tự thì đưa nội dung chuỗi ra màn hình. Những cách xử lý này được định nghĩa thông qua các phiên bản toán tử << tương ứng. Nếu mình tự tạo một kiểu dữ liệu riêng, mình cũng có thể định nghĩa cách xuất cho kiểu đó. Ờ, nên nhớ, cout không tự đoán ý nghĩa dữ liệu; trình biên dịch chọn phiên bản phù hợp dựa trên kiểu dữ liệu mà nó biết.",
+ "words": 252,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 176,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 481,
+   "output_tokens_details": {
+    "reasoning_tokens": 170
+   },
+   "total_tokens": 657
+  }
+ ]
+}

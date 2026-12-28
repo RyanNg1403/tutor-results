@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely matches the lecturer’s conversational, repetitive walkthrough: it uses “Rồi,” addresses the audience, asks “Nghĩa là sao?” and restates the contrast, much like the transcript’s repeated left/right, bright/dark explanation and “đúng không?” prompts.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 11037,
+  "input_tokens_details": {
+   "cache_write_tokens": 11034,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 11034
+   }
+  },
+  "output_tokens": 591,
+  "output_tokens_details": {
+   "reasoning_tokens": 516
+  },
+  "total_tokens": 11628
+ }
+}

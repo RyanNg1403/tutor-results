@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s style: it uses a visual classification example, repeated “Rồi” transitions, rhetorical checks like “đúng không?”, and a recap contrasting train performance with generalization, as in the transcripts. A is more polished and conversational, with an email example and less of the lecturer’s repetitive, step-by-step delivery.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 8370,
+  "input_tokens_details": {
+   "cache_write_tokens": 8367,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8367
+   }
+  },
+  "output_tokens": 199,
+  "output_tokens_details": {
+   "reasoning_tokens": 112
+  },
+  "total_tokens": 8569
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely matches the lecturer’s repeated “Rồi” transitions, audience-check questions like “đúng không?”, and step-by-step explanation followed by a concrete example and recap. B leans more on polished metaphors such as a “cramped summary.”",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 6282,
+  "input_tokens_details": {
+   "cache_write_tokens": 6279,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 6279
+   }
+  },
+  "output_tokens": 507,
+  "output_tokens_details": {
+   "reasoning_tokens": 437
+  },
+  "total_tokens": 6789
+ }
+}

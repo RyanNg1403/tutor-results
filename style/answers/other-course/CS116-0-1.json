@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, đầu tiên mình nhìn sigmoid nha. Khi đầu vào rất lớn hoặc rất nhỏ, đầu ra gần 1 hay 0, đường cong gần như phẳng. Khi huấn luyện, chúng ta dùng đạo hàm để truyền gradient từ loss về các lớp trước, đúng không? Đạo hàm nhỏ ở vùng phẳng này, rồi nhân qua nhiều lớp thì gradient càng nhỏ, trọng số cập nhật ít, loss giảm chậm. Các bạn cứ hình dung gradient như tín hiệu báo mỗi trọng số cần sửa bao nhiêu; tín hiệu yếu quá thì mô hình sửa rất ít. Rồi, thay bằng ReLU, tức là max(0,x), với đầu vào dương thì đạo hàm bằng 1. Nghĩa là sao? Gradient có thể truyền ngược mà không bị hàm kích hoạt co nhỏ liên tục, nên mô hình thường học nhanh hơn và loss có thể giảm nhanh hơn. Rồi, mình nói “có thể” nha, không phải lúc nào cũng chắc chắn. Đầu vào âm thì ReLU cho đầu ra và đạo hàm bằng 0; một số neuron có thể ngừng hoạt động, gọi là dying ReLU. Tốc độ giảm loss còn phụ thuộc dữ liệu, learning rate và cách khởi tạo trọng số nữa. Như vậy, lợi thế chính là giảm vanishing gradient, tức gradient biến mất, ở vùng dương, giúp chúng ta cập nhật trọng số hiệu quả hơn. Chứ ReLU không tự bảo đảm loss luôn giảm nhanh, ha.",
+ "words": 237,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1467,
+   "input_tokens_details": {
+    "cache_write_tokens": 1464,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 1464
+    }
+   },
+   "output_tokens": 63,
+   "output_tokens_details": {
+    "reasoning_tokens": 26
+   },
+   "total_tokens": 1530
+  },
+  {
+   "input_tokens": 2124,
+   "input_tokens_details": {
+    "cache_write_tokens": 657,
+    "cached_tokens": 1464,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 657
+    }
+   },
+   "output_tokens": 2027,
+   "output_tokens_details": {
+    "reasoning_tokens": 1708
+   },
+   "total_tokens": 4151
+  }
+ ]
+}

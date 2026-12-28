@@ -1,0 +1,23 @@
+{
+ "text": "Các em hình dung nhé, trong một câu, một từ không chỉ liên quan đến đúng một từ khác đâu. Chẳng hạn, từ “nó” có thể cần nối với danh từ mà nó thay thế, đồng thời còn phải để ý động từ, chủ thể đang làm gì, rồi ngữ cảnh chung của câu nữa. Nếu chỉ có một kiểu chú ý, mô hình có thể tập trung mạnh vào một mối quan hệ, nhưng bỏ sót mối quan hệ khác. Multi-head self-attention xử lý chuyện đó bằng cách tạo ra nhiều “đầu chú ý”, tức là nhiều phép chú ý chạy song song. Mỗi đầu nhận biểu diễn của các từ rồi tính truy vấn, khóa và giá trị riêng, nên mỗi đầu có thể học cách nhìn câu theo một khía cạnh khác nhau. Ví dụ, một đầu có thể chú ý đến từ đứng gần, một đầu khác học liên hệ giữa đại từ với danh từ trước đó, còn đầu nữa để ý quan hệ giữa động từ và chủ thể. Nói vậy không có nghĩa mình gán sẵn cho từng đầu một nhiệm vụ cố định nhé; mô hình tự học những cách nhìn hữu ích từ dữ liệu. Sau đó, kết quả của các đầu được ghép lại, rồi biến đổi để tạo biểu diễn giàu thông tin hơn cho từng từ. Vậy nên, một từ có thể cùng lúc giữ được nhiều mối liên hệ trong câu, thay vì chỉ nhìn theo một hướng.",
+ "words": 251,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 163,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 433,
+   "output_tokens_details": {
+    "reasoning_tokens": 126
+   },
+   "total_tokens": 596
+  }
+ ]
+}

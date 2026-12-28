@@ -1,0 +1,23 @@
+{
+ "text": "Ừ, khi chọn cách tinh chỉnh tiết kiệm tài nguyên thì mình phải nhìn tổng chi phí, chứ không chỉ nhìn mỗi thời gian chạy huấn luyện nhé. Với fine-tuning toàn bộ, tức là mình cập nhật gần như toàn bộ tham số của mô hình, nên thường cần nhiều GPU hơn, nhiều bộ nhớ hơn, và thời gian huấn luyện cũng dài hơn. Đặc biệt, bộ nhớ không chỉ để chứa trọng số, mà còn phải chứa gradient, trạng thái của bộ tối ưu hóa nữa. À, nói lại cho rõ: chi phí cao không chỉ vì mô hình lớn, mà vì trong lúc huấn luyện mình phải lưu thêm khá nhiều thứ.\n\nCòn adapter thì mình thường giữ nguyên mô hình gốc, chỉ huấn luyện một phần nhỏ được thêm vào. Vì vậy số tham số cần cập nhật ít hơn, nhu cầu tính toán và bộ nhớ thường giảm đáng kể; mỗi tác vụ cũng chỉ cần lưu một adapter nhỏ, thay vì lưu cả một bản mô hình đã tinh chỉnh. Nếu có nhiều tác vụ, phần tiết kiệm lưu trữ này khá đáng kể.\n\nNhưng, ờ, đừng hiểu là adapter không tốn gì nhé. Mình vẫn cần nạp mô hình gốc khi chạy, và adapter có thể làm hệ thống triển khai phức tạp hơn, đôi khi ảnh hưởng nhẹ đến độ trễ hoặc chất lượng. Thành ra mình so sánh theo mục tiêu: nếu cần cập nhật toàn mô hình và có đủ tài nguyên, fine-tuning toàn bộ có thể phù hợp; còn nếu ưu tiên tiết kiệm GPU, thời gian, lưu trữ, thì adapter thường là lựa chọn kinh tế hơn.",
+ "words": 278,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 169,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 532,
+   "output_tokens_details": {
+    "reasoning_tokens": 182
+   },
+   "total_tokens": 701
+  }
+ ]
+}

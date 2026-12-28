@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s conversational pattern: it uses cues like “Rồi,” “đúng không,” and “ha,” walks through a concrete example, and restates points with rhetorical questions. A is more tightly structured and formal in its warnings.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 10266,
+  "input_tokens_details": {
+   "cache_write_tokens": 10263,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 10263
+   }
+  },
+  "output_tokens": 267,
+  "output_tokens_details": {
+   "reasoning_tokens": 198
+  },
+  "total_tokens": 10533
+ }
+}

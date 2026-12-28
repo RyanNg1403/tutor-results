@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s step-by-step unpacking of terms: the transcripts explain that each word has a 300-dimensional vector, and B similarly spells out what 300D and one million refer to, then restates the distinction. A mainly repeats the matrix and file-size framing without the same explanatory breakdown.",
+ "winner": "B",
+ "first": "A",
+ "usage": {
+  "input_tokens": 5649,
+  "input_tokens_details": {
+   "cache_write_tokens": 5646,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5646
+   }
+  },
+  "output_tokens": 633,
+  "output_tokens_details": {
+   "reasoning_tokens": 552
+  },
+  "total_tokens": 6282
+ }
+}

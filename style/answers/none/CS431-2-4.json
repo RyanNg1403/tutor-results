@@ -1,0 +1,23 @@
+{
+ "text": "Rồi, hôm nay mình phân biệt hai phần rất dễ bị nhầm trong xử lý ngôn ngữ nhé: Natural Language Understanding, gọi tắt là NLU, và Natural Language Generation, tức NLG. Nói đơn giản, NLU là máy nhận ngôn ngữ của con người rồi cố hiểu người đó muốn nói gì. Ví dụ bạn nhắn: “Mai ở Sài Gòn có mưa không?”, hệ thống cần nhận ra đây là câu hỏi về thời tiết, địa điểm là Sài Gòn, thời gian là ngày mai. Tức là nó đi từ câu chữ đầu vào, tìm ý định và thông tin quan trọng. Còn NLG thì đi theo chiều ngược lại, à, không hẳn là ngược lại hoàn toàn, nhưng là từ thông tin máy đã có để tạo ra câu trả lời bằng ngôn ngữ tự nhiên. Chẳng hạn hệ thống có dữ liệu dự báo, rồi nói: “Ngày mai Sài Gòn có thể có mưa vào buổi chiều.” Vậy nhớ thế này cho gọn: NLU giúp máy hiểu ngôn ngữ, còn NLG giúp máy diễn đạt thông tin thành ngôn ngữ. Trong một chatbot, thường NLU xử lý câu bạn gửi trước, sau đó hệ thống quyết định nội dung, rồi NLG tạo câu trả lời. Hai phần phối hợp với nhau, chứ không phải chỉ một phần làm hết nhé.",
+ "words": 221,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 163,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 371,
+   "output_tokens_details": {
+    "reasoning_tokens": 69
+   },
+   "total_tokens": 534
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s “chúng ta / thì / đó” lecture cadence, repetition, and progression from Embedded Model to Lasso using a beta-and-feature example. A is more polished and compact, with extra side notes that do not resemble the transcripts as closely.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 10838,
+  "input_tokens_details": {
+   "cache_write_tokens": 10835,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 10835
+   }
+  },
+  "output_tokens": 285,
+  "output_tokens_details": {
+   "reasoning_tokens": 212
+  },
+  "total_tokens": 11123
+ }
+}

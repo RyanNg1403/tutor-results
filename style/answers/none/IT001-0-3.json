@@ -1,0 +1,23 @@
+{
+ "text": "Các em chú ý chỗ này nhé, khi nói “chèn sau số nguyên tố” thì mình phải tách rõ vị trí của số nguyên tố ra, chứ không thể cứ lấy chỉ số cộng một rồi truy cập mảng ngay được. Giả sử mảng có n phần tử, các chỉ số hợp lệ để đọc là từ 0 đến n trừ 1. Nếu số nguyên tố nằm ở vị trí i, mà i nhỏ hơn n trừ 1, tức là nó chưa ở cuối mảng, thì phần tử kế tiếp đang nằm tại i cộng một. Lúc này, nếu cần chèn, mình dịch các phần tử phía sau sang phải, thường phải dịch từ cuối mảng ngược về vị trí i cộng một, rồi mới đặt giá trị mới vào đó. Nhớ là dịch ngược, không thì dữ liệu cũ bị ghi đè mất. Còn trường hợp số nguyên tố nằm ngay vị trí cuối, tức i bằng n trừ 1, thì i cộng một bằng n. Đây là vị trí chèn ở cuối, chứ không phải chỉ số để đọc một phần tử trong mảng nhé. Mình không được lấy mảng[i cộng một] để kiểm tra, vì như vậy là vượt khỏi vùng chỉ số hợp lệ. Nếu mảng đang dùng bộ nhớ có sức chứa cố định, còn phải kiểm tra thêm xem còn ô trống không; nếu số phần tử đã bằng sức chứa tối đa thì không thể dịch sang phải để chèn nữa. Vậy tóm lại, phân biệt số nguyên tố ở giữa mảng với số nguyên tố ở cuối mảng, rồi kiểm tra sức chứa trước khi dịch. Nói hơi kỹ một chút, nhưng chính mấy điều kiện này giúp chương trình không truy cập sai vùng nhớ.",
+ "words": 294,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 170,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 559,
+   "output_tokens_details": {
+    "reasoning_tokens": 186
+   },
+   "total_tokens": 729
+  }
+ ]
+}

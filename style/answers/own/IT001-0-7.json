@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, khi mình dùng `#define` để đặt tên cho một hằng, các bạn nhớ chỗ dấu chấm phẩy nha. Mình viết `#define PI 3.14`, không thêm dấu chấm phẩy ở cuối. Tại vì `#define` không tạo ra một biến theo kiểu C++, mà bộ tiền xử lý chỉ thay cái tên `PI` bằng nội dung phía sau nó. Nếu mình viết `#define PI 3.14;` thì cái dấu chấm phẩy cũng bị thay vào luôn. Rồi ở đây, `double s = PI * r * r;` sẽ thành `double s = 3.14; * r * r;`, thấy chưa, cái câu lệnh bị tách sai rồi. Còn một ý nữa, `#define` không kiểm tra kiểu dữ liệu cho mình. Nó thay chữ thôi, nên mình có thể vô tình dùng sai kiểu mà không được báo lỗi ngay tại chỗ đó. Nếu cần hằng có kiểu rõ ràng, mình dùng `const` nha.",
+ "words": 150,
+ "reads": [
+  {
+   "args": {
+    "class_code": "IT001",
+    "aspect": "terminology",
+    "limit": 4
+   },
+   "returned": 4
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1342,
+   "input_tokens_details": {
+    "cache_write_tokens": 132,
+    "cached_tokens": 1207,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 132
+    }
+   },
+   "output_tokens": 32,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1374
+  },
+  {
+   "input_tokens": 1923,
+   "input_tokens_details": {
+    "cache_write_tokens": 581,
+    "cached_tokens": 1339,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 581
+    }
+   },
+   "output_tokens": 381,
+   "output_tokens_details": {
+    "reasoning_tokens": 155
+   },
+   "total_tokens": 2304
+  }
+ ]
+}

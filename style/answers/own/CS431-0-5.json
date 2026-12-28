@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, các bạn thử hình dung một cái mô hình phát hiện bệnh có độ chính xác 98%. Nghe rất cao, đúng không? Nhưng rồi, con số đó tự nó chưa nói hết câu chuyện. Nếu trong một nghìn bệnh nhân chỉ có mười người mắc bệnh, mô hình đoán tất cả đều khỏe thì vẫn có thể đạt độ chính xác 99%, nhưng lại bỏ sót toàn bộ người bệnh. Rồi, ở đây điều quan trọng là chúng ta không chỉ nhìn accuracy, tức là độ chính xác chung, mà còn phải xem mô hình mắc lỗi kiểu gì. Bỏ sót bệnh có thể làm chậm điều trị; báo nhầm là có bệnh thì gây lo lắng, xét nghiệm và can thiệp không cần thiết. Mỗi loại sai lầm có cái hậu quả khác nhau, và bác sĩ cần biết để cân nhắc.\n\nRồi, còn khả năng giải thích kết quả thì sao? Nghĩa là sao? Là chúng ta muốn biết mô hình dựa vào dấu hiệu nào để đưa ra dự đoán, chẳng hạn vùng nào trên ảnh X-quang hay chỉ số nào trong hồ sơ bệnh án góp phần vào kết luận. Nếu mô hình báo nguy cơ cao nhưng không cho ta hiểu vì sao, thì bác sĩ khó kiểm tra xem nó có chú ý đúng dấu hiệu bệnh hay chỉ học nhầm một đặc điểm tình cờ, như dấu đóng trên ảnh. Chú ý là lời giải thích cũng không tự động chứng minh mô hình đúng, nhưng nó giúp chúng ta phát hiện vấn đề, trao đổi với bệnh nhân và chịu trách nhiệm với quyết định lâm sàng. Rồi, tóm lại, độ chính xác cao là cần, nhưng chưa đủ. Chúng ta phải xem loại lỗi, kiểm tra trên dữ liệu phù hợp, và hiểu được căn cứ của dự đoán. Mô hình nên hỗ trợ bác sĩ, chứ không thay bác sĩ quyết định một cách mù quáng.",
+ "words": 327,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "emphasis",
+    "limit": 4
+   },
+   "returned": 4
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1480,
+   "input_tokens_details": {
+    "cache_write_tokens": 139,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 139
+    }
+   },
+   "output_tokens": 32,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1512
+  },
+  {
+   "input_tokens": 1988,
+   "input_tokens_details": {
+    "cache_write_tokens": 508,
+    "cached_tokens": 1477,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 508
+    }
+   },
+   "output_tokens": 557,
+   "output_tokens_details": {
+    "reasoning_tokens": 148
+   },
+   "total_tokens": 2545
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s repeated, staged teaching style: it says “Rồi” and “Như vậy” as it walks through each operation, names the “context vector” alongside the Vietnamese term, and pauses to flag a point (“Rồi lưu ý…”). The transcripts use similar repetition, bilingual terminology, and step-by-step restatements; A is more polished and conversationally compressed.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 7956,
+  "input_tokens_details": {
+   "cache_write_tokens": 7953,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 7953
+   }
+  },
+  "output_tokens": 489,
+  "output_tokens_details": {
+   "reasoning_tokens": 390
+  },
+  "total_tokens": 8445
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer to the lecturer’s repeated spoken signposts (“Rồi,” “Tức là,” “Như vậy”) and its step-by-step explanation defines the terms, gives an example, and restates the takeaway. B is also explanatory, but its smoother, more nuanced discussion and closing “Nghe đến đây” feel less like the lecturer’s recurring teaching pattern.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 8256,
+  "input_tokens_details": {
+   "cache_write_tokens": 8253,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8253
+   }
+  },
+  "output_tokens": 482,
+  "output_tokens_details": {
+   "reasoning_tokens": 390
+  },
+  "total_tokens": 8738
+ }
+}

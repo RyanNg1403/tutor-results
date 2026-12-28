@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer to the lecturer’s conversational, step-by-step style: it repeatedly uses transitions like “Rồi” and tracks how the values move between A and B, much as the transcripts narrate each calculation and update. B is more polished and compact, with formal equations and a neatly summarized rule.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 8002,
+  "input_tokens_details": {
+   "cache_write_tokens": 7999,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 7999
+   }
+  },
+  "output_tokens": 488,
+  "output_tokens_details": {
+   "reasoning_tokens": 410
+  },
+  "total_tokens": 8490
+ }
+}

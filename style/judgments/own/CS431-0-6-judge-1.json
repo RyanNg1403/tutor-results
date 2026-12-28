@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s step-by-step spoken style: it opens with “Rồi,” breaks down the idea and terminology, uses rhetorical prompts like “nghĩa là sao?”, and reiterates the takeaway. That resembles the lecturer’s staged explanations and repeated emphasis in the DeepLabV3 passage more than A’s polished analogy-driven exposition.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 12189,
+  "input_tokens_details": {
+   "cache_write_tokens": 12186,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 12186
+   }
+  },
+  "output_tokens": 365,
+  "output_tokens_details": {
+   "reasoning_tokens": 277
+  },
+  "total_tokens": 12554
+ }
+}

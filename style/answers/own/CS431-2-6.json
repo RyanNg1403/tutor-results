@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, các bạn thử hình dung mình đang làm một cái chương trình đọc câu “Sáng nay mình uống cà phê”. Nếu mình cứ thấy khoảng trắng là tách thành một đơn vị mang nghĩa, thì ở đây chương trình sẽ chia “cà phê” thành “cà” với “phê”, đúng không? Nhưng khi mình nói về thức uống, “cà phê” thường hoạt động như một cụm từ, một đơn vị nghĩa mà chúng ta nhận ra cùng nhau. Rồi, tức là khoảng trắng ở đây cho mình biết có ranh giới giữa các tiếng, nhưng chưa chắc đã cho biết chính xác ranh giới của từ hay đơn vị mang nghĩa.\n\nMình nói lại ý đó một chút: khoảng trắng là một dấu hiệu, chứ không phải lúc nào cũng là luật tách từ. Chẳng hạn tiếng Việt có những từ gồm nhiều tiếng, như “học sinh”, “xe đạp”, hay “cà phê”. Nếu máy tách từng tiếng ra, đôi khi nó vẫn xử lý được, nhưng có thể mất cái nghĩa chung mà chúng ta muốn giữ lại. Rồi, nhìn sang tiếng Anh, “New York” có khoảng trắng ở giữa, nhưng cả cụm lại chỉ một địa danh. Vậy là ngược lại, một cái tên riêng có thể gồm nhiều từ viết cách nhau mà vẫn tạo thành một đơn vị thông tin.\n\nCác bạn thấy không, cùng một dấu cách mà cách hiểu còn tùy vào ngôn ngữ và ngữ cảnh. Với một số ngôn ngữ như tiếng Trung, văn bản thường không dùng khoảng trắng để phân cách từng từ, nên hệ thống phải dựa vào cách khác để đoán ranh giới. Như vậy, khi xử lý ngôn ngữ tự nhiên, chúng ta không thể chỉ nhìn khoảng trắng rồi kết luận “đây là từ”. Mình phải xét thêm từ vựng, cấu trúc và ngữ cảnh nữa. Rồi, đó là lý do người ta cần các phương pháp phân đoạn từ, hay còn gọi là tokenization.",
+ "words": 327,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "examples_and_analogies",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1471,
+   "input_tokens_details": {
+    "cache_write_tokens": 130,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 130
+    }
+   },
+   "output_tokens": 65,
+   "output_tokens_details": {
+    "reasoning_tokens": 28
+   },
+   "total_tokens": 1536
+  },
+  {
+   "input_tokens": 2208,
+   "input_tokens_details": {
+    "cache_write_tokens": 737,
+    "cached_tokens": 1468,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 737
+    }
+   },
+   "output_tokens": 863,
+   "output_tokens_details": {
+    "reasoning_tokens": 429
+   },
+   "total_tokens": 3071
+  }
+ ]
+}

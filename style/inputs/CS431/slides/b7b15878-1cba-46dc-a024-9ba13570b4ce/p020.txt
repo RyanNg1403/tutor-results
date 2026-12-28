@@ -1,0 +1,15 @@
+Phân đoạn ngữnghĩa đối tượng
+
+
+     •  Kiến trúc U-Net:
+
+
+
+
+
+         Minh họa phương pháp U-Net                        Các phép toán trong U-Net
+
+
+
+
+                                                                                                                                                                                                                                           20Nguồn: Ronneberger, Olaf, Philipp Fischer, and Thomas Brox. "U-net: Convolutional networks for biomedical image segmentation." MICCAI, 2015

@@ -1,0 +1,23 @@
+{
+ "text": "Ừm, mình lấy một ví dụ thật đơn giản nhé. Giả sử có một dãy số gồm 4, 7, 2, 9, và nhiệm vụ là duyệt lần lượt từng phần tử để in nó ra. Nếu dùng vòng lặp, ta thường đặt biến i bằng 0, rồi chừng nào i còn nhỏ hơn độ dài của dãy thì in phần tử ở vị trí i và tăng i lên 1. Thế là i lần lượt nhận các giá trị 0, 1, 2, 3; đến khi i bằng 4 thì điều kiện i nhỏ hơn 4 không còn đúng, vòng lặp dừng. Bây giờ ta thử nghĩ xem, đệ quy có thể làm công việc ấy bằng cách nào. Thay vì để vòng lặp tự quay lại đầu, ta viết một hàm, chẳng hạn gọi là duyệt, nhận vào vị trí hiện tại i. Hàm này sẽ kiểm tra vị trí đó trước. Nếu i đã bằng độ dài dãy, tức là bằng 4, thì dừng luôn, không làm gì thêm. Còn nếu i vẫn nhỏ hơn 4, hàm xử lý phần tử ở vị trí i, rồi gọi lại chính nó với vị trí kế tiếp, nghĩa là i cộng 1. Vậy ở lần đầu, ta gọi duyệt với i bằng 0. Hàm in số 4, rồi gọi duyệt với 1. Lần tiếp theo in số 7, rồi gọi duyệt với 2. Sau đó in 2, gọi với 3; in 9, gọi với 4. Đến lần gọi với 4, điều kiện dừng được thỏa mãn, nên hàm không gọi tiếp nữa. Nói cách khác, lời gọi hàm thay cho việc quay lại một vòng của vòng lặp. Nhưng chỗ rất quan trọng ở đây là biến chạy phải tiến lên. Nếu ta gọi lại hàm vẫn với i cũ, ví dụ cứ gọi duyệt với 0, thì nó sẽ mãi xử lý số 4 rồi gọi tiếp, mãi không đến điều kiện dừng. Đó là đệ quy vô hạn, và cuối cùng chương trình có thể hết vùng nhớ dành cho các lời gọi hàm. À, mình nói lại cho rõ: bản thân đệ quy không tự làm i tăng. Người viết phải truyền vào giá trị mới, ở đây là i cộng 1, để mỗi lời gọi tiến gần hơn tới mốc dừng. Ta có thể hình dung mỗi lần hàm gọi chính nó là một bước đi dọc theo dãy: từ vị trí 0 sang 1, rồi 2, rồi 3, cuối cùng chạm vị trí 4 và dừng. So với vòng lặp, phần xử lý phần tử vẫn y nguyên; khác ở cách tổ chức bước tiếp theo. Vòng lặp có câu lệnh tăng biến và quay lại kiểm tra điều kiện, còn đệ quy có lời gọi hàm với biến đã tăng. Khi hàm chạm điều kiện dừng, các lời gọi trước đó lần lượt kết thúc và trả về. Với ví dụ chỉ in từng số, ta thường không thấy rõ việc trả về làm gì, nhưng nó vẫn diễn ra. Vì vậy khi đổi một vòng lặp duyệt tuần tự sang đệ quy, các em cứ kiểm tra ba ý: đang xử lý phần tử nào, điều kiện nào khiến dừng, và biến vị trí được cập nhật ra sao trong lần gọi kế tiếp. Đủ ba ý ấy thì ta thấy rõ quá trình tiến tới điểm dừng, không bị gọi mãi.",
+ "words": 568,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 181,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 1035,
+   "output_tokens_details": {
+    "reasoning_tokens": 277
+   },
+   "total_tokens": 1216
+  }
+ ]
+}

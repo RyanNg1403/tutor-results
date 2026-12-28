@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer to the lecturer’s conversational, list-like delivery, with repeated “nè/ha” and a direct run-through of naming rules. The transcripts also use slide-style examples and emphasize case sensitivity, while B is more polished and builds out its own examples.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 6805,
+  "input_tokens_details": {
+   "cache_write_tokens": 6802,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 6802
+   }
+  },
+  "output_tokens": 356,
+  "output_tokens_details": {
+   "reasoning_tokens": 285
+  },
+  "total_tokens": 7161
+ }
+}

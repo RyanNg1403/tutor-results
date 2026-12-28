@@ -1,0 +1,61 @@
+<header class="lead"><div>
+  <h1>[[Dẫn chứng học liệu||Citing course materials]]</h1>
+  <p>[[Tutor, hai hệ thống RAG và ba phiên bản thay đổi của Tutor cùng trả lời 500 mẫu trong bộ dữ liệu gốc.||Tutor, two RAG systems and three modified versions of Tutor answer the same 500 samples from the Source Grounding dataset.]]</p></div>
+  <a class="btn main" href="samples.html" data-tour="samples">[[Xem 500 mẫu và log||Browse samples and logs]]</a>
+</header>
+<nav class="tabs" data-tour="tabs">
+  <a href="#trich-dan">[[Chất lượng trích dẫn||Citation quality]]</a>
+  <a href="#thanh-phan">[[Thành phần của Tutor||Tutor’s components]]</a>
+  <a href="#minh-chung">[[Minh chứng||Evidence]]</a>
+  <a href="#chi-phi">[[Token và chi phí||Tokens and cost]]</a>
+  <a href="#cach-cham">[[Cách chấm||How it is scored]]</a>
+</nav>
+<section class="tab" data-tab="trich-dan">
+  <div class="block"><header><h3>[[Điểm trích dẫn theo loại câu hỏi (%)||Citation scores by question type (%)]]</h3><a class="csv" href="data/diem-trich-dan.csv" download>[[Tải CSV||Download CSV]]</a></header>
+    <p class="say">[[Số in xanh đậm là điểm cao nhất trong hàng. Bấm vào số mẫu để xem từng mẫu của loại câu hỏi đó.||Bold blue marks the highest score in the row. Select a sample count to see the samples of that question type.]]</p>
+    {{SCORES}}</div>
+</section>
+<section class="tab" data-tab="thanh-phan">
+  <div class="block"><header><h3>[[Tutor và ba phiên bản thay đổi (%)||Tutor and three modified versions (%)]]</h3><a class="csv" href="data/diem-trich-dan.csv" download>[[Tải CSV||Download CSV]]</a></header>
+    <p class="say">[[Mỗi phiên bản bỏ hoặc thay một thành phần của Tutor. Phiên bản cuối dùng cặp mô hình Nemotron thay cho BM25 khi tìm học liệu.||Each version removes or replaces one component of Tutor. The last one searches course materials with the Nemotron models instead of BM25.]]</p>
+    {{ABLATION}}</div>
+  <div class="block"><header><h3>[[Chênh lệch F1 so với Tutor (điểm phần trăm)||F1 difference from Tutor (percentage points)]]</h3><a class="csv" href="data/chenh-lech-f1.csv" download>[[Tải CSV||Download CSV]]</a></header>
+    {{DIFF}}</div>
+</section>
+<section class="tab" data-tab="minh-chung">
+  <div class="block"><header><h3>[[Số minh chứng được dẫn đúng||Evidence cited correctly]]</h3><a class="csv" href="data/minh-chung-dan-dung.csv" download>[[Tải CSV||Download CSV]]</a></header>
+    <p class="say">[[Số minh chứng trong ground truth có ít nhất một trích dẫn đúng.||The ground-truth evidence that has at least one correct citation.]]</p>
+    {{EVIDENCE}}</div>
+  <div class="block"><header><h3>[[Vị trí học liệu tìm thấy / dẫn đúng||Material locations found / cited correctly]]</h3><a class="csv" href="data/log-truy-xuat.csv" download>[[Tải CSV||Download CSV]]</a></header>
+    <p class="say">[[Nhóm “Hỏi về bài thi” gồm ba loại: tìm phần cần ôn, giải thích lý do mất điểm và giải thích lỗi theo khái niệm. Với nhóm này, 444 trong 589 vị trí Tutor dẫn đúng đến từ liên kết học liệu có sẵn trong bài thi.||“About an exam” covers three question types: finding what to review, explaining lost points and explaining a mistake by concept. In that group, 444 of the 589 locations Tutor cited correctly came from material links already attached to the exam.]]</p>
+    {{RETRIEVAL}}</div>
+</section>
+<section class="tab" data-tab="chi-phi">
+  <div class="block"><header><h3>[[Token và chi phí LLM||Tokens and LLM cost]]</h3><a class="csv" href="data/token-va-chi-phi.csv" download>[[Tải CSV||Download CSV]]</a></header>
+    <p class="say">[[Trung bình mỗi mẫu, riêng cột cuối là tổng của 500 mẫu. Chi phí tính theo bảng giá của <span translate="no">gpt-6-luna</span>, không gồm chuẩn bị dữ liệu, embedding và rerank.||Averages per sample, except the last column, which is the total for 500 samples. Cost follows <span translate="no">gpt-6-luna</span> prices and excludes data preparation, embedding and reranking.]]</p>
+    {{USAGE}}</div>
+</section>
+<section class="tab" data-tab="cach-cham">
+  <div class="prose">
+    <h3>[[Trích dẫn được tính là đúng khi nào||When a citation counts as correct]]</h3>
+    <p>[[Chương trình lấy các liên kết trong câu trả lời cuối cùng và đối chiếu với ground truth theo quy tắc cố định, không dùng LLM chấm.||A program extracts the links in the final answer and checks them against the ground truth with fixed rules. No LLM does the scoring.]]</p>
+    <ul>
+      <li>[[Học liệu: thuộc cùng tài liệu và trùng ít nhất một phần với trang slide, đoạn video hoặc các ô trong notebook mà ground truth yêu cầu.||Course materials: the same document, overlapping at least part of the required slide pages, video segment or notebook cells.]]</li>
+      <li>[[Chủ đề và câu trả lời của sinh viên: dẫn đến đúng chủ đề, hoặc đúng lần thi và câu hỏi.||Topics and student answers: the link leads to the right topic, or to the right exam attempt and question.]]</li>
+    </ul>
+    <h3>[[Tính điểm từng mẫu||Scoring one sample]]</h3>
+    <p class="formula"><span>P = h / |C|</span><span>R = g / |G|</span><span>F1 = 2PR / (P + R)</span></p>
+    <p>[[C là danh sách trích dẫn trong câu trả lời, G là tập minh chứng trong ground truth, h là số trích dẫn đúng và g là số minh chứng có ít nhất một trích dẫn đúng. Nếu không có trích dẫn nào đúng, cả ba độ đo bằng 0. Điểm công bố là trung bình của điểm từng mẫu.||C is the list of citations in the answer, G is the set of evidence in the ground truth, h is the number of correct citations, and g is the number of evidence items with at least one correct citation. If no citation is correct, all three metrics are 0. Published scores are averages of the per-sample scores.]]</p>
+    <h3>[[Thiết lập||Settings]]</h3>
+    <ul>
+      <li>[[LLM: <span translate="no">gpt-6-luna</span>, mức suy luận trung bình, dùng cho mọi cấu hình.||LLM: <span translate="no">gpt-6-luna</span> at medium reasoning effort in every configuration.]]</li>
+      <li>[[Agentic RAG và Tutor được gọi công cụ tối đa sáu vòng.||Agentic RAG and Tutor may call tools for up to six rounds.]]</li>
+      <li>Nemotron: Nemotron 3.5 Embed 8B [[và||and]] Nemotron 3.5 Rerank 8B.</li>
+      <li>Qwen3-VL: Qwen3-VL-Embedding-8B [[và||and]] Qwen3-VL-Reranker-8B.</li>
+      <li>[[Mỗi lần tìm của RAG xếp hạng lại tối đa 50 đoạn và giữ tối đa 20 đoạn.||Each RAG search reranks up to 50 passages and keeps up to 20.]]</li>
+      <li>[[Khoảng tin cậy 95% lấy từ 5.000 lần bootstrap trên chênh lệch F1 của từng mẫu.||The 95% confidence intervals come from 5,000 bootstrap resamples of the per-sample F1 differences.]]</li>
+    </ul>
+    <h3>[[Bộ dữ liệu gốc||Source Grounding dataset]]</h3>
+    <p>[[500 mẫu tiếng Việt, xây dựng từ học liệu và bài thi của 183 sinh viên ở năm lớp thuộc ba môn: Lập trình Python cho máy học (CS116, 182 mẫu), Các kỹ thuật học sâu và ứng dụng (CS431, 218 mẫu) và Nhập môn lập trình (IT001, 100 mẫu).||500 samples in Vietnamese, built from the course materials and exams of 183 students in five classes of three courses: Python Programming for Machine Learning (CS116, 182 samples), Deep Learning Techniques and Applications (CS431, 218 samples) and Introduction to Programming (IT001, 100 samples).]]</p>
+  </div>
+</section>

@@ -1,0 +1,23 @@
+{
+ "text": "Rồi, các bạn, fine-tuning với prompting khác nhau thế nào về cập nhật tham số? Trước hết là prompting ha. Khi mình viết prompt, tức là ngữ cảnh đưa vào mô hình, mình đổi đầu vào mà mô hình nhìn thấy. Các cái trọng số bên trong vẫn giữ nguyên; không có huấn luyện hay gradient descent để cập nhật tham số. Mô hình trả lời dựa trên prompt đó. Nếu lần sau mình sửa prompt, kết quả có thể đổi, nhưng là do đầu vào đổi, chứ không phải trọng số được học lại. Fine-tuning thì khác. Chúng ta lấy một tập ví dụ rồi train mô hình trên đó. Mô hình tính sai khác giữa giá trị dự đoán với giá trị thực tế, rồi dùng thuật toán tối ưu để điều chỉnh tham số, tức là các weights của nó. À, nói chính xác hơn, có khi mình cập nhật toàn bộ trọng số, có khi chỉ cập nhật một phần, ví dụ adapter; nhưng vẫn là huấn luyện. Rồi, tóm lại, prompting là đổi cách mình hỏi mô hình mà không đổi tham số. Còn fine-tuning là huấn luyện để đổi một phần hoặc toàn bộ tham số, nhờ vậy hành vi của mô hình được điều chỉnh bền hơn, không phụ thuộc hoàn toàn vào từng prompt.",
+ "words": 222,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 1464,
+   "input_tokens_details": {
+    "cache_write_tokens": 123,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 123
+    }
+   },
+   "output_tokens": 2585,
+   "output_tokens_details": {
+    "reasoning_tokens": 2303
+   },
+   "total_tokens": 4049
+  }
+ ]
+}

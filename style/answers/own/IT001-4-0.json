@@ -1,0 +1,23 @@
+{
+ "text": "Rồi, dữ liệu nhỏ thì chưa thấy rõ đâu. Nhưng khi tăng lên hàng triệu bản ghi, cái thuật toán chưa tốt sẽ làm thời gian chờ kéo dài, tốn bộ nhớ, thậm chí khiến hệ thống nghẽn. Cho nên cải tiến thuật toán là then chốt, tại vì mình không chỉ làm máy chạy nhanh hơn, mà còn xử lý được dữ liệu lớn hơn với cùng tài nguyên. Lợi ích cụ thể là giảm thời gian phản hồi, giảm chi phí phần cứng, tăng số yêu cầu xử lý cùng lúc. Người dùng có kết quả sớm, doanh nghiệp phục vụ nhiều người hơn. Nói lại nha, cải tiến đúng chỗ thì hiệu suất tăng, cái hệ thống hoạt động ổn hơn, trải nghiệm cũng tốt lên, đúng không các bạn?",
+ "words": 133,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 1349,
+   "input_tokens_details": {
+    "cache_write_tokens": 139,
+    "cached_tokens": 1207,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 139
+    }
+   },
+   "output_tokens": 2241,
+   "output_tokens_details": {
+    "reasoning_tokens": 2070
+   },
+   "total_tokens": 3590
+  }
+ ]
+}

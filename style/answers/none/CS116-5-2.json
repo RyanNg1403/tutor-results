@@ -1,0 +1,23 @@
+{
+ "text": "Ừ, hình dung thế này nhé: một bức ảnh có thể xem như ma trận. Ảnh xám thì mỗi ô là một pixel, còn con số trong ô cho biết pixel ấy sáng hay tối. Giá trị 0 là đen, 255 là trắng; số ở giữa là mức xám. Ảnh xám dùng một ma trận thôi. Còn ảnh màu, mỗi pixel có ba giá trị: đỏ, xanh lá, xanh dương. Vậy mình hình dung ba ma trận cùng kích thước, mỗi ma trận giữ một kênh màu. Ghép ba giá trị ở cùng vị trí lại, ta có màu pixel đó. À, ảnh màu là ba ma trận đi cùng nhau.",
+ "words": 111,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 168,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 2047,
+   "output_tokens_details": {
+    "reasoning_tokens": 1891
+   },
+   "total_tokens": 2215
+  }
+ ]
+}

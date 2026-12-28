@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, đầu tiên chúng ta nhìn vào corpus, tức là các cái văn bản mình có. Nếu dữ liệu của mình đủ lớn và đúng lĩnh vực, chẳng hạn văn bản y khoa, thì tự huấn luyện Word2Vec có thể học được cách dùng từ sát với lĩnh vực đó hơn. Sát với lĩnh vực đó, đúng không? Nhưng nếu dữ liệu ít, embedding học ra có thể kém ổn định, thiếu từ, thiếu các cái quan hệ từ ngữ hữu ích. Rồi, sau đó mình cân nhắc thời gian và tài nguyên tính toán nữa; train thì cần công sức, còn mô hình có sẵn thì dùng nhanh hơn. Chú ý là mô hình có sẵn có thể không hợp tiếng Việt hay không hợp ngữ cảnh của mình. Rồi, tóm lại, có dữ liệu đủ và đặc thù thì cân nhắc tự huấn luyện; còn không, bắt đầu bằng mô hình pretrained thường thực tế hơn.",
+ "words": 158,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "way_of_explaining",
+    "limit": 3
+   },
+   "returned": 3
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1472,
+   "input_tokens_details": {
+    "cache_write_tokens": 131,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 131
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1507
+  },
+  {
+   "input_tokens": 1888,
+   "input_tokens_details": {
+    "cache_write_tokens": 416,
+    "cached_tokens": 1469,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 416
+    }
+   },
+   "output_tokens": 450,
+   "output_tokens_details": {
+    "reasoning_tokens": 245
+   },
+   "total_tokens": 2338
+  }
+ ]
+}

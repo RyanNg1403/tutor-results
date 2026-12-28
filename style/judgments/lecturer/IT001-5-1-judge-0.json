@@ -1,0 +1,21 @@
+{
+ "reason": "A matches the lecturer’s hands-on style: it walks through changing code, trying Run, observing the old output, then rebuilding before running. The transcripts likewise teach through live IDE demonstrations and repeated checks; B instead gives a polished abstract explanation and a shell-command example not used in the transcripts.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 14723,
+  "input_tokens_details": {
+   "cache_write_tokens": 14720,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 14720
+   }
+  },
+  "output_tokens": 198,
+  "output_tokens_details": {
+   "reasoning_tokens": 123
+  },
+  "total_tokens": 14921
+ }
+}

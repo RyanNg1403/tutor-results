@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, hôm nay mình sẽ cùng các bạn nhìn cái feature map, tức là cái bản đồ đặc trưng, rồi xem max pooling với average pooling lấy những vùng nhỏ như thế nào để tạo ra giá trị đầu ra. Mình lấy một cái ví dụ đơn giản ha. Ở đây feature map của mình có kích thước bốn nhân bốn, các giá trị lần lượt là: hàng đầu tiên 1, 3, 2, 4; hàng thứ hai 5, 6, 1, 2; hàng thứ ba 7, 2, 8, 3; hàng thứ tư 1, 4, 2, 5. Bây giờ chúng ta chọn cái cửa sổ pooling kích thước hai nhân hai, và bước dịch stride cũng bằng hai, tức là mỗi lần mình nhìn một vùng hai nhân hai rồi dịch sang hai ô, không chồng lên vùng trước. Rồi, vùng nhỏ đầu tiên ở góc trên bên trái là các số 1, 3, 5, 6. Nếu là max pooling thì chúng ta lấy cái số lớn nhất trong vùng này, đó là 6. Còn nếu là average pooling thì mình cộng lại, 1 cộng 3 cộng 5 cộng 6 bằng 15, rồi chia cho bốn, ra 3,75. Đó, cùng một vùng nhỏ thôi, nhưng hai cách pooling cho ra hai giá trị khác nhau. Tiếp theo mình đi qua các vùng còn lại. Ở vùng trên bên phải có 2, 4, 1, 2, max pooling cho 4, còn average pooling là 9 chia 4, bằng 2,25. Vùng dưới bên trái có 7, 2, 1, 4 thì giá trị lớn nhất là 7, trung bình là 14 chia 4, tức 3,5. Vùng dưới bên phải có 8, 3, 2, 5, vậy max là 8, trung bình là 18 chia 4, tức 4,5. Như vậy thì đầu ra của max pooling là một feature map hai nhân hai gồm 6, 4, 7, 8; còn average pooling cho ra 3,75, 2,25, 3,5, 4,5. Lưu ý, ở đây max pooling giữ lại phản hồi mạnh nhất trong từng vùng, còn average pooling lấy giá trị trung bình nên làm dịu bớt khác biệt. Thông thường chúng ta thực hiện riêng trên từng kênh của feature map, chứ không gom các kênh lại với nhau, ha.",
+ "words": 370,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "examples_and_analogies",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1592,
+   "input_tokens_details": {
+    "cache_write_tokens": 134,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 134
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1627
+  },
+  {
+   "input_tokens": 2263,
+   "input_tokens_details": {
+    "cache_write_tokens": 671,
+    "cached_tokens": 1589,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 671
+    }
+   },
+   "output_tokens": 724,
+   "output_tokens_details": {
+    "reasoning_tokens": 166
+   },
+   "total_tokens": 2987
+  }
+ ]
+}

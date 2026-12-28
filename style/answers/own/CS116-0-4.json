@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, các bạn hình dung mình đang viết một cái chương trình quản lý phương tiện nha. Đầu tiên mình có một lớp tổng quát tên là Phương tiện, trong đó mình để những cái thông tin chung như tốc độ, màu sắc, và những thao tác chung như khởi động, dừng lại. Tức là xe nào cũng có thể có mấy cái đặc điểm này. Bây giờ mình muốn tạo thêm lớp Ô tô. Thay vì mình ngồi viết lại tốc độ, màu sắc, rồi viết lại cái hàm khởi động, thì lớp Ô tô kế thừa từ lớp Phương tiện. Nghĩa là Ô tô nhận lại những cái dữ liệu, những cái thao tác chung đó, rồi mình chỉ cần bổ sung phần riêng của ô tô, ví dụ số cửa, bật máy lạnh, mở cốp. Đó, khi tạo một cái ô tô mới, mình gọi được hàm khởi động đã có ở lớp Phương tiện, và đồng thời gọi được hàm mở cốp của riêng Ô tô. Nếu sau này có Xe máy, mình cũng cho Xe máy kế thừa từ Phương tiện, rồi thêm thao tác dựng chân chống chẳng hạn. Như vậy thì phần chung mình viết một lần, các lớp chuyên biệt dùng lại, còn phần nào khác nhau thì từng lớp tự bổ sung. Lưu ý, kế thừa không có nghĩa là ô tô giống hệt phương tiện nói chung; nó là một loại phương tiện, có cái chung được thừa hưởng và có cái riêng của nó.",
+ "words": 255,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "examples_and_analogies",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1596,
+   "input_tokens_details": {
+    "cache_write_tokens": 138,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 138
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1631
+  },
+  {
+   "input_tokens": 2267,
+   "input_tokens_details": {
+    "cache_write_tokens": 671,
+    "cached_tokens": 1593,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 671
+    }
+   },
+   "output_tokens": 566,
+   "output_tokens_details": {
+    "reasoning_tokens": 241
+   },
+   "total_tokens": 2833
+  }
+ ]
+}

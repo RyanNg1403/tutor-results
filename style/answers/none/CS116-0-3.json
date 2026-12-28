@@ -1,0 +1,23 @@
+{
+ "text": "Ờ, khi nhìn một filter đã học trong lớp convolution, mình đừng vội nói kiểu: “À, filter này chắc chắn là bộ phát hiện cái tai mèo”, nhé. Thực ra, filter là một tập trọng số được điều chỉnh trong lúc huấn luyện để tạo ra phản hồi mạnh với một số mẫu nào đó trong ảnh. Ở lớp đầu, mẫu đó có thể là cạnh nghiêng, vùng sáng tối, hay một kết cấu đơn giản. Lên các lớp sâu hơn thì các filter có thể phản hồi với tổ hợp phức tạp hơn, chẳng hạn những phần giống bánh xe hoặc mắt, nhưng cũng không nên xem đó là nhãn chính xác tuyệt đối. Mình có thể hiểu filter bằng cách xem feature map của nó: ảnh nào đi qua mà vị trí nào sáng lên mạnh, thì ở đó filter phản hồi tốt. Nói lại cho rõ, filter không nhất thiết “biết” khái niệm bằng cách con người gọi tên; nó chỉ học cách biến một số cấu trúc đầu vào thành tín hiệu hữu ích cho nhiệm vụ. Với lại, một đặc trưng thường không nằm gọn trong một filter duy nhất đâu, mà được biểu diễn qua nhiều filter và nhiều lớp cùng phối hợp. Nếu muốn diễn giải, mình xem trọng số, thử đưa các ảnh vào, rồi quan sát những vùng làm filter kích hoạt mạnh. Nhưng nhớ, đó là cách diễn giải gần đúng, không phải bằng chứng rằng filter có một ý nghĩa duy nhất, cố định. Nghe đến đây, mình hiểu filter như một bộ dò mẫu đã học được là ổn.",
+ "words": 271,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 166,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 415,
+   "output_tokens_details": {
+    "reasoning_tokens": 80
+   },
+   "total_tokens": 581
+  }
+ ]
+}

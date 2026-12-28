@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s habit of explaining a point in simple terms and then restating it: it clarifies that 300D is the vector length and one million is the number of vectors, then repeats that distinction. A adds a side note about labels that is not part of the lecturer’s teaching style in these excerpts.",
+ "winner": "B",
+ "first": "A",
+ "usage": {
+  "input_tokens": 5668,
+  "input_tokens_details": {
+   "cache_write_tokens": 5665,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5665
+   }
+  },
+  "output_tokens": 325,
+  "output_tokens_details": {
+   "reasoning_tokens": 241
+  },
+  "total_tokens": 5993
+ }
+}

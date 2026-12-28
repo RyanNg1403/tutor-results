@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely matches the lecturer’s repeated, conversational phrasing—using “thì,” “đó,” and a “giả sử” example before restating the idea—whereas B is more polished and uses a step-by-step filter explanation not shown as strongly in the transcripts.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 5165,
+  "input_tokens_details": {
+   "cache_write_tokens": 5162,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5162
+   }
+  },
+  "output_tokens": 264,
+  "output_tokens_details": {
+   "reasoning_tokens": 189
+  },
+  "total_tokens": 5429
+ }
+}

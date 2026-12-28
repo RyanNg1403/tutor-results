@@ -1,0 +1,23 @@
+{
+ "text": "Rồi, các em hình dung mảng có các ô nằm sát nhau nhé. Bây giờ mình muốn chèn một phần tử vào giữa, thì những phần tử từ chỗ đó trở đi phải nhích sang phải một ô để nhường chỗ. Nhưng nếu mình bắt đầu dời từ phía trước, à, từ vị trí chèn ấy mà đi sang phải, thì ô kế bên đang có dữ liệu; mình ghi phần tử hiện tại đè lên đó là mất luôn dữ liệu cũ, chưa kịp chuyển đi. Vì vậy ta làm ngược lại: bắt đầu từ phần tử cuối cùng, chuyển nó sang phải trước, rồi lùi dần từng ô về vị trí chèn. Khi đó, mỗi ô mình ghi vào đã được giải phóng bởi thao tác vừa rồi, nên dữ liệu chưa chuyển vẫn còn nguyên. Nói cách khác, ta không ghi đè lên dữ liệu cần giữ, vì mình dời nó đi trước. Cuối cùng, ô trống ở giữa mới được dùng để đặt phần tử mới vào.",
+ "words": 171,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 185,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 314,
+   "output_tokens_details": {
+    "reasoning_tokens": 91
+   },
+   "total_tokens": 499
+  }
+ ]
+}

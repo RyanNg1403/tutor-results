@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely echoes the lecturer’s conversational teaching habits: it uses transitions like “Rồi,” repeated “thì/cái,” and a check-in question (“đúng không?”), then spells out a concrete case (z = 0). A is more streamlined and polished by comparison.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 5230,
+  "input_tokens_details": {
+   "cache_write_tokens": 5227,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5227
+   }
+  },
+  "output_tokens": 289,
+  "output_tokens_details": {
+   "reasoning_tokens": 214
+  },
+  "total_tokens": 5519
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer: like the lecturer, it repeatedly uses “Rồi” to guide a step-by-step explanation, pairs English technical terms with explanations such as “feature map,” and uses a concrete example before restating the main point.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 8256,
+  "input_tokens_details": {
+   "cache_write_tokens": 8253,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8253
+   }
+  },
+  "output_tokens": 396,
+  "output_tokens_details": {
+   "reasoning_tokens": 332
+  },
+  "total_tokens": 8652
+ }
+}

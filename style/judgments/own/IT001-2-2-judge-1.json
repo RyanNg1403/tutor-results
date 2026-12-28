@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s conversational, step-by-step style: it uses phrases like “mình có,” “Lưu ý nè,” and “Rồi,” and walks through an example before summarizing, much like the transcripts. A is more formally enumerated and densely caveated.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 6111,
+  "input_tokens_details": {
+   "cache_write_tokens": 6108,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 6108
+   }
+  },
+  "output_tokens": 233,
+  "output_tokens_details": {
+   "reasoning_tokens": 156
+  },
+  "total_tokens": 6344
+ }
+}

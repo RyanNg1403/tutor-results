@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer to the lecturer’s step-by-step, conversational style: it uses cues like “cô lấy ví dụ… nè” and “đúng không?”, walks through a concrete example, and ends with a recap. B is also conversational, but is less like the lecturer’s characteristic guided explanation.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 7035,
+  "input_tokens_details": {
+   "cache_write_tokens": 7032,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 7032
+   }
+  },
+  "output_tokens": 339,
+  "output_tokens_details": {
+   "reasoning_tokens": 260
+  },
+  "total_tokens": 7374
+ }
+}

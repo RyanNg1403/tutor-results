@@ -1,0 +1,23 @@
+{
+ "text": "Các em hiểu đơn giản thế này nhé, thuật giải heuristic, hay mình thường gọi là thuật giải kinh nghiệm, là cách tìm lời giải dựa trên những quy tắc gợi ý để đi nhanh về phía đáp án có vẻ tốt. Ví dụ tìm đường, thay vì thử hết mọi con đường, ta ưu tiên hướng có vẻ gần đích hơn. Nhưng lưu ý nha, “có vẻ tốt” không có nghĩa là chắc chắn tốt nhất. Đây là điểm khác cốt lõi với thuật toán tối ưu. Thuật toán tối ưu đặt mục tiêu tìm lời giải tốt nhất theo một tiêu chí đã xác định, và thường phải bảo đảm kết quả đạt tối ưu, nếu bài toán với điều kiện của nó cho phép. Còn heuristic thường đổi sự bảo đảm ấy lấy tốc độ, hoặc giảm tài nguyên tính toán. Nói lại cho rõ: heuristic có thể cho đáp án rất tốt, thậm chí tối ưu, nhưng không cam kết luôn như vậy. Thế nên chọn cách nào còn tùy bài toán, thời gian và mức độ chính xác mình cần.",
+ "words": 185,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 164,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 282,
+   "output_tokens_details": {
+    "reasoning_tokens": 55
+   },
+   "total_tokens": 446
+  }
+ ]
+}

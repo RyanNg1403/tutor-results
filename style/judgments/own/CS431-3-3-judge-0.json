@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer to the lecturer’s repeated, conversational delivery: it uses “Rồi,” “chúng ta,” and “ha,” and restates the relative-versus-absolute position point, much like the transcripts’ repetitions and step-by-step transitions. B is more polished and adds a compact qualification not emphasized in the transcript.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 8654,
+  "input_tokens_details": {
+   "cache_write_tokens": 8651,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8651
+   }
+  },
+  "output_tokens": 433,
+  "output_tokens_details": {
+   "reasoning_tokens": 350
+  },
+  "total_tokens": 9087
+ }
+}

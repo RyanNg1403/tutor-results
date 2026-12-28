@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s repeated “thì…”, step-by-step descriptions of feature maps and convolution rates, and recap of the key idea. A is more polished and uses a leaf-and-tree analogy and carefully signposted clarifications not characteristic of the transcripts.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 12038,
+  "input_tokens_details": {
+   "cache_write_tokens": 12035,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 12035
+   }
+  },
+  "output_tokens": 173,
+  "output_tokens_details": {
+   "reasoning_tokens": 102
+  },
+  "total_tokens": 12211
+ }
+}

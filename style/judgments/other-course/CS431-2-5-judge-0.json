@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer to the lecturer’s repeated, step-by-step style: it restates terms in plain language, uses a concrete example, and flags a point with “lưu ý,” much like the transcripts’ explanations and reminders.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 9875,
+  "input_tokens_details": {
+   "cache_write_tokens": 9872,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 9872
+   }
+  },
+  "output_tokens": 375,
+  "output_tokens_details": {
+   "reasoning_tokens": 312
+  },
+  "total_tokens": 10250
+ }
+}

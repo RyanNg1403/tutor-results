@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, mình lấy một cái mảng nhỏ nha các bạn, chẳng hạn có 4, 5, 8, và mình cần chèn số mới ngay sau số nguyên tố 5. Cái 5 nằm ở vị trí 1, thì vị trí cần chèn là vị trí 2 đó. Bây giờ mình phân biệt mấy trường hợp, chứ không phải cứ thấy số nguyên tố là lấy vị trí cộng một rồi truy cập liền nha. Trường hợp thứ nhất, số nguyên tố nằm trước phần tử cuối, nghĩa là chỉ số của nó nhỏ hơn n trừ một. Khi đó vị trí sau nó vẫn đang có phần tử trong mảng, mình dời các phần tử từ cuối mảng về bên phải, bắt đầu từ cuối, rồi mới ghi số mới vào vị trí i cộng một. Dời từ cuối trước là để không đè mất dữ liệu, các em nhớ chỗ này. Trường hợp thứ hai, số nguyên tố nằm ngay cuối mảng, tức i bằng n trừ một. Khi đó vị trí sau nó là n, mình không được đọc a[i cộng một] như thể chỗ đó đã có phần tử nha, vì đó là vị trí mới, có thể vượt phạm vi phần tử hiện tại. Mình chỉ ghi vào a[n] nếu mảng còn chỗ trống. Còn nếu n đã bằng sức chứa tối đa rồi thì dừng, không chèn được, chứ không cố ghi, coi chừng truy cập vượt khỏi mảng. À, với lại có trường hợp nữa: duyệt hết mà không gặp số nguyên tố thì mình không chèn gì cả. Nên điều kiện duyệt phải kiểm tra i nhỏ hơn n trước, rồi mới đọc a[i]; đừng lỡ đọc phần tử sau cuối. Tóm lại, kiểm tra có số nguyên tố hay không, kiểm tra nó ở giữa hay cuối, rồi kiểm tra sức chứa trước khi ghi, vậy là mình tránh được mấy lỗi vượt mảng đó.",
+ "words": 321,
+ "reads": [
+  {
+   "args": {
+    "class_code": "IT001",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1342,
+   "input_tokens_details": {
+    "cache_write_tokens": 132,
+    "cached_tokens": 1207,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 132
+    }
+   },
+   "output_tokens": 127,
+   "output_tokens_details": {
+    "reasoning_tokens": 90
+   },
+   "total_tokens": 1469
+  },
+  {
+   "input_tokens": 2191,
+   "input_tokens_details": {
+    "cache_write_tokens": 849,
+    "cached_tokens": 1339,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 849
+    }
+   },
+   "output_tokens": 832,
+   "output_tokens_details": {
+    "reasoning_tokens": 411
+   },
+   "total_tokens": 3023
+  }
+ ]
+}

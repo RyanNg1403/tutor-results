@@ -1,0 +1,21 @@
+{
+ "reason": "B matches the lecturer’s spoken, step-by-step style: it addresses “các em,” uses “Rồi” and “Thấy chưa,” and walks through a changing value with a concrete example. The transcripts likewise explain recursion through a stopping case and how the argument changes on each call; A is more polished and formal.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 7965,
+  "input_tokens_details": {
+   "cache_write_tokens": 7962,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 7962
+   }
+  },
+  "output_tokens": 195,
+  "output_tokens_details": {
+   "reasoning_tokens": 112
+  },
+  "total_tokens": 8160
+ }
+}

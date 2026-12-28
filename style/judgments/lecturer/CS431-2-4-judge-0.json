@@ -1,0 +1,21 @@
+{
+ "reason": "A matches the lecturer’s spoken, repetitive explanation, using “Rồi,” defining the two terms through the input-and-response process, and noting the course’s focus on text. B is more neatly structured and adds a new weather-chatbot example and summary style not seen in the transcripts.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 9861,
+  "input_tokens_details": {
+   "cache_write_tokens": 9858,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 9858
+   }
+  },
+  "output_tokens": 228,
+  "output_tokens_details": {
+   "reasoning_tokens": 154
+  },
+  "total_tokens": 10089
+ }
+}

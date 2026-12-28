@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer to the lecturer’s habit of walking through an idea in detail, using repeated “Rồi” transitions, explicit cautions, and a short recap. B is more compact and ends with a punchy takeaway, which is less characteristic of the transcripts.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 12483,
+  "input_tokens_details": {
+   "cache_write_tokens": 12480,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 12480
+   }
+  },
+  "output_tokens": 657,
+  "output_tokens_details": {
+   "reasoning_tokens": 587
+  },
+  "total_tokens": 13140
+ }
+}

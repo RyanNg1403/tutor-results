@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer to the lecturer’s habit of walking through the two roles, explaining the resource mismatch, and then grounding the point with a concrete example. Its spoken setup and transitions also resemble the transcripts’ “Rồi…”, “Tại vì…”, and “Ví dụ…” style.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 10979,
+  "input_tokens_details": {
+   "cache_write_tokens": 10976,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 10976
+   }
+  },
+  "output_tokens": 1022,
+  "output_tokens_details": {
+   "reasoning_tokens": 947
+  },
+  "total_tokens": 12001
+ }
+}

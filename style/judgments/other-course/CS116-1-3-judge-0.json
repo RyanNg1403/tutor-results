@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely matches the lecturer’s habit of stepping through an idea with “Rồi” and “chúng ta,” then using a simple visual example and a short recap. The transcripts repeatedly explain feature-map activations by comparing concrete image patterns; B leans more on a checklist of diagnostic tests.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 8701,
+  "input_tokens_details": {
+   "cache_write_tokens": 8698,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8698
+   }
+  },
+  "output_tokens": 792,
+  "output_tokens_details": {
+   "reasoning_tokens": 715
+  },
+  "total_tokens": 9493
+ }
+}

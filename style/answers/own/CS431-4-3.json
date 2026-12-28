@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, ở đây có hai con số, chúng ta tách ra nhìn từng cái nha. 300D, tức là 300 chiều, nghĩa là mỗi từ được biểu diễn bằng một vector có 300 số. Ví dụ, một từ bất kỳ trong từ điển của mình thì sẽ có 300 giá trị để mô hình học các đặc điểm của từ đó. Rồi, một triệu thì thường nói đến số lượng từ trong bộ từ vựng, tức là có khoảng một triệu từ khác nhau được biểu diễn. Như vậy, nếu mỗi từ có một vector 300 chiều, mình có khoảng một triệu vector, tương đương 300 triệu giá trị số trong ma trận biểu diễn.",
+ "words": 114,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1470,
+   "input_tokens_details": {
+    "cache_write_tokens": 129,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 129
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1505
+  },
+  {
+   "input_tokens": 2099,
+   "input_tokens_details": {
+    "cache_write_tokens": 629,
+    "cached_tokens": 1467,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 629
+    }
+   },
+   "output_tokens": 362,
+   "output_tokens_details": {
+    "reasoning_tokens": 212
+   },
+   "total_tokens": 2461
+  }
+ ]
+}

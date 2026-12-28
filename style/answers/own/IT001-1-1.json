@@ -1,0 +1,48 @@
+{
+ "text": "Rồi các em, tên định danh trong C++ là cái tên mình đặt cho những đối tượng trong chương trình, chẳng hạn như biến, hàm hay lớp, để mình gọi và sử dụng nó. Ví dụ mình viết `int diem;` thì `diem` là tên định danh đó. Khi đặt tên, lưu ý nè, tên chỉ gồm chữ cái, chữ số và dấu gạch dưới; ký tự đầu tiên phải là chữ cái hoặc dấu gạch dưới, không được bắt đầu bằng chữ số. Nghĩa là `diem1` hợp lệ, còn `1diem` thì không. Tên cũng không được có khoảng trắng hay ký tự đặc biệt như dấu chấm, và không được trùng với từ khóa của C++, ví dụ `int`, `if`. À, C++ phân biệt chữ hoa với chữ thường, nên `diem` với `Diem` là hai tên khác nhau. Mình nên chọn tên có ý nghĩa, dễ đọc nha.",
+ "words": 148,
+ "reads": [
+  {
+   "args": {
+    "class_code": "IT001",
+    "aspect": "terminology",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1337,
+   "input_tokens_details": {
+    "cache_write_tokens": 127,
+    "cached_tokens": 1207,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 127
+    }
+   },
+   "output_tokens": 32,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1369
+  },
+  {
+   "input_tokens": 2059,
+   "input_tokens_details": {
+    "cache_write_tokens": 722,
+    "cached_tokens": 1334,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 722
+    }
+   },
+   "output_tokens": 428,
+   "output_tokens_details": {
+    "reasoning_tokens": 216
+   },
+   "total_tokens": 2487
+  }
+ ]
+}

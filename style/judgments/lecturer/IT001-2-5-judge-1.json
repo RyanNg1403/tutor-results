@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer: the lecturer often organizes examples by application category and uses phrasing like “mình có” and “ví dụ,” as in the C++ applications list. B also connects game development to C++ being close to hardware, echoing the lecturer’s explanation of that advantage; A instead gives a more extended, conversational game scenario and caveats not seen in the transcripts.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 5963,
+  "input_tokens_details": {
+   "cache_write_tokens": 5960,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5960
+   }
+  },
+  "output_tokens": 233,
+  "output_tokens_details": {
+   "reasoning_tokens": 139
+  },
+  "total_tokens": 6196
+ }
+}

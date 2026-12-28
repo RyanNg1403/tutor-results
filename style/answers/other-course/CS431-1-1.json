@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, chúng ta đi từng bước nha. Ở đây encoder đã tạo ra một trạng thái ẩn cho mỗi vị trí của câu đầu vào, tức là mỗi trạng thái giữ một phần thông tin về từ đó và ngữ cảnh xung quanh. Khi decoder đang tạo từ ở bước \\(t\\), nó lấy trạng thái hiện tại của mình, gọi là \\(h_t\\), để hỏi: trong các vị trí đầu vào này, vị trí nào hữu ích nhất ngay lúc này? Đầu tiên, mình tính điểm tương đồng giữa \\(h_t\\) và từng trạng thái encoder \\(h_i\\), được gọi là điểm attention \\(e_{t,i}\\). Cách tính điểm có thể khác nhau, nhưng ý chính là đo mức liên quan. Tiếp theo, đưa các điểm đó qua softmax để có trọng số \\(\\alpha_{t,i}\\); các trọng số đều không âm và cộng lại bằng một. Ví dụ, nếu decoder sắp dịch một từ cần thông tin ở cuối câu, vị trí cuối có thể được gán trọng số cao hơn. Rồi thì vector ngữ cảnh \\(c_t\\) được tính bằng cách nhân từng trạng thái encoder với trọng số tương ứng, sau đó cộng tất cả lại: \\(c_t=\\sum_i \\alpha_{t,i}h_i\\). Nói nôm na, đó là bản tóm tắt đầu vào có chọn lọc cho riêng bước này, chứ không phải một vector cố định dùng mãi. Cuối cùng, chúng ta ghép \\(c_t\\) với trạng thái decoder \\(h_t\\), thường đưa qua một lớp biến đổi như tanh rồi lớp tuyến tính và softmax. Kết quả là phân phối xác suất trên các từ có thể phát ra tiếp theo. Như vậy, decoder dùng cái mình đang định nói cùng thông tin đầu vào mà attention vừa chọn ra.",
+ "words": 280,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1582,
+   "input_tokens_details": {
+    "cache_write_tokens": 124,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 124
+    }
+   },
+   "output_tokens": 106,
+   "output_tokens_details": {
+    "reasoning_tokens": 69
+   },
+   "total_tokens": 1688
+  },
+  {
+   "input_tokens": 2290,
+   "input_tokens_details": {
+    "cache_write_tokens": 708,
+    "cached_tokens": 1579,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 708
+    }
+   },
+   "output_tokens": 657,
+   "output_tokens_details": {
+    "reasoning_tokens": 265
+   },
+   "total_tokens": 2947
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "text": "Các em hiểu đơn giản thế này nhé, enum, hay kiểu liệt kê, là cách mình gom một số giá trị có ý nghĩa thành một nhóm tên cố định. Thay vì trong chương trình cứ dùng số 0, số 1, số 2 rồi phải nhớ mỗi số là trạng thái gì, mình đặt tên cho chúng, chẳng hạn trạng thái đơn hàng là chờ xử lý, đang giao, đã nhận. Như vậy code dễ đọc hơn, và mình cũng hạn chế nhầm lẫn. Trong khai báo enum, người lập trình quy định những tên trạng thái được phép dùng; các tên này thường gọi là phần tử của enum. Ví dụ, ta khai báo enum TrangThai gồm ChoXuLy, DangGiao, DaNhan. Còn giá trị của từng tên thì thế nào? Với enum kiểu C thông thường, nếu không ghi số cụ thể, phần tử đầu tiên nhận giá trị 0, phần tử tiếp theo là 1, rồi cứ tăng dần từng đơn vị. Tức là trong ví dụ này, ChoXuLy là 0, DangGiao là 1, DaNhan là 2. Nhưng mình cũng có thể gán số rõ ràng, ví dụ ChoXuLy bằng 10, DangGiao bằng 20. Khi đã gán một giá trị, phần tử đứng sau, nếu không ghi riêng, thường lấy giá trị tiếp theo, tức là 21. Các em nhớ giúp thầy chỗ này: tên trạng thái do người lập trình đặt, còn giá trị có thể được tự tăng theo quy tắc mặc định hoặc được chỉ định cụ thể. Dù dùng cách nào, hãy chọn tên rõ nghĩa và thống nhất, để khi đọc chương trình, mình biết trạng thái đang nói tới là gì.",
+ "words": 278,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 162,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 507,
+   "output_tokens_details": {
+    "reasoning_tokens": 136
+   },
+   "total_tokens": 669
+  }
+ ]
+}

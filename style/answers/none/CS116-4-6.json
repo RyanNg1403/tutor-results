@@ -1,0 +1,23 @@
+{
+ "text": "Rồi, khi mình đánh giá mô hình mà lại dùng chính dữ liệu huấn luyện để kiểm tra độ chính xác thì cần cảnh giác điều gì? Cái bẫy lớn nhất là mình có thể thấy con số rất cao, thậm chí gần như hoàn hảo, nhưng con số đó chưa chắc nói lên mô hình làm tốt với dữ liệu mới đâu nhé. Vì mô hình đã nhìn thấy những ví dụ ấy trong lúc học rồi; nó có thể ghi nhớ, hoặc điều chỉnh rất sát theo các trường hợp đó. Nói cách khác, mình đang hỏi mô hình về bài mà nó đã luyện, chứ chưa phải bài mới. À, nếu mô hình quá khớp dữ liệu huấn luyện thì tình trạng này càng rõ: trên dữ liệu cũ thì đúng nhiều, nhưng gặp dữ liệu chưa từng thấy lại sai đáng kể. Cho nên, độ chính xác đo trên tập huấn luyện thường lạc quan quá mức, không phản ánh tốt khả năng khái quát hóa. Mình cần tách dữ liệu ra: một phần để huấn luyện, phần khác để đánh giá, như tập kiểm định hoặc tập kiểm tra. Và nhớ nhé, tập kiểm tra cuối cùng nên được giữ riêng, đừng cứ xem kết quả rồi quay lại chỉnh mô hình nhiều lần, vì như vậy mình cũng dần “học” theo tập đó. Nếu dữ liệu ít, có thể dùng kiểm định chéo để ước lượng ổn định hơn. Vậy nên, con số đẹp trên dữ liệu huấn luyện chỉ là dấu hiệu tham khảo, không phải bằng chứng rằng mô hình sẽ làm tốt ngoài thực tế.",
+ "words": 274,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 167,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 443,
+   "output_tokens_details": {
+    "reasoning_tokens": 102
+   },
+   "total_tokens": 610
+  }
+ ]
+}

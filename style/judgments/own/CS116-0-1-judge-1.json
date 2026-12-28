@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely echoes the lecturer’s conversational, step-by-step style: it opens by restating the question, uses transitions like “Rồi” and clarifying restatements such as “Tức là,” and mixes technical terms with informal phrasing as the transcripts do.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 8145,
+  "input_tokens_details": {
+   "cache_write_tokens": 8142,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8142
+   }
+  },
+  "output_tokens": 232,
+  "output_tokens_details": {
+   "reasoning_tokens": 160
+  },
+  "total_tokens": 8377
+ }
+}

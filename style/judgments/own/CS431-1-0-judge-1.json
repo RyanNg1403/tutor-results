@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s repeated “Rồi” transitions, rhetorical questions, and step-by-step explanation that restates a point before drawing the conclusion. A is more polished and adds several caveats and extensions that are less characteristic of the transcripts.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 8572,
+  "input_tokens_details": {
+   "cache_write_tokens": 8569,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8569
+   }
+  },
+  "output_tokens": 434,
+  "output_tokens_details": {
+   "reasoning_tokens": 366
+  },
+  "total_tokens": 9006
+ }
+}

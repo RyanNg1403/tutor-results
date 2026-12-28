@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s conversational Vietnamese style: it steps through a small example with “Rồi,” “nè,” and a check-in question, then restates the address/value distinction, much like the transcripts’ memory-layout walkthroughs.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 14319,
+  "input_tokens_details": {
+   "cache_write_tokens": 14316,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 14316
+   }
+  },
+  "output_tokens": 224,
+  "output_tokens_details": {
+   "reasoning_tokens": 157
+  },
+  "total_tokens": 14543
+ }
+}

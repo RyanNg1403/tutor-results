@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely matches the lecturer’s habit of walking through the same kind of example step by step, with repeated “thì” and “mình” phrasing and references to successive function calls. B is more neatly structured and introduces a concise general distinction between scope and lifetime, which is less characteristic of the transcripts.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 6156,
+  "input_tokens_details": {
+   "cache_write_tokens": 6153,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 6153
+   }
+  },
+  "output_tokens": 204,
+  "output_tokens_details": {
+   "reasoning_tokens": 123
+  },
+  "total_tokens": 6360
+ }
+}

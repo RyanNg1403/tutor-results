@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely matches the lecturer’s habit of walking through a code example step by step, addressing “mình/các bạn,” and repeating the point in colloquial terms. B uses a more polished sequence of contrasts and hypotheticals that is less characteristic of the transcripts.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 6269,
+  "input_tokens_details": {
+   "cache_write_tokens": 6266,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 6266
+   }
+  },
+  "output_tokens": 300,
+  "output_tokens_details": {
+   "reasoning_tokens": 228
+  },
+  "total_tokens": 6569
+ }
+}

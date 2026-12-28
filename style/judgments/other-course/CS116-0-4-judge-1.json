@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s spoken teaching rhythm: it repeatedly uses “Rồi,” pauses to unpack a term with “nghĩa là sao?”, and restates the shared-versus-specific distinction in a recap. The lecturer often explains ideas through these repetitions and step-by-step elaborations, whereas A is more polished and compressed.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 8249,
+  "input_tokens_details": {
+   "cache_write_tokens": 8246,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8246
+   }
+  },
+  "output_tokens": 478,
+  "output_tokens_details": {
+   "reasoning_tokens": 393
+  },
+  "total_tokens": 8727
+ }
+}

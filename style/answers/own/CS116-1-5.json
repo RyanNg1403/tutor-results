@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, trong đánh giá mô hình, khi mình nói variance thấp, tức là phương sai thấp, thì các bạn hiểu đơn giản là: mình thay đổi tập dữ liệu, hoặc chia dữ liệu thành những tập train, tập kiểm tra khác nhau, thì kết quả của cái mô hình không dao động quá nhiều. Ở đây, ví dụ như lần này mô hình đạt điểm khá tốt, lần sau cũng gần mức đó, chứ không phải lúc rất cao, lúc lại tụt xuống thấp. Đó là cái biểu hiện về độ ổn định, đúng không? Mô hình không bị phụ thuộc quá mạnh vào một cách chia dữ liệu cụ thể, nên thường có khả năng khái quát hóa tốt hơn, tức là khi gặp dữ liệu mới, chưa thấy trước đó, thì kết quả cũng ít bất ngờ hơn. Nhưng lưu ý, variance thấp không có nghĩa là mô hình chắc chắn chính xác. Tại vì sao? Mô hình có thể ổn định nhưng lại sai một cách ổn định, ví dụ như dự đoán điểm số của mọi bạn đều thấp hơn thực tế. Khi đó mình còn phải xem thêm bias, tức là độ lệch, và các chỉ số đánh giá phù hợp. Ngược lại, variance cao thì kết quả thay đổi nhiều theo tập dữ liệu, thường là dấu hiệu mô hình đang học quá sát dữ liệu train, có thể overfitting. Như vậy thì variance thấp nói rằng mô hình ổn định hơn khi dữ liệu thay đổi, và thường hỗ trợ khái quát hóa, chứ mình không kết luận chất lượng chỉ từ một con số đó.",
+ "words": 273,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1593,
+   "input_tokens_details": {
+    "cache_write_tokens": 135,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 135
+    }
+   },
+   "output_tokens": 95,
+   "output_tokens_details": {
+    "reasoning_tokens": 58
+   },
+   "total_tokens": 1688
+  },
+  {
+   "input_tokens": 2290,
+   "input_tokens_details": {
+    "cache_write_tokens": 697,
+    "cached_tokens": 1590,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 697
+    }
+   },
+   "output_tokens": 477,
+   "output_tokens_details": {
+    "reasoning_tokens": 138
+   },
+   "total_tokens": 2767
+  }
+ ]
+}

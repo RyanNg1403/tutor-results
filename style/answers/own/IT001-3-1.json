@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, các em để ý cái thứ tự của tham số nha. Khi mình khai báo hàm có tham số mặc định, những tham số có giá trị mặc định phải nằm về phía bên phải, và một khi đã bắt đầu có tham số mặc định rồi thì các tham số đứng sau nó cũng phải có mặc định. Ví dụ mình viết `void inSo(int a, int b = 10, int c = 20)` thì hợp lệ đó: `a` bắt buộc phải truyền vào, còn `b`, `c` thì có thể dùng giá trị mặc định. Nhưng nếu mình viết `void inSo(int a = 5, int b)` thì không hợp lệ, tại vì `a` đã có mặc định rồi mà `b` lại chưa có. Cái lý do là khi gọi hàm, đối số được truyền theo thứ tự từ trái qua phải, cho nên là nếu mình bỏ qua một tham số ở giữa thì chương trình không biết đối số tiếp theo mình muốn gán cho tham số nào. Nghĩa là, nói gọn lại, tham số bắt buộc đặt trước, tham số mặc định đặt sau, ha. Nếu muốn đổi giá trị của `c` thì mình vẫn phải truyền giá trị cho `b` trước nó, đúng không? Vậy nhớ nguyên tắc này là khai báo hợp lệ.",
+ "words": 218,
+ "reads": [
+  {
+   "args": {
+    "class_code": "IT001",
+    "aspect": "way_of_explaining",
+    "limit": 3
+   },
+   "returned": 3
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1342,
+   "input_tokens_details": {
+    "cache_write_tokens": 132,
+    "cached_tokens": 1207,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 132
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1377
+  },
+  {
+   "input_tokens": 1846,
+   "input_tokens_details": {
+    "cache_write_tokens": 504,
+    "cached_tokens": 1339,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 504
+    }
+   },
+   "output_tokens": 515,
+   "output_tokens_details": {
+    "reasoning_tokens": 230
+   },
+   "total_tokens": 2361
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely echoes the lecturer’s conversational, step-by-step delivery: it opens with “Rồi,” walks through a concrete example, then restates how the results narrow the search and adds a caveat about basic Grid Search. The transcripts use similar transitions, examples, and repeated explanations.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 8978,
+  "input_tokens_details": {
+   "cache_write_tokens": 8975,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8975
+   }
+  },
+  "output_tokens": 809,
+  "output_tokens_details": {
+   "reasoning_tokens": 734
+  },
+  "total_tokens": 9787
+ }
+}

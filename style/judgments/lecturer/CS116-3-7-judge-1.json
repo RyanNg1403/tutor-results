@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer: it follows the lecturer’s step-by-step lab narration, repeatedly using transitions like “Rồi” and “thì ở đây” while walking through preprocessing, parameter search, and testing. A is more polished and adds broader cautions and examples not characteristic of these transcripts.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 12089,
+  "input_tokens_details": {
+   "cache_write_tokens": 12086,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 12086
+   }
+  },
+  "output_tokens": 191,
+  "output_tokens_details": {
+   "reasoning_tokens": 116
+  },
+  "total_tokens": 12280
+ }
+}

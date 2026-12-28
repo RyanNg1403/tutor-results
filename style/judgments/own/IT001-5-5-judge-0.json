@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely matches the lecturer’s conversational, step-by-step style: it walks through the indices and addresses, then restates the key point with a casual prompt (“Thấy chưa?”), much like the lecturer’s repeated clarifications and guided examples in the transcripts. B is more polished and analogy-led.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 15358,
+  "input_tokens_details": {
+   "cache_write_tokens": 15355,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 15355
+   }
+  },
+  "output_tokens": 532,
+  "output_tokens_details": {
+   "reasoning_tokens": 454
+  },
+  "total_tokens": 15890
+ }
+}

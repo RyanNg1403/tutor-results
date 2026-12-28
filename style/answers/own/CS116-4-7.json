@@ -1,0 +1,23 @@
+{
+ "text": "Rồi, khi dùng cái Wrapper để chọn đặc trưng, thì các bạn lưu ý cái nhược điểm đầu tiên là tốn thời gian và tài nguyên, tại vì với mỗi cái tập đặc trưng khác nhau thì mình lại phải train, rồi đánh giá cái mô hình, mà số tổ hợp thì có thể rất lớn. Ví dụ có nhiều cột dữ liệu, mình thử thêm, thử bỏ từng cột, thì số lần chạy tăng lên nhanh lắm. Rồi, cái thứ hai là kết quả phụ thuộc vào cái mô hình và cái thước đo mình chọn. Tức là dùng mô hình này có thể chọn ra một nhóm đặc trưng, đổi sang mô hình khác thì nhóm đó có thể khác, đúng không? Với lại, nếu mình dùng cách tìm kiếm tham lam, như thêm từng đặc trưng một, thì mình có thể dừng ở một nhóm khá tốt mà chưa chắc là nhóm tốt nhất toàn cục. Còn một ý rất quan trọng là Wrapper thử rất nhiều nhóm trên cùng dữ liệu đánh giá, nên có thể vô tình chọn nhóm hợp với dữ liệu đó quá mức, tức là overfitting. Lưu ý, mình chỉ chọn đặc trưng bên trong dữ liệu train, không được nhìn cả tập dữ liệu trước khi chia, vì như vậy bị rò rỉ dữ liệu. Cuối cùng thì nên đánh giá lại trên dữ liệu độc lập, ha.",
+ "words": 237,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 1581,
+   "input_tokens_details": {
+    "cache_write_tokens": 123,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 123
+    }
+   },
+   "output_tokens": 645,
+   "output_tokens_details": {
+    "reasoning_tokens": 351
+   },
+   "total_tokens": 2226
+  }
+ ]
+}

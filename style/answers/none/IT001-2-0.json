@@ -1,0 +1,23 @@
+{
+ "text": "Các em hình dung thế này nhé, một biến cục bộ bình thường thì mỗi lần mình gọi hàm, nó được tạo ra khi hàm bắt đầu chạy, thường nằm trong vùng nhớ dành cho lời gọi hàm đó. Đến khi hàm kết thúc thì vùng nhớ ấy được thu hồi, nên giá trị của biến không còn được giữ lại theo cách mình mong đợi. Còn nếu mình khai báo biến đó với từ khóa static, thì khoan, phạm vi sử dụng của nó vẫn chỉ nằm trong hàm thôi, nhưng thời gian tồn tại của nó lại khác. Nó được cấp chỗ trong bộ nhớ cho suốt thời gian chương trình chạy, chứ không mất đi khi hàm kết thúc. Vì vậy, lần gọi sau, hàm lại dùng đúng biến đó, đúng ô nhớ đó, nên giá trị lần trước vẫn còn. Ví dụ hàm có static int dem = 0, mỗi lần chạy dem++, thì lần đầu dem thành 1, hàm kết thúc, nhưng dem vẫn còn là 1. Lần kế tiếp vào hàm, nó không khởi tạo lại về 0 đâu nhé; nó tiếp tục từ 1 rồi tăng thành 2. Chỗ này dễ nhầm: biến vẫn là biến cục bộ vì chỉ có thể gọi tên nó trong hàm, nhưng tuổi thọ của nó dài hơn một lần gọi hàm. Và phần khởi tạo ban đầu cũng chỉ diễn ra một lần, không phải mỗi lần hàm chạy. Nói gọn lại, phạm vi quyết định mình dùng được biến ở đâu, còn thời gian tồn tại quyết định biến sống bao lâu. Hai khái niệm này khác nhau.",
+ "words": 273,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 170,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 426,
+   "output_tokens_details": {
+    "reasoning_tokens": 75
+   },
+   "total_tokens": 596
+  }
+ ]
+}

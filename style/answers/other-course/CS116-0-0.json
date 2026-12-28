@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, mình cùng nhìn câu hỏi này từ đầu ha: vì sao bỏ bớt đặc trưng dư thừa hoặc nhiễu lại có thể giúp mô hình dự đoán tốt hơn? Chúng ta cứ hình dung mình đang dự đoán một khách hàng có trả được khoản vay hay không. Những thông tin như thu nhập, số tiền nợ, lịch sử trả nợ có thể thật sự liên quan. Nhưng nếu mình đưa thêm mã khách hàng, một dãy số chỉ để nhận diện từng người, thì dãy số đó thường chẳng nói lên khả năng trả nợ. Nó chỉ làm dữ liệu có thêm một cột, chứ không thêm thông tin hữu ích. Còn đặc trưng dư thừa là sao? Nghĩa là sao? Là một cái đặc trưng gần như lặp lại điều mà đặc trưng khác đã nói rồi, ví dụ thu nhập hằng tháng với thu nhập hằng năm sau khi quy đổi. Mô hình nhìn cả hai, đôi khi lại tưởng hai tín hiệu ấy quan trọng gấp đôi, hoặc bị rối khi chúng hơi khác nhau vì sai số đo.\n\nRồi, đặc trưng nhiễu thì giống như mình đang cố nghe một người nói giữa tiếng ồn. Tín hiệu thật vẫn ở đó, nhưng mô hình phải xử lý thêm những thứ ngẫu nhiên, có khi chỉ vô tình trùng với nhãn trong tập huấn luyện. Nếu mô hình đủ phức tạp, nó có thể học luôn mấy cái trùng hợp đó. Ví dụ, trong tập dữ liệu nhỏ, những khách hàng có mã kết thúc bằng số 7 tình cờ trả nợ đúng hạn nhiều hơn. Mô hình có thể bám vào quy luật giả này. Rồi đem sang khách hàng mới, cái quy luật đó không còn đúng nữa. Như vậy, mô hình nhớ chi tiết của dữ liệu huấn luyện, chứ chưa học được mối liên hệ thật; đó chính là overfitting, tức là quá khớp.\n\nKhi bỏ các cột vô ích, mình giảm số lượng tín hiệu giả để mô hình phải cân nhắc. Thường thì bài toán gọn hơn, ranh giới dự đoán ít bị kéo theo những dao động ngẫu nhiên, và dự đoán trên dữ liệu mới ổn định hơn. Có thể độ chính xác trên tập huấn luyện giảm một chút, nhưng điều mình quan tâm là tập validation hoặc tập kiểm tra có tốt hơn không. Lưu ý là không phải cứ xóa càng nhiều đặc trưng thì càng hay. Nếu xóa nhầm một đặc trưng thật sự quan trọng, mình làm mất thông tin và kết quả có thể tệ đi.\n\nRồi, tóm lại, chúng ta loại bớt đặc trưng dư thừa hoặc nhiễu để giữ tín hiệu liên quan, giảm cơ hội mô hình học nhầm những trùng hợp trong dữ liệu huấn luyện, từ đó hạn chế overfitting và có cơ hội dự đoán chính xác hơn trên dữ liệu mới. Các bạn nhớ kiểm tra bằng validation, chứ đừng chỉ nhìn điểm trên tập train nha.",
+ "words": 503,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "examples_and_analogies",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1473,
+   "input_tokens_details": {
+    "cache_write_tokens": 1470,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 1470
+    }
+   },
+   "output_tokens": 138,
+   "output_tokens_details": {
+    "reasoning_tokens": 101
+   },
+   "total_tokens": 1611
+  },
+  {
+   "input_tokens": 2283,
+   "input_tokens_details": {
+    "cache_write_tokens": 810,
+    "cached_tokens": 1470,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 810
+    }
+   },
+   "output_tokens": 988,
+   "output_tokens_details": {
+    "reasoning_tokens": 333
+   },
+   "total_tokens": 3271
+  }
+ ]
+}

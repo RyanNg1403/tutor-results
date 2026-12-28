@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, mình nhắc lại chỗ này một chút nha. Positional embedding dạng sin, tức là mã hóa vị trí bằng các hàm sin và cos, có cái ưu điểm là mình tính được vị trí kể cả khi chuỗi dài hơn, không phải học sẵn một vector riêng cho từng vị trí. Nhưng lưu ý là hỗ trợ chuỗi dài không có nghĩa là mô hình chắc chắn hiểu tốt mọi vị trí mới. Đây là điểm cần phân biệt. Vì các giá trị sin, cos được tạo theo một công thức cố định, chúng không tự điều chỉnh theo dữ liệu hay theo bài toán của mình. Rồi, nếu mô hình lúc huấn luyện chỉ gặp các chuỗi ngắn, khi đem qua chuỗi dài hơn thì nó phải xử lý những tổ hợp vị trí mà trước đó chưa gặp; khả năng tổng quát hóa có thể kém, dù mình tính được positional embedding ở đó. Thêm nữa, khoảng cách giữa các vị trí không phải lúc nào cũng được mô hình sử dụng hiệu quả chỉ nhờ mình cộng embedding vào biểu diễn từ. Nói cách khác, công thức cho mình mã vị trí, chứ không bảo đảm mô hình suy luận vị trí chính xác. Như vậy, hạn chế cần nhớ là mã sin cố định, không học thích nghi, và khả năng chạy trên chuỗi dài hơn không đồng nghĩa hiệu năng trên chuỗi dài sẽ tốt.",
+ "words": 241,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "emphasis",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1469,
+   "input_tokens_details": {
+    "cache_write_tokens": 128,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 128
+    }
+   },
+   "output_tokens": 32,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1501
+  },
+  {
+   "input_tokens": 2093,
+   "input_tokens_details": {
+    "cache_write_tokens": 624,
+    "cached_tokens": 1466,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 624
+    }
+   },
+   "output_tokens": 581,
+   "output_tokens_details": {
+    "reasoning_tokens": 287
+   },
+   "total_tokens": 2674
+  }
+ ]
+}

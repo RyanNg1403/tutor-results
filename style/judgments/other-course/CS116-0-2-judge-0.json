@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely matches the lecturer’s repeated “Rồi” transitions, step-by-step contrasts, and rhetorical clarification (“Nghĩa là sao? Tức là…”); it also ends with a recap, as the transcripts often do.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 8160,
+  "input_tokens_details": {
+   "cache_write_tokens": 8157,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8157
+   }
+  },
+  "output_tokens": 399,
+  "output_tokens_details": {
+   "reasoning_tokens": 334
+  },
+  "total_tokens": 8559
+ }
+}

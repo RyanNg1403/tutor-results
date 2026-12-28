@@ -1,0 +1,1 @@
+{"summary": "Show why right shifts for insertion start at the far end. Move 1 first, then 3, then 5, and insert 6 in the space you’ve opened."}

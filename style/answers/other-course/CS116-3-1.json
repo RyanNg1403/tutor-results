@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, đầu tiên mình xem vấn đề là gì nha. Khi convolution, tức là phép tích chập, trượt một cái kernel trên ảnh đầu vào để tạo ra feature map, tức là bản đồ đặc trưng. Nếu mình không thêm gì xung quanh ảnh, thì kernel chỉ đặt được ở những vị trí nó nằm trọn bên trong ảnh. Rồi, mỗi lần trượt vào trong như vậy, kích thước chiều cao và chiều rộng của đầu ra thường nhỏ hơn đầu vào. Ví dụ ảnh có kích thước 5 nhân 5, kernel 3 nhân 3, stride bằng 1, thì ở mỗi chiều mình chỉ đặt kernel được 3 vị trí thôi, nên đầu ra là 3 nhân 3. Như vậy, qua nhiều lớp convolution, kích thước cứ giảm dần; các bạn có thể mất thông tin ở vùng rìa, mà đầu ra nhỏ đi thì cũng khó giữ được kích thước như mình mong muốn, đúng không?\n\nRồi, padding giải quyết chuyện đó bằng cách thêm một cái viền xung quanh ảnh đầu vào trước khi tích chập. Với zero-padding thì viền đó được lấp bằng các số 0. Nghĩa là mình không sửa nội dung ảnh ban đầu, mà thêm các giá trị 0 ở ngoài biên để kernel còn có thể trượt qua những vị trí sát cạnh. Ví dụ ảnh 5 nhân 5, kernel 3 nhân 3, stride bằng 1, nếu thêm một lớp số 0 quanh ảnh, thì ảnh sau padding thành 7 nhân 7. Rồi kernel 3 nhân 3 trượt trên ảnh đã mở rộng, tạo ra đầu ra 5 nhân 5. Như vậy, đầu ra giữ được kích thước không gian như ảnh ban đầu.\n\nTại sao lại là thêm một lớp? Với kernel 3 nhân 3, mình thêm một pixel ở mỗi phía, tức là padding bằng 1. Công thức kích thước đầu ra là lấy kích thước đầu vào cộng hai lần padding, trừ kích thước kernel, chia cho stride, rồi cộng 1. Khi stride bằng 1 và kernel có kích thước lẻ, mình thường chọn padding bằng một nửa kích thước kernel trừ 1, chẳng hạn kernel 5 nhân 5 thì padding bằng 2. Rồi, lưu ý là giữ nguyên kích thước không phải lúc nào cũng tự xảy ra: còn phụ thuộc kernel, stride và padding. Tóm lại, zero-padding thêm số 0 quanh biên để kernel xử lý được vùng rìa và, trong cấu hình phù hợp, giữ kích thước đầu ra.",
+ "words": 412,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "way_of_explaining",
+    "limit": 4
+   },
+   "returned": 4
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1473,
+   "input_tokens_details": {
+    "cache_write_tokens": 132,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 132
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1508
+  },
+  {
+   "input_tokens": 1997,
+   "input_tokens_details": {
+    "cache_write_tokens": 524,
+    "cached_tokens": 1470,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 524
+    }
+   },
+   "output_tokens": 799,
+   "output_tokens_details": {
+    "reasoning_tokens": 245
+   },
+   "total_tokens": 2796
+  }
+ ]
+}

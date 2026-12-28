@@ -1,0 +1,23 @@
+{
+ "text": "Ừm, các em hình dung mình có một tấm ảnh, rồi dùng convolution, tức là cái bộ lọc, trượt qua ảnh để tạo ra đầu ra nhé. Vấn đề đầu tiên là nếu không thêm padding, bộ lọc chỉ đặt được ở những vị trí mà nó nằm trọn bên trong ảnh. Thành ra kích thước đầu ra thường nhỏ hơn kích thước đầu vào. Ví dụ, ảnh rộng mười đơn vị, bộ lọc rộng ba đơn vị, stride bằng một, thì đầu ra rộng tám đơn vị thôi. Nói cách khác, mỗi lần convolution như vậy mình lại mất bớt phần kích thước ở rìa. Nếu xếp nhiều lớp convolution liên tiếp, đầu ra cứ nhỏ dần, nhỏ dần, và mình cũng có thể mất thông tin ở vùng biên. Đó là vấn đề padding giải quyết: mình thêm một lớp, hay vài lớp, xung quanh ảnh trước khi áp dụng bộ lọc, để bộ lọc có chỗ đặt thêm ở gần mép và để điều chỉnh kích thước đầu ra. Thường gặp nhất là zero-padding, tức là những vị trí mới thêm vào được điền số không. Ví dụ nhé, bộ lọc ba nhân ba, stride một: nếu mình thêm một hàng số không phía trên và dưới, rồi một cột số không bên trái và phải, thì đầu ra sẽ giữ nguyên chiều cao và chiều rộng như đầu vào. Tại sao? Vì bộ lọc ba nhân ba cần thêm một ô đệm ở mỗi phía; phần cộng thêm đó bù lại phần kích thước vốn bị mất khi bộ lọc trượt. Tổng quát hơn, với stride bằng một và bộ lọc có kích thước lẻ, chẳng hạn ba hoặc năm, ta chọn padding ở mỗi phía bằng một nửa kích thước bộ lọc trừ một, là có thể giữ nguyên kích thước. À, lưu ý một chút: nếu stride lớn hơn một thì đầu ra vẫn thường nhỏ đi, dù có padding; không phải cứ thêm số không là tự động giữ nguyên mọi kích thước đâu. Tóm lại, padding giúp mình kiểm soát kích thước đầu ra, còn zero-padding là cách làm đơn giản nhất để giữ nguyên kích thước trong trường hợp phù hợp.",
+ "words": 370,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 170,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 745,
+   "output_tokens_details": {
+    "reasoning_tokens": 265
+   },
+   "total_tokens": 915
+  }
+ ]
+}

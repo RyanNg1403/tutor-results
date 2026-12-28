@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, nếu hỏi trong DeepLabV3 có ý tưởng nào cần chú ý nhất, thì mình sẽ nhấn mạnh một cái ý tưởng là atrous convolution, hay còn gọi là dilated convolution, tức là tích chập có giãn, và cách nó được gom lại trong ASPP, tức là Atrous Spatial Pyramid Pooling. Rồi, nghe tên hơi dài một chút, nhưng mình đi từng bước ha. Bài toán ở đây là ảnh phân đoạn, chúng ta cần biết từng vùng ảnh thuộc về lớp nào, đúng không? Mà trong ảnh có đối tượng to, đối tượng nhỏ, rồi một vật có thể nằm gần hay xa. Nếu chỉ nhìn một phạm vi hẹp thì mình dễ thấy chi tiết nhỏ nhưng bỏ lỡ ngữ cảnh; còn nhìn phạm vi rộng quá thì lại có thể mất các chi tiết biên.\n\nRồi, atrous convolution xử lý một phần chuyện đó. Tích chập bình thường lấy các điểm lân cận trong feature map. Còn convolution có giãn thì chèn khoảng cách giữa các điểm lấy mẫu, tức là kernel nhìn ra một vùng rộng hơn, nhưng không nhất thiết phải tăng kích thước kernel hay giảm độ phân giải của feature map. Hiểu nôm na là mình giữ lại lưới đang có, nhưng cho mỗi phép tích chập nhìn xa hơn một chút. Rồi, lưu ý là dilation rate, tức là mức giãn, quyết định phạm vi nhìn; rate càng khác nhau thì vùng ngữ cảnh mỗi nhánh nắm được cũng khác nhau.\n\nVà đây là phần rất quan trọng: ASPP không chọn một rate duy nhất rồi hy vọng nó hợp với mọi vật. Nó tạo các nhánh chạy song song trên cùng một feature map. Có nhánh dùng convolution 1 nhân 1, có các nhánh atrous convolution với những dilation rate khác nhau, nên chúng ta có các cái đặc trưng ở phạm vi nhỏ, vừa, rồi rộng hơn. Tương tự như vậy, DeepLabV3 còn dùng một nhánh image-level pooling để lấy thông tin tổng quát của toàn ảnh. Nghĩa là sao? Nhánh này gộp đặc trưng trên không gian ảnh thành một biểu diễn mang tính toàn cục, rồi đưa nó về kích thước phù hợp để kết hợp với các nhánh kia.\n\nRồi, sau đó các feature map từ những nhánh này được nối lại theo chiều kênh, tức là concatenate, rồi dùng tích chập để trộn thông tin. Chúng ta không cộng bừa các phạm vi với nhau; mô hình học cách kết hợp các đặc trưng đã lấy ở nhiều phạm vi. Như vậy một vùng nhỏ có thể cung cấp chi tiết, còn nhánh rộng và nhánh toàn cục cho biết nó đang nằm trong bối cảnh nào. Ví dụ một mảng nhỏ nhìn riêng có thể chưa rõ là bánh xe hay vật tròn khác, nhưng ngữ cảnh xung quanh giúp mô hình đoán hợp lý hơn.\n\nRồi, nhớ là các dilation rate cụ thể có thể thay đổi theo output stride, tức là độ phân giải đầu ra của backbone; không phải cứ một bộ số cố định là dùng được cho mọi cấu hình. Tóm lại, điều cần mang theo là atrous convolution mở rộng receptive field mà vẫn giữ được thông tin không gian, còn ASPP chạy nhiều nhánh với mức nhìn khác nhau rồi hợp nhất chúng, có thêm ngữ cảnh toàn ảnh. Như vậy DeepLabV3 vừa quan sát được chi tiết lẫn bối cảnh rộng, để phân đoạn các đối tượng có kích thước khác nhau tốt hơn.",
+ "words": 587,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "examples_and_analogies",
+    "limit": 6
+   },
+   "returned": 6
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1471,
+   "input_tokens_details": {
+    "cache_write_tokens": 130,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 130
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1506
+  },
+  {
+   "input_tokens": 2308,
+   "input_tokens_details": {
+    "cache_write_tokens": 837,
+    "cached_tokens": 1468,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 837
+    }
+   },
+   "output_tokens": 1028,
+   "output_tokens_details": {
+    "reasoning_tokens": 275
+   },
+   "total_tokens": 3336
+  }
+ ]
+}

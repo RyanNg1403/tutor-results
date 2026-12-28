@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, hôm nay cô nói về mã giả nha các em. Mình lấy một việc nhỏ trước: tìm số lớn hơn trong hai số a và b. Mã giả có thể viết là: đọc a, b; nếu a lớn hơn b thì in a, ngược lại in b. Vậy đó, mình đã mô tả được các bước giải bài toán, nhưng chưa cần bận tâm phải viết theo đúng khuôn của C++ hay Python. Nghĩa là pseudocode, hay mã giả, là cách ghi thuật toán bằng lời và những cấu trúc gần với lập trình, như “nếu”, “lặp”, “in”. Nó giúp mình tập trung coi logic có đúng không, trước khi chuyển thành mã thật. Mà lưu ý, mã giả thường không có một bộ cú pháp thống nhất bắt buộc cho tất cả mọi người. Bạn này viết “nếu”, bạn kia ghi “if”, miễn sao người đọc hiểu được ý thì được. Còn mã của một ngôn ngữ lập trình cụ thể thì khác nha: nó phải tuân thủ ngữ pháp của ngôn ngữ đó. Chẳng hạn viết C++ thì phải khai báo biến theo quy tắc, dùng dấu ngoặc đúng chỗ, kết thúc câu lệnh đúng cách; thiếu một dấu chấm phẩy thôi là trình biên dịch có thể báo lỗi, chương trình chưa chạy được. Cho nên là, mã giả mô tả mình muốn làm gì, còn mã chương trình vừa mô tả vừa phải viết đúng cú pháp để máy tính xử lý. Hai cái, hai cái có liên quan, nhưng không giống nhau đó.",
+ "words": 259,
+ "reads": [
+  {
+   "args": {
+    "class_code": "IT001",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1349,
+   "input_tokens_details": {
+    "cache_write_tokens": 139,
+    "cached_tokens": 1207,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 139
+    }
+   },
+   "output_tokens": 79,
+   "output_tokens_details": {
+    "reasoning_tokens": 42
+   },
+   "total_tokens": 1428
+  },
+  {
+   "input_tokens": 2150,
+   "input_tokens_details": {
+    "cache_write_tokens": 801,
+    "cached_tokens": 1346,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 801
+    }
+   },
+   "output_tokens": 599,
+   "output_tokens_details": {
+    "reasoning_tokens": 255
+   },
+   "total_tokens": 2749
+  }
+ ]
+}

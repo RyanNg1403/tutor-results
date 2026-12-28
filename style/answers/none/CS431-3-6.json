@@ -1,0 +1,23 @@
+{
+ "text": "Các em hình dung thế này nhé, trong giải mã tuần tự, mô hình tạo câu từng token một. Nó nhìn những gì đã có rồi mới đoán token tiếp theo. Ví dụ câu là “Hôm nay trời mưa”, khi đang dự đoán chữ “trời” thì mô hình được nhìn “Hôm nay”, chứ không được nhìn trước chữ “mưa”. Vì sao? Vì nếu cho nó nhìn token tương lai, thì nó đã biết đáp án mất rồi, chứ không còn thật sự dự đoán nữa. Nói cách khác, đó là thông tin bị lộ, hay mình hay gọi là rò rỉ mục tiêu. Mô hình có thể học một cách rất dễ, nhưng là học sai bài: thay vì học cách dựa vào ngữ cảnh phía trước để đoán token kế tiếp, nó lại dựa vào đáp án nằm phía sau. Đến lúc đưa vào sử dụng, nó không có những token tương lai ấy để nhìn, nên kết quả có thể kém hẳn. À, đây là điểm quan trọng: lúc huấn luyện, mình thường có cả câu đầy đủ trong dữ liệu, còn lúc sinh văn bản thì câu được tạo dần dần. Nếu không chặn thông tin tương lai khi huấn luyện, hai tình huống này không còn giống nhau. Mô hình được luyện trong điều kiện có lợi hơn nhiều so với lúc nó thực sự phải làm việc. Vì vậy, ta dùng mặt nạ nhân quả, thường gọi là causal mask, để ở vị trí nào mô hình chỉ thấy các token đứng trước và token hiện tại, không thấy những token đứng sau. Có thể tưởng tượng mỗi vị trí bị kéo một tấm rèm che phần tương lai vậy. Rèm đó không làm mô hình quên ngữ cảnh; nó chỉ bảo đảm rằng dự đoán ở bước này được xây dựng từ những gì hợp lệ tại bước này thôi. Rồi sang bước kế tiếp, token vừa sinh ra được đưa vào ngữ cảnh, mô hình tiếp tục đoán tiếp. Cứ thế, từng token một. Cho nên, mình chặn token tương lai không phải để làm mô hình yếu đi, mà để nó học đúng nhiệm vụ: dựa vào quá khứ để tạo ra tương lai.",
+ "words": 372,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 167,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 556,
+   "output_tokens_details": {
+    "reasoning_tokens": 83
+   },
+   "total_tokens": 723
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer: it walks through the calculation step by step, repeats the key idea in plain language, and uses a small example, much like the lecturer’s repeated “Rồi… ở đây… như vậy” explanations and formula walkthroughs. A is more polished and compressed.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 7988,
+  "input_tokens_details": {
+   "cache_write_tokens": 7985,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 7985
+   }
+  },
+  "output_tokens": 646,
+  "output_tokens_details": {
+   "reasoning_tokens": 573
+  },
+  "total_tokens": 8634
+ }
+}

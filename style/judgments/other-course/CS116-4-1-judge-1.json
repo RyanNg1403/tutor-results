@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s repeated step-by-step restatements, verbal cues like “Rồi” and “các bạn để ý nè,” and habit of qualifying an explanation with practical cases. The transcripts also regularly introduce technical terms and then clarify them, as B does with “validation.”",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 11421,
+  "input_tokens_details": {
+   "cache_write_tokens": 11418,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 11418
+   }
+  },
+  "output_tokens": 299,
+  "output_tokens_details": {
+   "reasoning_tokens": 220
+  },
+  "total_tokens": 11720
+ }
+}

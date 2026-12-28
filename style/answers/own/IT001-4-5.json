@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, khi mình viết hàm đệ quy thì các em nhớ hai điều nha: phải có điều kiện dừng, với lại mỗi lần gọi tiếp thì bài toán phải tiến gần tới điều kiện dừng đó. Ví dụ mình đếm lùi từ n về 0, thì n bằng 0, mình dừng, không gọi hàm nữa. Còn n lớn hơn 0 thì mình xử lý n rồi gọi lại với n trừ 1. Thấy chưa, n nhỏ dần, cuối cùng chạm 0. À, nếu mình lỡ gọi lại với đúng n cũ hoặc n cộng 1 thì nó không tiến về đâu hết, cứ gọi hoài. Rồi chương trình sẽ bị tràn bộ nhớ, stack overflow đó. Cho nên là khi kiểm tra hàm, mình tự hỏi hai câu: dừng ở trường hợp nào, và mỗi lần gọi thì có chắc tiến về trường hợp đó không? Thiếu một trong hai điều là nguy hiểm nha các bạn.",
+ "words": 157,
+ "reads": [
+  {
+   "args": {
+    "class_code": "IT001",
+    "aspect": "way_of_explaining",
+    "limit": 3
+   },
+   "returned": 3
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1343,
+   "input_tokens_details": {
+    "cache_write_tokens": 133,
+    "cached_tokens": 1207,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 133
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1378
+  },
+  {
+   "input_tokens": 1847,
+   "input_tokens_details": {
+    "cache_write_tokens": 504,
+    "cached_tokens": 1340,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 504
+    }
+   },
+   "output_tokens": 1484,
+   "output_tokens_details": {
+    "reasoning_tokens": 1271
+   },
+   "total_tokens": 3331
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer: like the lecturer, it repeatedly walks through the sequence, pauses to restate a point (“Mình nói lại chỗ này”), and ends by summarizing how prior trials guide the next one. B is more neatly compressed and adds extra named details, such as Upper Confidence Bound.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 8832,
+  "input_tokens_details": {
+   "cache_write_tokens": 8829,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8829
+   }
+  },
+  "output_tokens": 750,
+  "output_tokens_details": {
+   "reasoning_tokens": 673
+  },
+  "total_tokens": 9582
+ }
+}

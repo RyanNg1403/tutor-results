@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer: it follows the lecturer’s step-by-step pattern with repeated transitions like “Rồi” and “Như vậy,” and uses rhetorical checks such as “Softmax có tác dụng gì?” and “Nghĩa là sao?”—habits that recur throughout the transcripts. B is conversational too, but is more compact and polished.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 8691,
+  "input_tokens_details": {
+   "cache_write_tokens": 8688,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8688
+   }
+  },
+  "output_tokens": 294,
+  "output_tokens_details": {
+   "reasoning_tokens": 206
+  },
+  "total_tokens": 8985
+ }
+}

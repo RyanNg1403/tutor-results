@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer: like the lecturer, it addresses the students conversationally, walks through a concrete array example step by step, and uses check-in phrasing such as “đúng không?” A gives a more general, polished explanation without that example-driven walkthrough.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 10452,
+  "input_tokens_details": {
+   "cache_write_tokens": 10449,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 10449
+   }
+  },
+  "output_tokens": 197,
+  "output_tokens_details": {
+   "reasoning_tokens": 128
+  },
+  "total_tokens": 10649
+ }
+}

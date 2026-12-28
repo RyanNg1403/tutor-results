@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s habit of restating the question, using conversational cues like “Rồi” and “đúng không?”, then walking through the steps and adding a caveat about what the heads learn. The transcripts use that same guided, repetitive style; A is more streamlined and polished.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 9987,
+  "input_tokens_details": {
+   "cache_write_tokens": 9984,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 9984
+   }
+  },
+  "output_tokens": 279,
+  "output_tokens_details": {
+   "reasoning_tokens": 201
+  },
+  "total_tokens": 10266
+ }
+}

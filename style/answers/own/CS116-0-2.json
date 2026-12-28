@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, câu hỏi ở đây là filter với wrapper khác nhau ở chỗ nào khi mình lựa chọn đặc trưng, đúng không? Đầu tiên, filter, tức là phương pháp lọc, thì mình chấm điểm từng đặc trưng dựa trên cái dữ liệu, dựa trên mối liên hệ của nó với nhãn, mà chưa cần đưa một mô hình cụ thể vào. Ví dụ như mình dùng tương quan, chi-squared, hay mutual information để xếp hạng rồi giữ lại những đặc trưng tốt. Nhanh, khá độc lập với mô hình, nhưng lưu ý là nó có thể bỏ sót trường hợp hai đặc trưng kết hợp với nhau thì mới hữu ích. Còn wrapper thì khác một chút. Mình chọn một nhóm đặc trưng, đưa vào mô hình, đo kết quả; rồi thử nhóm khác, nhóm khác nữa, để xem nhóm nào làm mô hình dự đoán tốt hơn. Ví dụ như forward selection, tức là thêm dần từng đặc trưng. Tại vì cứ phải train đi train lại nhiều lần, wrapper thường tốn thời gian và tài nguyên hơn, và kết quả cũng phụ thuộc vào mô hình mình chọn. Như vậy thì filter nhìn đặc trưng tương đối riêng lẻ, còn wrapper đánh giá cả nhóm đặc trưng qua hiệu năng mô hình, ha.",
+ "words": 215,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1583,
+   "input_tokens_details": {
+    "cache_write_tokens": 125,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 125
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1618
+  },
+  {
+   "input_tokens": 2220,
+   "input_tokens_details": {
+    "cache_write_tokens": 637,
+    "cached_tokens": 1580,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 637
+    }
+   },
+   "output_tokens": 424,
+   "output_tokens_details": {
+    "reasoning_tokens": 141
+   },
+   "total_tokens": 2644
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s repeated “thì…”, restatements, and step-by-step explanations of convolution, activation, and vanishing gradients. A is more polished and adds detailed benefits and caveats not emphasized in the transcripts.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 12574,
+  "input_tokens_details": {
+   "cache_write_tokens": 12571,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 12571
+   }
+  },
+  "output_tokens": 242,
+  "output_tokens_details": {
+   "reasoning_tokens": 176
+  },
+  "total_tokens": 12816
+ }
+}

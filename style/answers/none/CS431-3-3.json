@@ -1,0 +1,23 @@
+{
+ "text": "Các em để ý nhé, trong self-attention, thường điều đáng quan tâm hơn không phải token đang đứng ở vị trí tuyệt đối số mấy, mà là nó nằm trước hay sau token khác bao xa. Vì sao? Vì khi hiểu một câu, ta hay cần biết quan hệ giữa hai từ: từ này đứng ngay trước từ kia, hay cách nhau vài từ, chứ không nhất thiết phải biết câu bắt đầu ở vị trí số một hay số mười. Ví dụ, cùng một cụm từ có thể xuất hiện ở chỗ khác trong câu mà quan hệ giữa các từ vẫn gần như vậy. Thế nên, thông tin vị trí tương đối giúp mô hình nắm cấu trúc linh hoạt hơn. À, chỉ số tuyệt đối vẫn có ích, nhưng thường chưa đủ.",
+ "words": 135,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 168,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 213,
+   "output_tokens_details": {
+    "reasoning_tokens": 45
+   },
+   "total_tokens": 381
+  }
+ ]
+}

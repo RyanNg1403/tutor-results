@@ -1,0 +1,23 @@
+{
+ "text": "Ừm, để mình lấy một ví dụ thật dễ hình dung nhé. Mình có câu: “Bạn ấy nuôi một con mèo.” Bây giờ thử thay từ “mèo” bằng từ “chó”, thành “Bạn ấy nuôi một con chó.” Nghe vẫn đúng ngữ pháp, câu vẫn tự nhiên, phải không? Vậy trong câu này, “mèo” với “chó” có thể xem là xuất hiện trong cùng một ngữ cảnh, vì ta đặt chúng vào cùng một vị trí, sau cụm “một con”, và câu vẫn ổn. À, mình nói rõ thêm chỗ này: cùng ngữ cảnh không có nghĩa là hai từ giống hệt nhau về nghĩa nhé. Mèo là mèo, chó là chó, nghĩa khác nhau, nhưng chúng có thể thay thế cho nhau trong khung câu đó. Nếu thay bằng “bàn”, thành “Bạn ấy nuôi một cái bàn”, thì câu nghe không tự nhiên theo cách hiểu thông thường. Nên khi xét ngữ cảnh, mình quan sát xem từ nào có thể đứng vào cùng một chỗ trong câu. Nói lại cho gọn, thay được mà câu vẫn đúng và tự nhiên thì đó là một dấu hiệu cho thấy các từ cùng ngữ cảnh.",
+ "words": 194,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 171,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 409,
+   "output_tokens_details": {
+    "reasoning_tokens": 137
+   },
+   "total_tokens": 580
+  }
+ ]
+}

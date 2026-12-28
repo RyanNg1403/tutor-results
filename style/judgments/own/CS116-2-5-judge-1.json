@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s habit of walking through a concrete example step by step: it names the two sets, counts the overlap and union, and works out 2/4 before summarizing. That resembles the transcripts’ repeated “Rồi… chúng ta sẽ” explanations and worked calculations; A stays more at the level of general explanation.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 9523,
+  "input_tokens_details": {
+   "cache_write_tokens": 9520,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 9520
+   }
+  },
+  "output_tokens": 342,
+  "output_tokens_details": {
+   "reasoning_tokens": 255
+  },
+  "total_tokens": 9865
+ }
+}

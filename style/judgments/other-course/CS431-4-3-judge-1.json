@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely follows the lecturer’s step-by-step style: it opens with “Rồi thì,” separates the two terms, then uses a concrete word example and restates the matrix dimensions, much like the transcripts’ repeated “Ví dụ như” explanations and “Tức là” clarifications.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 5668,
+  "input_tokens_details": {
+   "cache_write_tokens": 5665,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5665
+   }
+  },
+  "output_tokens": 357,
+  "output_tokens_details": {
+   "reasoning_tokens": 281
+  },
+  "total_tokens": 6025
+ }
+}

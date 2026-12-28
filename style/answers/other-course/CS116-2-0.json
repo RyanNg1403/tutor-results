@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, đầu tiên chúng ta hiểu technical debt, hay còn gọi là nợ kỹ thuật, trong ứng dụng máy học là gì. Nghĩa là sao? Nghĩa là mình chọn một cách làm nhanh để đưa tính năng ra cho người dùng, nhưng cách đó để lại những phần khó bảo trì, khó mở rộng hoặc dễ phát sinh lỗi về sau. Rồi, ví dụ các bạn có một cái mô hình dự đoán sản phẩm người dùng muốn xem. Để kịp ra mắt, đội ngũ có thể viết một cái bước xử lý dữ liệu ngay trong ứng dụng, dùng tạm một phiên bản mô hình, chưa tự động lưu lại dữ liệu huấn luyện hay chưa theo dõi độ chính xác sau khi triển khai. Chạy được, người dùng dùng được, nhưng khi dữ liệu thay đổi thì chúng ta khó biết mô hình sai từ đâu, đúng không? Tại sao đội ngũ vẫn làm vậy? Vì thời gian, nguồn lực có hạn, còn tính năng cần đến tay người dùng sớm để kiểm chứng nhu cầu. Rồi, cái nhanh này có lợi ích thật, chứ không phải lúc nào cũng sai. Nhưng nếu cứ để đó, mỗi lần sửa lại tốn công hơn, lỗi có thể ảnh hưởng người dùng. Như vậy, mình chấp nhận nợ có chủ đích, ghi lại chỗ nào cần cải thiện, rồi dành thời gian trả nợ kỹ thuật trước khi nó phình to.",
+ "words": 241,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1479,
+   "input_tokens_details": {
+    "cache_write_tokens": 1476,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 1476
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1514
+  },
+  {
+   "input_tokens": 2108,
+   "input_tokens_details": {
+    "cache_write_tokens": 629,
+    "cached_tokens": 1476,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 629
+    }
+   },
+   "output_tokens": 433,
+   "output_tokens_details": {
+    "reasoning_tokens": 125
+   },
+   "total_tokens": 2541
+  }
+ ]
+}

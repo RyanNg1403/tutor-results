@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely echoes the lecturer’s spoken teaching habits: it uses transitions like “Rồi,” explains terms with “tức là,” addresses learners directly, and restates the key caution at the end. The transcripts repeatedly use these conversational transitions and reinforcing summaries; A is more compact and less like that pattern.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 8055,
+  "input_tokens_details": {
+   "cache_write_tokens": 8052,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8052
+   }
+  },
+  "output_tokens": 301,
+  "output_tokens_details": {
+   "reasoning_tokens": 222
+  },
+  "total_tokens": 8356
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s repeated, formal step-by-step phrasing, especially the pattern of naming model assumptions and then saying “Như vậy thì chúng ta sẽ phải…”; A is more conversational and adds a cautionary aside not seen in the transcripts.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 9006,
+  "input_tokens_details": {
+   "cache_write_tokens": 9003,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 9003
+   }
+  },
+  "output_tokens": 719,
+  "output_tokens_details": {
+   "reasoning_tokens": 649
+  },
+  "total_tokens": 9725
+ }
+}

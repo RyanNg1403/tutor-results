@@ -1,0 +1,23 @@
+{
+ "text": "Ừ, mình hiểu đơn giản thế này nhé: Embedded Model là phương pháp chọn đặc trưng ngay trong lúc mô hình đang học, chứ không phải chọn xong đặc trưng rồi mới huấn luyện. Tức là mô hình vừa tìm cách dự đoán tốt, vừa tự đánh giá đặc trưng nào hữu ích, đặc trưng nào có thể bỏ. Chẳng hạn với mô hình tuyến tính, hệ số gắn với mỗi đặc trưng cho mình biết đặc trưng đó ảnh hưởng thế nào đến kết quả. Rồi Lasso, à, Lasso thêm một khoản phạt vào hàm mất mát, khoản phạt đó là tổng trị tuyệt đối các hệ số, gọi là regularization L1. Vì bị phạt như vậy nên mô hình có xu hướng làm các hệ số nhỏ lại; điểm quan trọng là một số hệ số có thể bị kéo về đúng bằng không. Hệ số bằng không thì xem như đặc trưng ấy không được dùng, thế là Lasso vừa học mô hình vừa chọn đặc trưng. Mức phạt mạnh hay nhẹ được điều chỉnh bằng tham số lambda: tăng lambda thì thường nhiều hệ số về không hơn, mô hình gọn hơn, nhưng phạt quá mạnh có thể làm dự đoán kém. À, nhớ thêm là các đặc trưng thường nên được chuẩn hóa trước, vì khác thang đo thì mức phạt có thể không công bằng. Với các đặc trưng tương quan cao, Lasso cũng có thể chọn một đặc trưng mà bỏ đặc trưng kia.",
+ "words": 251,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 168,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 454,
+   "output_tokens_details": {
+    "reasoning_tokens": 129
+   },
+   "total_tokens": 622
+  }
+ ]
+}

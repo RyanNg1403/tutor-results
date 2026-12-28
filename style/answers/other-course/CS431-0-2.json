@@ -1,0 +1,23 @@
+{
+ "text": "Rồi, các bạn, khi nói về cái mức độ xác định vị trí thì mình phân biệt hai cái bài toán này ha. Với object detection, tức là phát hiện đối tượng, mô hình trả về cái hộp chữ nhật bao quanh từng đối tượng, kèm nhãn lớp như người hay xe. Nên mình biết vật nằm khoảng nào trong ảnh, nhưng cái hộp chỉ mô tả vùng bao ngoài, chứ không nói chính xác từng điểm ảnh nào thuộc về nó. Còn semantic segmentation thì phân loại từng pixel một: mỗi pixel được gán nhãn lớp, đường biên của vùng người, xe hay mặt đường vì vậy chi tiết hơn. Lấy ví dụ có hai con mèo đứng cạnh nhau, detection có thể cho hai cái hộp riêng; semantic segmentation tô các pixel mèo thành một lớp mèo, nhưng thường không tách từng con. À, nói lại cho rõ: segmentation xác định vị trí ở cấp pixel, còn detection xác định vị trí bằng cái hộp bao quanh. Đó thì khác nhau ở độ chi tiết của vị trí đối tượng.",
+ "words": 182,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 1579,
+   "input_tokens_details": {
+    "cache_write_tokens": 1576,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 1576
+    }
+   },
+   "output_tokens": 1144,
+   "output_tokens_details": {
+    "reasoning_tokens": 913
+   },
+   "total_tokens": 2723
+  }
+ ]
+}

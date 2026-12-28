@@ -1,0 +1,21 @@
+{
+ "reason": "A follows the lecturer’s step-by-step memory-layout explanation, naming an example variable and address and repeating what each expression accesses. B is more compact and conversational, with a practical caution that is not characteristic of the supplied explanations.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 14301,
+  "input_tokens_details": {
+   "cache_write_tokens": 14298,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 14298
+   }
+  },
+  "output_tokens": 331,
+  "output_tokens_details": {
+   "reasoning_tokens": 269
+  },
+  "total_tokens": 14632
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "text": "Ừ, mình hình dung thế này nhé: trên bảng, mình vẽ một hình chữ nhật, bên trái tô tối, bên phải tô sáng, chỗ gặp nhau là một đường biên dọc. Bây giờ mình lấy một lát cắt ngang qua hình, tức là đi từ trái sang phải: tối, tối, rồi chuyển sang sáng, sáng. Ta đưa hình đó qua hai bộ lọc, hay nói cách khác là hai feature map học được hai mẫu khác nhau. Bộ lọc thứ nhất phản ứng mạnh khi độ sáng tăng từ trái sang phải; bộ lọc thứ hai phản ứng mạnh khi độ sáng giảm theo hướng ấy. Nên ở hình ban đầu, map thứ nhất có thể sáng lên ngay tại đường biên, còn map thứ hai gần như không phản ứng, hoặc phản ứng yếu. Đổi lại nhé, mình đảo hai nửa: bên trái sáng, bên phải tối. Đường biên vẫn thẳng đứng, vẫn ở đúng vị trí đó, nhưng lúc này map thứ hai sáng lên, còn map thứ nhất thì không. À, nói “sáng lên” ở đây là mình đang nhìn cách hiển thị giá trị kích hoạt, chứ không phải ảnh đầu vào tự đổi màu. Nếu đặt hai feature map cạnh nhau, dùng cùng một thang màu, mình sẽ thấy vệt phản hồi của chúng nằm cùng vị trí biên dọc nhưng xuất hiện ở hai kênh khác nhau tùy chiều chuyển sáng-tối. Vậy nên, nói gọn lại—à, mình nói lại cho rõ—cùng nhận ra loại cấu trúc là biên dọc không có nghĩa là cùng phản ứng với cùng chiều tương phản.",
+ "words": 267,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 177,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 675,
+   "output_tokens_details": {
+    "reasoning_tokens": 323
+   },
+   "total_tokens": 852
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, cô lấy một cái ví dụ cụ thể nha các em, mình tìm ước chung lớn nhất của 252 với 105. Cái thuật toán Euclid này thì mình lấy số lớn chia số nhỏ, rồi giữ lại số chia với số dư, cứ lặp lại như vậy. Ở đây, 252 chia 105 được 2, dư 42. Nghĩa là mình viết 252 bằng 2 nhân 105 cộng 42, đúng không? Rồi bây giờ lấy 105 chia cho cái số dư 42, được 2, dư 21. Tiếp theo, lấy 42 chia 21 thì được 2, dư 0. À, tới đây dư bằng 0 rồi thì mình dừng, mình dừng ở đây nha. Cái số chia ngay trước khi số dư thành 0 là 21, cho nên là ước chung lớn nhất của 252 và 105 bằng 21 đó. Hay nói cách khác, dãy phép chia lấy dư là 252 chia 105 dư 42; 105 chia 42 dư 21; 42 chia 21 dư 0. Các em nhớ, không phải lấy số dư cuối cùng làm kết quả, mà lấy số chia ở bước cuối có dư khác 0, tức là 21.",
+ "words": 189,
+ "reads": [
+  {
+   "args": {
+    "class_code": "IT001",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1344,
+   "input_tokens_details": {
+    "cache_write_tokens": 134,
+    "cached_tokens": 1207,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 134
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1379
+  },
+  {
+   "input_tokens": 2101,
+   "input_tokens_details": {
+    "cache_write_tokens": 757,
+    "cached_tokens": 1341,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 757
+    }
+   },
+   "output_tokens": 424,
+   "output_tokens_details": {
+    "reasoning_tokens": 148
+   },
+   "total_tokens": 2525
+  }
+ ]
+}

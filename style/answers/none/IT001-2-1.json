@@ -1,0 +1,23 @@
+{
+ "text": "Ừ, rồi, hôm nay mình đi từ đầu đến cuối nhé: khi mình viết một chương trình C++, chẳng hạn có file `.cpp`, thì máy tính chưa chạy ngay được đoạn mã đó đâu. Nó phải đi qua một quá trình chuyển đổi. Bước đầu tiên là tiền xử lý, hay preprocessing. Ở bước này, các dòng bắt đầu bằng dấu thăng như `#include` và `#define` được xử lý. Ví dụ, nội dung của thư viện được đưa vào, macro được thay bằng phần nội dung tương ứng. Nói đơn giản là nó chuẩn bị một bản mã nguồn đã xử lý để đưa sang bước kế tiếp. À, các chú thích cũng không còn ảnh hưởng đến mã chương trình sau bước này.\n\nSau đó là biên dịch theo nghĩa hẹp. Trình biên dịch đọc mã C++, kiểm tra cú pháp, kiểm tra kiểu dữ liệu, rồi xem các câu lệnh có hợp lệ về mặt ngữ nghĩa không. Nếu mình viết thiếu dấu chấm phẩy, chẳng hạn, thì thường lỗi được báo ở đây. Khi chương trình hợp lệ, trình biên dịch chuyển mã thành dạng thấp hơn, thường có thể là mã hợp ngữ, đồng thời có thể tối ưu một số phần. Tức là nó không chỉ dịch từng chữ, mà còn phân tích chương trình nữa.\n\nTiếp theo, bộ hợp dịch, assembler, chuyển mã hợp ngữ đó thành mã máy và tạo ra tệp đối tượng, thường là `.o` hoặc `.obj`. Nhưng khoan, tệp này chưa chắc đã chạy độc lập được nhé. Nó có thể còn thiếu những phần được định nghĩa ở tệp khác, hoặc những hàm trong thư viện.\n\nVì vậy mới có bước liên kết, linker. Bộ liên kết ghép các tệp đối tượng với nhau, tìm và nối những hàm, biến cần thiết từ thư viện, rồi tạo thành chương trình đích, ví dụ tệp thực thi. Nếu thiếu một hàm mà chương trình có gọi, lỗi thường xuất hiện ở bước này. Tóm lại, mình nhớ chuỗi chính là: tiền xử lý, biên dịch, hợp dịch, liên kết. Có môi trường sẽ gộp các bước này khi mình bấm nút chạy, nhưng về bản chất thì chúng vẫn diễn ra như vậy.",
+ "words": 373,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 162,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 685,
+   "output_tokens_details": {
+    "reasoning_tokens": 202
+   },
+   "total_tokens": 847
+  }
+ ]
+}

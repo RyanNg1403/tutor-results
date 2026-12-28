@@ -1,0 +1,22 @@
+Tóm tắt
+
+
+•  Trên đây là một sốứng dụng điển hình của mạng CNN
+
+
+•  Ngoài ra còn rất nhiều ứng dụng khác:
+    ▪  Tăng độphân giải ảnh (super resolution)
+
+    ▪  Chuyển đổi phong cách ảnh (style transfer)
+
+    ▪  Theo vết đối tượng (object tracking)
+
+
+•  Các kiến trúc mạng trong bài này có mức độảnh hưởng lớn, dẫn dắt ý
+  tưởng chủđạo cho các nghiên cứu sau này
+
+
+
+
+
+                                                                                                                                                                                                                                22

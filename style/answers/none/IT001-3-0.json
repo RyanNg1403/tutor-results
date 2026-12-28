@@ -1,0 +1,23 @@
+{
+ "text": "Rồi, chỗ này nghe tên hơi giống nhau nên dễ lẫn, mình tách ra nhé. Tham số hình thức là cái tên mình viết trong phần khai báo hàm, nó giống như một chỗ trống để nhận dữ liệu. Ví dụ mình viết hàm tính bình phương, kiểu như bình phương của x, thì x là tham số hình thức. Nó chưa phải là con số cụ thể nào cả, mà là tên đại diện, tên biến sẽ được dùng bên trong hàm. Còn đối số là giá trị, hay nói chính xác hơn là biểu thức, mình đưa vào khi gọi hàm. Chẳng hạn gọi hàm với số 5, thì 5 là đối số. Vậy nếu nói chậm lại: lúc định nghĩa hàm, mình có tham số hình thức x; lúc gọi hàm, mình đưa đối số 5 vào, và trong lần gọi đó, x nhận giá trị 5. Hai cái này liên hệ với nhau nhưng không phải cùng một thứ. À, cũng lưu ý đối số không nhất thiết phải là một con số viết sẵn đâu, có thể là biến, hoặc biểu thức như a cộng 2. Thế vì sao đôi khi tài liệu lại gọi chung cả hai là tham số? Vì trong giao tiếp, người ta hay dùng từ tham số theo nghĩa rộng, để nói về dữ liệu liên quan đến việc truyền vào hàm, không phân biệt đang nói ở phần khai báo hay ở chỗ gọi hàm. Nhưng khi cần chính xác, nhất là lúc học cú pháp hàm, mình nên phân biệt: tham số hình thức nằm trong khai báo, còn đối số nằm trong lời gọi. Nhớ bằng cặp này là được: chỗ trống là tham số hình thức, thứ đưa vào chỗ trống là đối số.",
+ "words": 298,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 169,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 559,
+   "output_tokens_details": {
+    "reasoning_tokens": 179
+   },
+   "total_tokens": 728
+  }
+ ]
+}

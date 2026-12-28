@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely matches the lecturer’s interactive, repetitive walkthrough: it uses “Rồi,” poses check-in questions, and explains splitting off the last digit before adding the recursive result, much like Transcript 3. B is a clearer, more compact step-by-step trace with a polished summary.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 10443,
+  "input_tokens_details": {
+   "cache_write_tokens": 10440,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 10440
+   }
+  },
+  "output_tokens": 494,
+  "output_tokens_details": {
+   "reasoning_tokens": 419
+  },
+  "total_tokens": 10937
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s conversational, step-by-step style: the transcripts repeatedly use examples, rhetorical questions, and transitions like “Rồi,” and Transcript 4 walks through what each position can see. B similarly explains token by token and adds a simple curtain analogy; A is more formally structured and terminology-heavy.",
+ "winner": "B",
+ "first": "A",
+ "usage": {
+  "input_tokens": 9286,
+  "input_tokens_details": {
+   "cache_write_tokens": 9283,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 9283
+   }
+  },
+  "output_tokens": 392,
+  "output_tokens_details": {
+   "reasoning_tokens": 311
+  },
+  "total_tokens": 9678
+ }
+}

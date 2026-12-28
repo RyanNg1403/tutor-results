@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, các em tưởng tượng trên bảng cô vẽ một dãy ô nhớ liền nhau nha, mỗi ô vừa đủ chứa một số nguyên kiểu int. Mình ghi địa chỉ dưới từng ô: ô đầu tiên là 1000, ô kế bên là 1004, rồi ô tiếp theo là 1008, ô nữa là 1012. Cô đang giả sử ở máy này một int chiếm bốn byte, cho nên địa chỉ các ô tăng mỗi lần bốn, chứ không phải cứ nhìn thấy số một trong phép cộng là địa chỉ tăng đúng một byte đâu. Đây là chỗ mình cần để ý nè.\n\nBây giờ mình có một con trỏ p, p đang giữ địa chỉ 1000, nghĩa là nó đang trỏ tới ô đầu tiên, ô chứa số nguyên đầu tiên đó. Nếu mình viết p cộng một, thì con trỏ mới được tính theo kiểu dịch tới một ô int kế tiếp. Nó không đi từ 1000 tới 1001 nha, mà đi tới 1004. Tức là phép cộng một vào con trỏ làm địa chỉ tăng bằng kích thước của kiểu dữ liệu mà nó trỏ tới. Cô nói lại chút: cộng một ở đây là đi qua một phần tử, không phải đi qua một byte.\n\nRồi nếu mình lấy p cộng hai thì sao? Từ ô 1000 đi qua hai ô int, nên địa chỉ là 1008. Cộng ba thì tới 1012. Các em cứ nhìn từng ô mà đếm: một, hai, ba phần tử; đồng thời địa chỉ tăng bốn, tám, mười hai byte. Hay nói cách khác, nếu p có kiểu int con trỏ, trình biên dịch biết mỗi bước cần nhảy qua bao nhiêu byte.\n\nLưu ý, biểu thức p cộng hai tự nó không nhất thiết đổi giá trị đang lưu trong p nha. Nó tính ra một địa chỉ khác. Muốn cập nhật p để nó trỏ sang ô đó thì mình mới gán lại, chẳng hạn p bằng p cộng hai. Nếu p trỏ kiểu char thì mỗi phần tử thường chiếm một byte, nên cộng một thường chỉ tăng địa chỉ một byte. Cùng là cộng một, nhưng bước nhảy phụ thuộc vào kiểu con trỏ. Tóm lại, mình đếm phần tử trước, rồi nhân với kích thước kiểu dữ liệu để biết địa chỉ thay đổi bao nhiêu. Đúng không?",
+ "words": 391,
+ "reads": [
+  {
+   "args": {
+    "class_code": "IT001",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1350,
+   "input_tokens_details": {
+    "cache_write_tokens": 140,
+    "cached_tokens": 1207,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 140
+    }
+   },
+   "output_tokens": 70,
+   "output_tokens_details": {
+    "reasoning_tokens": 33
+   },
+   "total_tokens": 1420
+  },
+  {
+   "input_tokens": 2142,
+   "input_tokens_details": {
+    "cache_write_tokens": 792,
+    "cached_tokens": 1347,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 792
+    }
+   },
+   "output_tokens": 765,
+   "output_tokens_details": {
+    "reasoning_tokens": 250
+   },
+   "total_tokens": 2907
+  }
+ ]
+}

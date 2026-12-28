@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s conversational “Rồi… nha các em” style and uses the same kind of worked example as the transcript: finding the larger of two numbers. It also explains pseudocode through familiar steps and constructs such as input, if, and loops, much like the lecturer’s walkthrough.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 14415,
+  "input_tokens_details": {
+   "cache_write_tokens": 14412,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 14412
+   }
+  },
+  "output_tokens": 488,
+  "output_tokens_details": {
+   "reasoning_tokens": 409
+  },
+  "total_tokens": 14903
+ }
+}

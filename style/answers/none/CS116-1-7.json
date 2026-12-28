@@ -1,0 +1,23 @@
+{
+ "text": "Ừm, khi muốn hạn chế overfitting, mình nhớ là không để mô hình học thuộc dữ liệu huấn luyện, nhất là học cả nhiễu. Trước hết, chia riêng tập train, validation và test; đừng dùng test để chỉnh mô hình nhé. Nếu lỗi train cứ giảm mà lỗi validation bắt đầu tăng, thì dừng sớm, gọi là early stopping. Rồi mình có thể giảm độ phức tạp của mô hình, hoặc dùng regularization như L1, L2, tức là phạt các trọng số quá lớn. Với mạng nơ-ron, dropout cũng hữu ích. Nếu dữ liệu ít, thử thu thập thêm hoặc tăng cường dữ liệu cho hợp lý. À, cross-validation giúp mình đánh giá ổn định hơn, nhất là khi dữ liệu không nhiều. Nhưng cũng đừng áp dụng máy móc nha: cần so sánh trên validation và chọn mức vừa đủ, vì regularization mạnh quá thì mô hình lại học chưa tới.",
+ "words": 152,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 171,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 1643,
+   "output_tokens_details": {
+    "reasoning_tokens": 1431
+   },
+   "total_tokens": 1814
+  }
+ ]
+}

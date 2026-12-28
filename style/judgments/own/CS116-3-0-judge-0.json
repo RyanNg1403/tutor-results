@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer to the lecturer’s repeated, conversational “Rồi”/“ha” transitions and “hiểu một cách nôm na” explanations; B is more neatly structured with numbered benefits and adds a polished list of remedies.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 12710,
+  "input_tokens_details": {
+   "cache_write_tokens": 12707,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 12707
+   }
+  },
+  "output_tokens": 294,
+  "output_tokens_details": {
+   "reasoning_tokens": 230
+  },
+  "total_tokens": 13004
+ }
+}

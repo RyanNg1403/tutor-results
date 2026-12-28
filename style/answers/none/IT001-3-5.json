@@ -1,0 +1,23 @@
+{
+ "text": "Rồi, mình nhìn hai toán tử này theo kiểu rất thực tế nhé. Giả sử có biến `x`, thì `&x` đọc là “địa chỉ của x”. Nó không lấy giá trị đang nằm trong x, mà lấy địa chỉ ô nhớ nơi x được lưu. Ví dụ x đang bằng 10, thì `&x` là địa chỉ của ô nhớ chứa số 10. Con trỏ, chẳng hạn `p`, có thể giữ địa chỉ đó, kiểu như `p = &x`. Vậy lúc này p chứa địa chỉ, chứ bản thân p không chứa số 10 đâu nhé.\n\nCòn dấu `*` đặt trước con trỏ thì làm ngược lại một chút: nó đi tới địa chỉ mà con trỏ đang giữ để lấy giá trị ở đó. Nên `*p` là giá trị nằm tại địa chỉ p trỏ tới. Nếu `p = &x`, thì `*p` chính là x, tức là 10. Mình có thể đọc `*p`, hoặc gán `*p = 20`, khi ấy giá trị của x cũng thành 20. À, nói lại cho rõ: `&` lấy địa chỉ của một biến; `*` truy cập giá trị thông qua địa chỉ trong con trỏ. Nhớ đừng dùng `*p` khi p chưa trỏ tới vùng nhớ hợp lệ, vì chương trình có thể chạy sai hoặc bị lỗi.",
+ "words": 214,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 174,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 499,
+   "output_tokens_details": {
+    "reasoning_tokens": 194
+   },
+   "total_tokens": 673
+  }
+ ]
+}

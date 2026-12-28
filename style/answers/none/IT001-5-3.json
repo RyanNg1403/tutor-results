@@ -1,0 +1,23 @@
+{
+ "text": "Rồi, mình nói lại từ đầu nhé. Runtime error, hay lỗi khi chạy, là lỗi xuất hiện sau khi chương trình đã biên dịch xong và bắt đầu thực thi. Tức là máy tính vẫn chấp nhận mã của mình, chạy được tới một đoạn nào đó, rồi mới gặp tình huống không xử lý được và báo lỗi, hoặc chương trình dừng lại. Ví dụ nha, mình chia một số nguyên cho không, truy cập phần tử nằm ngoài phạm vi mảng, hoặc dùng một giá trị đang rỗng như thể nó có dữ liệu. Những lỗi kiểu đó có thể không lộ ra khi biên dịch, mà chỉ lộ ra khi chương trình chạy đúng tới dòng gây vấn đề. Còn lỗi biên dịch thì được phát hiện trước khi chương trình chạy, trong lúc trình biên dịch kiểm tra mã. Chẳng hạn mình viết sai cú pháp, thiếu dấu ngoặc, hoặc dùng sai kiểu dữ liệu theo quy định của ngôn ngữ. Nói ngắn gọn lại, lỗi biên dịch là chương trình chưa qua được cửa để chạy; còn runtime error là đã chạy rồi, nhưng đang chạy thì vấp lỗi. À, nhớ là có lỗi nhìn thấy ngay, có lỗi phải nhập dữ liệu cụ thể mới gặp nha.",
+ "words": 213,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 162,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 488,
+   "output_tokens_details": {
+    "reasoning_tokens": 217
+   },
+   "total_tokens": 650
+  }
+ ]
+}

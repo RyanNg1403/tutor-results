@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, khi xây dựng hàm loss cho SkipGram, đầu tiên chúng ta nhìn vào likelihood, tức là xác suất mô hình gán cho các cặp từ trung tâm và từ ngữ cảnh đã quan sát được. Ví dụ mình có một từ trung tâm, rồi trong cửa sổ xung quanh nó có vài từ ngữ cảnh, thì mô hình cần gán xác suất cao cho từng từ ngữ cảnh đó khi biết từ trung tâm. Rồi nếu xét cả tập dữ liệu, likelihood của mình là tích các xác suất tương ứng của tất cả các cặp huấn luyện. Tích, tức là nhân liên tục các xác suất đó lại với nhau. Chú ý là mỗi xác suất thường nhỏ hơn một, mà số lượng cặp từ thì nhiều, nên nhân hết lại rất dễ thành một con số bé xíu; khi tính bằng máy có thể gặp vấn đề sai số, mất độ chính xác. Rồi, tại sao chúng ta dùng log? Vì log của một tích sẽ đổi thành tổng các log. Nghĩa là thay vì phải xử lý một cái tích dài, chúng ta cộng các phần đóng góp của từng cặp từ lại, gọn hơn và ổn định hơn khi tính toán. Log là hàm tăng, nên lấy log không làm thay đổi thứ tự các likelihood: cái nào lớn hơn thì log của nó vẫn lớn hơn. Vì vậy, tối đa hóa log-likelihood tương đương với tối đa hóa likelihood ban đầu. Rồi tới bước cuối, mình thường không tối đa hóa mà định nghĩa loss bằng âm của log-likelihood, tức là negative log-likelihood. Lấy dấu âm là để đổi bài toán tối đa hóa thành tối thiểu hóa, đúng theo cách các thuật toán tối ưu thường hoạt động. Như vậy, loss nhỏ nghĩa là mô hình đã gán xác suất cao hơn cho các từ ngữ cảnh thật. Tóm lại, tích gom xác suất trên toàn bộ dữ liệu, log biến tích thành tổng, còn dấu âm giúp mình tối thiểu hóa loss.",
+ "words": 340,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1473,
+   "input_tokens_details": {
+    "cache_write_tokens": 1470,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 1470
+    }
+   },
+   "output_tokens": 78,
+   "output_tokens_details": {
+    "reasoning_tokens": 41
+   },
+   "total_tokens": 1551
+  },
+  {
+   "input_tokens": 2145,
+   "input_tokens_details": {
+    "cache_write_tokens": 672,
+    "cached_tokens": 1470,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 672
+    }
+   },
+   "output_tokens": 707,
+   "output_tokens_details": {
+    "reasoning_tokens": 283
+   },
+   "total_tokens": 2852
+  }
+ ]
+}

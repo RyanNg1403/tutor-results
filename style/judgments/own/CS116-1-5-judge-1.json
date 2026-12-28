@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s repeated, step-by-step explanations: it uses cues like “Rồi,” “đúng không?” and “Như vậy thì,” and illustrates the point with an example before summarizing. A is more conversational and compact, with phrasing like “nha” and “mình nhấn mạnh.”",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 8408,
+  "input_tokens_details": {
+   "cache_write_tokens": 8405,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8405
+   }
+  },
+  "output_tokens": 219,
+  "output_tokens_details": {
+   "reasoning_tokens": 133
+  },
+  "total_tokens": 8627
+ }
+}

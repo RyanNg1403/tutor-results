@@ -1,0 +1,23 @@
+{
+ "text": "Các em hình dung nhé, list comprehension là một cách viết vòng lặp gọn ngay bên trong dấu ngoặc vuông, để mình tạo ra một danh sách mới từ một danh sách đã có. Ví dụ, thay vì tạo danh sách rỗng rồi dùng for để lần lượt lấy từng số, nhân đôi số đó và thêm vào danh sách, mình có thể viết luôn [x * 2 for x in numbers]. Nghĩa là, ờ, với mỗi x trong numbers, lấy x nhân hai rồi đưa kết quả vào danh sách mới. Nếu cần lọc nữa thì thêm điều kiện if ở cuối. Cách này ngắn, dễ đọc khi thao tác đơn giản, nhưng đừng cố nhồi nhiều bước quá nhé.",
+ "words": 121,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 161,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 214,
+   "output_tokens_details": {
+    "reasoning_tokens": 56
+   },
+   "total_tokens": 375
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "text": "Ừm, tên định danh trong C++ là tên mình đặt để gọi một thành phần trong chương trình, chẳng hạn biến, hàm, lớp, hay hằng số. Ví dụ, mình viết `diemToan` thì đó là tên định danh của một biến. Khi đặt tên, các em nhớ là ký tự đầu tiên phải là chữ cái hoặc dấu gạch dưới; những ký tự phía sau có thể có chữ, số hoặc dấu gạch dưới. À, số thì không được đứng đầu nha, nên `2diem` là sai, còn `diem2` thì được. Tên cũng không được có khoảng trắng, vậy muốn ghép nhiều từ thì mình có thể viết `tongDiem`, hoặc dùng dấu gạch dưới. C++ còn phân biệt chữ hoa chữ thường, `diem` khác `Diem`. Và một điều nữa, không dùng từ khóa như `int`, `if` làm tên, vì chúng đã có ý nghĩa riêng trong ngôn ngữ rồi.",
+ "words": 147,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 165,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 369,
+   "output_tokens_details": {
+    "reasoning_tokens": 154
+   },
+   "total_tokens": 534
+  }
+ ]
+}

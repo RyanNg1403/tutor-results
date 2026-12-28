@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer to the lecturer’s conversational, step-by-step style: it uses cues like “Rồi,” “đúng không?” and “Nghĩa là sao?”, builds the explanation in stages, and adds a concrete analogy for gradient strength. The transcripts repeatedly use similar spoken transitions and explanatory restatements.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 8167,
+  "input_tokens_details": {
+   "cache_write_tokens": 8164,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8164
+   }
+  },
+  "output_tokens": 760,
+  "output_tokens_details": {
+   "reasoning_tokens": 679
+  },
+  "total_tokens": 8927
+ }
+}

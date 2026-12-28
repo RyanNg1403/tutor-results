@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s step-by-step numerical walkthrough, repeated “Rồi” transitions, and rhetorical checks such as “đúng không?” The transcripts also explain convolution by working through concrete image and filter sizes, as B does.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 12585,
+  "input_tokens_details": {
+   "cache_write_tokens": 12582,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 12582
+   }
+  },
+  "output_tokens": 314,
+  "output_tokens_details": {
+   "reasoning_tokens": 249
+  },
+  "total_tokens": 12899
+ }
+}

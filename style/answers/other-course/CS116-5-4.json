@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, đầu tiên chúng ta hiểu Random Search, tức là tìm kiếm ngẫu nhiên, sẽ thử các bộ tham số được lấy ngẫu nhiên trong một cái không gian mình đã định nghĩa trước. Câu hỏi là: nó có tìm được điểm tối ưu toàn cục không? Thì câu trả lời là có khả năng, nhưng không có gì đảm bảo, nhất là khi không gian tham số lớn. Rồi, tại sao? Vì vùng chứa điểm tốt nhất có thể rất nhỏ so với toàn bộ không gian; mình lấy một số lần thử hữu hạn thì hoàn toàn có thể không rơi trúng vùng đó. Nói cách khác, tăng số lần thử thường làm tăng cơ hội tìm được cấu hình tốt, chứ không biến thành cam kết tìm đúng tối ưu toàn cục. Rồi, cũng lưu ý là kết quả phụ thuộc nhiều vào cách mình chọn khoảng giá trị và phân phối lấy mẫu. Nếu khoảng tìm kiếm đặt không hợp lý thì, ờ, có thử nhiều cũng chưa chắc giúp được. Với nhiều tham số, Random Search thường hiệu quả hơn Grid Search khi chỉ một vài tham số thật sự ảnh hưởng mạnh, vì nó thử được nhiều giá trị khác nhau ở từng chiều. Như vậy, các bạn nên đặt ngân sách thử nghiệm phù hợp, theo dõi kết quả tốt nhất và nhớ rằng đây là cách tìm kiếm thực dụng, không phải bảo đảm tuyệt đối.",
+ "words": 244,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "way_of_explaining",
+    "limit": 3
+   },
+   "returned": 3
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1473,
+   "input_tokens_details": {
+    "cache_write_tokens": 132,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 132
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1508
+  },
+  {
+   "input_tokens": 1889,
+   "input_tokens_details": {
+    "cache_write_tokens": 416,
+    "cached_tokens": 1470,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 416
+    }
+   },
+   "output_tokens": 463,
+   "output_tokens_details": {
+    "reasoning_tokens": 169
+   },
+   "total_tokens": 2352
+  }
+ ]
+}

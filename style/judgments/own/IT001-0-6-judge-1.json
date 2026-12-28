@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s conversational, step-by-step style: it walks through a concrete enum example, uses prompts and markers like “Rồi,” “nha,” and “đó,” and recaps the rule. The transcripts use the same explanatory rhythm, while A is more polished and textbook-like.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 10751,
+  "input_tokens_details": {
+   "cache_write_tokens": 10748,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 10748
+   }
+  },
+  "output_tokens": 363,
+  "output_tokens_details": {
+   "reasoning_tokens": 283
+  },
+  "total_tokens": 11114
+ }
+}

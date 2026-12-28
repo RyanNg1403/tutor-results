@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, câu hỏi là vì sao k-fold cross-validation, tức là kiểm định chéo k phần, thường cho mình cái nhìn khách quan hơn so với việc chỉ chia train và test một lần, đúng không? Đầu tiên, nếu mình chỉ chia một lần thì kết quả có thể phụ thuộc khá nhiều vào đúng cái lần chia đó. Ví dụ như một vài mẫu khó, hoặc ngược lại dễ dự đoán, tình cờ rơi hết vào tập test thì điểm số của mình có thể cao hoặc thấp bất thường. Tức là mình chưa biết cái điểm đó phản ánh năng lực thật của mô hình, hay chỉ là do mình gặp một cái cách chia dữ liệu may mắn thôi.\n\nRồi, với k-fold thì mình chia dữ liệu thành k phần, gọi là k fold. Mỗi lượt, mình lấy một phần làm tập validation, tức là phần để kiểm tra trong lượt đó, còn k trừ một phần kia dùng để train mô hình. Sau đó mình đổi phần validation, làm tiếp cho tới khi mỗi phần đều được dùng làm validation đúng một lần. Ví dụ chia 5 phần thì mình train và kiểm tra 5 lượt, rồi mình lấy trung bình của 5 cái kết quả. Ở đây, điều quan trọng là mỗi mẫu dữ liệu lần lượt có cơ hội được kiểm tra, và kết quả không bị quyết định bởi duy nhất một lần chia.\n\nTại sao như vậy thì khách quan hơn? Tại vì mình nhìn được mô hình hoạt động ra sao trên nhiều cách chia khác nhau. Nếu một lượt điểm cao, một lượt điểm thấp, thì mình cũng thấy được cái kết quả của mình dao động thế nào; còn nếu các lượt khá gần nhau thì mình có thêm cơ sở để nói mô hình ổn định hơn. Nói cách khác, mình giảm ảnh hưởng của việc chọn nhầm một tập test quá dễ hoặc quá khó, chứ không phải tự nhiên làm cho mọi đánh giá đều hoàn hảo nha.\n\nLưu ý, k-fold không có nghĩa là kết quả chắc chắn đúng tuyệt đối. Dữ liệu vẫn cần được chia phù hợp, và mình phải tránh data leakage, tức là thông tin từ tập validation lọt vào lúc train. Nếu dữ liệu mất cân bằng lớp thì có thể dùng stratified k-fold để giữ tỷ lệ các lớp gần giống nhau ở mỗi phần. Cuối cùng, sau khi chọn mô hình và siêu tham số bằng cross-validation, mình vẫn nên giữ một tập test độc lập để đánh giá lần cuối. Như vậy thì k-fold cho mình một ước lượng ổn định và đáng tin hơn một lần chia đơn lẻ, còn tập test cuối vẫn giúp kiểm tra mô hình trên dữ liệu nó chưa từng thấy.",
+ "words": 469,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1586,
+   "input_tokens_details": {
+    "cache_write_tokens": 128,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 128
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1621
+  },
+  {
+   "input_tokens": 2223,
+   "input_tokens_details": {
+    "cache_write_tokens": 637,
+    "cached_tokens": 1583,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 637
+    }
+   },
+   "output_tokens": 708,
+   "output_tokens_details": {
+    "reasoning_tokens": 147
+   },
+   "total_tokens": 2931
+  }
+ ]
+}

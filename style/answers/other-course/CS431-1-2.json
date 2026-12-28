@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, hôm nay mình nói về contextual embedding, tức là biểu diễn từ theo ngữ cảnh. Nghĩa là sao? Một từ không nhất thiết lúc nào cũng mang đúng một cái ý nghĩa, và vì vậy máy cũng không nên gán cho nó đúng một cái vector cố định. Ví dụ như từ “bank” trong tiếng Anh, ở câu “I sat by the river bank” thì nó là bờ sông, còn “I went to the bank to deposit money” thì là ngân hàng. Nếu mình chỉ nhìn riêng chữ “bank”, thì máy không biết mình đang nói tới cái nào, đúng không? Còn contextual embedding thì mô hình sẽ đọc cái từ cùng với những từ xung quanh, rồi tạo ra một cái vector phù hợp với câu đó. Tức là “bank” trong câu thứ nhất sẽ có cách biểu diễn khác với “bank” trong câu thứ hai. Tại sao cách này quan trọng? Tại vì ngôn ngữ có đa nghĩa, và nghĩa còn thay đổi theo cách dùng, chứ không nằm riêng trong từng từ. Như vậy thì ngữ cảnh giúp mô hình hiểu từ đang đóng vai trò gì, đang nói về điều gì, và từ nào liên quan tới nó. Đó là lý do biểu diễn từ cần dựa vào ngữ cảnh, để các cái tác vụ như dịch máy, phân loại văn bản hay trả lời câu hỏi hiểu câu chính xác hơn.",
+ "words": 237,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "terminology",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1584,
+   "input_tokens_details": {
+    "cache_write_tokens": 126,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 126
+    }
+   },
+   "output_tokens": 32,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1616
+  },
+  {
+   "input_tokens": 2035,
+   "input_tokens_details": {
+    "cache_write_tokens": 451,
+    "cached_tokens": 1581,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 451
+    }
+   },
+   "output_tokens": 446,
+   "output_tokens_details": {
+    "reasoning_tokens": 147
+   },
+   "total_tokens": 2481
+  }
+ ]
+}

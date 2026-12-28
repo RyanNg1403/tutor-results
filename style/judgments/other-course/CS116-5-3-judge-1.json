@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely echoes the lecturer’s conversational pacing and phrasing: it uses “Rồi,” “ha,” and repeated “chúng ta,” then walks through the idea in steps and restates the key point, much like the transcripts. A is clearer and more compact, but has less of that characteristic repetition.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 5228,
+  "input_tokens_details": {
+   "cache_write_tokens": 5225,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5225
+   }
+  },
+  "output_tokens": 382,
+  "output_tokens_details": {
+   "reasoning_tokens": 302
+  },
+  "total_tokens": 5610
+ }
+}

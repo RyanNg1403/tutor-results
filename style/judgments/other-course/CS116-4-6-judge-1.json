@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s teaching manner: it uses repeated “Rồi” transitions, addresses listeners with “các bạn,” and asks guiding questions before explaining overfitting, much like the transcripts’ frequent rhetorical prompts and step-by-step explanations. A is more polished and uses a compact analogy (“the test it practiced”), which is less characteristic of the lecturer’s extended, conversational exposition.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 10943,
+  "input_tokens_details": {
+   "cache_write_tokens": 10940,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 10940
+   }
+  },
+  "output_tokens": 248,
+  "output_tokens_details": {
+   "reasoning_tokens": 152
+  },
+  "total_tokens": 11191
+ }
+}

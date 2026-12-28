@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s spoken pattern: it opens with “Rồi, bây giờ,” guides listeners through a visual example, uses “Nghĩa là sao?” and a check-in “đúng không?”, then restates the takeaway. The transcripts repeatedly use these conversational prompts and recap-style explanations; A is more tightly scripted and uses a more technical aside.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 11037,
+  "input_tokens_details": {
+   "cache_write_tokens": 11034,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 11034
+   }
+  },
+  "output_tokens": 485,
+  "output_tokens_details": {
+   "reasoning_tokens": 392
+  },
+  "total_tokens": 11522
+ }
+}

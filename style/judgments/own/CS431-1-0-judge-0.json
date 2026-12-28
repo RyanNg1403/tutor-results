@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s conversational, repetitive step-by-step delivery: it uses cues like “Rồi” and explains the idea through a concrete example, much as the transcripts do. A is more neatly structured and textbook-like.",
+ "winner": "B",
+ "first": "A",
+ "usage": {
+  "input_tokens": 8572,
+  "input_tokens_details": {
+   "cache_write_tokens": 8569,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8569
+   }
+  },
+  "output_tokens": 607,
+  "output_tokens_details": {
+   "reasoning_tokens": 543
+  },
+  "total_tokens": 9179
+ }
+}

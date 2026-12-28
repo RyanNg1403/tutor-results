@@ -1,0 +1,23 @@
+{
+ "text": "Khi thiết kế CNN thì em nhớ giúp thầy cái thứ tự cơ bản nhé: dữ liệu đi qua convolution để trích xuất đặc trưng, rồi thường mình đặt ReLU ngay sau đó, trước pooling hoặc trước lớp convolution tiếp theo. Nếu có Batch Normalization thì hay gặp thứ tự convolution, Batch Normalization, rồi ReLU. Nói đơn giản, convolution tạo ra các giá trị, còn ReLU giúp mạng thêm tính phi tuyến, để học được những quan hệ phức tạp hơn. ReLU giữ giá trị dương và đưa giá trị âm về không. Nhưng mà đừng hiểu là cứ đặt ReLU ở đâu cũng được; mình phải theo kiến trúc đang dùng và giữ thứ tự nhất quán nhé. Còn nếu dùng sigmoid thay ReLU thì sigmoid ép đầu ra vào khoảng từ không đến một. Nghe có vẻ ổn, nhưng khi đầu vào quá lớn hoặc quá nhỏ, sigmoid dễ bị bão hòa, đạo hàm rất nhỏ, làm gradient truyền ngược yếu đi. Thế là học chậm, thậm chí những lớp sâu khó học tốt. Vì vậy CNN thường ưu tiên ReLU hơn sigmoid ở các lớp ẩn.",
+ "words": 189,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 174,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 368,
+   "output_tokens_details": {
+    "reasoning_tokens": 120
+   },
+   "total_tokens": 542
+  }
+ ]
+}

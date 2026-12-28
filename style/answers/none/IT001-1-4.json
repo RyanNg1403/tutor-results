@@ -1,0 +1,23 @@
+{
+ "text": "Khi nhìn vào bảng TIOBE, các em nhớ giúp thầy một điểm nhé: thứ hạng cao không có nghĩa là ngôn ngữ đó tốt nhất, hay là cứ chọn nó thì dự án sẽ thành công. Không, mình không nên suy ra như vậy. TIOBE chủ yếu phản ánh mức độ được nhắc đến và tìm kiếm trên một số nguồn, chứ không đo trực tiếp có bao nhiêu dòng mã đang chạy ngoài thực tế, có bao nhiêu lập trình viên dùng hằng ngày, hay chất lượng phần mềm viết bằng ngôn ngữ ấy. Rồi cũng đừng nhìn một ngôn ngữ tụt hạng mà vội kết luận nó sắp biến mất, vì thứ hạng có thể thay đổi theo cách tính và sự quan tâm trên mạng. Ví dụ, một ngôn ngữ đứng đầu không nhất thiết phù hợp với ứng dụng di động, hệ thống nhúng, hay bài toán mà nhóm mình đang làm. Vậy nên, dùng TIOBE như một tín hiệu tham khảo thôi; còn chọn ngôn ngữ thì phải xét mục tiêu, thư viện, đội ngũ, hiệu năng và môi trường dự án nữa. Nghĩa là, bảng xếp hạng giúp mình đặt câu hỏi, chứ không quyết định thay mình.",
+ "words": 204,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 169,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 398,
+   "output_tokens_details": {
+    "reasoning_tokens": 124
+   },
+   "total_tokens": 567
+  }
+ ]
+}

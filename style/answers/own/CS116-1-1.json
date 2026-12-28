@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, ở đây mình nói cái Lazy Learning trong KNN là gì trước ha. “Lazy” nghĩa là lười, nhưng không phải thuật toán không làm gì hết, mà là nó chưa vội học ra một cái mô hình tổng quát trong lúc train. Khi chúng ta đưa dữ liệu vào, KNN chủ yếu lưu lại các điểm dữ liệu đó, rồi chờ tới khi có một điểm mới cần dự đoán thì mới bắt đầu tính toán. Tức là nó trì hoãn cái phần học, dồn việc sang lúc predict. Ví dụ như có một điểm mới, KNN sẽ tính khoảng cách từ điểm đó tới các điểm đã lưu, tìm K điểm gần nhất, rồi xem các điểm đó thuộc lớp nào để phân loại. Rồi, vì sao cái đặc điểm này làm triển khai tốn tài nguyên? Đầu tiên là nó phải giữ lại phần lớn, có khi là toàn bộ dữ liệu train, nên tốn bộ nhớ. Tiếp theo, mỗi lần dự đoán thì phải đem điểm mới so với rất nhiều điểm cũ. Dữ liệu càng nhiều thì càng có nhiều phép tính khoảng cách, nên dự đoán có thể chậm và tốn tài nguyên tính toán, đặc biệt khi dữ liệu có nhiều đặc trưng. Chú ý là lúc train thì KNN có vẻ nhẹ, vì gần như chỉ lưu dữ liệu thôi; nhưng cái chi phí đó không biến mất, mà chuyển sang lúc triển khai và dự đoán. Như vậy thì Lazy Learning giúp train đơn giản, nhưng đổi lại cần bộ nhớ để lưu dữ liệu và cần tính toán nhiều khi có yêu cầu dự đoán.",
+ "words": 275,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1588,
+   "input_tokens_details": {
+    "cache_write_tokens": 1585,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 1585
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1623
+  },
+  {
+   "input_tokens": 2225,
+   "input_tokens_details": {
+    "cache_write_tokens": 637,
+    "cached_tokens": 1585,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 637
+    }
+   },
+   "output_tokens": 491,
+   "output_tokens_details": {
+    "reasoning_tokens": 149
+   },
+   "total_tokens": 2716
+  }
+ ]
+}

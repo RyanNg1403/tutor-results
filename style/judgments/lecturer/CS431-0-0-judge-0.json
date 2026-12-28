@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer to the lecturer’s spoken habit of repeating key points, walking through specific resolution sizes, and explaining technical terms with phrases like “tức là” and “như vậy.” B is more neatly structured and adds a polished cell example that is less characteristic of the transcripts.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 11781,
+  "input_tokens_details": {
+   "cache_write_tokens": 11778,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 11778
+   }
+  },
+  "output_tokens": 291,
+  "output_tokens_details": {
+   "reasoning_tokens": 217
+  },
+  "total_tokens": 12072
+ }
+}

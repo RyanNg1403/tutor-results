@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, mình lấy một ví dụ kinh điển nha: quan hệ giới tính từ “king”, tức là vua, sang “queen”, tức là nữ hoàng, tương tự quan hệ từ “man” sang “woman”. Rồi, chúng ta biểu diễn mỗi từ bằng một vector trong không gian từ, hay word embedding. Bây giờ lấy vector của “king”, trừ vector “man”, rồi cộng vector “woman”. Nghĩa là sao? Mình đang lấy phần quan hệ “nam sang nữ” đã thấy ở cặp man, woman, rồi áp dụng cái quan hệ đó lên king. Thì vector kết quả thường nằm gần vector của “queen”. Lưu ý là kết quả không phải lúc nào cũng đúng tuyệt đối nha, vì còn tùy dữ liệu huấn luyện với cách biểu diễn từ. Vậy xác định từ tương ứng thế nào? Rồi, chúng ta so vector kết quả với các vector từ trong từ vựng, thường dùng cosine similarity, tức là đo độ gần về hướng, rồi chọn từ có điểm cao nhất. Như vậy, nếu từ gần nhất là “queen”, thì đó là kết quả dự đoán của phép toán này.**",
+ "words": 184,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "examples_and_analogies",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1483,
+   "input_tokens_details": {
+    "cache_write_tokens": 142,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 142
+    }
+   },
+   "output_tokens": 88,
+   "output_tokens_details": {
+    "reasoning_tokens": 51
+   },
+   "total_tokens": 1571
+  },
+  {
+   "input_tokens": 2243,
+   "input_tokens_details": {
+    "cache_write_tokens": 760,
+    "cached_tokens": 1480,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 760
+    }
+   },
+   "output_tokens": 449,
+   "output_tokens_details": {
+    "reasoning_tokens": 197
+   },
+   "total_tokens": 2692
+  }
+ ]
+}

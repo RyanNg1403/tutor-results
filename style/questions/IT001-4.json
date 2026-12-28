@@ -1,0 +1,182 @@
+{
+ "course": "IT001",
+ "videos": [
+  "3ec199dc-3508-41a2-8605-a1ba3de51f4b",
+  "4bd65d52-55e9-4174-894c-52754dd0d87c",
+  "1a5e0005-1f63-461f-97b0-61825102001d",
+  "09d9ef79-ff16-4e42-9133-89b4829c9976"
+ ],
+ "transcripts": [
+  "Nội dung tiếp theo là khái niệm về thuật toán. Ta xét bài toán tìm ước số chung lớn nhất. Ước số chung lớn nhất của hai số a và b là số nguyên dương lớn nhất là ước của hai số đó. Nếu chỉ một trong hai số a hoặc b bằng 0, số kia khác 0, thì ước chung lớn nhất của chúng sẽ là bằng giá trị tuyệt đối của số khác 0. Trường hợp đặc biệt là ước chung lớn nhất của hai số đều bằng 0 sẽ là 0. Rồi ta lấy ví dụ ước chung lớn nhất của 56 và 16 là 8. Vậy làm thế nào để tìm ra được ước số chung lớn nhất của hai số? Ý tưởng để giải bài toán này được đưa ra bởi nhà toán học người Hy Lạp cổ đại là Euclid. Ta có cách một, đó là ta dựa trên cái nguyên tắc ước chung lớn nhất của hai số nguyên không thay đổi khi mà ta thay cái số lớn bằng hiệu của nó với cái số nhỏ hơn. Chẳng hạn như là mình có 8 là ước chung lớn nhất của 56 và 16, thì 8 nó cũng sẽ là ước số chung lớn nhất của 40 với 16. Trong đó 40 chính là bằng 56 trừ cho 16. Thì ta lặp lại cái quá trình trên, thì hai số trong cặp số này nó sẽ càng nhỏ dần đến một thời điểm nào đó nó bằng nhau, thì ước số chung lớn nhất của hai số ban đầu chính là cái con số bằng nhau đó. Thì lưu ý là với phương pháp này thì cái đầu vào nó phải là hai số nguyên dương. Và cái cách số 2 cũng là theo cái nhà toán học hay là cổ đại luôn, nhưng mà nó có một cái biến thể một chút, thì là để nó rút ngắn cái bước làm ở cái câu ở cách số 1 thì ta sẽ thế cái số lớn hơn bằng số dư của nó khi chia cho số nhỏ hơn, và ta dừng lại khi mà số dư bằng 0. Với cái cách số 2 này thì cái đầu vào có thể là hai số nguyên bất kỳ, có nghĩa là nó có thể là số âm cũng được. Rồi một cách ngắn gọn thì ta có thể biểu diễn nó dưới dạng như sau. Cách 1 thì điều kiện đầu vào là a với b là hai số nguyên dương. Thì tính ước số chung lớn nhất của a, b sẽ bằng ước số chung lớn nhất của a trừ cho b, nếu mà a lớn hơn b thì mình lấy a trừ cho b và con số b. Còn ngược lại nếu mà b lớn hơn a thì mình sẽ thế cái b là bằng b trừ cho a. Mình làm cho đến khi nào, trừ tới khi nào? Khi mà cái hai cái giá trị trong cái quá trình mình thực hiện là nó bằng nhau thì cái giá trị bằng nhau đó chính là ước số chung lớn nhất, và tương tự như cách số 2 thể hiện như cái cách mà đã nêu ở bên slide trước. Rồi bây giờ mình lấy ví dụ cho dễ hiểu ha. Và cách số 1 nha, thì bây giờ mình tìm ước chung lớn nhất của 154 với lại là 35. Vậy mình thấy là mình phải đi qua hết tổng cộng là 8 lần thực hiện. Lần thứ nhất là... à, lần thứ nhất là mình thấy là cái hai lớn hơn B thì mình lấy 154 trừ cho 35 thì mình sẽ được là 119, mình thế 154 thành 119. Lần thứ hai thì mình thấy giữa A với B, A là 119 và B là 35 thì là 119 lớn 35. Vậy thì là tiếp tục mình thế cái vị trí 119 nó thành cái giá trị là mình lấy 119 trừ cho 35, nó còn là 84. Và tương tự như vậy là ở bước này A nó vẫn lớn hơn B thì mình lại tiếp tục mình lấy A trừ cho B là 84 trừ cho 35 là bằng 49, mình thế vô là 49 ở vị trí của 84. Và tiếp tục như vậy, tiếp tục như vậy tới cái lần tiếp theo đi. Thì cái lần năm là mình thấy rằng B nó lớn hơn A.\nVì vậy cho nên là cái con B nó sẽ được thay thế bằng cái giá trị của cái phép trừ 35 trừ cho 14 là bằng 21. Rồi tiếp tục ở cái bước 6 mình vẫn thấy là 21 lớn hơn A thì mình lấy 21 trừ cho 14 là bằng 7. Rồi ở bước 7 thì mình lại thấy rằng A lớn hơn B thì mình lấy 14 trừ cho 7 thì ra là 7. Thì lúc này mình thấy là A với B nó bằng nhau thì mình dừng lại. Cuối cùng mình kết luận là cái ước chung lớn nhất của nó là bằng 7. Và câu số 2. Câu số 2 thì mình thấy số lần nó ít hơn ha, ít hơn. Thì lần 1 thì 154 và 35 thì mình quy ước nha là với cách này là A lúc nào cũng lớn hơn B nha. Nếu mà trường hợp mà mình nhập vô là B bằng 35, A bằng 35, B bằng 154 thì mình sẽ tự mình chuyển qua số lớn là A, số nhỏ là B để mình thực hiện cái cách này. \n[...]\n. Vậy thì ở đây mình có hai cách giải cho cái bài toán rất là quen thuộc, tìm ước chung lớn nhất. Cách giải bài toán tìm ước số chung lớn nhất được trình bày ở trên người ta gọi là giải thuật Euclid hay là thuật toán Euclid. \n[...]\n. Thì những cái khái niệm ví dụ như là hữu hạn, định nghĩa rõ ràng, có thể thực thi được, phải dừng và kết quả như mong đợi thì đó là những cái tiêu chí của thuật toán mà mình sẽ tìm hiểu kỹ hơn ở cái video tiếp theo, đó là về tiêu chuẩn thuật toán. Máy tính hiện nay thì được sử dụng rộng rãi để xử lý dữ liệu do khả năng tính toán của nó vượt trội so với con người về tốc độ, về khối lượng cũng như là khả năng giải quyết các bài toán phức tạp. Tuy nhiên, để khai thác được tối đa tiềm năng của máy tính thì việc sử dụng các thuật toán hiệu quả đóng vai trò vô cùng quan trọng. Mình bàn về cái tốc độ, thì tốc độ máy tính có thể xử lý được hàng triệu phép tính mỗi giây, nó vượt xa khả năng tính toán của con người. Đặc biệt là những siêu máy chủ thì tốc độ tính toán của nó còn vô cùng mạnh mẽ luôn. Cô đã giới thiệu cho các bạn một cái máy chủ NVIDIA DGX A100, GPU đang dùng để chạy những thuật toán AI đó, thì hiệu suất tính toán của nó có thể tương đương lên tới là 5 triệu tỷ phép tính trên mỗi giây. Và tuy nhiên thì tốc độ xử lý dữ liệu nó còn phụ thuộc vào cái thuật toán sử dụng nữa. Còn về khối lượng thì sao? Máy tính có thể xử lý được lượng dữ liệu khổng lồ mà con người không thể thực hiện được trong khoảng thời gian hợp lý. Và khả năng xử lý nhiều dữ liệu này nó còn phụ thuộc vào cái độ hiệu quả của thuật toán nữa. Và tiếp theo là giải quyết được những bài toán mà không thể hoàn thành thì có một số những bài toán mà độ phức tạp rất là cao đòi hỏi khối lượng tính toán.\nĐiều này nó vượt xa cái khả năng tính toán của con người, thì máy tính với sự hỗ trợ của thuật toán hiệu quả có thể giải quyết được những bài toán này một cách chính xác. Vậy làm thế nào để mình đạt được những mục tiêu đó? Thì sẽ có hai yếu tố chính góp phần vào cái việc là tối ưu hóa hiệu suất xử lý dữ liệu cho máy tính. Thứ nhất đó là sự tiến bộ của kỹ thuật, đó chính là cái việc mà phát triển cái cấu hình máy tính, ví dụ như là cái bộ vi xử lý nè, ví dụ như là RAM nè, ví dụ như GPU nè, rồi dung lượng bộ nhớ nè, vân vân. Thì những cái cấu hình đó có thể là góp phần nâng cao cái hiệu suất xử lý dữ liệu của máy tính. Tuy nhiên là cái việc nâng cấp này nó thường đi kèm với chi phí khá là cao và không phải lúc nào cũng là cái phương án tối ưu nhất. \n[...]\n. Thì cải tiến thuật toán và cái cấu hình máy tính là đều quan trọng như nhau hết và đều cần thiết để đạt được mục tiêu là tối ưu hóa cái việc là khả năng mở rộng tính toán cho hệ thống. Tuy nhiên là cái máy tính mặc dù có thể là rất tốt đi, siêu máy tính đi, nhưng mà không thể nào hoạt động tốt nếu như thiếu một cái thuật toán tốt hay là một cái thuật toán mà không tốt thì dù cấu hình nó có mạnh mẽ cỡ nào cũng sẽ không thể nào mà giải quyết cái bài toán được. Cho nên là hai cái này nó sẽ có sự kết hợp với nhau, nó nên đi cùng nhau chứ không nên tách riêng ra. Tại vì kết hợp cả hai phương pháp này sẽ tận dụng tối đa khả năng của phần mềm, phần cứng cũng như là đáp ứng được cái yêu cầu ngày càng cao của những ứng dụng. Và vậy là kết thúc cái nội dung về khái niệm thuật toán. Nội dung tiếp theo mình sẽ tìm hiểu là các tiêu chuẩn của thuật toán. Xin chào các em.",
+  "Chào các em, chào mừng các em đến với môn học Nhập môn lập trình, mã môn học IT001. Chúng ta sẽ vào chương 5, hàm số. Hàm số hay còn gọi là function đóng vai trò rất quan trọng trong lập trình, nhất là lập trình hướng thủ tục. Thì hàm số nó giúp cho chương trình của mình tinh gọn, dễ hiểu và giảm tiết kiệm chi phí cài đặt cũng như là chi phí bảo trì. Thì trong chương này, các em sẽ được tìm hiểu về hàm số là gì, cách xây dựng hàm số cũng như là cách sử dụng hàm số trong lập trình. Chúng ta sẽ vào chương 5 gồm những nội dung sau. Thứ nhất là đọc vấn đề, thứ hai là mình sẽ tìm hiểu khái niệm hàm và những lợi ích sử dụng hàm, định nghĩa hàm là gì, khai báo hàm và nguyên mẫu hàm như thế nào, khai báo hàm trùng tên, lời gọi hàm, phạm vi hoạt động của biến trong hàm cũng như là những thông tin về tham số, đối số và giá trị trả về của hàm. Chúng ta sẽ vào nội dung đầu tiên, đọc vấn đề. Nội dung đầu tiên, đọc vấn đề. Ví dụ viết chương trình nhập vào bốn số nguyên A, B, C, D và tìm số lớn nhất trong bốn số này. Thì để giải được bài này, các em sẽ đi qua ba bước như sau. Bước thứ nhất là phải nhập được giá trị A, B, C, D, đó thì để thực hiện nhập bốn cái giá trị A, B, C, D thì mình sẽ đi qua bốn cái bước nhỏ, đó là nhập A, xong tới nhập B, nhập C và nhập D. Và mỗi lần nhập như vậy phải kiểm tra cái điều kiện nhập, nếu mà nhập không thỏa thì phải nhập lại. Và bước số hai là mình tìm số lớn nhất. A, B, C, D và gán vô là số nào và gán vào Max. Khi để thực hiện bước 2 thì nó cũng sẽ có 3 bước nhỏ. Nếu mà A lớn hơn B thì Max bằng A, ngược lại thì Max bằng B. Sau đó là mình kiểm tra coi nếu mà C lớn hơn Max thì không, nếu C lớn hơn Max thì mình sẽ cho nó Max bằng C. Rồi tiếp theo mình kiểm tra D có lớn hơn Max hay không, nếu lớn hơn thì mình cho Max bằng D. Rồi sau khi mình làm bước 2 xong thì mình có Max rồi thì mình sẽ xuất kết quả ra ở bước số 3. Và lưu ý đây nó chỉ là cái sơ đồ bước giải thôi, nó không phải là cái lưu đồ ha. Đây thì mình sẽ viết cái lệnh tương ứng như sau. Bốn cái đoạn lệnh để nhập A, B, C, D là tương ứng với bốn cái dòng lệnh do while. Và tiếp theo, cái bước số 2 là mình sẽ viết ba cái lệnh if, trong đó if đầu là if else và hai if sau là lệnh if đơn. Đó thì như vậy là bạn thấy cái hàng của mình nó sẽ khá là dài, đúng không? Mà trong đó mình nhận xét là gì? Nhận xét là cái việc nhập A, B, C, D nó cũng tương tự nhau, cái quy trình nó tương tự nhau, nó chỉ khác là cái tên biến thôi, thấy chưa? Còn cái việc tính Max cũng vậy luôn, cái cách tính nó giống nhau, chỉ khác là cái tên biến đầu vô nó khác nhau. Thành ra mình sẽ có những đoạn lệnh tương ứng với những cái biến khác nhau. Vậy thì bây giờ mình nhân lên, thay vì là mình thực hiện nhập cho 4 giá trị thì bây giờ mình nhập cho 40 giá trị hay 100 giá trị để mình tìm số lớn nhất thì có phải là ở đây cái đoạn do while này nè nó sẽ phải nhân lên không? 40 biến là 40 cái lệnh quay, 100 biến, 100 lệnh đua quay. Thì cái chương trình mình nghĩ xem là nó dài cỡ nào, và tương tự đây nó cũng sẽ nhân lên cái số lượng tương ứng. Vì vậy nên mình cần một cái giải pháp để mình có thể viết một lần, mà mình có thể dùng nhiều lần cho những cái đoạn lệnh nó có cái quy trình, nó có cái cách làm tương tự nhau, và nó chỉ khác nhau cái biến đầu vào thôi. \n[...]\n. Và tiếp theo là tăng tính chuyên môn hóa, là việc sử dụng hàm nó giúp bạn tập trung vào chức năng cụ thể và tách biệt với các phần logic khác của chương trình. Nó giúp cho việc viết mã nguồn nó chuyên nghiệp hơn.",
+  "Chào các em, chúng ta sẽ đi qua bài đầu tiên của viết hàm đệ quy, đó là bài tổng các số chẵn. Và ở đây mình sẽ làm cho cách số 1 là cách là truyền tham chiếu cho hàm đệ quy. Thì để làm được bài này, các em ôn lại nội dung về truyền tham chiếu cho hàm đệ quy như thế nào, và cái bước để mình triển khai mình viết cái chương trình đệ quy ra sao. Rồi sau đó chúng ta sẽ bắt đầu cài đặt. Đề yêu cầu là mình nhập vào một số nguyên dương mặc định là nhập đúng, nghĩa là mình không cần kiểm tra điều kiện. Rồi tổng các chữ số chẵn của cái chữ số thì bài này có gì, có test. Ví dụ như mình coi cái đề, ví dụ chúng ta nhập 1546 thì xuất ra là 4 + 6 là 10 đó, còn nếu chỉ còn lại lẻ thì không xuất. Rồi 0 thì xuất ra 0, 5 thì xuất ra 0, bài này có test. Rồi tương tự mình coi cái test của nó cụ thể là như thế nào. Rồi nó có test như thế này ha. Còn hiện tại là trong cái này nó cũng bị lỗi hiển thị nè, các bạn coi cái test nha. Rồi mình sẽ copy cái test ở đây, mình sẽ viết ở đây, viết nội dung ở insert code here. Đầu tiên mình cũng viết hàm nhập input là hàm trả về giá trị thì hàm này mình sẽ viết nhanh nha. Hàm này trả về giá trị thì là int nè, rồi input nè. Đầu vô của hàm này không có gì hết thì có nghĩa là bên trong đây mình sẽ phải khai báo một cái biến, rồi sau đó mình sẽ... Nhập cái giá trị cho biến đó, và tiếp theo đó là sẽ return giá trị tương ứng. Rồi. Hàm này là hàm truyền vào tham chiếu nè. Thì cái giá trị tổng nó sẽ được giữ trong cái hàm sum ở đây. Được cái biến, cái biến sum ở đây. Rồi sau đó mình mới xuất sum ra ngoài. Rồi thì mình viết cái hàm này thôi. Copy cái hàm này lên, bỏ ngoặc trống. Hàm này trả về giá trị không? Không cần. Có thể trả về giá trị nhưng mà ở đây mình không cần, mình để void, tại vì hàm này gọi nó thôi. Giá trị trả về mình không cần sử dụng. Truyền vào một số mình sẽ tính, người ta gọi là truyền vào biến thứ hai. Rồi thì đây là sum, rồi là s nè, rồi và, và đúng không? Còn ở đây mình dùng gì? Cô hỏi là cô có thể dùng là tham chiếu hằng không? Cô cần thay đổi giá trị của x không? Không, cô chỉ cần thay đổi giá trị của s thôi, không cần thay đổi giá trị của x. Đó cho nên là cô sẽ có thể dùng tham chiếu hằng ở đây. Rồi, tiếp theo nè. Bây giờ ở đây là bạn phải tách ra từng chữ đúng không? Tách ra từng chữ, từng chữ số. Khi tách ra từng số thì là cái hàm nào? Là x. X sẽ bằng... mình có như hôm trước, video trước mình có làm đó là mình sẽ có một cái giá trị đơn vị để nó lấy giá trị mình tách ra là x phần trăm 110, phải không? Rồi, tương tự. Sau đó là mình sẽ có một cái temp để mình sẽ lấy cái giá trị là x chia 110, đúng không? Vậy thì bây giờ nè. Chỗ này là mình xem lại một chút. Nếu mình để constant chỗ đây thì nó có vẻ không ổn nha, tại vì cái việc là dịch chuyển con số này. Cái con số này nó sẽ là gì, ví dụ như là nó từ số 1 hay 3 đi, thì em phải tách ra là 3. Tách ra 3 xong rồi thì em còn lại số 12, thì số 12 này nó cũng đưa cái đầu vô để cho nó thực hiện cái việc tính tiếp theo, ở bước tiếp theo là mình mới tách ra. Có nghĩa là cái giá trị mà nó đi tới cái điểm dừng là chính là cái giá trị phần nguyên chỗ này. Đó thì bằng cách nếu như vậy thì có thể là em cho thêm một cái biến nữa là biến nó lưu trữ cái giá trị mà mình sẽ thay đổi mà dần tới điểm dừng, tiến tới điểm dừng. Tuy nhiên là hàm này nó chỉ có hai cái tham số đầu vô thôi, thì em sẽ có hai cách giải quyết. Một là em vẫn cho cái giá trị, cái biến chạy đó. Nhưng mà vậy thì em phải dùng cái hàm trung gian để em xử lý. Còn giờ mình không muốn dùng hàm trung gian thì cái chỗ này mình không dùng constant được, mình dùng cái biến bình thường thôi. Được chưa? Vậy là hai cách xử lý thì giờ ở đây cô chọn cách xử lý số hai đây. Rồi, vậy thì...\nCái điểm dừng của cái bài toán này là như thế nào? Em tách ra đúng không? Em tách cái số ban đầu ra, em tách ra. Giả sử cô cho thêm một số nha. Em tách ra lần lần thì tách khi nào mà không tách được nữa thì có nghĩa là có phải là cái điều kiện dừng đó là 0. Thì cái giá trị đầu vô của mình nếu bằng 0, x bằng 0, thì mình có làm gì không? Không làm gì hết, ngừng, đúng không? Ngừng. Rồi, vậy trong quá trình mình tách nè, giờ cô giả sử nè, trong quá trình mình tách thì mình phải tách ra được hàng đơn vị trước rồi em tách được. Em tách hàng đơn vị xong thì em lấy, em làm gì? Em đưa cái giá trị hàng đơn vị này vào trong cái tổng đi, bằng cách là em lấy S cộng bằng hàng đơn vị, đúng chưa? Rồi thì còn cái giá trị 1, 2, 3 này là em làm gì? Là cái giá trị để em đưa vào cái hàm đệ quy để em tính cho bước tiếp theo. Và cái giá trị này nó bị thay đổi rồi nè. Ban đầu là 1, 2, 3, 4, thì bây giờ còn lại là 1, 2, 3 thôi, đúng chưa? Rồi, vậy trường hợp này mình sẽ phải gọi lại hàm đệ quy. Thì trong hàm này nó cũng sẽ đưa vào hai cái tham số. Tham số thứ nhất là cái giá trị nó sẽ tiến dần về cái điểm dừng ở đây, là cái phần nguyên của việc là chia x cho 10, thì nó trừ đi hàng đơn vị rồi. Rồi còn cái S nữa, cái S đây nữa, nó cũng sẽ được thay đổi qua mỗi lần mà cái hàm tính tổng này nó chạy và nó cộng dồn cho đơn vị nè. Rồi, vậy là cái bài của mình là ở đây mình sẽ thấy là có hai thành phần rất là đầy đủ rồi. Thứ nhất là thành phần điểm dừng, thì khi mình phân tích thì mình thấy nó sẽ dừng khi nào? Tức khi nào mà giá trị x nó bằng 0 thì nó ngừng. Thành phần số 2 là thành phần, cái công thức đệ quy. Và công thức đệ quy đây là mình thấy rằng là mình sẽ lấy phần nguyên của cái phép chia cho 10, đệ quy, đưa vào cái hàm đệ quy tiếp theo. Rồi, còn cái biến s, cái giá trị của nó sẽ được cập nhật bằng cách là nó cộng với cái hàng đơn vị sau khi mình tách cái giá trị hàng đơn vị ra khỏi phần số x. Đó, thì đây là cái kết quả bài của mình, mình chạy thử. Ở đây là thiếu gì? Thiếu std. Rồi, chỗ đây mình thiếu gì? Em đọc lỗi chứ nha, cô muốn để lỗi cho các bạn đọc nè. Not declared thì cái lỗi này rất là quen thuộc, tại vì nó thiếu gì? Thiếu khai báo. Được chưa? Khai báo nó thôi được rồi. \n[...]\n. Sau đó thì em copy cái nội dung yêu cầu ở đây, copy, dán vào đây. Ở đây là lưu ý mình đang viết để quy, yêu cầu để quy, cho nên là mình sẽ không bị cấm những từ khóa dung hòa. Rồi, cô vừa thấy, mọi người thấy nó đúng ha. \n[...]\n. Thì khi mình thấy là cái việc mà em tách tách ra như vậy tới một thời điểm là khi em không tách được nữa có nghĩa là cái giá trị em là không.\nKhông, rất đúng. Thì đó là trường hợp cơ sở đó. Rồi còn trường hợp ngược lại thì mình sẽ gọi địa quy với cái giá trị mà cái tham số là nó có sự thay đổi so với lần trước, thì đây chính là cái tham số có sự thay đổi đây, thấy chưa? Còn hàm này là hàm hiện tại là nó đang sử dụng là tham chiếu để lưu giá trị, thì cái tham chiếu đó sẽ phải được cập nhật cái giá trị trong cái hàm đó ở vị trí này. Vậy là mình vừa viết xong cái hàm là tính tổng từ số chẵn cho một số viết bằng đệ quy. Vậy là cái video này kết thúc tại đây, và cô xin chào các em.",
+  "Rồi các em, ở video trước các em đã được giới thiệu về vòng lặp for, thì ở video này các em sẽ cùng cô tìm hiểu về vòng lặp while và vòng lặp do while. \n[...]\n. Cái đoạn mã này mục đích nó làm gì? Đoạn mã này mục đích là để tính trung bình cộng của một số giá trị được nhập vào từ bàn phím. Và nhập vào bao nhiêu giá trị thì mình sẽ xem xét cái đoạn code được coi là có thể nhập vào bao nhiêu giá trị. Thì ở đây mình có những giá trị sẽ được nhập nè, ví dụ như là một, năm, ba, một là những giá trị là dự định sẽ nhập vào. Nhưng mà nhập bao nhiêu số thì để xem xét cái đoạn code này ha. Đầu tiên mình có nè, ba biến được khai báo và khởi tạo thì lúc này mình có nè, ba cái ô nhớ. Ở đây là cô đang vẽ minh họa một cái memory layout cho ba biến này ha. Ở cái giá trị trung đúng nè. Rồi tiếp theo mình là Y, mình sẽ phân tích cái dòng lập Y ha. Còn lập Y ở đây là mình thấy rằng đây là điều kiện dựng với là k nhỏ hơn n, Y bằng 3 đúng không? Mà k bắt đầu từ 0 đúng không? Là 0 nhỏ hơn 3 thì đúng. Và cái k này nó sẽ tăng dần lên một đơn vị nè, có nghĩa là k hiện tại bằng 0 thì một lát nữa là tăng lên một đơn vị nó sẽ là 1, tăng lên một đơn vị nó sẽ là 2, tăng lên một đơn vị nó sẽ là 3. À thì 3 là nó vượt quá cái phạm vi là nó chỉ nhỏ hơn 3 mà, đó, vậy thì k tăng được mấy lần? 0 bắt đầu 0 rồi 1, 2, rồi vậy là vòng lặp Y này nó thực hiện 3 lần để bắt đầu từ 0 mà, 0, 1, 2 là 3 lần. Rồi, kết quả cuối cùng mình nói là nó sẽ nhập được 3 số: 1, 5 và 3. Đây, em thấy rằng hồi nãy là mình không có cái biến value đúng không? Nhưng mà khi mà cô chạy tới chỗ khai báo cái biến value nó sẽ xuất hiện value ở đây. Tại vì value là một cái biến cục bộ, cục bộ, nó biến này được khai báo trong cái phạm vi của cái vòng lặp Y thì nó sẽ có tác dụng từ lúc nó khai báo cho tới hết cái vòng lặp Y, tới cái dấu này. Rồi bây giờ mình qua thử nha. Nhập value vô thì cô sẽ nhập được 1, cô nhập 1 vào, và cái sum cộng bằng value có nghĩa là mình sẽ biết là nó sẽ cộng dồn cái giá trị của value và đưa cho sum đó. Thì sum bằng, nó đò 0 mà cộng với 1 thì nó sẽ ra 1, rồi k tăng lên một đơn vị, rồi xét điều kiện k nhỏ hơn n, 1 nhỏ hơn 3, rồi tiếp tục, em thấy nè. Cái value nó biến mất nè, cái value lại bị biến mất nè. Tại vì cái vòng lặp while ở cái lần xét đầu tiên nó đã kết thúc rồi. Thì khi em quay về đầu vòng lặp while thì cái biến value nó không còn nữa ha. Rồi, vậy thì tiếp theo là khi mình gặp cái dòng khai báo thì nó sẽ khai báo lại, rồi nhập vô, nhập năm vô, rồi cộng dồn năm lên cho sum là 6, rồi khao cộng thêm một đơn vị nữa là khao đang là 1 thì cộng lên là 2. 2 vẫn nhỏ hơn 3, tức thực hiện tiếp, khai báo một cái value, rồi nhập value vô, rồi cộng value cho sum để sum sẽ là bằng 9, khao cộng lên một đơn vị, khao lên bằng 3. 3 nhỏ hơn n, kết thúc vòng lặp while. Thì ra ngoài, thì mình thấy ra ngoài value nó biến mất rồi, chỉ còn lại n, khao và sum thôi. Và hiện tại là có thể hiện của cái biến average nữa ha. Và ta xét xong cái ví dụ thì ta xét một số...\nLưu ý sau. Lưu ý thứ nhất là, à cái chỗ này bạn lưu ý nha, n bằng 1 với lại vòng lặp while, while là cái vòng lệnh đơn ha, thì hai câu lệnh này là hai câu lệnh tuần tự. Nên khi mà mình soạn thảo, các em nên táp vô cho cái if này nè, nghĩa là cho nó canh lề trái, cho nó bằng nhau nha. Và bạn thấy là khi bạn viết những câu khối lệnh ở trong while nè thì bạn cũng phải canh lề trái so với while. Mục đích của việc viết như vậy, trình bày như vậy là để cho cái đoạn code mình tường minh, mình dễ quản lý code hơn, có lỗi mình dễ thấy để sửa hơn. Và ở đây là ý nghĩa nó là gì? Nghĩa là n bằng 1, n lớn hơn 10 thì thực hiện cái lệnh này. Vậy thì n bằng 1 có khi nào lớn hơn 10 không? Không. Cho nên là cái lệnh này sẽ không bao giờ làm. Còn while xét điều kiện giống như if thôi, nếu như mà nó không thỏa điều kiện thì nó sẽ không bao giờ nó làm. Ở đây là cái cách chuyển từ for sang while, em sẽ thấy nè, cái khởi tạo thì mình đặt phía trên while, cái điều kiện thì đặt bên trong, cái điều kiện của while. Rồi cái bước nhảy thì mình sẽ đặt ở bên dưới cái câu lệnh, nghĩa là điều kiện đúng thực hiện các câu lệnh, rồi bước nhảy, nhảy xong kiểm tra điều kiện, sau đó lại thực hiện tiếp cái câu lệnh rồi nhảy bước nhảy, rồi sau mà kiểm tra điều kiện. Chúng ta tiếp tục xét cái lưu ý tiếp theo, đó là cái dấu chấm phẩy mình đặt ở đằng sau cái vòng lặp while như thế này. Đó, thì lỗi này thường mà gia sơ xuất thôi, bấm nhầm cũng phải ở ngay vị trí đây. Thì lúc như thế này, nếu mình bấm nhầm như thế này thì là cái vòng đây không phải là vòng Y, đây không phải là statement của vòng Y, mà nó là những cái lệnh trong một khối lệnh mà nó sẽ có ý nghĩa là nó thực hiện tuần tự với vòng Y, có nghĩa là Y thực hiện xong rồi thì tới nó thực hiện. Nhưng mà với cái ví dụ như thế này thì cái vòng lặp Y nó không thoát ra được để cho nó thực hiện tới cái... ở bên dưới. Thì \n[...]\n. Thì đây là cái chuyển từ vòng lặp for sang vòng lặp while của cái bài tính giai thừa. Thì cái điều kiện i nhỏ hơn n mình sẽ để trong cái điều kiện vòng lặp, rồi đó là cái bước nhảy đây mình sẽ đưa xuống dưới cùng. Trong khi, còn cái khởi tạo là i bằng 1. Trong khi i nhỏ hơn n thì mình sẽ nhân dồn cái giá trị của i và đưa cho s, và sau mà bước nhảy là i tăng lên 1 đơn vị. Đó, thì hai cái lệnh này là tương đương. Tiếp theo ta sẽ đến với cấu trúc vòng lặp do while. Cú pháp vòng lặp do while như sau. Mình có từ khóa do thực hiện một vài, một số câu lệnh ở trong khối lệnh ở đây, rồi kiểm tra điều kiện với từ khóa while, và nhớ là có chấm phẩy kết thúc. Bạn qua đây coi cái phần lưu đồ. Đi vào thực hiện các câu lệnh statement này trước, sau đó kiểm tra điều kiện. Điều kiện mà đúng thì lặp lại, quay lại thực hiện cái statement, rồi tiếp tục kiểm tra điều kiện tiếp. Nếu điều kiện đúng thì làm tiếp, nhưng mà nếu điều kiện sai thì thoát ra khỏi do while. Và statement thì nè, nó có thể là một câu lệnh hoặc là nó có thể là một khối lệnh nha. Một câu lệnh thì mình không có cần phải đặt nó trong dấu khối lệnh, còn một khối lệnh thì chắc chắn sẽ đặt trong dấu khối lệnh. Mình xét tới cái lưu ý như sau. Do while là câu lệnh đơn, thì ở đây mình có một ví dụ là do while có thể viết lồng trong một cái do while khác, hoặc là một cái vòng for khác, hoặc là một cái vòng lặp while khác.\nĐuôi wide thì ít nhất sẽ thực hiện cái statement này một lần, rồi nó mới xét điều kiện. Còn nếu mà while thì điều kiện mà không đúng thì nó sẽ không vô lặp. Và đây là cái lỗi về lặp vô tận trong do-while, thực hiện cái lệnh xuất n và n trừ trừ đi một đơn vị, n bắt đầu là 1. Rồi thì n mình nhỏ hơn 10 thì sẽ thực hiện statement ở đây. Thì lúc nào n cũng sẽ nhỏ hơn 10 thôi, cho nên nó là lặp vô tận. Ở đây cũng vậy, n bằng 1, n ra và n nhỏ hơn 10, 1 nhỏ hơn 10 thì cứ liên tục như vậy, nó không có cái giá trị là tăng dần n để có thể là tiến tới cái việc dừng. Đó cho nên là một điều lưu ý khi viết code rất là quan trọng, khi mà viết sách vậy thì phải chắc chắn rằng là vòng lặp while của mình nó có cái điểm dừng. Tôi vừa giới thiệu cho các bạn về vòng lặp while cũng như là vòng lặp do-while. Và tiếp theo, video tiếp theo chúng ta sẽ tìm hiểu về các lệnh như là break, continue, return, goto. Xin chào các bạn."
+ ],
+ "items": [
+  {
+   "type": "way_of_explaining",
+   "video": "3ec199dc-3508-41a2-8605-a1ba3de51f4b",
+   "question": "Vì sao cải tiến thuật toán được xem là yếu tố then chốt để nâng hiệu suất xử lý dữ liệu, và việc cải tiến mang lại những lợi ích cụ thể nào?",
+   "passage": "Tiếp theo là các thuật toán hiệu quả, một trong những yếu tố để góp phần tối ưu hóa cái hiệu suất xử lý dữ liệu máy tính. Và cái này là cái then chốt luôn nha các bạn, đó là cải tiến thuật toán, nghiên cứu phát triển thuật toán. Cải tiến thuật toán là gì? Là cái quá trình mà điều chỉnh tối ưu hóa cũng như là làm mới một cái thuật toán không hiệu quả, thay thế bằng một cái thuật toán hiệu quả hơn, thì để nhằm làm gì? Mình để giảm cái thời gian xử lý cũng như là tiết kiệm được cái không gian lưu trữ và tăng cái độ chính xác của cái kết quả.",
+   "words": 123,
+   "edits": 0,
+   "edit_rate": 0.0,
+   "start": 1811,
+   "end": 1934
+  },
+  {
+   "type": "terminology",
+   "video": "3ec199dc-3508-41a2-8605-a1ba3de51f4b",
+   "question": "Thuật toán được hiểu như thế nào, và những đặc điểm nào cần có để một dãy chỉ thị giải quyết được bài toán?",
+   "passage": "Và đây là một trong những giải thuật, những thuật toán lâu đời nhất được sử dụng rộng rãi cho đến ngày nay. Và khi nói về thuật toán thì đây là một ví dụ minh điển. Vậy thì thuật toán là gì? Thuật toán, hiểu đơn giản nó là một dãy hữu hạn các thao tác cần thực hiện nhằm giải quyết một bài toán cụ thể nào đó. Mở rộng hơn, thuật toán là một tập hợp hữu hạn các chỉ thị được định nghĩa rõ ràng và có thể thực thi được để nhằm giải quyết một bài toán cụ thể nào đó. Quá trình hành động này nó phải dừng và cho được kết quả như mong đợi.",
+   "words": 122,
+   "edits": 0,
+   "edit_rate": 0.0,
+   "start": 1168,
+   "end": 1290
+  },
+  {
+   "type": "examples_and_analogies",
+   "video": "3ec199dc-3508-41a2-8605-a1ba3de51f4b",
+   "question": "Dãy phép chia lấy dư nào minh họa cách tìm ước chung lớn nhất bằng thuật toán Euclid, và kết quả thu được là gì?",
+   "passage": "Rồi 154 mình chia cho 35 thì có lấy được phần dư là 14, thì 14 đó mình sẽ đưa lưu trữ cho giá trị B. Rồi còn giá trị B sẽ quay về giá trị A đứng tại vì lúc này nó là 35 thì lớn hơn 14, tất nhiên nó sẽ lớn hơn 14 tại vì nó là cái lấy dư mà. Rồi tiếp tục mình lấy lần thứ 2 mình lại lấy 35 mình mod cho 14 thì mình ra được là 7, thì 14 mình lại chuyển qua cho A. Và B đó là 7. Thì ở cái lần số 3 thực hiện thì là mình lấy 14 chia cho 7 thì kết dư là 0, số dư là 0. Thì số 0 đó là mình đưa cho B, và thằng con A là mình lấy 7 mình đưa qua, mình chuyển qua. Thì tại thời điểm này mình thấy rằng là mình có thể kết thúc được rồi, và kết quả là mình sẽ được là ước chung lớn nhất là 7.",
+   "words": 177,
+   "edits": 0,
+   "edit_rate": 0.0,
+   "start": 942,
+   "end": 1119
+  },
+  {
+   "type": "terminology",
+   "video": "4bd65d52-55e9-4174-894c-52754dd0d87c",
+   "question": "Hàm trong C++ là gì, và việc chia chương trình thành các hàm giúp ích như thế nào?",
+   "passage": "Khái niệm hàm và lợi ích của việc sử dụng hàm. Hàm trong C++ là một khối lệnh có thể tái sử dụng, được thiết kế để thực hiện một chức năng cụ thể trong chương trình. Hàm có thể nhận đầu vào và trả kết quả đầu ra. Lưu ý là C++ không cho phép xây dựng một hàm bên trong một hàm khác. Lợi ích của việc dùng hàm đó là chúng tái sử dụng, có thể được gọi nhiều lần với những cái đối số khác nhau. Về cái tổ chức mã nguồn thì nó quản lý và duy trì mã nguồn trở nên dễ dàng hơn. Ví dụ như là nó có thể là khi mà chia nhỏ chương trình thành những hàm nhỏ thì giúp dễ dàng kiểm tra và sửa lỗi. Và khi mà cần thay đổi chức năng thì mình chỉ cần sửa cái hàm liên quan mà không ảnh hưởng tới phần của chương trình.",
+   "words": 163,
+   "edits": 1,
+   "edit_rate": 0.0061,
+   "start": 774,
+   "end": 937
+  },
+  {
+   "type": "examples_and_analogies",
+   "video": "1a5e0005-1f63-461f-97b0-61825102001d",
+   "question": "Một tình huống chạy thử nào làm rõ vì sao chương trình cần cộng riêng các chữ số chẵn thay vì cộng mọi chữ số?",
+   "passage": "Rồi, bây giờ em sẽ cho số, số em là số 0 đi. Số 0 ra 0 đúng không? Bây giờ số 1, 2, 3 đi, ra 6. Rồi, các bạn đúng rồi ha. Hình như chưa, mình lại quên một cái điều kiện là số này vẫn là tổng số chẵn, số chẵn phải cộng. Làm xong rồi mới phát hiện ra nó sai cái yêu cầu đề là nó phải là cộng, nhưng mà phải cộng số chẵn thôi, có nghĩa là kết quả phải là 2 thôi chứ không phải là 6. Vậy thì giờ trước khi cộng thì mình sẽ cho điều kiện thôi. Điều kiện nếu như nó là chẵn thì mới cộng, nghĩa là cái đơn vị nè, nếu như mình chia cho 2 mà nó bằng 0 nghĩa là chẵn thì mình mới cộng, còn không thôi mình không cộng, đúng không? Rồi giờ chạy lại thôi. Chạy lại, giờ 1, 2, 3, 4 luôn đi, rồi ra 6 ha, 4 ra 6. Còn dùm 1, 3, 5, 7 đi ra gì không? Ra 0. Rồi, các bạn chính xác rồi đó.",
+   "words": 189,
+   "edits": 0,
+   "edit_rate": 0.0,
+   "start": 1404,
+   "end": 1593
+  },
+  {
+   "type": "emphasis",
+   "video": "1a5e0005-1f63-461f-97b0-61825102001d",
+   "question": "Khi viết hàm đệ quy, cần chú ý điều gì để quá trình có thể dừng thay vì tiếp tục gọi hàm mãi?",
+   "passage": "Thì chỗ này, viết hàm đệ quy thì sẽ phải lưu ý một số vấn đề sau. Đầu tiên để viết được hàm đệ quy thì mình phải xác định được nó là cái bài toán này có thể giải quyết bằng đệ quy. Thì mình thấy rằng là cái việc mình tách ra từng cái hàng đơn vị như vậy thì tới khi nào một lúc nào đó mình cũng sẽ không tách được, thì đó có thể là cái điểm dừng của đệ quy, thì cái bài này sẽ viết bằng đệ quy được. Rồi sau khi mình vô viết hàm đệ quy thì mình sẽ xem xét hai vấn đề: một là phải có cái điểm dừng hay là có cái trường hợp cơ sở để nó dừng cái thuật toán đệ quy, tại vì nó sẽ có thể giải quyết trực tiếp luôn mà nó không cần phải gọi đệ quy nữa.",
+   "words": 156,
+   "edits": 5,
+   "edit_rate": 0.0321,
+   "start": 1646,
+   "end": 1802
+  },
+  {
+   "type": "way_of_explaining",
+   "video": "09d9ef79-ff16-4e42-9133-89b4829c9976",
+   "question": "Vòng lặp while hoạt động như thế nào khi điều kiện đúng, và điều gì xảy ra khi điều kiện sai?",
+   "passage": "Cấu trúc của vòng lặp while đó là từ khóa while, điều kiện và sau đó là cái statement, và mình xét cái lưu đồ để mình hiểu cái quy trình hoạt động, cách hoạt động của while. Đầu tiên là vô xét điều kiện, điều kiện đúng thì thực hiện cái statement và tiếp tục sẽ xét điều kiện, điều kiện đúng thực hiện statement tiếp. Nhưng mà nếu điều kiện sai thì thoát ra khỏi while luôn. Và lưu ý là cái statement là nó có thể là một câu lệnh hoặc là một khối lệnh. Thì một câu lệnh thì không cần phải đặt vô dấu khối, còn nếu như nó là nhiều câu lệnh thì mình sẽ phải đặt vô dấu khối. Và cái for cũng vậy nha, nếu một câu lệnh thì em không cần phải dùng dấu khối. Và chúng ta sẽ xét cái đoạn mã, chạy cái đoạn mã sau đây để mình hiểu hơn về cách hoạt động của while.",
+   "words": 168,
+   "edits": 0,
+   "edit_rate": 0.0,
+   "start": 36,
+   "end": 204
+  },
+  {
+   "type": "emphasis",
+   "video": "09d9ef79-ff16-4e42-9133-89b4829c9976",
+   "question": "Khi viết vòng lặp, vì sao cần kiểm tra kỹ điều kiện và cách cập nhật biến để bảo đảm vòng lặp có thể kết thúc?",
+   "passage": "Đây là cái trường hợp lặp vô tận. Đây cũng là hai cái ví dụ về lặp vô tận nè. N bằng 1, n nhỏ hơn 10 thì in n ra và n trừ trừ. Và khi n bằng 1 mà nó trừ trừ nữa thì nó sẽ giảm dần, giảm dần thì nó sẽ không tiến được tới 10. Thì cái trường hợp này là lặp vô tận. Ở bên dưới cũng vậy, đây là trường hợp lặp vô tận. n nó sẽ không bao giờ tiến được tới 10. Thì khi mà viết code thì mình lưu ý những cái trường hợp mà khi viết vòng lặp, kiểm tra điều kiện chắc chắn rằng vòng lặp nó sẽ không thoát ra được. Tại vì mình có một cái tính chất của thuật toán mà các bạn đã học rồi, đó là cái tính dừng. Thuật toán mà nó chạy hoài nó không dừng thì nó không thỏa tính chất của thuật toán và không giải quyết được bài toán của mình.",
+   "words": 173,
+   "edits": 2,
+   "edit_rate": 0.0116,
+   "start": 1334,
+   "end": 1506
+  }
+ ],
+ "log": [
+  {
+   "attempt": 0,
+   "number": 1,
+   "type": "way_of_explaining",
+   "words": 123,
+   "problem": null
+  },
+  {
+   "attempt": 0,
+   "number": 2,
+   "type": "terminology",
+   "words": 122,
+   "problem": null
+  },
+  {
+   "attempt": 0,
+   "number": 3,
+   "type": "examples_and_analogies",
+   "words": 177,
+   "problem": null
+  },
+  {
+   "attempt": 0,
+   "number": 4,
+   "type": "terminology",
+   "words": 163,
+   "problem": null
+  },
+  {
+   "attempt": 0,
+   "number": 5,
+   "type": "examples_and_analogies",
+   "words": 189,
+   "problem": null
+  },
+  {
+   "attempt": 0,
+   "number": 6,
+   "type": "emphasis",
+   "words": 156,
+   "problem": null
+  },
+  {
+   "attempt": 0,
+   "number": 7,
+   "type": "way_of_explaining",
+   "words": 168,
+   "problem": null
+  },
+  {
+   "attempt": 0,
+   "number": 8,
+   "type": "emphasis",
+   "words": 173,
+   "problem": null
+  },
+  {
+   "attempt": 0,
+   "usage": {
+    "input_tokens": 9409,
+    "input_tokens_details": {
+     "cache_write_tokens": 9406,
+     "cached_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 9406
+     }
+    },
+    "output_tokens": 18446,
+    "output_tokens_details": {
+     "reasoning_tokens": 16483
+    },
+    "total_tokens": 27855
+   }
+  }
+ ]
+}

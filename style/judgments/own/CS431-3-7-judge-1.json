@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s conversational, repetitive teaching style: it uses repeated “Rồi” transitions, pauses to distinguish easily confused terms, asks “đúng không?”, and ends by restating the main roles. That resembles the transcripts’ repeated clarifications and query-as-search analogy more than A’s more polished, step-by-step exposition.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 9146,
+  "input_tokens_details": {
+   "cache_write_tokens": 9143,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 9143
+   }
+  },
+  "output_tokens": 416,
+  "output_tokens_details": {
+   "reasoning_tokens": 330
+  },
+  "total_tokens": 9562
+ }
+}

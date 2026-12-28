@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s conversational, step-by-step style: it walks through the array aloud, uses check-in phrases like “đúng không?” and “Rồi,” and repeats the condition for stopping and not inserting. The transcripts use the same informal, repetitive teaching rhythm.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 10583,
+  "input_tokens_details": {
+   "cache_write_tokens": 10580,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 10580
+   }
+  },
+  "output_tokens": 382,
+  "output_tokens_details": {
+   "reasoning_tokens": 308
+  },
+  "total_tokens": 10965
+ }
+}

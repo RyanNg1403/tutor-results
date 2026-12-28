@@ -1,0 +1,21 @@
+{
+ "reason": "B matches the lecturer’s conversational, repetitive style, using transitions like “thì” and “chúng ta lưu ý” and explaining the caveat in the same way as the regression transcript. A is more concise and formal, adding technical remedies such as QR and SVD that are unlike the lecturer’s approach here.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 7991,
+  "input_tokens_details": {
+   "cache_write_tokens": 7988,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 7988
+   }
+  },
+  "output_tokens": 192,
+  "output_tokens_details": {
+   "reasoning_tokens": 111
+  },
+  "total_tokens": 8183
+ }
+}

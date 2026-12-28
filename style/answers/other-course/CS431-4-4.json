@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, chúng ta thử nhìn vào một cái ví dụ đơn giản nha. Mình có câu tiếng Anh: “The doctor treated the patient”, tức là “Bác sĩ điều trị cho bệnh nhân”. Bây giờ mình giữ nguyên cái khung câu, chỉ thay cái từ “doctor” bằng “physician”, thành “The physician treated the patient”. Thì hai câu đều tự nhiên, đều nói về một người điều trị cho bệnh nhân. Vậy “doctor” với “physician” có thể được xem là xuất hiện trong cùng một ngữ cảnh, vì ở đây chúng ta thay thế được cho nhau trong cái vị trí đó mà câu vẫn đúng và vẫn gần nghĩa. Lưu ý ha, mình không nói hai từ lúc nào cũng giống hệt nhau, hay thay được trong mọi câu. Chẳng hạn, có thể có những cách dùng quen thuộc chỉ hợp với một từ hơn. Cái mình muốn thấy ở ví dụ này là nếu nhiều từ cùng xuất hiện trong những cái khung câu tương tự, thì chúng có thể có ngữ cảnh giống nhau. Tức là mình nhìn xem từ nào có thể đứng vào cùng một chỗ trong câu, rồi dùng điều đó để nhận ra quan hệ giữa các từ.[][]",
+ "words": 203,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "examples_and_analogies",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1591,
+   "input_tokens_details": {
+    "cache_write_tokens": 133,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 133
+    }
+   },
+   "output_tokens": 117,
+   "output_tokens_details": {
+    "reasoning_tokens": 80
+   },
+   "total_tokens": 1708
+  },
+  {
+   "input_tokens": 2344,
+   "input_tokens_details": {
+    "cache_write_tokens": 753,
+    "cached_tokens": 1588,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 753
+    }
+   },
+   "output_tokens": 602,
+   "output_tokens_details": {
+    "reasoning_tokens": 343
+   },
+   "total_tokens": 2946
+  }
+ ]
+}

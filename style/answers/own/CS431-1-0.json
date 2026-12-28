@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, đầu tiên chúng ta hình dung một kiến trúc xử lý tuần tự, chẳng hạn RNN, tức là mạng nơ-ron hồi tiếp. Nó đọc câu theo thứ tự, từ này rồi đến từ kế tiếp, và mỗi bước thì cập nhật một cái trạng thái ẩn để mang thông tin từ những từ đã đọc sang bước sau. Rồi, nghe thì có vẻ hợp lý, đúng không? Nếu trong câu có một từ ở đầu câu liên quan đến một từ ở cuối câu, thì về nguyên tắc thông tin của từ đầu có thể được truyền qua cái trạng thái ẩn này tới cuối câu. Nhưng mà, truyền được về mặt nguyên tắc chưa có nghĩa là mạng học được mối liên hệ đó dễ dàng.\n\nTại sao khó? Chúng ta thử nhìn đường đi của thông tin. Một từ ở đầu câu muốn ảnh hưởng đến dự đoán ở cuối câu thì thông tin phải đi qua rất nhiều bước xử lý trung gian. Qua bước thứ nhất, rồi bước thứ hai, rồi bước thứ ba, cứ như vậy. Mỗi bước chỉ nhìn trạng thái trước đó và từ hiện tại, nên mạng phải giữ lại phần thông tin có ích trong một cái trạng thái ẩn có giới hạn, đồng thời cập nhật nó khi đọc thêm từ. Rồi, nếu câu dài, thông tin ban đầu có thể bị pha loãng, bị thay đổi, hoặc đơn giản là không còn được giữ đủ rõ đến lúc chúng ta cần dùng.\n\nVà hiện tượng quan trọng góp phần gây ra khó khăn này là vanishing gradient, tiếng Việt thường gọi là hiện tượng tiêu biến gradient. Khi huấn luyện, mạng cần tính xem lỗi ở cuối câu nên làm thay đổi những phép tính ở các bước trước như thế nào. Để làm việc đó, gradient được truyền ngược qua từng bước thời gian. Mà ở mỗi bước, gradient lại được nhân với các đạo hàm của các phép biến đổi trong mạng. Nếu những giá trị này thường nhỏ hơn một, thì nhân lặp đi lặp lại qua nhiều bước sẽ làm gradient nhỏ dần, nhỏ dần, đến mức gần như bằng không.\n\nNghĩa là sao? Nghĩa là các bước ở gần cuối câu còn nhận được tín hiệu học khá rõ, còn bước ở đầu câu thì tín hiệu báo “mình cần sửa thế nào” yếu đi rất nhiều. Như vậy, mạng khó điều chỉnh để học rằng từ đầu câu có liên hệ với từ cuối câu. Ví dụ, một câu dài có thông tin về chủ ngữ ở đầu, nhưng đến cuối mới xuất hiện động từ cần thống nhất với chủ ngữ đó. Nếu gradient tiêu biến, RNN có thể học tốt các quan hệ gần nhau, nhưng lại khó học cái quan hệ xa này.\n\nCũng có trường hợp ngược lại, gradient tăng quá lớn, gọi là exploding gradient, tức gradient bùng nổ, làm việc huấn luyện không ổn định. Nhưng khi hỏi vì sao khó học mối liên hệ xa, mình thường nhấn mạnh nhất là vanishing gradient. Tóm lại, kiến trúc tuần tự buộc thông tin và tín hiệu học đi qua nhiều bước trung gian; càng xa thì càng khó giữ thông tin và càng khó truyền gradient hiệu quả. Rồi, đó là lý do các mô hình như LSTM, GRU được phát triển để kiểm soát việc giữ hay quên thông tin tốt hơn.",
+ "words": 577,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1479,
+   "input_tokens_details": {
+    "cache_write_tokens": 138,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 138
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1514
+  },
+  {
+   "input_tokens": 2108,
+   "input_tokens_details": {
+    "cache_write_tokens": 629,
+    "cached_tokens": 1476,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 629
+    }
+   },
+   "output_tokens": 972,
+   "output_tokens_details": {
+    "reasoning_tokens": 265
+   },
+   "total_tokens": 3080
+  }
+ ]
+}

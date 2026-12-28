@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely matches the lecturer’s pattern of introducing a concrete example with “ví dụ,” repeating the key idea, and explaining that an API can serve third parties such as banks. B is more polished and adds careful qualifications and customization details that are less characteristic of the transcripts.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 10641,
+  "input_tokens_details": {
+   "cache_write_tokens": 10638,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 10638
+   }
+  },
+  "output_tokens": 310,
+  "output_tokens_details": {
+   "reasoning_tokens": 238
+  },
+  "total_tokens": 10951
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s habit of explaining a concept step by step, repeatedly paraphrasing it with phrases like “tức là” and grounding it in an example. A is more polished and organized around patient-safety advice, a style less evident in the transcripts.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 11462,
+  "input_tokens_details": {
+   "cache_write_tokens": 11459,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 11459
+   }
+  },
+  "output_tokens": 314,
+  "output_tokens_details": {
+   "reasoning_tokens": 241
+  },
+  "total_tokens": 11776
+ }
+}

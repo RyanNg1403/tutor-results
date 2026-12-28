@@ -1,0 +1,21 @@
+{
+ "reason": "A matches the lecturer’s hands-on style: it walks through a specific address experiment, asks what happens when adding to an address, and explains the result using the 100-column array and unused cells, much like Transcript 4. B is more polished and formula-led, with a hypothetical example and a generalized address formula.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 15286,
+  "input_tokens_details": {
+   "cache_write_tokens": 15283,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 15283
+   }
+  },
+  "output_tokens": 211,
+  "output_tokens_details": {
+   "reasoning_tokens": 130
+  },
+  "total_tokens": 15497
+ }
+}

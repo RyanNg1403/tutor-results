@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely matches the lecturer’s step-by-step, repetitive explanation: it checks the idea with “đúng không?”, walks through adding features and fitting them, and wraps up with “như vậy,” much like the transcripts. Its concrete example also fits the lecturer’s habit of illustrating concepts with examples.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 8363,
+  "input_tokens_details": {
+   "cache_write_tokens": 8360,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8360
+   }
+  },
+  "output_tokens": 649,
+  "output_tokens_details": {
+   "reasoning_tokens": 571
+  },
+  "total_tokens": 9012
+ }
+}

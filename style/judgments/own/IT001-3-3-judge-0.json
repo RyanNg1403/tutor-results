@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer: it uses the transcript’s exact “find the larger of two numbers” example and explains pseudocode through steps like “if” and “otherwise,” much like the lecturer’s walkthrough of input and if/else pseudocode. B is more general and polished, with a different example.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 14415,
+  "input_tokens_details": {
+   "cache_write_tokens": 14412,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 14412
+   }
+  },
+  "output_tokens": 539,
+  "output_tokens_details": {
+   "reasoning_tokens": 462
+  },
+  "total_tokens": 14954
+ }
+}

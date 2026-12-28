@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely echoes the lecturer’s step-by-step spoken style, with repeated transitions like “Rồi” and “thì,” a “mình lưu ý” setup, and a rhetorical “đúng không?”; A is more compact and uses a neat concluding summary less characteristic of the transcripts.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 9917,
+  "input_tokens_details": {
+   "cache_write_tokens": 9914,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 9914
+   }
+  },
+  "output_tokens": 343,
+  "output_tokens_details": {
+   "reasoning_tokens": 266
+  },
+  "total_tokens": 10260
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s conversational, repetitive teaching style: it addresses learners directly, restates a key point for emphasis, walks through an example, and ends with a recap—habits heard throughout the transcripts.",
+ "winner": "B",
+ "first": "A",
+ "usage": {
+  "input_tokens": 8419,
+  "input_tokens_details": {
+   "cache_write_tokens": 8416,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8416
+   }
+  },
+  "output_tokens": 361,
+  "output_tokens_details": {
+   "reasoning_tokens": 300
+  },
+  "total_tokens": 8780
+ }
+}

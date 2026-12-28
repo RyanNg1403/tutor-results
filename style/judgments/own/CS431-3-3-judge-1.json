@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely echoes the lecturer’s spoken cadence with “Rồi,” “tại sao?”, “Như vậy,” and “ha,” and explicitly names relative position while explaining it through token order and distance. The lecturer likewise repeats key terms and builds the explanation with conversational transitions.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 8654,
+  "input_tokens_details": {
+   "cache_write_tokens": 8651,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8651
+   }
+  },
+  "output_tokens": 589,
+  "output_tokens_details": {
+   "reasoning_tokens": 516
+  },
+  "total_tokens": 9243
+ }
+}

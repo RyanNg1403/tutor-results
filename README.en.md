@@ -4,18 +4,63 @@
 
 Results page: https://ryanng1403.github.io/tutor-results/?lang=en
 
-This repository holds the detailed results of two experiments in the thesis:
+This repository holds the figures, data, logs and code of two experiments in the thesis:
 
-- **Citing course materials (section 5.1):** citation scores, evidence found and cited correctly, tokens and LLM cost on the Source Grounding dataset of 500 samples.
-- **Matching the lecturer's style (section 5.3):** Tutor with a lecturer profile compared with Tutor without one, on 136 questions.
+- **Citing course materials (section 5.1):** eight configurations answer the 500 samples of the Source Grounding dataset.
+- **Matching the lecturer's style (section 5.3):** Tutor with and without a lecturer profile answers 136 questions.
 
-The data holds only totals and averages, with no student messages and no individual student results.
+## Recompute every figure
 
-## Files
+This needs only Python 3.10 or newer, no API key.
 
-- `data/`: the figures as CSV files.
-- `template.html`, `shell.html`, `style.css`, `page.js`: page content and design.
-- `build.py`: builds `index.html` from `data/` with `python3 build.py`.
+```bash
+git clone --depth 1 https://github.com/RyanNg1403/tutor-results
+cd tutor-results
+python3 reproduce.py
+```
+
+The last command scores the 4,000 saved answers again, counts the 720 judgments and compares the results with the nine CSV files in `data/`.
+
+## Ask the models again
+
+This needs [uv](https://docs.astral.sh/uv/) and an OpenAI API key, and is billed to your account.
+
+```bash
+export OPENAI_API_KEY=...
+uv run rerun.py rag --limit 10
+uv run rerun.py style --limit 10
+```
+
+- `rag`: traditional RAG answers again from the saved prompts and search results. Add `--search qwen` to use the Qwen3-VL search results.
+- `style`: writes the answers again from the lecturer profiles and compares them again.
+
+Leave out `--limit` to run all 500 samples or 136 questions. Results go to `rerun/`. The model can answer differently each time, so new scores will differ slightly.
+
+Tutor and agentic RAG call tools while they answer, so rerunning them also needs the ExamForge database and a GPU for search. Their code is in `code/` and their full logs are in `runs/`.
+
+## Folders
+
+| Path | Contents |
+| :--- | :--- |
+| `data/*.csv` | The result tables |
+| `data/dataset/` | The 500 samples and their ground truth |
+| `data/corpus/` | The course materials and exams the systems search |
+| `runs/<configuration>/<sample id>.json.gz` | The log of each run: prompt, every tool call, answer, tokens |
+| `style/` | Questions, answers, judgments and lecturer profiles |
+| `code/` | Code of Tutor, the RAG systems, the scoring and the style experiment |
+| `site/` | Source of the results page |
+
+To read a log: `gunzip -c runs/tutor/rqa-0003.json.gz | python3 -m json.tool`. The original slide files are under [Releases](https://github.com/RyanNg1403/tutor-results/releases/tag/slides).
+
+## Rebuild the page
+
+```bash
+python3 site/make_data.py
+python3 site/build.py
+python3 -m http.server
+```
+
+The first command makes the page's data from `runs/` and `style/`, and the second writes the HTML files. The page opens at http://localhost:8000.
 
 ## CSV columns
 
@@ -31,4 +76,6 @@ The data holds only totals and averages, with no student messages and no individ
 | `ho-so-giang-vien.csv` | course, videos, video hours, hours read by the LLM, slide pages, traits extracted, traits kept, estimated USD |
 | `dac-diem-theo-khia-canh.csv` | course, aspect, traits extracted, traits kept |
 
-The Encode Sans font is under the SIL Open Font License (`fonts/OFL.txt`).
+## Library licences
+
+The Be Vietnam Pro font uses the SIL Open Font License. KaTeX and marked use MIT. DOMPurify uses Apache 2.0 or MPL 2.0. Each licence is next to its library in `site/fonts/` and `site/vendor/`.

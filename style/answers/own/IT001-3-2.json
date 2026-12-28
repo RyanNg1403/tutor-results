@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, các em mình nhìn cái ví dụ này nè: `cout << \"Tuổi: \" << age << '\\n';`. Cái dòng này không phải là mình gọi `cout` nhiều lần riêng rẽ đâu, mà mình nối nhiều toán tử xuất `<<` liên tiếp đó. Cái `<<` đầu tiên đưa chuỗi `\"Tuổi: \"` vào luồng xuất, rồi nó trả về chính cái luồng `cout`; cho nên cái `<<` kế tiếp lại dùng được để đưa `age` vào, rồi tiếp tục xuất ký tự xuống dòng. Nghĩa là mình có thể ghép nhiều giá trị trong một câu lệnh, thứ tự xuất ra màn hình đi từ trái sang phải, giống như mình xếp từng món vào cùng một dòng vậy. Cái khoảng trắng muốn có giữa các giá trị thì mình tự thêm, chứ `cout` không tự chèn khoảng trắng nha. Rồi, còn C++ biết xuất từng giá trị kiểu gì? Các bạn để ý chỗ này: C++ nhìn kiểu dữ liệu của toán hạng đứng sau `<<`, rồi chọn phiên bản toán tử `<<` phù hợp đã được định nghĩa. Với `int` thì xuất dạng số, với `char` thì xuất ký tự, còn chuỗi thì xuất nội dung của chuỗi. Nó không đoán tùy ý đâu. Với kiểu dữ liệu mình tự tạo, nếu muốn dùng `cout` để in ra thì mình cần định nghĩa cách xử lý `<<` cho kiểu đó. À, mặc định `bool` thường ra `1` hoặc `0`; muốn ra `true` hoặc `false` thì mình dùng `boolalpha`. Tóm lại, nối `<<` để xuất nhiều giá trị, còn kiểu của từng giá trị quyết định cách nó được xuất, ha.",
+ "words": 271,
+ "reads": [
+  {
+   "args": {
+    "class_code": "IT001",
+    "aspect": "terminology",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1348,
+   "input_tokens_details": {
+    "cache_write_tokens": 138,
+    "cached_tokens": 1207,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 138
+    }
+   },
+   "output_tokens": 59,
+   "output_tokens_details": {
+    "reasoning_tokens": 25
+   },
+   "total_tokens": 1407
+  },
+  {
+   "input_tokens": 2097,
+   "input_tokens_details": {
+    "cache_write_tokens": 749,
+    "cached_tokens": 1345,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 749
+    }
+   },
+   "output_tokens": 852,
+   "output_tokens_details": {
+    "reasoning_tokens": 471
+   },
+   "total_tokens": 2949
+  }
+ ]
+}

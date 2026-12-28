@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, đầu tiên chúng ta nhìn vào cái mức độ xác định vị trí nha. Object detection, tức là phát hiện đối tượng, thường xác định vị trí bằng một cái khung chữ nhật, bounding box, bao quanh từng đối tượng. Ví dụ ảnh có hai con chó thì mô hình có thể vẽ hai cái khung riêng, rồi ghi nhãn chó cho mỗi khung. Còn semantic segmentation, tức là phân đoạn ngữ nghĩa, thì nó đi chi tiết hơn: mô hình gán nhãn cho từng pixel trong ảnh. Tức là pixel nào thuộc về người, xe, đường, thì pixel đó được tô vào đúng lớp tương ứng. Nghĩa là sao? Thay vì chỉ biết đối tượng nằm đâu đó trong cái khung, chúng ta biết gần như chính xác hình dạng, đường viền của vùng đối tượng. Nhưng lưu ý là semantic segmentation thường chỉ nói pixel này thuộc lớp chó, không nhất thiết phân biệt con chó thứ nhất với con chó thứ hai. Rồi, nếu cần tách riêng từng cá thể cùng lớp thì đó là instance segmentation. Như vậy, detection định vị bằng khung; semantic segmentation định vị theo từng pixel, chi tiết hơn.",
+ "words": 198,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1462,
+   "input_tokens_details": {
+    "cache_write_tokens": 1459,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 1459
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1497
+  },
+  {
+   "input_tokens": 2091,
+   "input_tokens_details": {
+    "cache_write_tokens": 629,
+    "cached_tokens": 1459,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 629
+    }
+   },
+   "output_tokens": 482,
+   "output_tokens_details": {
+    "reasoning_tokens": 229
+   },
+   "total_tokens": 2573
+  }
+ ]
+}

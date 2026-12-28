@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, bây giờ chúng ta nối hai ý này lại ha. Kết nối cục bộ nghĩa là ở mỗi vị trí, một neuron chỉ nhìn một vùng nhỏ của ảnh, chứ không nhìn toàn bộ ảnh. Còn chia sẻ trọng số là cái bộ lọc, hay kernel, giữ nguyên trọng số khi mình trượt nó qua những vị trí khác nhau. Tại sao kết hợp vậy? Ở mỗi vùng nhỏ, chúng ta lấy các giá trị pixel nhân với trọng số tương ứng rồi cộng lại, cộng thêm bias nếu có; sau đó dịch kernel sang bên cạnh và làm lại phép tính. Rồi, làm lại với cùng trọng số. Như vậy, các kết quả xếp thành một feature map, tức là bản đồ đặc trưng. Phép tính lặp đó chính là convolution: phát hiện mẫu cục bộ mà không cần học một bộ trọng số mới cho mỗi vị trí.",
+ "words": 151,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1470,
+   "input_tokens_details": {
+    "cache_write_tokens": 129,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 129
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1505
+  },
+  {
+   "input_tokens": 2099,
+   "input_tokens_details": {
+    "cache_write_tokens": 629,
+    "cached_tokens": 1467,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 629
+    }
+   },
+   "output_tokens": 617,
+   "output_tokens_details": {
+    "reasoning_tokens": 423
+   },
+   "total_tokens": 2716
+  }
+ ]
+}

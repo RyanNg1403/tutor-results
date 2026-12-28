@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, ở đây mình có một cái khối mạng, đầu tiên là đầu vào x đi qua một phép biến đổi, chẳng hạn vài lớp tích chập với hàm kích hoạt, và tạo ra đầu ra F của x. Residual connection, tức là kết nối dư, thì không chỉ lấy riêng cái đầu ra đó; mình đưa cả đầu vào x đi tắt qua khối, rồi cộng nó với F của x. Vậy kết quả là x cộng F của x. Nghĩa là sao? Khối mạng học phần thay đổi cần thêm vào cái đầu vào, chứ không nhất thiết phải học lại toàn bộ ánh xạ từ đầu vào sang đầu ra. Nếu mình gọi cái đầu ra mong muốn là H của x, thì phần dư cần học có thể là H của x trừ x. À, nói lại cho rõ, cộng đường tắt vào phần dư thì vẫn có thể tạo ra H của x. Lưu ý, hai cái kích thước phải khớp để cộng được; nếu không khớp thì thường cần một phép chiếu để điều chỉnh. Tại sao cách này hữu ích khi huấn luyện mạng sâu? Khi mình truyền ngược gradient qua mạng, cái đường tắt mang thông tin đi thẳng hơn, nên gradient có thể truyền về các lớp trước dễ hơn, giảm tình trạng gradient biến mất và mạng sâu bị khó học. Các lớp cũng có thể học một phần hiệu chỉnh nhỏ; nếu chưa cần thay đổi nhiều, chúng không phải gồng lên để tạo cả đầu ra mới. Như vậy thì kết nối dư không làm phép biến đổi biến mất, mà tạo thêm đường cộng, giúp việc tối ưu mạng sâu ổn định hơn.",
+ "words": 286,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1593,
+   "input_tokens_details": {
+    "cache_write_tokens": 1590,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 1590
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1628
+  },
+  {
+   "input_tokens": 2230,
+   "input_tokens_details": {
+    "cache_write_tokens": 637,
+    "cached_tokens": 1590,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 637
+    }
+   },
+   "output_tokens": 576,
+   "output_tokens_details": {
+    "reasoning_tokens": 221
+   },
+   "total_tokens": 2806
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "text": "Các em hình dung nhé, mình có hai biến: ký tự `c` bằng `'A'`, rồi số nguyên `n` bằng `25`. Giả sử máy tính này dành một byte cho `char`, còn `int` thường là bốn byte. Chẳng hạn, `c` nằm ở địa chỉ RAM 1000, ô đó chứa mã của chữ A, thường là 65, tức dạng nhị phân 01000001. Còn `n` bắt đầu ở địa chỉ 1001, rồi chiếm các ô 1001, 1002, 1003, 1004 để lưu số 25. Nói lại cho rõ: biến ký tự không cất hình chữ A như nét vẽ, mà cất mã số của nó; biến nguyên cũng lưu dạng nhị phân. À, kích thước cụ thể có thể khác tùy hệ thống, đây là ví dụ minh họa thôi.",
+ "words": 126,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 171,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 353,
+   "output_tokens_details": {
+    "reasoning_tokens": 153
+   },
+   "total_tokens": 524
+  }
+ ]
+}

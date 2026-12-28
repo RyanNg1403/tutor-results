@@ -1,0 +1,48 @@
+{
+ "text": "Ví dụ như chúng ta nhìn hai giống chó Labrador với Golden Retriever thì các bạn sẽ thấy ngay là chúng đều có bốn chân, có lông, tai cụp, đuôi, và cái dáng nhìn khá giống nhau. Mới nhìn thoáng qua á, có khi mình còn tưởng là cùng một giống nữa. Nhưng thực ra đây là hai giống khác nhau, và để phân biệt thì chúng ta phải nhìn kỹ hơn: bộ lông của Golden thường dài, hơi gợn sóng, còn Labrador thì lông ngắn và sát hơn; cái đầu, cái mõm cũng có khác một chút. Đó, các đặc điểm chung thì rất nhiều, nhưng cái điểm khác biệt lại nhỏ, dễ bị bỏ qua. Nếu ảnh chụp xa, thiếu sáng thì càng khó phân biệt. Nghĩa là, dù cùng thuộc nhóm chó và có nhiều đặc trưng giống nhau, chúng ta vẫn cần chú ý những chi tiết nhỏ để nhận ra chính xác.",
+ "words": 157,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "examples_and_analogies",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1590,
+   "input_tokens_details": {
+    "cache_write_tokens": 1587,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 1587
+    }
+   },
+   "output_tokens": 97,
+   "output_tokens_details": {
+    "reasoning_tokens": 60
+   },
+   "total_tokens": 1687
+  },
+  {
+   "input_tokens": 2323,
+   "input_tokens_details": {
+    "cache_write_tokens": 733,
+    "cached_tokens": 1587,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 733
+    }
+   },
+   "output_tokens": 778,
+   "output_tokens_details": {
+    "reasoning_tokens": 571
+   },
+   "total_tokens": 3101
+  }
+ ]
+}

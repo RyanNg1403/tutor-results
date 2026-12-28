@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, mình lấy cái ví dụ nha các em: mình có một hàm cần biết số lượng phần tử là bao nhiêu, nhưng trong hàm chỉ dùng cái số lượng đó để lặp, để đọc thôi, không có ý định sửa nó. Thì tham số này thường mình truyền bằng giá trị, chẳng hạn `void inMang(int n)`. Nghĩa là hàm nhận một bản sao của số `n`, rồi mình dùng bản sao đó ở bên trong. Tại vì `n` chỉ là một số nguyên nhỏ, sao chép nó rất nhẹ, cho nên là không cần truyền địa chỉ hay truyền tham chiếu chỉ để tiết kiệm bộ nhớ đâu ha. Nếu mình truyền tham chiếu thường, kiểu `int& n`, thì hàm có thể vô tình sửa luôn biến đếm ở bên ngoài; sửa, à, sửa giá trị của biến bên gọi đó, dễ làm chương trình chạy sai. Các bạn có thể dùng `const int&` để không cho sửa qua tham chiếu, nhưng với một số nguyên thì thường không cần thiết. Lưu ý, nếu tham số là một đối tượng lớn thì mình cân nhắc truyền tham chiếu hằng để tránh sao chép. Còn số lượng phần tử đơn giản thì truyền giá trị là rõ ràng, an toàn, vậy thôi đó.",
+ "words": 213,
+ "reads": [
+  {
+   "args": {
+    "class_code": "IT001",
+    "aspect": "way_of_explaining",
+    "limit": 3
+   },
+   "returned": 3
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1342,
+   "input_tokens_details": {
+    "cache_write_tokens": 132,
+    "cached_tokens": 1207,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 132
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1377
+  },
+  {
+   "input_tokens": 1846,
+   "input_tokens_details": {
+    "cache_write_tokens": 504,
+    "cached_tokens": 1339,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 504
+    }
+   },
+   "output_tokens": 714,
+   "output_tokens_details": {
+    "reasoning_tokens": 432
+   },
+   "total_tokens": 2560
+  }
+ ]
+}

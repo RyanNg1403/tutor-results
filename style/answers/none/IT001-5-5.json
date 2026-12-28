@@ -1,0 +1,23 @@
+{
+ "text": "Các em tưởng tượng mình có một mảng hai chiều, chẳng hạn `int a[3][4]`, tức là ba hàng, mỗi hàng bốn số nguyên. Mình giả sử mỗi số nguyên chiếm bốn byte, và địa chỉ phần tử đầu tiên `a[0][0]` là 1000 nhé. Bây giờ, điểm quan trọng là máy tính không nhất thiết tạo ra ba cái hộp rời rạc cho ba hàng. Với cách lưu theo hàng, các phần tử được xếp nối tiếp nhau trong bộ nhớ: hết hàng số không thì tới ngay hàng số một, rồi tiếp tục hàng số hai. Mình thử tính địa chỉ cho dễ hình dung. Hàng đầu tiên có `a[0][0]` ở 1000, rồi `a[0][1]` ở 1004, `a[0][2]` ở 1008, và `a[0][3]` ở 1012. Mỗi lần sang một phần tử, địa chỉ tăng bốn byte, vì một số nguyên chiếm bốn byte. Đến đây, hết hàng thứ nhất rồi, vậy phần tử đầu hàng tiếp theo `a[1][0]` nằm ở địa chỉ nào? Đúng rồi, ngay sau 1012, tức là 1016. Không có khoảng trống bắt buộc nào ở giữa hai hàng cả. Rồi hàng thứ hai, tức hàng có chỉ số 1, sẽ chiếm các địa chỉ từ 1016 đến 1031; hàng cuối bắt đầu ở 1032. Thế nên, nếu nhìn trên sơ đồ, các hàng giống như những đoạn liền nhau, nhưng ghép sát vào nhau thành một dãy dài trong bộ nhớ. À, nói “hàng” là cách mình nhìn theo bảng thôi; bộ nhớ thực tế cứ lưu lần lượt từng phần tử. Trong C, chẳng hạn, địa chỉ `a[i][j]` có thể hiểu là địa chỉ đầu cộng với `(i * 4 + j) * 4` byte. Số 4 đầu tiên là số cột, còn số 4 cuối là kích thước mỗi số nguyên. Nhớ phân biệt hai con số này nhé, dễ lẫn lắm. Vậy khi đổi hàng, địa chỉ vẫn tăng liên tục, không nhảy sang một vùng rời rạc khác.",
+ "words": 324,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 173,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 670,
+   "output_tokens_details": {
+    "reasoning_tokens": 171
+   },
+   "total_tokens": 843
+  }
+ ]
+}

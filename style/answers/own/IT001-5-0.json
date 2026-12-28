@@ -1,0 +1,48 @@
+{
+ "text": "Các em thử nhìn cái ví dụ này nha: mình có mảng `int a[3] = {1, 2, 3};`, rồi gọi hàm `sua(a)`, trong hàm mình gán `a[0] = 9`. Khi quay về, mảng ban đầu cũng thành `{9, 2, 3}` đó. Vì sao? Tại vì khi truyền mảng kiểu này, mình không chép nguyên cả mảng vào hàm; hàm nhận địa chỉ phần tử đầu tiên, rồi truy cập đúng vùng nhớ của mảng ban đầu để sửa nó. Nghĩa là sửa trong hàm thì bên ngoài thấy thay đổi, đúng không?\n\nRồi, các cách khai báo như `void sua(int a[])`, `void sua(int a[3])` hay `void sua(int* a)` nghe thì khác, nhưng với tham số hàm một chiều, chúng thực chất đều được hiểu là con trỏ `int*`. Cái số `3` ở đây không làm hàm tự biết độ dài mảng đâu nha, cho nên thường mình truyền thêm số phần tử. Còn mảng hai chiều như `int a[][3]` thì hàm nhận con trỏ tới từng hàng, nên phải biết số cột là `3`. Lưu ý, nếu viết `int (&a)[3]` thì khác: đây là tham chiếu tới nguyên mảng ba phần tử, không phải con trỏ. Tóm lại, nhìn cái cú pháp rồi mình hỏi: hàm đang nhận địa chỉ phần tử đầu, hay tham chiếu tới cả mảng đó.",
+ "words": 220,
+ "reads": [
+  {
+   "args": {
+    "class_code": "IT001",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1354,
+   "input_tokens_details": {
+    "cache_write_tokens": 144,
+    "cached_tokens": 1207,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 144
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1389
+  },
+  {
+   "input_tokens": 2111,
+   "input_tokens_details": {
+    "cache_write_tokens": 757,
+    "cached_tokens": 1351,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 757
+    }
+   },
+   "output_tokens": 634,
+   "output_tokens_details": {
+    "reasoning_tokens": 290
+   },
+   "total_tokens": 2745
+  }
+ ]
+}

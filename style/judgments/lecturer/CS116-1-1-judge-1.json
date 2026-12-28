@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s style: it uses the same conversational, repetitive phrasing, rhetorical questions such as “Tại vì sao?”, and step-by-step explanation with terms restated in Vietnamese. A is more neatly organized into numbered points and adds broader implementation details, which is less like the lecturer’s meandering, reiterative delivery.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 8320,
+  "input_tokens_details": {
+   "cache_write_tokens": 8317,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8317
+   }
+  },
+  "output_tokens": 237,
+  "output_tokens_details": {
+   "reasoning_tokens": 151
+  },
+  "total_tokens": 8557
+ }
+}

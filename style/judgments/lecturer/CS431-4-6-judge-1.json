@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s conversational, step-by-step explanation and reuses the transcript’s Sài Gòn Hotel/Motel example to show why one-hot vectors give zero similarity. A is more compact and adds points and examples not emphasized in the transcripts.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 5670,
+  "input_tokens_details": {
+   "cache_write_tokens": 5667,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5667
+   }
+  },
+  "output_tokens": 177,
+  "output_tokens_details": {
+   "reasoning_tokens": 108
+  },
+  "total_tokens": 5847
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, các bạn tưởng tượng mình với bạn đang mô tả cùng một quán cà phê, nhưng mình dùng một cái bản đồ có ba trục: đông-tây, bắc-nam, với độ cao; còn bạn lại dùng một cái bản đồ chỉ có hai trục: đông-tây, bắc-nam. Rồi, nếu mình cầm hai bộ số lên rồi tính xem chúng gần nhau không, thì không ổn ha. Một bên có ba con số, một bên có hai con số; mà kể cả số trục bằng nhau, nếu mỗi bản đồ đặt hướng khác nhau thì so từng tọa độ cũng dễ sai. Rồi, vector cũng vậy. Một vector 512 chiều và một vector 768 chiều không thể lấy tích vô hướng trực tiếp được, vì số thành phần không khớp; mỗi chiều còn có thể mang cách biểu diễn khác nhau nữa. Vậy chúng ta làm sao? Chiếu, tức là projection, hai vector qua hai phép biến đổi để đưa chúng vào cùng một không gian chung, ví dụ cùng 256 chiều. Rồi, giống như đổi hai bản đồ sang cùng một hệ tọa độ trước khi đo khoảng cách vậy đó. Chú ý là mình không phải cắt bớt đại cho đủ số chiều nha; phép chiếu thường học cách giữ lại những thông tin có ích cho việc so sánh. Như vậy, khi hai vector đã nằm trong cùng không gian, cùng số chiều và có ý nghĩa tương thích, chúng ta mới dùng cosine similarity hay khoảng cách để xem chúng gần nhau tới đâu. Rồi, nhớ là: cùng mặt bằng rồi mới so sánh.",
+ "words": 265,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "examples_and_analogies",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1479,
+   "input_tokens_details": {
+    "cache_write_tokens": 138,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 138
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1514
+  },
+  {
+   "input_tokens": 2186,
+   "input_tokens_details": {
+    "cache_write_tokens": 707,
+    "cached_tokens": 1476,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 707
+    }
+   },
+   "output_tokens": 671,
+   "output_tokens_details": {
+    "reasoning_tokens": 323
+   },
+   "total_tokens": 2857
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s conversational habit of explaining a point with “tức là,” a quick example, and audience-directed tags like “đúng không?” and “ha”; A is more compressed and polished in its list-style delivery.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 10853,
+  "input_tokens_details": {
+   "cache_write_tokens": 10850,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 10850
+   }
+  },
+  "output_tokens": 271,
+  "output_tokens_details": {
+   "reasoning_tokens": 205
+  },
+  "total_tokens": 11124
+ }
+}

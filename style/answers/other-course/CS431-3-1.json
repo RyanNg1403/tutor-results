@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, ở đây mình hiểu cái từ vựng của mình có V từ, và mỗi từ sẽ được biểu diễn bằng một vector có d chiều. Thì trong cách viết phổ biến, ma trận W có V hàng và d cột; mỗi hàng của W ứng với một từ trong từ vựng. Hàng đó chính là vector biểu diễn của từ, hay còn gọi là word embedding. Nghĩa là sao? Ví dụ từ “mèo” nằm ở vị trí thứ mười hai trong danh sách từ, thì vector của “mèo” là hàng thứ mười hai của W. Mình tra cứu bằng cách lấy chỉ số của từ rồi lấy đúng hàng tương ứng, chứ không cần đọc từng giá trị trong cả ma trận.\n\nNếu nhìn theo phép nhân thì, mình tạo một vector one-hot cho từ đó: các vị trí đều bằng không, riêng vị trí thứ mười hai bằng một. Nhân vector này với W thì kết quả chính là hàng của “mèo”. Đó, phép nhân ấy về bản chất chỉ là tra cứu hàng thôi, đúng không? Lưu ý là có tài liệu đặt W theo chiều ngược lại, tức là mỗi từ nằm ở một cột; lúc đó mình tra cứu cột, hoặc viết phép nhân khác đi. Quan trọng là biết quy ước của ma trận. Và trong Word2Vec có thể còn ma trận trọng số khác nữa, nhưng khi nói vector đầu vào thì thường là lấy vector tương ứng trong W.",
+ "words": 247,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1588,
+   "input_tokens_details": {
+    "cache_write_tokens": 130,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 130
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1623
+  },
+  {
+   "input_tokens": 2225,
+   "input_tokens_details": {
+    "cache_write_tokens": 637,
+    "cached_tokens": 1585,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 637
+    }
+   },
+   "output_tokens": 687,
+   "output_tokens_details": {
+    "reasoning_tokens": 373
+   },
+   "total_tokens": 2912
+  }
+ ]
+}

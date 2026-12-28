@@ -1,0 +1,13 @@
+Truy vấn ảnh
+
+
+    • Cho trước CSDL ảnh và một ảnh truy vấn (query), dựa trên độtương
+     đồng giữa ảnh truy vấn và các ảnh trong CSDL, ta trảvềdanh sách sắp
+     xếp giảm dần
+
+
+
+
+
+Ảnh truy vấn     Ảnh trong CSDL tương đồng cao      Ảnh trong CSDL tương đồng         Ảnh trong CSDL tương đồng thấp
+                                                       tương đối cao                                                                                                      9

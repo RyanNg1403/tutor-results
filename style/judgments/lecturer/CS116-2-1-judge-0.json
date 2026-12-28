@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer: it names Hadoop and Spark, then explains the large-user problem with repeated “for example” style and spoken restatements like the lecturer’s. B uses a more polished ride-app scenario and adds load balancing, caching, and monitoring details not characteristic of the transcript’s examples.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 9130,
+  "input_tokens_details": {
+   "cache_write_tokens": 9127,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 9127
+   }
+  },
+  "output_tokens": 336,
+  "output_tokens_details": {
+   "reasoning_tokens": 260
+  },
+  "total_tokens": 9466
+ }
+}

@@ -1,0 +1,14 @@
+Phát hiện đối tượng
+
+
+     • Hướng tiếp cận 1 giai đoạn: Loại bỏhoàn toàn bước đềxuất đối
+      tượng, thực thi từđầu đến cuối (end-to-end) với một mạng CNN
+
+
+
+
+
+                                   Minh họa thuật toán YOLO
+
+
+                                                                                                                                                                                                                                           16Nguồn: J. Redmon, S. Divvala, R. Girshick, and A. Farhadi, You Only Look Once: Unified, Real-Time Object Detection, CVPR 2016

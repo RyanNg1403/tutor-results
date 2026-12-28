@@ -1,0 +1,23 @@
+{
+ "text": "Ừm, nói đơn giản thế này nhé: thuật toán là dãy hữu hạn các chỉ thị, sắp xếp theo trình tự để giải bài toán, biến đầu vào thành đầu ra. À, không phải cứ viết vài bước là thành thuật toán đâu. Mỗi chỉ thị phải rõ ràng, xác định, để ai thực hiện cũng hiểu giống nhau; các bước phải thực hiện được, không đòi hỏi điều bất khả thi. Thuật toán phải kết thúc sau hữu hạn bước, chứ chạy mãi thì chưa xong. Và kết quả phải đúng yêu cầu bài toán, đúng nhé, đồng thời cách làm áp dụng được cho cả một lớp dữ liệu, không chỉ một ví dụ. Nói lại là: rõ, làm được, dừng và đúng.",
+ "words": 125,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 169,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 1888,
+   "output_tokens_details": {
+    "reasoning_tokens": 1720
+   },
+   "total_tokens": 2057
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s habit of guiding the explanation with “Rồi,” rhetorical questions, and step-by-step restatements such as “Nhân rồi cộng” and “Nghĩa là sao?” A is clear, but its “nói nôm na” phrasing and tighter summary feel less like the transcripts.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 8691,
+  "input_tokens_details": {
+   "cache_write_tokens": 8688,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8688
+   }
+  },
+  "output_tokens": 222,
+  "output_tokens_details": {
+   "reasoning_tokens": 137
+  },
+  "total_tokens": 8913
+ }
+}

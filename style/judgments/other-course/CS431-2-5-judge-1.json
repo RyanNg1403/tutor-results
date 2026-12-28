@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely echoes the lecturer’s spoken style: it uses repeated “Rồi” transitions, explains English terms alongside Vietnamese ones, and anchors the steps with a concrete example, much like the transfer-learning transcript. A is more polished and compact.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 9875,
+  "input_tokens_details": {
+   "cache_write_tokens": 9872,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 9872
+   }
+  },
+  "output_tokens": 312,
+  "output_tokens_details": {
+   "reasoning_tokens": 246
+  },
+  "total_tokens": 10187
+ }
+}

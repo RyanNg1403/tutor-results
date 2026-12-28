@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s repeated teaching cues: it moves through the explanation with “Rồi,” clarifies terms with “tức là,” and recaps with “Tóm lại,” much like the transcripts’ step-by-step, repetitive style. A is more conversational and uses a direct “mình hình dung” framing that is less characteristic here.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 8349,
+  "input_tokens_details": {
+   "cache_write_tokens": 8346,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8346
+   }
+  },
+  "output_tokens": 407,
+  "output_tokens_details": {
+   "reasoning_tokens": 318
+  },
+  "total_tokens": 8756
+ }
+}

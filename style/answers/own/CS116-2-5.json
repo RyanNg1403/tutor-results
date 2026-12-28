@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, chúng ta thử đặt mình vào vị trí khách hàng trước ha. Mình đưa ra một con số log loss, ví dụ 0,37, thì khách hàng sẽ hỏi: con số đó nghĩa là mô hình làm tốt tới đâu? Và nếu mình nói log loss càng thấp càng tốt, nghe thì đúng, nhưng vẫn hơi khó hình dung nó tốt hơn ở chỗ nào, có cải thiện điều mà khách hàng quan tâm không. Tại vì log loss đo mức độ mô hình gán xác suất cho đáp án đúng, và phạt nặng những lần mô hình rất tự tin mà lại dự đoán sai. Đây là thông tin hữu ích để mình đánh giá, so sánh mô hình, nhưng cái thang điểm của nó khá trừu tượng; 0,37 không tự nhiên chuyển thành câu “mô hình khớp được bao nhiêu phần nội dung” được.\n\nCòn Jaccard Index thì sao? Ở đây, mình so sánh tập các nhãn mô hình dự đoán với tập nhãn thật, lấy số nhãn trùng nhau chia cho số nhãn có mặt trong cả hai tập, tức là giao chia hợp. Ví dụ như khách hàng thật sự cần ba nhãn: mèo, thú cưng, trong nhà; mô hình đưa ra mèo, trong nhà, đồ chơi. Thì có hai nhãn trùng, còn tổng cộng có bốn nhãn khác nhau, nên Jaccard là 2 chia 4, bằng 0,5. Mình có thể nói nôm na là trong các nhãn xuất hiện ở một trong hai bên, một nửa được khớp. Nghe sẽ dễ nắm hơn một con số loss, vì mình chỉ ra được cái gì khớp, cái gì chưa khớp.\n\nNhưng lưu ý, Jaccard không phải lúc nào cũng thay thế log loss được. Nó không nói rõ mô hình tự tin tới mức nào, và kết quả còn phụ thuộc vào cách mình chọn ngưỡng để biến xác suất thành nhãn. Như vậy thì log loss hữu ích cho phân tích kỹ thuật, còn Jaccard thường dễ truyền đạt hơn khi điều khách hàng muốn biết là mức độ trùng khớp giữa dự đoán và thực tế.",
+ "words": 352,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1593,
+   "input_tokens_details": {
+    "cache_write_tokens": 135,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 135
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1628
+  },
+  {
+   "input_tokens": 2230,
+   "input_tokens_details": {
+    "cache_write_tokens": 637,
+    "cached_tokens": 1590,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 637
+    }
+   },
+   "output_tokens": 848,
+   "output_tokens_details": {
+    "reasoning_tokens": 371
+   },
+   "total_tokens": 3078
+  }
+ ]
+}

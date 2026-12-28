@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer: like the lecturer, it introduces a concrete function example, walks through how each argument maps to its corresponding formal parameter, and uses her conversational cues such as “Rồi,” “nè,” and “nha.”",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 14497,
+  "input_tokens_details": {
+   "cache_write_tokens": 14494,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 14494
+   }
+  },
+  "output_tokens": 270,
+  "output_tokens_details": {
+   "reasoning_tokens": 205
+  },
+  "total_tokens": 14767
+ }
+}

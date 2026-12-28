@@ -1,0 +1,23 @@
+{
+ "text": "Các em hình dung mình có mảng 4, 8, 7, 10, và yêu cầu chèn số 99 ngay sau số nguyên tố đầu tiên nhé. Mình duyệt từ trái sang phải: 4 không phải, 8 cũng không phải, tới 7 thì dừng, vì 7 là số nguyên tố đầu tiên. Vậy chèn 99 sau 7, mảng thành 4, 8, 7, 99, 10. Chú ý là mình chỉ chèn một lần thôi, không phải cứ gặp số nguyên tố nào cũng chèn; giả sử phía sau còn số nguyên tố nữa thì cũng bỏ qua. Còn khi nào không cần chèn? Ví dụ mảng là 4, 8, 9, 10, mình kiểm tra hết rồi mà chẳng có số nguyên tố nào, thì không có vị trí hợp lệ để chèn theo yêu cầu, nên giữ nguyên mảng. Mảng rỗng thì cũng vậy, không có phần tử nào để xét. À, nhớ phân biệt số nguyên tố với số lẻ: 9 là số lẻ nhưng không phải số nguyên tố, vì chia hết cho 3. Nói gọn lại, tìm từ đầu mảng, gặp số nguyên tố đầu tiên thì chèn ngay sau nó; duyệt hết mà không gặp thì không chèn.",
+ "words": 199,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 178,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 502,
+   "output_tokens_details": {
+    "reasoning_tokens": 211
+   },
+   "total_tokens": 680
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, mình lấy cái ví dụ cụ thể nè, giả sử x bằng 4827, mình cần tính tổng những chữ số chẵn. Cái cách làm là nhìn chữ số cuối trước, bằng x chia lấy dư cho 10, mình được 7. 7 là lẻ thì không cộng, rồi mình gọi tiếp hàm với x chia nguyên cho 10. 4827 chia nguyên cho 10 còn 482, tức là bỏ đi chữ số cuối rồi đó. Tiếp tục nữa, 482 lấy dư 10 được 2, số này chẵn thì cộng 2; rồi gọi tiếp với 48, sau đó 4, rồi 0. Vậy tại sao chia x cho 10 giúp tới điểm dừng? Tại vì với x là số nguyên không âm, mỗi lần chia nguyên cho 10 thì nó nhỏ đi, và mình lần lượt bỏ được từng chữ số. Cứ đi như vậy thì cuối cùng x bằng 0, đúng không? Đó chính là cái điều kiện dừng, hay điều kiện cơ sở của đệ quy.\n\nỞ đây lưu ý nha các em, khi x bằng 0 thì mình phải xử lý riêng, thường viết là nếu x bằng 0 thì trả về 0 ngay. Nghĩa là không còn chữ số nào cần xét nữa, tổng phần còn lại bằng 0. Mình phải đặt trường hợp này trước khi lấy x chia 10 rồi gọi đệ quy tiếp. Tại vì nếu quên, 0 chia nguyên cho 10 vẫn là 0, hàm gọi lại với 0, rồi lại gọi 0 hoài, không tiến tới đâu hết, có thể gây tràn bộ nhớ đó. Mà chữ số 0 thì là chẵn, các bạn có thắc mắc sao không cộng nó không? Có thể xem 0 là chữ số chẵn, nhưng cộng thêm 0 thì tổng cũng không đổi; quan trọng là trường hợp x bằng 0 đã là điểm dừng, mình trả về 0, không gọi tiếp. Tóm lại, chia 10 là làm bài toán nhỏ dần, còn x bằng 0 là chỗ mình dừng lại. Cô xin chào các em.",
+ "words": 338,
+ "reads": [
+  {
+   "args": {
+    "class_code": "IT001",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1355,
+   "input_tokens_details": {
+    "cache_write_tokens": 145,
+    "cached_tokens": 1207,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 145
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1390
+  },
+  {
+   "input_tokens": 2112,
+   "input_tokens_details": {
+    "cache_write_tokens": 757,
+    "cached_tokens": 1352,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 757
+    }
+   },
+   "output_tokens": 712,
+   "output_tokens_details": {
+    "reasoning_tokens": 248
+   },
+   "total_tokens": 2824
+  }
+ ]
+}

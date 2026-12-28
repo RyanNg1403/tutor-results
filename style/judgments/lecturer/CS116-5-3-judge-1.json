@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s repeated “thì chúng ta” explanations, use of “cái” and “giả sử,” and concise step from a 10×10 local region and shared weights to convolution. A adds a more polished, step-by-step filter calculation and feature-map explanation not seen in the transcripts.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 5165,
+  "input_tokens_details": {
+   "cache_write_tokens": 5162,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5162
+   }
+  },
+  "output_tokens": 264,
+  "output_tokens_details": {
+   "reasoning_tokens": 181
+  },
+  "total_tokens": 5429
+ }
+}

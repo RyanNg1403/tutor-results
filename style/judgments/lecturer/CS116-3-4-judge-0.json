@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely matches the lecturer’s repeated “Rồi… chúng ta…” delivery, terminology, and step-by-step calculation with a 4×4 input, filter, and stride. B is more neatly structured and conversational, with a distinct “remember the main idea” summary.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 12622,
+  "input_tokens_details": {
+   "cache_write_tokens": 12619,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 12619
+   }
+  },
+  "output_tokens": 278,
+  "output_tokens_details": {
+   "reasoning_tokens": 205
+  },
+  "total_tokens": 12900
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "A better matches the lecturer’s conversational, repetitive style, with cues like “Rồi,” “nha,” and a worked example. The lecturer also explains label as a name and shows goto jumping back to it; B is more polished and neatly contrasts the two terms.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 6774,
+  "input_tokens_details": {
+   "cache_write_tokens": 6771,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 6771
+   }
+  },
+  "output_tokens": 375,
+  "output_tokens_details": {
+   "reasoning_tokens": 304
+  },
+  "total_tokens": 7149
+ }
+}

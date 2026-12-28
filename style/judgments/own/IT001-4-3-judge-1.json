@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s conversational “Rồi… các em” style, uses programming terms such as main and void, and walks through a concrete example before summarizing the benefits. A is more polished and generic.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 8027,
+  "input_tokens_details": {
+   "cache_write_tokens": 8024,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8024
+   }
+  },
+  "output_tokens": 294,
+  "output_tokens_details": {
+   "reasoning_tokens": 232
+  },
+  "total_tokens": 8321
+ }
+}

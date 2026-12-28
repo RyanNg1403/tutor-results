@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, đầu tiên chúng ta xem log loss đo cái gì, sau đó mình so sánh với Jaccard Index, rồi mình thử nghĩ xem khách hàng nghe hai cái này thì cái nào dễ hình dung hơn. Log loss, hay còn gọi là hàm mất mát logarit, đánh giá xác suất mà mô hình gán cho đáp án đúng. Nếu mô hình rất tự tin mà đoán sai, log loss phạt rất nặng. Rồi, điều này hữu ích khi mình huấn luyện mô hình, vì nó cho biết mô hình dự đoán xác suất tốt đến đâu. Nhưng khi đem con số log loss nói với khách hàng thì hơi khó. Khách hàng nghe 0,37 hay 1,2 thì thường sẽ hỏi: “Vậy là tốt hay xấu? Nó có nghĩa gì trong công việc của tôi?” Tức là con số đó không tự nói trực tiếp rằng các dự đoán trùng khớp với kết quả thực tế bao nhiêu.\n\nRồi, Jaccard Index thì mình có thể giải thích trực quan hơn, nhất là với bài toán phân loại nhiều nhãn hoặc phân đoạn ảnh, khi ta so sánh hai tập hợp. Công thức của nó là phần giao chia cho phần hợp: số phần tử vừa được mô hình dự đoán, vừa thật sự đúng, chia cho tổng số phần tử xuất hiện ở ít nhất một trong hai tập. Nghĩa là sao? Ví dụ hệ thống đánh dấu các vùng ảnh có khói, mình lấy vùng hệ thống đánh dấu trùng với vùng khói thật, rồi chia cho toàn bộ vùng được một trong hai bên đánh dấu. Jaccard bằng 0,8 thì có thể nói mức độ chồng khớp giữa hai vùng là 80%; nghe vậy khách hàng dễ hình dung hơn nhiều.\n\nNhưng lưu ý là không nên nói 0,8 nghĩa là mô hình đúng 80% trong mọi ý nghĩa. Jaccard dùng ngưỡng để biến dự đoán thành tập hợp, nên nó không thể hiện mô hình tự tin đến đâu. Log loss có thể cho mình thông tin đó. Như vậy, hai chỉ số phục vụ hai mục đích khác nhau: log loss hữu ích để huấn luyện, còn Jaccard thường dễ truyền đạt mức độ khớp trong bài toán phù hợp.",
+ "words": 374,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "way_of_explaining",
+    "limit": 4
+   },
+   "returned": 4
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1476,
+   "input_tokens_details": {
+    "cache_write_tokens": 135,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 135
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1511
+  },
+  {
+   "input_tokens": 2000,
+   "input_tokens_details": {
+    "cache_write_tokens": 524,
+    "cached_tokens": 1473,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 524
+    }
+   },
+   "output_tokens": 750,
+   "output_tokens_details": {
+    "reasoning_tokens": 263
+   },
+   "total_tokens": 2750
+  }
+ ]
+}

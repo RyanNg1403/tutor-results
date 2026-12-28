@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, ở đây mình đang nói về phân loại đối tượng, tức là mô hình nhìn vào một hình ảnh rồi dự đoán nó thuộc lớp nào. Phân loại rộng thì các lớp khá khác nhau, ví dụ như chó, mèo, chim; nhìn tổng thể là mình có thể phân biệt được. Còn fine-grained classification, tức là phân loại ở mức rất chi tiết, thì mình vẫn nhận ra đó là chim, nhưng cần đi tiếp một bước: con chim này thuộc loài nào, chẳng hạn sẻ hay sáo. Nghĩa là sao? Các đối tượng mình đem so sánh thường cùng một nhóm lớn, nên chúng có hình dáng khá giống nhau, đúng không? Mô hình phải dựa vào những đặc trưng nhỏ như màu lông, hình mỏ, hoa văn trên cánh. Ví dụ xe hơi thì phân loại rộng là xe con hay xe tải; phân loại fine-grained có thể là hãng nào, mẫu xe nào. Lưu ý, đây không chỉ là gọi tên chi tiết hơn cho vui, mà cái nhiệm vụ thực sự khó hơn vì khác biệt giữa các lớp rất nhỏ. Như vậy thì mức phân loại quyết định mình cần nhận diện đến đâu.",
+ "words": 200,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1591,
+   "input_tokens_details": {
+    "cache_write_tokens": 1588,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 1588
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1626
+  },
+  {
+   "input_tokens": 2228,
+   "input_tokens_details": {
+    "cache_write_tokens": 637,
+    "cached_tokens": 1588,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 637
+    }
+   },
+   "output_tokens": 390,
+   "output_tokens_details": {
+    "reasoning_tokens": 133
+   },
+   "total_tokens": 2618
+  }
+ ]
+}

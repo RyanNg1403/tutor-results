@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer: it uses the lecturer’s conversational cues (“Rồi,” “các bạn hình dung,” “nha,” “ha”), repeats the causal explanation, and adds a concrete example, like the lecturer’s frequent guided examples. A is more polished and compact.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 10979,
+  "input_tokens_details": {
+   "cache_write_tokens": 10976,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 10976
+   }
+  },
+  "output_tokens": 200,
+  "output_tokens_details": {
+   "reasoning_tokens": 128
+  },
+  "total_tokens": 11179
+ }
+}

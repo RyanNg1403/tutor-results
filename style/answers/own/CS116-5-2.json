@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, mình hình dung cái ảnh như một cái bảng số ha. Đầu tiên là ảnh xám: ở đây mỗi ô trong ma trận ứng với một điểm ảnh, tức là pixel. Giá trị của ô cho biết độ sáng, thường từ 0 là đen tới 255 là trắng; còn số ở giữa thì là các mức xám. Ví dụ, ma trận 2x2 có bốn số, mỗi số là độ sáng của một pixel. Rồi, ảnh màu thì không chỉ có một ma trận đâu, mà có ba ma trận tương ứng với ba kênh đỏ, xanh lá và xanh dương. Ở mỗi vị trí, mình lấy ba giá trị RGB ghép lại thành một màu. Như vậy thì ảnh xám có một lớp số, ảnh màu có ba lớp số ha.",
+ "words": 132,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1588,
+   "input_tokens_details": {
+    "cache_write_tokens": 130,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 130
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1623
+  },
+  {
+   "input_tokens": 2225,
+   "input_tokens_details": {
+    "cache_write_tokens": 637,
+    "cached_tokens": 1585,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 637
+    }
+   },
+   "output_tokens": 674,
+   "output_tokens_details": {
+    "reasoning_tokens": 498
+   },
+   "total_tokens": 2899
+  }
+ ]
+}

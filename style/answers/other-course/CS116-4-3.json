@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, đầu tiên mình làm rõ Embedded Model, tức là phương pháp chọn đặc trưng ngay trong lúc huấn luyện mô hình, chứ không phải chọn xong đặc trưng rồi mới đưa qua một mô hình khác. Chúng ta vừa học mô hình, vừa để mô hình quyết định đặc trưng nào cần giữ lại, đặc trưng nào ít đóng góp thì có thể bỏ đi. Rồi, Lasso là một ví dụ rất rõ cho cơ chế này. Bình thường mình tối ưu sai số dự đoán, còn Lasso thì cộng thêm một khoản phạt L1, tức là tổng trị tuyệt đối của các hệ số. Nghĩa là sao? Hệ số càng lớn thì khoản phạt càng tăng, nên mô hình có động lực kéo các hệ số nhỏ xuống, xuống nữa; một số hệ số có thể về đúng bằng không. Đặc trưng nào có hệ số bằng không thì xem như bị loại, còn đặc trưng nào có hệ số khác không thì được giữ lại. Tại sao vậy? Vì hệ số bằng không nghĩa là mô hình không dùng đặc trưng đó để dự đoán. Rồi, mình lưu ý là độ mạnh phạt phụ thuộc vào lambda: phạt mạnh quá thì có thể loại cả đặc trưng hữu ích, còn phạt yếu quá thì giữ lại nhiều đặc trưng. Các bạn cũng nên chuẩn hóa dữ liệu trước, vì thang đo khác nhau có thể làm mức phạt ảnh hưởng không công bằng. Như vậy, L1 vừa regularization, tức là hạn chế mô hình quá phức tạp, vừa giúp chọn đặc trưng.",
+ "words": 265,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "way_of_explaining",
+    "limit": 4
+   },
+   "returned": 4
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1471,
+   "input_tokens_details": {
+    "cache_write_tokens": 130,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 130
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1506
+  },
+  {
+   "input_tokens": 1995,
+   "input_tokens_details": {
+    "cache_write_tokens": 524,
+    "cached_tokens": 1468,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 524
+    }
+   },
+   "output_tokens": 616,
+   "output_tokens_details": {
+    "reasoning_tokens": 275
+   },
+   "total_tokens": 2611
+  }
+ ]
+}

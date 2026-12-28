@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, Grid Search là gì? Thì mình hiểu đơn giản là cách thử lần lượt các bộ siêu tham số, tức là những lựa chọn mình đặt trước cho mô hình, để tìm bộ nào cho kết quả tốt nhất. Ví dụ như KNN có số láng giềng K là 3, 5, 7, và mình cũng thử vài cách đo khoảng cách. Đầu tiên, chúng ta đưa các giá trị cần thử vào lưới; máy sẽ ghép từng lựa chọn thành các bộ khác nhau. Tiếp theo thì với mỗi bộ, mô hình được train và đánh giá bằng cross-validation, tức là chia dữ liệu thành nhiều phần để lần lượt kiểm tra. Sau đó, chúng ta so sánh điểm trung bình theo metric đã chọn, ví dụ accuracy. Bộ nào tốt nhất thì được giữ lại, rồi mô hình được fit lại trên toàn bộ dữ liệu train. Lưu ý, đừng dùng tập test để chọn siêu tham số, vì như vậy mình sẽ vô tình học theo đáp án của tập test, đúng không?",
+ "words": 176,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1583,
+   "input_tokens_details": {
+    "cache_write_tokens": 125,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 125
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1618
+  },
+  {
+   "input_tokens": 2220,
+   "input_tokens_details": {
+    "cache_write_tokens": 637,
+    "cached_tokens": 1580,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 637
+    }
+   },
+   "output_tokens": 316,
+   "output_tokens_details": {
+    "reasoning_tokens": 90
+   },
+   "total_tokens": 2536
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s repeated spoken phrasing, step-by-step restatement, and concrete example followed by “therefore” reasoning. A is more polished and adds a carefully qualified explanation that is less characteristic of these transcripts.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 9912,
+  "input_tokens_details": {
+   "cache_write_tokens": 9909,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 9909
+   }
+  },
+  "output_tokens": 350,
+  "output_tokens_details": {
+   "reasoning_tokens": 286
+  },
+  "total_tokens": 10262
+ }
+}

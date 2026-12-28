@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s conversational, step-by-step teaching: it works through a specific number, uses prompts like “đúng không?” and “lưu ý nha các em,” then recaps the key points and signs off as the lecturer does. A is more compact and formal.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 10900,
+  "input_tokens_details": {
+   "cache_write_tokens": 10897,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 10897
+   }
+  },
+  "output_tokens": 250,
+  "output_tokens_details": {
+   "reasoning_tokens": 174
+  },
+  "total_tokens": 11150
+ }
+}

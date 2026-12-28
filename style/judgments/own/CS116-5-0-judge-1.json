@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s conversational, repetitive style: it uses spoken markers like “Rồi,” “Đó,” and “ha,” and restates that later conditions apply only to cases left over from earlier branches. The transcripts use the same kind of informal transitions and repeated clarification.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 5370,
+  "input_tokens_details": {
+   "cache_write_tokens": 5367,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5367
+   }
+  },
+  "output_tokens": 299,
+  "output_tokens_details": {
+   "reasoning_tokens": 224
+  },
+  "total_tokens": 5669
+ }
+}

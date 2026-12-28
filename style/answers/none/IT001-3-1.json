@@ -1,0 +1,23 @@
+{
+ "text": "Khi khai báo hàm có tham số mặc định, các em nhớ giúp thầy một quy tắc rất quan trọng: tham số có giá trị mặc định phải nằm về phía sau, và một khi đã bắt đầu có tham số mặc định rồi thì những tham số đứng sau nó cũng phải có giá trị mặc định hết. Nói lại cho dễ nhớ nhé, tham số bắt buộc đứng trước, tham số có thể bỏ qua thì đứng sau. Ví dụ, hàm `void inThongTin(string ten, int tuoi = 18);` là hợp lệ, vì `ten` không có mặc định đứng trước, còn `tuoi` có mặc định đứng cuối. Nhưng nếu khai báo `void inThongTin(int tuoi = 18, string ten);` thì không hợp lệ, vì sau tham số `tuoi` đã có giá trị mặc định lại xuất hiện tham số `ten` không có mặc định. Khi gọi hàm, mình có thể bỏ qua các tham số mặc định ở cuối, chứ không thể bỏ qua một tham số ở giữa mà vẫn truyền tham số phía sau. Ví dụ, với hàm thứ nhất, mình có thể gọi `inThongTin(\"Lan\")`, lúc đó tuổi tự nhận giá trị 18. Nhớ quy tắc này để tránh lỗi khi biên dịch nha.",
+ "words": 206,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 170,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 363,
+   "output_tokens_details": {
+    "reasoning_tokens": 84
+   },
+   "total_tokens": 533
+  }
+ ]
+}

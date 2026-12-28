@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, mình lấy một ví dụ nhỏ nha. Giả sử chương trình có ba trạng thái của đơn hàng là mới tạo, đang giao, đã giao. Nếu mình dùng số nguyên thì có thể nhớ 0 là mới tạo, 1 là đang giao, 2 là đã giao, nhưng nhìn con số thì mình phải nhớ quy ước đó. Enum giúp mình gom những tên trạng thái này thành một kiểu dữ liệu có tên, ví dụ `enum TrangThai { MOI_TAO, DANG_GIAO, DA_GIAO };`. Nghĩa là `TrangThai` là kiểu enum, còn mấy cái tên ở trong là các giá trị mà kiểu này có thể nhận, đó. Tên trạng thái thì người viết chương trình tự đặt theo ý nghĩa của bài toán, nhưng phải là tên hợp lệ, không có khoảng trắng, và trong cùng enum thì không được đặt trùng tên nha. Còn giá trị số của chúng được quy định ra sao? Mặc định, cái tên đầu tiên nhận giá trị 0, tên kế tiếp là 1, rồi tăng dần từng đơn vị; ở đây `MOI_TAO` là 0, `DANG_GIAO` là 1, `DA_GIAO` là 2. Mình cũng có thể gán số cụ thể, như `MOI_TAO = 1`, `DANG_GIAO = 5`, thì tên phía sau, nếu không gán riêng, sẽ lấy số kế tiếp, thành 6. Lưu ý, hai tên khác nhau vẫn có thể được gán cùng một giá trị số, dù thường mình chọn giá trị khác nhau để dễ đọc, dễ hiểu. Tóm lại, enum đặt tên rõ ràng cho một nhóm lựa chọn hữu hạn; tên do mình đặt, còn giá trị thì mặc định tăng dần hoặc mình gán rõ, đúng không?",
+ "words": 277,
+ "reads": [
+  {
+   "args": {
+    "class_code": "IT001",
+    "aspect": "terminology",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1334,
+   "input_tokens_details": {
+    "cache_write_tokens": 124,
+    "cached_tokens": 1207,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 124
+    }
+   },
+   "output_tokens": 32,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1366
+  },
+  {
+   "input_tokens": 2056,
+   "input_tokens_details": {
+    "cache_write_tokens": 722,
+    "cached_tokens": 1331,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 722
+    }
+   },
+   "output_tokens": 655,
+   "output_tokens_details": {
+    "reasoning_tokens": 257
+   },
+   "total_tokens": 2711
+  }
+ ]
+}

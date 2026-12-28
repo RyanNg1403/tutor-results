@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s habit of stepping through an idea with “Rồi,” rhetorical checks like “đúng không?”, and concrete examples; its car make/model example also echoes the lecturer’s fine-grained car-classification examples. A is more compact and uses dog examples not found in the transcripts.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 11277,
+  "input_tokens_details": {
+   "cache_write_tokens": 11274,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 11274
+   }
+  },
+  "output_tokens": 305,
+  "output_tokens_details": {
+   "reasoning_tokens": 226
+  },
+  "total_tokens": 11582
+ }
+}

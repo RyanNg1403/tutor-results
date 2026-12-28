@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, ở đây mình lưu ý một cái điểm: Word2Vec không đọc nghĩa từ điển của từ, mà nó học từ các từ xuất hiện xung quanh nó, tức là ngữ cảnh. Ví dụ như trong dữ liệu, chúng ta thấy “I love you” và “I hate you” đều có thể đứng trong những cái ngữ cảnh rất giống nhau: I, you, really chẳng hạn. Thế nên vector của Love và Hate có thể nằm gần nhau. Còn Love với Like, dù nghĩa gần nhau, nếu trong cái tập dữ liệu chúng xuất hiện ở những ngữ cảnh khác nhau hơn thì vector lại xa hơn. Nghĩa là sao? Mô hình đang nắm cách dùng từ, chứ không hiểu trái nghĩa như con người. Kết quả còn tùy dữ liệu và cách train nữa ha.",
+ "words": 135,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1591,
+   "input_tokens_details": {
+    "cache_write_tokens": 133,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 133
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1626
+  },
+  {
+   "input_tokens": 2228,
+   "input_tokens_details": {
+    "cache_write_tokens": 637,
+    "cached_tokens": 1588,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 637
+    }
+   },
+   "output_tokens": 442,
+   "output_tokens_details": {
+    "reasoning_tokens": 262
+   },
+   "total_tokens": 2670
+  }
+ ]
+}

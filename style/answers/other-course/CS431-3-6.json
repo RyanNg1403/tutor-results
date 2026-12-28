@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, câu hỏi ở đây là vì sao trong giải mã tuần tự, tức là mình sinh từng token một, thì cái vị trí đang dự đoán lại không được nhìn về phía tương lai, đúng không? Mình lấy ví dụ cho dễ thấy nha. Giả sử câu là “hôm nay trời rất đẹp”, và mô hình đang dự đoán từ tiếp theo sau “hôm nay trời rất”. Thì lúc này mô hình chỉ được dùng những token đã có ở bên trái, tức là “hôm nay trời rất”, để đoán token kế tiếp. Nó không được nhìn thấy chữ “đẹp” ở phía sau. Tại vì nếu nhìn thấy rồi thì, ờ, nó đâu còn thật sự dự đoán nữa, nó đang lấy đáp án để trả lời.\n\nỞ đây có một điểm rất quan trọng. Khi mình train mô hình, thường thì cả câu đã nằm sẵn trong dữ liệu, nên nếu không chặn, vị trí này có thể nhận thông tin từ các token phía sau. Mô hình sẽ học một cách không đúng với lúc mình dùng thật. Còn khi chạy thực tế thì sao? Mình chưa biết token tiếp theo là gì, mô hình phải dự đoán nó, rồi mới thêm token đó vào câu, sau đó mới dự đoán token kế tiếp. Nghĩa là cái thông tin ở tương lai chưa tồn tại để mô hình nhìn vào. Nếu khi train được nhìn, mà lúc dùng lại không được nhìn, thì hai tình huống này lệch nhau, mô hình có thể cho kết quả không tốt.\n\nCho nên mình dùng một cái mặt nạ, tiếng Anh gọi là causal mask, để che các vị trí ở phía sau. Cứ hình dung mỗi vị trí chỉ được nhìn về bên trái và nhìn chính nó, chứ không nhìn sang phải. Ví dụ vị trí thứ ba thì được xem token thứ nhất, thứ hai, thứ ba, nhưng không xem token thứ tư trở đi. Như vậy, thứ tự sinh token được giữ đúng: có cái gì rồi thì mới dựa vào cái đó để dự đoán tiếp. Lưu ý là không phải bài toán nào cũng cần che tương lai; nhưng với giải mã tự hồi quy, tức là sinh từng bước theo chuỗi, thì đây là điều giúp mô hình học đúng cách nó sẽ hoạt động khi mình đem ra dùng.",
+ "words": 397,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "way_of_explaining",
+    "limit": 3
+   },
+   "returned": 3
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1587,
+   "input_tokens_details": {
+    "cache_write_tokens": 129,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 129
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1622
+  },
+  {
+   "input_tokens": 1978,
+   "input_tokens_details": {
+    "cache_write_tokens": 391,
+    "cached_tokens": 1584,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 391
+    }
+   },
+   "output_tokens": 663,
+   "output_tokens_details": {
+    "reasoning_tokens": 174
+   },
+   "total_tokens": 2641
+  }
+ ]
+}

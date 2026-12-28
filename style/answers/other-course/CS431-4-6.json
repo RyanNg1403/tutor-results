@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, khi mình dùng one-hot vector để tìm những từ gần nghĩa, thì cái lưu ý rất quan trọng là one-hot chỉ cho chúng ta biết mỗi từ là một từ riêng biệt thôi, chứ nó không mã hóa cái ý nghĩa của từ. Ví dụ “mèo” với “chó” thì hai vector khác nhau, nhưng “mèo” với “bàn” cũng khác y như vậy, tức là nhìn khoảng cách giữa các vector thì không biết được từ nào gần nghĩa hơn. Đó, nếu mình lấy những từ có vector giống nhau thì chỉ tìm lại đúng cái từ đó thôi. Vậy nên muốn tìm từ gần nghĩa, chúng ta cần dùng word embedding, tức là biểu diễn được học từ ngữ cảnh, để các từ dùng gần nhau có vector gần nhau.",
+ "words": 131,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "examples_and_analogies",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1581,
+   "input_tokens_details": {
+    "cache_write_tokens": 123,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 123
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1616
+  },
+  {
+   "input_tokens": 2252,
+   "input_tokens_details": {
+    "cache_write_tokens": 671,
+    "cached_tokens": 1578,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 671
+    }
+   },
+   "output_tokens": 304,
+   "output_tokens_details": {
+    "reasoning_tokens": 135
+   },
+   "total_tokens": 2556
+  }
+ ]
+}

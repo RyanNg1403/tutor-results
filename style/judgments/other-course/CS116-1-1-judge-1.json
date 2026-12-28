@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s step-by-step, spoken style: it uses transitions like “Rồi” and “thì sao?”, explains the process in sequence, and restates the takeaway. A is more tightly organized into numbered points and adds a brief optimization caveat, habits less prominent in the transcripts.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 8419,
+  "input_tokens_details": {
+   "cache_write_tokens": 8416,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8416
+   }
+  },
+  "output_tokens": 244,
+  "output_tokens_details": {
+   "reasoning_tokens": 164
+  },
+  "total_tokens": 8663
+ }
+}

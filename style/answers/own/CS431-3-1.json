@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, đầu tiên chúng ta xác định một cái ma trận W trong Word2Vec, ha. Giả sử từ điển có V từ, còn mỗi vector có chiều d, thì W thường có kích thước V nhân d. Mỗi hàng của W ứng với một từ trong từ điển, và hàng đó chính là vector biểu diễn, hay còn gọi là embedding, của từ đó. Rồi, nói “của từ” nghĩa là sao? Nghĩa là sau khi huấn luyện, các giá trị trong hàng ấy đã được học để thể hiện những đặc điểm ngữ nghĩa, ngữ cảnh của từ, chứ không phải mình tự gán sẵn. Tại sao tra được? Bởi vì mỗi từ có một chỉ số trong từ điển. Ví dụ “mèo” được gán chỉ số 25, thì chúng ta lấy hàng số 25 của W, là ra vector của “mèo”. Nếu viết bằng one-hot, tức là vector có một vị trí bằng một, còn lại bằng không, thì nhân one-hot đó với W cũng chọn đúng hàng tương ứng. Rồi, thực tế lúc chạy code thì thường không cần tạo one-hot rồi nhân ma trận; mình dùng chỉ số từ để tra trực tiếp hàng đó, giống tra cứu bảng vậy. Chú ý là Word2Vec còn có ma trận trọng số phía đầu ra nữa, thường ký hiệu W’, đừng nhầm với W. Như vậy, khi đề hỏi vector biểu diễn của từ trong W, mình lấy hàng ứng với từ ấy. Tóm lại, từ → chỉ số → hàng của W → vector.",
+ "words": 256,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1471,
+   "input_tokens_details": {
+    "cache_write_tokens": 1468,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 1468
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1506
+  },
+  {
+   "input_tokens": 2100,
+   "input_tokens_details": {
+    "cache_write_tokens": 629,
+    "cached_tokens": 1468,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 629
+    }
+   },
+   "output_tokens": 480,
+   "output_tokens_details": {
+    "reasoning_tokens": 138
+   },
+   "total_tokens": 2580
+  }
+ ]
+}

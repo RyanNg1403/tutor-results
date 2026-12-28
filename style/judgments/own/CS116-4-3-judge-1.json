@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s conversational “Rồi… ha” transitions and step-by-step explanation, and it uses the tree-based feature-selection example that also appears in Transcript 3. A reads more like a compact technical explanation.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 10882,
+  "input_tokens_details": {
+   "cache_write_tokens": 10879,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 10879
+   }
+  },
+  "output_tokens": 479,
+  "output_tokens_details": {
+   "reasoning_tokens": 415
+  },
+  "total_tokens": 11361
+ }
+}

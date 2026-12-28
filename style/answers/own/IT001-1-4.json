@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, khi nhìn vào chỉ số TIOBE, các em nhớ giúp cô một điểm quan trọng nè: thứ hạng đó không có nghĩa là ngôn ngữ đứng cao nhất là ngôn ngữ tốt nhất. Ví dụ, nếu Python đứng trên C++ trong một tháng nào đó, mình không thể kết luận Python chạy nhanh hơn, dễ dùng hơn trong mọi tình huống, hay phù hợp hơn cho tất cả dự án, đúng không? TIOBE chủ yếu phản ánh mức độ phổ biến và sự quan tâm đến ngôn ngữ, dựa trên những tín hiệu như nội dung tìm kiếm trên các công cụ trực tuyến. Nghĩa là nó không phải phép đo trực tiếp số người đang dùng ngôn ngữ, số chương trình được viết, hay chất lượng của ngôn ngữ đó. Rồi, cũng đừng nhìn một lần xếp hạng mà kết luận ngôn ngữ sắp biến mất, hoặc chắc chắn sẽ có nhiều việc làm hơn nha. Muốn chọn ngôn ngữ thì mình xét mục tiêu, môi trường sử dụng, cộng đồng, công việc cụ thể nữa. Tóm lại, TIOBE cho mình một chỉ báo về độ phổ biến, chứ không phải bảng điểm để phán ngôn ngữ nào hay nhất đó.",
+ "words": 203,
+ "reads": [
+  {
+   "args": {
+    "class_code": "IT001",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1341,
+   "input_tokens_details": {
+    "cache_write_tokens": 131,
+    "cached_tokens": 1207,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 131
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1376
+  },
+  {
+   "input_tokens": 2098,
+   "input_tokens_details": {
+    "cache_write_tokens": 757,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 757
+    }
+   },
+   "output_tokens": 410,
+   "output_tokens_details": {
+    "reasoning_tokens": 137
+   },
+   "total_tokens": 2508
+  }
+ ]
+}

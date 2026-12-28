@@ -1,0 +1,23 @@
+{
+ "text": "Ừ, mình hình dung thế này nhé: trong Word2Vec, “300D” nghĩa là mỗi từ được biểu diễn bằng một vector có 300 chiều, tức là 300 con số, chứ không phải 300 từ. Còn “một triệu” thường nói về số lượng từ trong bộ từ vựng, tức mô hình có thể lưu vector cho khoảng một triệu từ. Nói cách khác, mỗi từ có 300 con số riêng, và có khoảng một triệu từ như vậy. À, nếu nhìn cả ma trận embedding thì kích thước sẽ là một triệu nhân 300. Mình nói lại nhé: 300D là độ dài vector, còn một triệu là số vector, thường là số từ.",
+ "words": 111,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 167,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 233,
+   "output_tokens_details": {
+    "reasoning_tokens": 76
+   },
+   "total_tokens": 400
+  }
+ ]
+}

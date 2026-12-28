@@ -1,0 +1,21 @@
+{
+ "reason": "B uses the lecturer’s repeated “Thì… chúng ta…” framing and explains through concrete details about the pretrained model, training time, and individual computing resources. A is more compactly organized as a general checklist, unlike the lecturer’s step-by-step, example-led style.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 5725,
+  "input_tokens_details": {
+   "cache_write_tokens": 5722,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5722
+   }
+  },
+  "output_tokens": 194,
+  "output_tokens_details": {
+   "reasoning_tokens": 122
+  },
+  "total_tokens": 5919
+ }
+}

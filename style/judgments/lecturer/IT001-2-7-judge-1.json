@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer: it uses the lecturer’s recurring “thì/mình” phrasing and walks through a code example line by line, as the transcripts do. A is more polished and adds broad caveats and analogies not characteristic of the lecturer’s explanations.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 6269,
+  "input_tokens_details": {
+   "cache_write_tokens": 6266,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 6266
+   }
+  },
+  "output_tokens": 165,
+  "output_tokens_details": {
+   "reasoning_tokens": 95
+  },
+  "total_tokens": 6434
+ }
+}

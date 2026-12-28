@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, mình lấy một ví dụ nhỏ nha các em. Trong hàm có cái biến cục bộ bình thường là `int dem = 0;`, mỗi lần gọi hàm thì hàm tạo lại cái biến đó, gán nó về 0, dùng xong hàm kết thúc thì cái biến cũng hết vòng đời. Cho nên gọi lại lần nữa, nó lại bắt đầu từ 0. Còn nếu mình viết `static int dem = 0;` thì chữ `static` làm thay đổi vòng đời của cái biến, chứ không làm nó thành biến toàn cục nha. Cái biến vẫn chỉ được nhìn thấy, chỉ dùng được bên trong hàm đó thôi, nhưng chỗ lưu trữ của nó tồn tại suốt thời gian chương trình chạy, không nằm trong vùng nhớ tạm của mỗi lần gọi hàm. Nghĩa là, à, lần đầu chạy tới dòng khai báo thì `dem` được khởi tạo bằng 0; những lần sau không khởi tạo lại nữa. Ví dụ sau đó mình tăng `dem` lên một đơn vị rồi in ra, lần gọi thứ nhất in 1, lần thứ hai in 2, lần thứ ba in 3. Tại vì cái giá trị 1 nó vẫn còn được giữ lại sau khi hàm kết thúc, rồi lần gọi tiếp theo lấy đúng cái giá trị đang có để tăng tiếp. Các bạn nhớ nè, biến cục bộ bình thường thì mỗi lần gọi lại tạo mới, còn biến tĩnh cục bộ thì phạm vi vẫn cục bộ, nhưng thời gian sống kéo dài tới khi chương trình kết thúc. Vậy nên nó vừa kín trong hàm, vừa nhớ được giá trị giữa các lần gọi, đó.",
+ "words": 275,
+ "reads": [
+  {
+   "args": {
+    "class_code": "IT001",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1342,
+   "input_tokens_details": {
+    "cache_write_tokens": 132,
+    "cached_tokens": 1207,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 132
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1377
+  },
+  {
+   "input_tokens": 2099,
+   "input_tokens_details": {
+    "cache_write_tokens": 757,
+    "cached_tokens": 1339,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 757
+    }
+   },
+   "output_tokens": 498,
+   "output_tokens_details": {
+    "reasoning_tokens": 135
+   },
+   "total_tokens": 2597
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, mình nói cái khái niệm này từ từ nha. Model in service, hay là mô hình được đưa vào phục vụ, tức là mình triển khai cái mô hình lên một hệ thống để nó nhận yêu cầu và trả kết quả dự đoán ngay khi có người cần. Nghĩa là sao? Ví dụ như ứng dụng nhận thông tin của một giao dịch mới, gửi thông tin đó tới mô hình, rồi mô hình trả về giao dịch này có khả năng gian lận hay không. Ở đây thì mô hình đang chạy như một dịch vụ, thường thông qua API, tức là một cái cổng để chương trình khác gửi dữ liệu vào và nhận dự đoán ra. Lưu ý, mình không nói là mô hình tự học lại mỗi lần có yêu cầu nha; thường thì mô hình đã train xong rồi, mình đưa nó vào chạy để predict.\n\nCòn dự đoán trước thì chúng ta lấy dữ liệu có sẵn, cho mô hình dự đoán một lượt trước, rồi lưu các kết quả đó lại để dùng sau. Ví dụ như cuối ngày mình dự đoán nhu cầu sản phẩm cho ngày mai, lưu vào bảng, sáng hôm sau hệ thống đọc bảng đó. Như vậy, khác nhau chính là thời điểm tạo dự đoán và cách nhận dữ liệu. Với model in service thì có yêu cầu mới tới đâu, mình dự đoán lúc đó tới đó; còn dự đoán trước thì mình tính sẵn theo lịch hoặc theo một lô dữ liệu. Dự đoán trước có thể đơn giản, ít phải chờ khi sử dụng, nhưng dữ liệu mới phát sinh thì kết quả chưa chắc đã cập nhật. Còn service thì linh hoạt hơn, nhưng phải vận hành hệ thống ổn định và phản hồi đủ nhanh. Tùy bài toán mà chúng ta chọn, đúng không?",
+ "words": 314,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1582,
+   "input_tokens_details": {
+    "cache_write_tokens": 124,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 124
+    }
+   },
+   "output_tokens": 99,
+   "output_tokens_details": {
+    "reasoning_tokens": 62
+   },
+   "total_tokens": 1681
+  },
+  {
+   "input_tokens": 2283,
+   "input_tokens_details": {
+    "cache_write_tokens": 701,
+    "cached_tokens": 1579,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 701
+    }
+   },
+   "output_tokens": 545,
+   "output_tokens_details": {
+    "reasoning_tokens": 161
+   },
+   "total_tokens": 2828
+  }
+ ]
+}

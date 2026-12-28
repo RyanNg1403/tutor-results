@@ -1,0 +1,23 @@
+{
+ "text": "Rồi, các em hình dung thế này nhé. Trong CNN, mỗi nơ-ron chỉ nhìn một vùng nhỏ thôi, đó là kết nối cục bộ. Còn chia sẻ trọng số nghĩa là ta dùng cùng một bộ lọc, cùng trọng số và độ lệch, rồi trượt nó qua các vùng ấy. Ở mỗi vị trí, bộ lọc nhân các giá trị trong vùng với trọng số tương ứng, cộng lại để cho ra một giá trị. À, nói lại nhé: vùng nhìn thì nhỏ, nhưng phép tính lặp đi lặp lại với cùng bộ trọng số trên ảnh. Các giá trị đầu ra ghép thành bản đồ đặc trưng. Vậy hai ý này kết hợp lại chính là convolution.",
+ "words": 118,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 167,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 1610,
+   "output_tokens_details": {
+    "reasoning_tokens": 1453
+   },
+   "total_tokens": 1777
+  }
+ ]
+}

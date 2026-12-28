@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer: it uses the lecturer’s step-by-step, conversational “thì/mình” style and moves through function name, inputs, output, and body. B adds polished naming advice and examples not reflected in the transcripts.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 5982,
+  "input_tokens_details": {
+   "cache_write_tokens": 5979,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5979
+   }
+  },
+  "output_tokens": 221,
+  "output_tokens_details": {
+   "reasoning_tokens": 157
+  },
+  "total_tokens": 6203
+ }
+}

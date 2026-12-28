@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely follows the lecturer’s habit of connecting an analogy directly to the technical operation: it explains mapping both vectors into a shared space, then says that is what makes comparison possible. This echoes the lecturer’s Earth–Mars–Moon analogy and explicit link to taking a dot product; B also uses familiar spoken cues such as “Vậy thì mình làm sao?” and “ha.”",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 9056,
+  "input_tokens_details": {
+   "cache_write_tokens": 9053,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 9053
+   }
+  },
+  "output_tokens": 478,
+  "output_tokens_details": {
+   "reasoning_tokens": 383
+  },
+  "total_tokens": 9534
+ }
+}

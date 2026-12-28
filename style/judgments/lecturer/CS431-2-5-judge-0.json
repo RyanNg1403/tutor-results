@@ -1,0 +1,21 @@
+{
+ "reason": "A closely matches the lecturer’s repeated spoken phrasing and numbered structure, including explaining fine-tuning as freezing feature-extraction layers and training only the classifier. B is more polished and adds advice and concepts not shown in the transcripts.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 9810,
+  "input_tokens_details": {
+   "cache_write_tokens": 9807,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 9807
+   }
+  },
+  "output_tokens": 144,
+  "output_tokens_details": {
+   "reasoning_tokens": 81
+  },
+  "total_tokens": 9954
+ }
+}

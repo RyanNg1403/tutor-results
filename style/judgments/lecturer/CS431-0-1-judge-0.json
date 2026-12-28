@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer to the lecturer’s spoken style: it uses the same repeated “thì” and “ví dụ” framing and explains fine-grained classification through varieties of flowers, as the transcripts do. B is more neatly structured and adds a dog-breed example and feature-by-feature explanation that are not characteristic examples in the supplied lectures.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 11216,
+  "input_tokens_details": {
+   "cache_write_tokens": 11213,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 11213
+   }
+  },
+  "output_tokens": 290,
+  "output_tokens_details": {
+   "reasoning_tokens": 205
+  },
+  "total_tokens": 11506
+ }
+}

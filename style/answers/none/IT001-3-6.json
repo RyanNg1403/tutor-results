@@ -1,0 +1,23 @@
+{
+ "text": "Rồi, mình tưởng tượng thế này nhé: bộ nhớ giống như một dãy ô nhỏ xếp sát nhau, mỗi ô có một địa chỉ riêng. Ta có một mảng gồm các số nguyên, và giả sử trên máy đang học, mỗi số nguyên chiếm bốn byte. Nghĩa là mỗi phần tử nằm trong bốn ô nhớ liên tiếp. Ví dụ phần tử đầu tiên bắt đầu ở địa chỉ 1000, thì nó dùng các địa chỉ 1000, 1001, 1002, 1003. Phần tử kế tiếp bắt đầu ở 1004, rồi phần tử sau nữa ở 1008. Cứ thế, các phần tử liền nhau, nhưng địa chỉ bắt đầu của chúng cách nhau bốn đơn vị. Bây giờ con trỏ p đang trỏ tới phần tử đầu tiên, tức là p giữ địa chỉ 1000. Nếu mình viết p cộng một, thì khoan, đừng hiểu là lấy 1000 cộng đúng một byte thành 1001 nhé. Đây là chỗ nhiều bạn dễ nhầm. Vì p là con trỏ tới số nguyên, p cộng một sẽ đi tới số nguyên kế tiếp. Mà một số nguyên chiếm bốn byte, nên địa chỉ mới là 1004. Nói cách khác, máy tính lấy địa chỉ hiện tại cộng với một nhân kích thước của kiểu dữ liệu mà con trỏ trỏ tới. Vậy p cộng hai thì địa chỉ là 1000 cộng hai nhân bốn, bằng 1008; p cộng ba thì tới 1012. Nếu đổi sang con trỏ kiểu char, thường mỗi char chiếm một byte, nên con trỏ char cộng một chỉ tăng một byte. Cùng là cộng một, nhưng bước nhảy phụ thuộc vào kiểu con trỏ, nhớ điểm đó. Ta có thể hình dung dãy ô như thế này bằng lời: nhóm ô 1000 đến 1003 là phần tử thứ nhất, nhóm 1004 đến 1007 là phần tử thứ hai, nhóm 1008 đến 1011 là phần tử thứ ba. p cộng hai không đi đến ô thứ hai tính từ địa chỉ ban đầu, mà đi đến phần tử cách hai phần tử, tức nhóm bắt đầu ở 1008. Và phép cộng này chỉ thay đổi địa chỉ dùng để trỏ; nó không tự làm thay đổi giá trị nằm trong ô nhớ. Nếu p trỏ vào một mảng, đi tới vị trí ngay sau phần tử cuối cùng có thể dùng để so sánh, nhưng mình không được truy cập giá trị ở vị trí đó. Vậy cứ nhớ: cộng một vào con trỏ là tiến một phần tử theo kiểu dữ liệu, chứ không nhất thiết tiến đúng một byte.",
+ "words": 429,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 178,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 750,
+   "output_tokens_details": {
+    "reasoning_tokens": 175
+   },
+   "total_tokens": 928
+  }
+ ]
+}

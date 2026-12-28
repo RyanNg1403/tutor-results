@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s repeated “Rồi” transitions, restating a concept in simpler terms, and examples of distinguishing fine-grained subtypes such as vehicle lines. A is clear, but its dog-breed comparison and added detail about within-class variation are less like the examples and emphasis in the transcripts.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 11279,
+  "input_tokens_details": {
+   "cache_write_tokens": 11276,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 11276
+   }
+  },
+  "output_tokens": 311,
+  "output_tokens_details": {
+   "reasoning_tokens": 230
+  },
+  "total_tokens": 11590
+ }
+}

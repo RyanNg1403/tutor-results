@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, đầu tiên chúng ta phân biệt hai cái này ha. Tham số chính, hay model parameters, là trọng số mô hình tự điều chỉnh khi train, tức là học từ dữ liệu. Mình đưa hình ảnh và nhãn vào; qua nhiều lần tính toán, trọng số thay đổi để dự đoán tốt hơn. Rồi, hyperparameters, tức là siêu tham số, là lựa chọn mình đặt trước khi huấn luyện, như learning rate, tốc độ cập nhật, số layer, batch size hay số epoch. Mô hình không tự học chúng giống như học trọng số. Tại sao cần tinh chỉnh? Learning rate quá cao thì cập nhật mạnh, có thể không hội tụ; quá thấp thì học chậm. Mạng quá nhỏ có thể học chưa đủ, còn quá lớn thì tốn tài nguyên, dễ ghi nhớ dữ liệu train và dự đoán kém trên dữ liệu mới. Rồi, chúng ta thử vài cấu hình, đánh giá trên validation set, tức tập kiểm định, để chọn cấu hình phù hợp. Lưu ý, không dùng tập test để chọn, vì cần giữ nó cho đánh giá cuối cùng. Như vậy, tham số là thứ mô hình học; siêu tham số là lựa chọn của mình để điều khiển cách học, đúng không?",
+ "words": 210,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1473,
+   "input_tokens_details": {
+    "cache_write_tokens": 132,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 132
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1508
+  },
+  {
+   "input_tokens": 2102,
+   "input_tokens_details": {
+    "cache_write_tokens": 629,
+    "cached_tokens": 1470,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 629
+    }
+   },
+   "output_tokens": 2765,
+   "output_tokens_details": {
+    "reasoning_tokens": 2491
+   },
+   "total_tokens": 4867
+  }
+ ]
+}

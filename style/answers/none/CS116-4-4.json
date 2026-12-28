@@ -1,0 +1,23 @@
+{
+ "text": "Ừ, mình lấy ví dụ dễ hình dung nhé: một dịch vụ dự đoán nguy cơ khách hàng rời bỏ. Chẳng hạn, công ty viễn thông dùng dịch vụ đó để xem thuê bao nào có thể hủy gói cước; còn ngân hàng thì dùng cùng dịch vụ để nhận biết khách hàng nào sắp đóng tài khoản. À, nói “cùng dịch vụ” không có nghĩa là hai bên chia sẻ dữ liệu khách hàng cho nhau đâu nhé. Dịch vụ dự đoán có thể được cung cấp như một API trên nền tảng đám mây; mỗi tổ chức đưa dữ liệu của chính mình vào, rồi nhận kết quả dự đoán tương ứng. Phần lõi, như cách tính khả năng khách hàng rời đi, được tái sử dụng, nhưng có thể điều chỉnh theo dữ liệu và nhu cầu của từng nơi. Vậy nên một dịch vụ, một dịch vụ thôi, phục vụ được nhiều tổ chức khác nhau.",
+ "words": 160,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 169,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 306,
+   "output_tokens_details": {
+    "reasoning_tokens": 99
+   },
+   "total_tokens": 475
+  }
+ ]
+}

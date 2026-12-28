@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer to the lecturer’s habit of walking through an idea step by step, repeating transitions like “Rồi” and explaining terms with “tức là” before extending a concrete example. B is similar in using examples and caveats, but its direct “các em/thầy” address and “nôm na” analogy are less characteristic of the transcripts, which mostly frame explanations as “chúng ta.”",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 8802,
+  "input_tokens_details": {
+   "cache_write_tokens": 8799,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8799
+   }
+  },
+  "output_tokens": 487,
+  "output_tokens_details": {
+   "reasoning_tokens": 385
+  },
+  "total_tokens": 9289
+ }
+}

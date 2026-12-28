@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer: it uses the lecturer’s conversational “Rồi,” “nha,” and “thấy chưa” style, addresses the class as “các em,” and walks through the indices and addresses step by step, much like her worked examples in the transcripts. A is more polished and uses a box analogy that is less characteristic of her explanations.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 15358,
+  "input_tokens_details": {
+   "cache_write_tokens": 15355,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 15355
+   }
+  },
+  "output_tokens": 313,
+  "output_tokens_details": {
+   "reasoning_tokens": 224
+  },
+  "total_tokens": 15671
+ }
+}

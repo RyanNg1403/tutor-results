@@ -1,0 +1,23 @@
+{
+ "text": "Ờ, khi dùng normal equation, công thức thường viết là theta bằng X chuyển vị nhân X, lấy nghịch đảo, rồi nhân X chuyển vị nhân y. Nhưng chỗ cần để ý nhất, à, là không phải lúc nào ma trận X chuyển vị nhân X cũng có nghịch đảo đâu. Muốn lấy nghịch đảo thì ma trận đó phải khả nghịch; nếu các cột của X phụ thuộc tuyến tính, chẳng hạn có đa cộng tuyến hoàn hảo, thì nó bị suy biến và phép nghịch đảo không xác định. Còn nếu các cột gần phụ thuộc nhau, tính được đấy, nhưng kết quả có thể rất nhạy với sai số làm tròn, nên hệ số ước lượng không ổn định. Vì vậy, trong thực tế mình thường không tính nghịch đảo một cách tường minh, dù công thức viết như thế. Ta giải trực tiếp hệ phương trình bằng QR hoặc SVD; nếu ma trận suy biến thì có thể dùng giả nghịch đảo, hoặc thêm regularization. Nói ngắn gọn, phải kiểm tra điều kiện ma trận và chọn cách tính ổn định.",
+ "words": 185,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 167,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 329,
+   "output_tokens_details": {
+    "reasoning_tokens": 89
+   },
+   "total_tokens": 496
+  }
+ ]
+}

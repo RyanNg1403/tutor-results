@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer to the lecturer’s spoken style: it repeatedly uses the lecturer’s “thì,” “đó,” and “tức là” transitions, restates points, and gives a simple coefficient example. B is more neatly structured and adds several compact technical caveats not characteristic of the transcript’s explanation.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 10838,
+  "input_tokens_details": {
+   "cache_write_tokens": 10835,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 10835
+   }
+  },
+  "output_tokens": 191,
+  "output_tokens_details": {
+   "reasoning_tokens": 111
+  },
+  "total_tokens": 11029
+ }
+}

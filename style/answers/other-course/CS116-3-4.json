@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, bây giờ chúng ta lấy một cái feature map, tức là bản đồ đặc trưng, các bạn tưởng tượng nó là một cái bảng số bốn hàng bốn cột nha. Mỗi ô sáng nhiều hay ít thể hiện một đặc trưng nào đó được phát hiện mạnh hay yếu ở vị trí tương ứng trong ảnh. Rồi, để nhìn cho rõ max pooling với average pooling khác nhau chỗ nào, mình dùng một vùng nhỏ kích thước hai nhân hai, và mỗi lần dịch vùng đi hai ô. Nghĩa là các vùng không chồng lên nhau trong ví dụ này. Rồi, ở góc trên bên trái của bảng, vùng đó có bốn giá trị là một, ba, bốn, sáu. Các bạn thử nhìn vào vùng này xem, max pooling sẽ lấy giá trị nào? Đúng rồi, lấy số lớn nhất là sáu. Còn average pooling thì cộng cả bốn số lại, được mười bốn, rồi chia cho bốn, vậy đầu ra là ba phẩy năm. Rồi, chúng ta dịch qua vùng kế bên, có hai, không, một, hai. Max pooling lấy hai, còn average pooling lấy tổng năm chia bốn, tức là một phẩy hai năm. Như vậy, mình đã biến hai vùng nhỏ thành hai giá trị đầu ra, một giá trị cho mỗi vùng. Rồi, làm tương tự với hai vùng ở hàng dưới, các giá trị lần lượt là hai, một, không, hai và năm, ba, bốn, bảy. Thì max pooling cho ra hai và bảy; average pooling cho ra một phẩy hai năm và bốn phẩy bảy năm. Kết quả cuối cùng, feature map bốn nhân bốn được thu nhỏ thành feature map hai nhân hai. Rồi, lưu ý là ở mỗi cửa sổ, max pooling chỉ giữ lại giá trị lớn nhất, nên nó nhấn mạnh phản hồi mạnh nhất, ví dụ như một cạnh hay một đặc trưng nổi bật. Average pooling thì lấy trung bình, vì vậy nó gom thông tin của cả vùng lại, làm đầu ra bớt phụ thuộc vào một ô riêng lẻ. Nhưng pooling không tự học ra các con số này; mình áp dụng quy tắc lên vùng đầu vào. Rồi, nếu đổi stride hoặc kích thước cửa sổ thì vị trí vùng, số vùng, và kích thước đầu ra cũng đổi theo. Tóm lại, chúng ta nhìn cùng một vùng nhỏ: max hỏi “giá trị nào lớn nhất?”, average hỏi “trung bình là bao nhiêu?”. Thế là pooling nén kích thước, nhưng mỗi cách giữ lại một kiểu thông tin khác nhau.",
+ "words": 426,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "examples_and_analogies",
+    "limit": 10
+   },
+   "returned": 10
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1475,
+   "input_tokens_details": {
+    "cache_write_tokens": 134,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 134
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1510
+  },
+  {
+   "input_tokens": 2756,
+   "input_tokens_details": {
+    "cache_write_tokens": 1281,
+    "cached_tokens": 1472,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 1281
+    }
+   },
+   "output_tokens": 982,
+   "output_tokens_details": {
+    "reasoning_tokens": 417
+   },
+   "total_tokens": 3738
+  }
+ ]
+}

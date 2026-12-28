@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s style: it addresses “các em,” walks through a concrete loop example step by step, asks what happens, and emphasizes the key caveat with “lưu ý.” A gives a table-search scenario and extra solution options, which are less like the lecturer’s traced examples in the transcripts.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 6918,
+  "input_tokens_details": {
+   "cache_write_tokens": 6915,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 6915
+   }
+  },
+  "output_tokens": 181,
+  "output_tokens_details": {
+   "reasoning_tokens": 98
+  },
+  "total_tokens": 7099
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, mình hình dung thế này ha: phương pháp Embedded Model chọn đặc trưng ngay trong quá trình huấn luyện, chứ không chọn riêng xong rồi mới train. Mô hình vừa học cách dự đoán, vừa tự điều chỉnh xem đặc trưng nào hữu ích. Ví dụ, cây có thể dùng đặc trưng giúp chia dữ liệu tốt; với mô hình tuyến tính thì mình nhìn vào các hệ số. Cơ chế cụ thể tùy mô hình, nhưng việc chọn diễn ra cùng lúc với việc học.\n\nLasso là một ví dụ: nó thêm vào hàm loss một khoản phạt L1, tức là lambda nhân tổng trị tuyệt đối của các hệ số. Khi lambda tăng, mô hình bị khuyến khích làm các hệ số nhỏ; riêng L1 thì có thể ép một số hệ số về đúng không. Hệ số bằng không nghĩa là đặc trưng tương ứng không được dùng, nên Lasso vừa fit mô hình vừa chọn đặc trưng. Lưu ý, lambda quá lớn có thể loại cả đặc trưng hữu ích, còn dữ liệu khác thang đo thì nên chuẩn hóa trước. Khoản phạt phù hợp cũng giúp mô hình bớt phức tạp, giảm nguy cơ overfitting. Như vậy, mình chọn ngay trong lúc học, chứ không qua một bước tách riêng.",
+ "words": 216,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "way_of_explaining",
+    "limit": 3
+   },
+   "returned": 3
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1588,
+   "input_tokens_details": {
+    "cache_write_tokens": 130,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 130
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1623
+  },
+  {
+   "input_tokens": 1979,
+   "input_tokens_details": {
+    "cache_write_tokens": 391,
+    "cached_tokens": 1585,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 391
+    }
+   },
+   "output_tokens": 2511,
+   "output_tokens_details": {
+    "reasoning_tokens": 2226
+   },
+   "total_tokens": 4490
+  }
+ ]
+}

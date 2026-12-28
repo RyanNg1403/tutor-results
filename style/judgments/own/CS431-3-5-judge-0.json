@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer to the lecturer’s habit of walking through an analogy, then restating the vector idea with repeated “Rồi” transitions and informal checks like “ha” and “nha.” B is more compact and polished.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 9038,
+  "input_tokens_details": {
+   "cache_write_tokens": 9035,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 9035
+   }
+  },
+  "output_tokens": 468,
+  "output_tokens_details": {
+   "reasoning_tokens": 405
+  },
+  "total_tokens": 9506
+ }
+}

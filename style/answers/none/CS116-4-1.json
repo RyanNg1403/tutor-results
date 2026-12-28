@@ -1,0 +1,23 @@
+{
+ "text": "Các em hình dung thế này nhé, mình có một bộ dữ liệu, rồi mình chia nó thành tập huấn luyện và tập kiểm tra đúng một lần. Nghe thì rất hợp lý, nhưng kết quả lúc đó có thể phụ thuộc khá nhiều vào cái lần chia ấy. Chẳng hạn, tình cờ tập kiểm tra lại chứa toàn những mẫu tương đối dễ, thì mô hình trông có vẻ tốt. Còn nếu nó chứa nhiều trường hợp khó hoặc hiếm gặp, điểm số lại thấp. Vậy nên mình chưa chắc điểm đó phản ánh đúng năng lực chung của mô hình; có khi nó chỉ phản ánh, ờ, cái cách mình chia dữ liệu hôm ấy thôi.\n\nK-fold cross-validation xử lý chuyện này bằng cách chia dữ liệu thành k phần, thường gọi là các fold. Rồi mình làm k lượt. Mỗi lượt, mình giữ một phần làm kiểm tra, còn k trừ một phần dùng để huấn luyện. Sau đó đổi phần kiểm tra, làm tiếp, cho đến khi mỗi phần đều từng được dùng để kiểm tra một lần. Cuối cùng mình lấy trung bình các điểm số. Như vậy, kết quả không còn bị quyết định bởi một tập kiểm tra duy nhất nữa; nhiều phần dữ liệu cùng được thử vai trò đó.\n\nĐiểm hay nữa là dữ liệu được sử dụng tương đối hiệu quả. Trong mỗi lượt, phần lớn dữ liệu vẫn dùng để huấn luyện, và mỗi mẫu cũng được kiểm tra ở một lượt khác. Với bộ dữ liệu không quá lớn, chuyện này hữu ích, vì nếu mình chỉ tách một lần thì có thể bỏ phí một phần đáng kể cho kiểm tra, đồng thời kết quả lại khá may rủi.\n\nNhưng các em nhớ giùm cô một ý: k-fold không làm kết quả tự nhiên đúng tuyệt đối, cũng không xóa hết mọi thiên lệch. Nó cho mình cái nhìn ổn định hơn, vì mình quan sát hiệu năng qua nhiều cách chia khác nhau, rồi xem điểm số có dao động nhiều không. Nếu các fold cho điểm gần nhau thì mình yên tâm hơn một chút; nếu chênh lệch lớn, đó là dấu hiệu mô hình nhạy với dữ liệu, hoặc dữ liệu đang không đồng đều.\n\nVà lúc làm thật thì phải cẩn thận chuyện rò rỉ dữ liệu. Mọi bước học từ dữ liệu, như chuẩn hóa hay chọn đặc trưng, phải được thực hiện riêng trong từng lượt huấn luyện, chứ không được nhìn trước vào phần kiểm tra. Nói gọn lại, một lần chia cho mình một lát cắt; k-fold cho mình nhiều lát cắt để so sánh, nên đánh giá thường khách quan và đáng tin hơn.",
+ "words": 456,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 166,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 691,
+   "output_tokens_details": {
+    "reasoning_tokens": 126
+   },
+   "total_tokens": 857
+  }
+ ]
+}

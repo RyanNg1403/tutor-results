@@ -1,0 +1,21 @@
+{
+ "reason": "A mirrors the lecturer’s habit of introducing a term, grouping examples into categories, and guiding students to look them over. B gives polished general advice and extra caveats in a style less evident in the transcripts.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 6796,
+  "input_tokens_details": {
+   "cache_write_tokens": 6793,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 6793
+   }
+  },
+  "output_tokens": 243,
+  "output_tokens_details": {
+   "reasoning_tokens": 184
+  },
+  "total_tokens": 7039
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s conversational, repetitive teaching style: it invites students to picture the process, restates that dimensions shrink, and uses an intuitive example before summarizing. A is more formula-centered and formally structured than the transcripts’ usual delivery.",
+ "winner": "B",
+ "first": "A",
+ "usage": {
+  "input_tokens": 12619,
+  "input_tokens_details": {
+   "cache_write_tokens": 12616,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 12616
+   }
+  },
+  "output_tokens": 404,
+  "output_tokens_details": {
+   "reasoning_tokens": 336
+  },
+  "total_tokens": 13023
+ }
+}

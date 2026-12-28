@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer to the lecturer’s spoken, repetitive style: it uses conversational cues like “Rồi” and “đúng không,” asks and answers “Tại sao…?”, and reiterates the contrast with full attention. B is more neatly numbered and polished.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 8902,
+  "input_tokens_details": {
+   "cache_write_tokens": 8899,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8899
+   }
+  },
+  "output_tokens": 759,
+  "output_tokens_details": {
+   "reasoning_tokens": 689
+  },
+  "total_tokens": 9661
+ }
+}

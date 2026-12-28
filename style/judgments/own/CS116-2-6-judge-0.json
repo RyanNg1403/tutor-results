@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely matches the lecturer’s conversational, repetitive walk-through style, with frequent “Rồi/Đó,” rhetorical checks, and concrete examples to explain distinctions. B is more polished and leans on a signal-and-ruler analogy that is less characteristic of the transcripts.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 9800,
+  "input_tokens_details": {
+   "cache_write_tokens": 9797,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 9797
+   }
+  },
+  "output_tokens": 569,
+  "output_tokens_details": {
+   "reasoning_tokens": 497
+  },
+  "total_tokens": 10369
+ }
+}

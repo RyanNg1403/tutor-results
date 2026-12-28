@@ -1,0 +1,20 @@
+Phát hiện đối tượng
+
+
+• Hướng tiếp cận 2 giai đoạn: R-CNN, Fast R-CNN và Faster R-CNN
+    ▪ GĐ1: Đềxuất vùng có khảnăng có đối tượng
+
+    ▪ GĐ2: phân loại và tinh chỉnh lại bounding box
+
+
+
+
+
+                                                                   Minh họa phương pháp
+                                                                                 Faster R-CNN
+
+
+
+
+
+                                                                                                                                                                                                                                15

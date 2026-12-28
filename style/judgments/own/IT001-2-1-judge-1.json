@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s conversational “mình/các bạn” phrasing, repeated “thì/rồi” transitions, concrete examples, and emphasis cues like “Lưu ý chỗ này nè.”",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 6496,
+  "input_tokens_details": {
+   "cache_write_tokens": 6493,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 6493
+   }
+  },
+  "output_tokens": 249,
+  "output_tokens_details": {
+   "reasoning_tokens": 187
+  },
+  "total_tokens": 6745
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s repeated, conversational explanation and emphasis on grammatical role: the lecturer contrasts Love, Like, and Hate by how they function in sentences, rather than explaining their similarity through surrounding-word contexts as A does.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 5676,
+  "input_tokens_details": {
+   "cache_write_tokens": 5673,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5673
+   }
+  },
+  "output_tokens": 191,
+  "output_tokens_details": {
+   "reasoning_tokens": 128
+  },
+  "total_tokens": 5867
+ }
+}

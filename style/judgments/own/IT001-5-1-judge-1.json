@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s conversational, step-by-step style, with a concrete example and familiar prompts like “đúng không?” and “Lưu ý chỗ này nha.” A is more formal and generalized.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 14764,
+  "input_tokens_details": {
+   "cache_write_tokens": 14761,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 14761
+   }
+  },
+  "output_tokens": 189,
+  "output_tokens_details": {
+   "reasoning_tokens": 128
+  },
+  "total_tokens": 14953
+ }
+}

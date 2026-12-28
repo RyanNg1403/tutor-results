@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s habit of walking through a concrete example, asking a rhetorical “why?” or “right?”, and repeating the practical takeaway with phrases like “Rồi” and “đó.” A’s signal-and-ruler analogy and compact discussion of gradients feel less like the transcripts’ example-driven, repetitive teaching style.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 9782,
+  "input_tokens_details": {
+   "cache_write_tokens": 9779,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 9779
+   }
+  },
+  "output_tokens": 212,
+  "output_tokens_details": {
+   "reasoning_tokens": 128
+  },
+  "total_tokens": 9994
+ }
+}

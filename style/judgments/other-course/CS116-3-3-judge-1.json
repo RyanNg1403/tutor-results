@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s repeated “Rồi,” “thì,” and “ha” transitions, its “nói nôm na” paraphrase, and its step-by-step explanation using filters and stacked feature maps. A is more compact and uses a more conversational “mình/nhé” voice.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 12468,
+  "input_tokens_details": {
+   "cache_write_tokens": 12465,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 12465
+   }
+  },
+  "output_tokens": 290,
+  "output_tokens_details": {
+   "reasoning_tokens": 209
+  },
+  "total_tokens": 12758
+ }
+}

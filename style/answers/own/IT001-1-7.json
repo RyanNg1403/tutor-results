@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, cô lấy ví dụ nha, chương trình đang chạy tới dòng này, nhưng mình muốn chuyển thẳng qua một cái chỗ khác, à, một vị trí khác. Lệnh goto làm việc đó: nó yêu cầu chương trình nhảy tới một nhãn, gọi là label. Label thì giống như cái tên mình đặt tại một vị trí trong chương trình, phía sau tên có dấu hai chấm. Ví dụ, mình viết goto ketthuc; rồi phía dưới có ketthuc: ... Khi chạy tới goto, chương trình nhảy đến ketthuc rồi chạy tiếp từ đó. Nghĩa là goto là lệnh nhảy, còn label là cái mốc đích của nó đó. Nhưng lưu ý, dùng nhiều quá thì luồng chạy khó theo dõi, cho nên là mình thường ưu tiên if hoặc vòng lặp nha các bạn.",
+ "words": 134,
+ "reads": [
+  {
+   "args": {
+    "class_code": "IT001",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1332,
+   "input_tokens_details": {
+    "cache_write_tokens": 122,
+    "cached_tokens": 1207,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 122
+    }
+   },
+   "output_tokens": 64,
+   "output_tokens_details": {
+    "reasoning_tokens": 27
+   },
+   "total_tokens": 1396
+  },
+  {
+   "input_tokens": 2118,
+   "input_tokens_details": {
+    "cache_write_tokens": 786,
+    "cached_tokens": 1329,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 786
+    }
+   },
+   "output_tokens": 930,
+   "output_tokens_details": {
+    "reasoning_tokens": 746
+   },
+   "total_tokens": 3048
+  }
+ ]
+}

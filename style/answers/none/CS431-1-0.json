@@ -1,0 +1,23 @@
+{
+ "text": "Ừ, rồi, các em hình dung thế này nhé: kiến trúc xử lý tuần tự, chẳng hạn mạng RNN cơ bản, đọc câu theo từng bước, từng từ một. Nó đọc từ thứ nhất, cập nhật trạng thái ẩn; rồi đọc từ thứ hai, lại cập nhật trạng thái ẩn; cứ như vậy cho đến cuối câu. Trạng thái ẩn giống như một phần ghi nhớ tạm thời, trong đó mạng cố gắng giữ những thông tin cần thiết từ các từ đã đọc. Vấn đề là, nếu hai từ có liên hệ nằm gần nhau thì thường dễ hơn, vì thông tin từ từ đầu chưa phải đi qua quá nhiều bước mới đến được lúc cần dùng. Còn nếu hai từ cách nhau rất xa, thì… à, thông tin của từ đầu phải được truyền qua rất nhiều trạng thái trung gian. Mỗi lần cập nhật, mạng có thể giữ lại một phần, biến đổi một phần, hoặc làm mờ thông tin cũ. Thành ra đến lúc đọc từ thứ hai, dấu vết của từ đầu có thể đã yếu đi nhiều, thậm chí gần như mất hẳn. Nói cách khác, mô hình phải mang một thông tin qua một chuỗi dài các bước xử lý, mà trạng thái ẩn lại có dung lượng hữu hạn, nên dễ bị những thông tin mới chen vào và lấn át. Ví dụ, trong câu “Con mèo mà hôm qua mình gặp ở thư viện, lúc mình đang chờ bạn, đã làm đổ cốc nước”, muốn hiểu “đã làm đổ” là việc con mèo làm, thì mô hình cần giữ được chủ thể “con mèo” qua một đoạn khá dài. Nếu chỉ dựa vào trạng thái ẩn tuần tự, việc giữ mối liên hệ ấy có thể khó. Và hiện tượng thường được nhắc đến góp phần gây ra khó khăn này là tiêu biến gradient, tiếng Anh là vanishing gradient. Khi huấn luyện bằng lan truyền ngược qua thời gian, tín hiệu lỗi phải đi ngược qua nhiều bước để điều chỉnh các trạng thái và trọng số trước đó. Ở mỗi bước, gradient có thể bị nhân với những giá trị nhỏ hơn một, nên qua rất nhiều bước nó cứ nhỏ dần, nhỏ dần, đến mức gần bằng không. Khi gradient quá nhỏ, các bước ở xa, như bước chứa từ “con mèo”, nhận được tín hiệu học rất yếu; mạng khó biết phải điều chỉnh thế nào để nhớ mối liên hệ xa đó. Thế nên RNN cơ bản thường học quan hệ gần tốt hơn quan hệ xa. Cũng cần nói thêm, không phải cứ xử lý tuần tự là chắc chắn thất bại, mà đây là một hạn chế thường gặp, đặc biệt khi chuỗi dài. LSTM và GRU được thiết kế để giúp giữ thông tin lâu hơn, còn cơ chế attention cho phép mô hình nhìn trực tiếp lại những từ liên quan, thay vì chỉ trông chờ vào một thông tin phải đi qua từng bước tuần tự.",
+ "words": 506,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 176,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 897,
+   "output_tokens_details": {
+    "reasoning_tokens": 265
+   },
+   "total_tokens": 1073
+  }
+ ]
+}

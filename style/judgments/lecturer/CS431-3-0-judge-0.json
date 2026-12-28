@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer to the lecturer’s habit of laying out steps in sequence, repeating key terms, and using transitions like “bước đầu tiên” and “bước cuối cùng.” B is more polished and adds a competitive-attention analogy that is not used in these excerpts.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 8626,
+  "input_tokens_details": {
+   "cache_write_tokens": 8623,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8623
+   }
+  },
+  "output_tokens": 310,
+  "output_tokens_details": {
+   "reasoning_tokens": 238
+  },
+  "total_tokens": 8936
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely follows the lecturer’s habit of walking through a concrete code example step by step, explaining what the pointer and `*p` mean, then pausing to emphasize practical cautions in a conversational “lưu ý nha” style. B relies more on an extended house-address analogy and a compact checklist, neither of which is as characteristic of the transcripts.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 14728,
+  "input_tokens_details": {
+   "cache_write_tokens": 14725,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 14725
+   }
+  },
+  "output_tokens": 316,
+  "output_tokens_details": {
+   "reasoning_tokens": 226
+  },
+  "total_tokens": 15044
+ }
+}

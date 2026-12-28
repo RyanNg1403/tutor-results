@@ -1,0 +1,23 @@
+{
+ "text": "Các em hình dung nhé, một ứng dụng đặt xe lúc đầu chỉ có vài nghìn người dùng, hệ thống chạy khá ổn. Nhưng đến giờ tan tầm, hoặc có chương trình giảm giá, lượng người truy cập tăng vọt, tăng lên hàng trăm nghìn người chỉ trong thời gian ngắn. Nếu mọi yêu cầu đều dồn vào một máy chủ, máy đó dễ bị quá tải, rồi ứng dụng chậm hoặc ngừng hoạt động. Đây là lúc nền tảng dữ liệu lớn giúp mình xử lý bài toán. Chẳng hạn, hệ thống có thể phân tán dữ liệu và công việc ra nhiều máy chủ thay vì bắt một máy làm hết. Khi lượng truy cập tăng, dịch vụ tự động bổ sung tài nguyên, như thêm máy chủ để tiếp nhận yêu cầu. Đồng thời, bộ cân bằng tải sẽ chia người dùng sang các máy khác nhau, còn dữ liệu thường được truy cập có thể lưu tạm ở bộ nhớ đệm để trả lời nhanh hơn. À, nhưng chỉ thêm máy thôi thì chưa đủ; hệ thống cũng cần theo dõi dữ liệu theo thời gian thực để phát hiện chỗ nào đang nghẽn. Ví dụ, nếu khâu tìm tài xế bị chậm, nhóm kỹ thuật có thể nhận cảnh báo và xử lý đúng phần đó. Như vậy, nền tảng dữ liệu lớn giúp ứng dụng mở rộng linh hoạt, giữ dịch vụ ổn định, và phục vụ nhiều người hơn mà không phải thiết kế lại toàn bộ từ đầu.",
+ "words": 256,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 170,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 413,
+   "output_tokens_details": {
+    "reasoning_tokens": 97
+   },
+   "total_tokens": 583
+  }
+ ]
+}

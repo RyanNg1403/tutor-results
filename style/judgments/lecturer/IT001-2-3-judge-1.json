@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s pattern of introducing a classification, explaining each item in sequence with repeated “thì… sẽ” phrasing, and adding named examples such as Java. A is more conversational and qualification-heavy than the transcript style.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 5908,
+  "input_tokens_details": {
+   "cache_write_tokens": 5905,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5905
+   }
+  },
+  "output_tokens": 394,
+  "output_tokens_details": {
+   "reasoning_tokens": 328
+  },
+  "total_tokens": 6302
+ }
+}

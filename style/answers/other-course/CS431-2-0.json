@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, mình hình dung SkipGram như thế này nha: mình có một câu, ví dụ “mèo nằm trên thảm”, và mình chọn “nằm” làm cái từ trung tâm. Thì đầu tiên, mình đặt một cái cửa sổ ngữ cảnh quanh nó; nếu cửa sổ rộng hai từ, các từ ngữ cảnh ở đây là “mèo”, “trên”, “thảm”. SkipGram sẽ lấy “nằm” làm đầu vào, rồi học cách dự đoán từng từ xung quanh nó. Tức là dữ liệu huấn luyện của mình có những cặp như “nằm” với “mèo”, “nằm” với “trên”, rồi “nằm” với “thảm”. Cái mô hình nhận từ trung tâm, tra ra một vector của từ đó, rồi tính xác suất cho các từ trong vốn từ vựng xem từ nào có khả năng xuất hiện trong ngữ cảnh. Ban đầu dự đoán có thể chưa tốt, thì mô hình so xác suất với từ ngữ cảnh đúng, tính cái hàm loss, rồi cập nhật các trọng số để lần sau dự đoán tốt hơn. Và quá trình này lặp lại trên rất nhiều câu. Lưu ý, mô hình không học bằng cách ghi nhớ nguyên câu; nó học từ những lần một từ xuất hiện cạnh các từ khác. Như vậy thì những từ hay xuất hiện trong ngữ cảnh giống nhau thường có vector gần nhau. Đó là cách SkipGram học mối quan hệ ngữ cảnh của từ, các bạn thấy ha.",
+ "words": 237,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "way_of_explaining",
+    "limit": 4
+   },
+   "returned": 4
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1578,
+   "input_tokens_details": {
+    "cache_write_tokens": 120,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 120
+    }
+   },
+   "output_tokens": 71,
+   "output_tokens_details": {
+    "reasoning_tokens": 34
+   },
+   "total_tokens": 1649
+  },
+  {
+   "input_tokens": 2121,
+   "input_tokens_details": {
+    "cache_write_tokens": 543,
+    "cached_tokens": 1575,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 543
+    }
+   },
+   "output_tokens": 491,
+   "output_tokens_details": {
+    "reasoning_tokens": 159
+   },
+   "total_tokens": 2612
+  }
+ ]
+}

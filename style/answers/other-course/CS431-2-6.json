@@ -1,0 +1,48 @@
+{
+ "text": "Các bạn thử hình dung mình đang có một đoạn văn tiếng Việt, chẳng hạn: “Sinh viên học xử lý ngôn ngữ tự nhiên.” Nếu mình lấy khoảng trắng làm chỗ cắt, thì mình thu được “Sinh”, “viên”, “học”, “xử”, “lý”, “ngôn”, “ngữ”, “tự”, “nhiên”. Đó, máy nhìn thấy các mảnh cách nhau bằng khoảng trắng, nhưng “sinh viên” lại thường được hiểu như một đơn vị chỉ người đang học ở trường, còn “xử lý ngôn ngữ tự nhiên” là tên của một lĩnh vực. Vậy nếu chỉ cắt theo khoảng trắng thì mình đã tách những đơn vị mang nghĩa thành các mảnh nhỏ hơn, đúng không? Mà các mảnh đó đứng riêng có thể không còn diễn đạt đúng ý ban đầu.  \n\nRồi, mình thử tình huống khác: “Thành phố Hồ Chí Minh”. Khoảng trắng chia thành “Thành”, “phố”, “Hồ”, “Chí”, “Minh”, trong khi cả cụm mới là tên một thành phố. À, nói chính xác hơn, mỗi phần vẫn có thể có nghĩa trong ngữ cảnh khác, nhưng ở đây chúng cùng tạo thành một tên riêng. Đó là chỗ cần chú ý: khoảng trắng là dấu hiệu hữu ích, chứ không phải lúc nào cũng trùng với ranh giới của từ hay đơn vị nghĩa.  \n\nVí dụ như khi tìm kiếm hoặc đếm từ, nếu hệ thống tách “sinh viên” thành hai mảnh thì kết quả có thể khác với việc xem nó như một cụm từ. Cho nên chúng ta cần dựa thêm vào ngôn ngữ và ngữ cảnh, chứ không thể cứ thấy khoảng trắng là cắt máy móc. Nghe thì đơn giản, nhưng cái ranh giới đó đôi khi không hiển nhiên đâu ha.",
+ "words": 282,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "examples_and_analogies",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1588,
+   "input_tokens_details": {
+    "cache_write_tokens": 130,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 130
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1623
+  },
+  {
+   "input_tokens": 2259,
+   "input_tokens_details": {
+    "cache_write_tokens": 671,
+    "cached_tokens": 1585,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 671
+    }
+   },
+   "output_tokens": 672,
+   "output_tokens_details": {
+    "reasoning_tokens": 261
+   },
+   "total_tokens": 2931
+  }
+ ]
+}

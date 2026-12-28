@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s conversational, example-by-example style: it uses “Rồi” and walks through which parameters make each declaration valid or invalid, much like the transcripts’ repeated walkthroughs and contrasts. A is more polished and rule-summary driven.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 14231,
+  "input_tokens_details": {
+   "cache_write_tokens": 14228,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 14228
+   }
+  },
+  "output_tokens": 208,
+  "output_tokens_details": {
+   "reasoning_tokens": 139
+  },
+  "total_tokens": 14439
+ }
+}

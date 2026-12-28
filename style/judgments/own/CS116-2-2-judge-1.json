@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s step-by-step style: it uses repeated “thì” transitions, explains terms as they come up, and walks through an example and sequence of steps, much like the transcripts. A is more compact and frames the idea with a single analogy.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 8995,
+  "input_tokens_details": {
+   "cache_write_tokens": 8992,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8992
+   }
+  },
+  "output_tokens": 316,
+  "output_tokens_details": {
+   "reasoning_tokens": 243
+  },
+  "total_tokens": 9311
+ }
+}

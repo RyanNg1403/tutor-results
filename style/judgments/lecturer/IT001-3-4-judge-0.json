@@ -1,0 +1,21 @@
+{
+ "reason": "A follows the lecturer’s step-by-step pattern: it names the input/output, walks through the flowchart symbols in order, and explains which operation belongs in each shape, much like Transcript 3. B adds a casual analogy and numerical example that are less characteristic of the transcripts.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 14080,
+  "input_tokens_details": {
+   "cache_write_tokens": 14077,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 14077
+   }
+  },
+  "output_tokens": 201,
+  "output_tokens_details": {
+   "reasoning_tokens": 128
+  },
+  "total_tokens": 14281
+ }
+}

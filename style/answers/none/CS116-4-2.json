@@ -1,0 +1,23 @@
+{
+ "text": "Ừm, mình hình dung thế này nhé: model in service, hay mô hình được đưa vào phục vụ, nghĩa là mình triển khai mô hình để nó nhận yêu cầu dự đoán và trả kết quả khi người dùng hoặc hệ thống gọi tới. Ví dụ, bạn mở ứng dụng ngân hàng, hệ thống gửi thông tin giao dịch mới vào mô hình, mô hình đánh giá giao dịch đó có đáng ngờ không, rồi trả kết quả gần như ngay lúc ấy. Nó thường được đóng gói thành một dịch vụ, chẳng hạn một API, để các ứng dụng khác có thể gọi.\n\nCòn dự đoán trước thì khác một chút. Mình lấy sẵn một tập dữ liệu, chạy mô hình trước, rồi lưu các kết quả dự đoán lại để dùng sau. Ví dụ, mỗi tối hệ thống dự đoán khách hàng nào có khả năng rời dịch vụ, sáng hôm sau đội chăm sóc khách hàng xem danh sách đó. Tức là lúc cần dùng, kết quả đã được tính rồi, chứ không phải gửi yêu cầu đến mô hình ngay tại thời điểm đó.\n\nĐiểm khác nhau chính là thời điểm tạo dự đoán, ha. Model in service dự đoán khi có yêu cầu, nên kết quả thường mới hơn, nhưng phải sẵn sàng xử lý nhanh và ổn định. Dự đoán trước thì dễ xử lý số lượng lớn vào một thời điểm, nhưng dữ liệu có thể cũ đi, và nếu cần kết quả cho trường hợp mới thì có khi chưa có. Nói gọn lại: một bên tính ngay khi được hỏi, một bên tính trước để dùng về sau. Chọn cách nào thì tùy ứng dụng cần nhanh, mới tới đâu, và lượng dữ liệu lớn cỡ nào nhé.",
+ "words": 297,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 162,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 469,
+   "output_tokens_details": {
+    "reasoning_tokens": 101
+   },
+   "total_tokens": 631
+  }
+ ]
+}

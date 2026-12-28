@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely matches the lecturer’s habit of walking through numbered stages with repeated transitions like “thì” and “tiếp theo,” and explaining each stage in detail. B uses more polished asides and a compact summary than the transcripts typically do.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 6424,
+  "input_tokens_details": {
+   "cache_write_tokens": 6421,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 6421
+   }
+  },
+  "output_tokens": 923,
+  "output_tokens_details": {
+   "reasoning_tokens": 856
+  },
+  "total_tokens": 7347
+ }
+}

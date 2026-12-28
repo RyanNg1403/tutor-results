@@ -1,0 +1,23 @@
+{
+ "text": "Ừm, chỗ này mình cần hiểu cho đúng nhé: Grid Search không chia một “ngân sách thử” rồi phân bổ linh hoạt cho từng siêu tham số. Nó lấy các giá trị mình khai báo cho từng tham số, sau đó thử tất cả các tổ hợp có thể có. Ví dụ, mình có ba giá trị cho learning rate và bốn giá trị cho số cây, thì Grid Search sẽ chạy mười hai tổ hợp. Trong lưới đầy đủ, mỗi giá trị của một tham số sẽ xuất hiện số lần bằng nhau khi ghép với các giá trị còn lại. Nhưng mà, điều đó không có nghĩa là mỗi siêu tham số được đầu tư một lượng tính toán ngang nhau, hay các tham số đều quan trọng như nhau nhé. Một tham số có thể ảnh hưởng rất mạnh, tham số khác thì gần như không; Grid Search vẫn thử theo lưới mình đưa vào. Với lại, nếu mình chọn quá nhiều giá trị cho nhiều tham số, số tổ hợp tăng rất nhanh, thành ra tốn thời gian, trong khi có thể nhiều lần thử không đem lại thông tin hữu ích. Nên khi thiết kế lưới, mình cần chọn khoảng giá trị có cơ sở, có thể thu hẹp theo kết quả chạy trước. Nếu không gian tìm kiếm lớn, Random Search đôi khi dùng cùng ngân sách hiệu quả hơn, vì nó không phải thử hết mọi tổ hợp. Tóm lại, Grid Search thử đều theo lưới đã định, chứ không tự biết tham số nào đáng ưu tiên.",
+ "words": 265,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 164,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 537,
+   "output_tokens_details": {
+    "reasoning_tokens": 212
+   },
+   "total_tokens": 701
+  }
+ ]
+}

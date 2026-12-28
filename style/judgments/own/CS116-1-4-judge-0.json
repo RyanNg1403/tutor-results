@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely matches the lecturer’s extended, step-by-step explanations, with repeated signposting such as “Rồi” and a concrete worked example; B is more compressed and uses a folksier phrase (“đi theo cái đang có vẻ ngon”) not reflected in the transcripts.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 8880,
+  "input_tokens_details": {
+   "cache_write_tokens": 8877,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8877
+   }
+  },
+  "output_tokens": 394,
+  "output_tokens_details": {
+   "reasoning_tokens": 321
+  },
+  "total_tokens": 9274
+ }
+}

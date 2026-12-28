@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely echoes the lecturer’s classroom style: it addresses learners directly, uses conversational signposts like “Nói nôm na,” and unpacks the overlap idea before adding a caveat. The transcripts likewise rely on spoken prompts, plain-language restatements, and step-by-step explanation.",
+ "winner": "B",
+ "first": "A",
+ "usage": {
+  "input_tokens": 9533,
+  "input_tokens_details": {
+   "cache_write_tokens": 9530,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 9530
+   }
+  },
+  "output_tokens": 649,
+  "output_tokens_details": {
+   "reasoning_tokens": 573
+  },
+  "total_tokens": 10182
+ }
+}

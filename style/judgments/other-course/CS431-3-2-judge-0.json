@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer: it uses the lecturer’s man-to-king and woman-to-queen example, then explains the result as the nearest word vector, with rhetorical questions and restatement like the lecturer. B also explains the vector search, but its extra advice about checking context and not trusting the result absolutely is less like the transcript’s emphasis.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 8829,
+  "input_tokens_details": {
+   "cache_write_tokens": 8826,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8826
+   }
+  },
+  "output_tokens": 486,
+  "output_tokens_details": {
+   "reasoning_tokens": 401
+  },
+  "total_tokens": 9315
+ }
+}

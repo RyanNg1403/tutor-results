@@ -1,0 +1,23 @@
+{
+ "text": "Các em tưởng tượng mình có cái mảng chứa số thứ tự các bàn, chẳng hạn 8, 9, 11, 6, 13, và đề bài yêu cầu chèn số 20 ngay sau số nguyên tố đầu tiên. Mình đọc từ trái sang phải nha: 8 không phải số nguyên tố, 9 cũng không, tới 11 thì được rồi, vì 11 chỉ chia hết cho 1 và chính nó. Vậy ở đây mình cần chèn 20 sau 11, thành 8, 9, 11, 20, 6, 13. Lưu ý, chữ “đầu tiên” nghĩa là gặp số nguyên tố đầu tiên thì dừng tìm, không đi chèn sau 13 nữa, đúng không? Còn nếu cái mảng là 8, 9, 1, 15 thì mình đọc hết mảng mà không gặp số nguyên tố nào. Số 1 không phải số nguyên tố, 15 thì chia hết cho 3 và 5, cho nên là không có vị trí hợp lệ để chèn. Nghĩa là chỉ chèn khi tìm thấy ít nhất một số nguyên tố; nếu không tìm thấy thì giữ nguyên mảng, không tự chèn vào cuối nha. Rồi, mình nhớ: tìm từ trái qua phải, gặp số nguyên tố đầu tiên thì chèn ngay sau nó.",
+ "words": 200,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 1350,
+   "input_tokens_details": {
+    "cache_write_tokens": 140,
+    "cached_tokens": 1207,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 140
+    }
+   },
+   "output_tokens": 606,
+   "output_tokens_details": {
+    "reasoning_tokens": 312
+   },
+   "total_tokens": 1956
+  }
+ ]
+}

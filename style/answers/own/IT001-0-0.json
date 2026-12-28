@@ -1,0 +1,48 @@
+{
+ "text": "Cô lấy một ví dụ nha các em: mình cần tìm đường đi qua nhiều thành phố sao cho tổng quãng đường ngắn nhất. Một cách heuristic là cứ chọn thành phố gần nhất chưa đi qua. Nghe hợp lý, chạy nhanh, và thường cho mình một lời giải khá tốt đó. Nhưng lưu ý, chọn gần nhất ở mỗi bước không đảm bảo toàn bộ hành trình ngắn nhất; cô nói lại, nhìn tốt ở từng bước chưa chắc tốt nhất khi tính cả bài toán. Thuật toán tối ưu thì khác: nó tìm lời giải tốt nhất theo tiêu chí đã đặt ra, và nếu thuật toán bảo đảm tối ưu thì kết quả có chứng minh hoặc bảo đảm tương ứng. Đổi lại, có bài toán việc tìm chính xác lời giải tối ưu tốn rất nhiều thời gian, bộ nhớ. Heuristic thường đổi bớt sự bảo đảm đó để lấy tốc độ, nhất là khi bài toán lớn. Nhưng heuristic vẫn có thể là một phần của thuật toán nha; hai cái không phải lúc nào cũng đối lập. Tóm lại, khác cốt lõi là mức bảo đảm tối ưu và chi phí tính toán.",
+ "words": 199,
+ "reads": [
+  {
+   "args": {
+    "class_code": "IT001",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1336,
+   "input_tokens_details": {
+    "cache_write_tokens": 126,
+    "cached_tokens": 1207,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 126
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1371
+  },
+  {
+   "input_tokens": 2093,
+   "input_tokens_details": {
+    "cache_write_tokens": 757,
+    "cached_tokens": 1333,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 757
+    }
+   },
+   "output_tokens": 437,
+   "output_tokens_details": {
+    "reasoning_tokens": 196
+   },
+   "total_tokens": 2530
+  }
+ ]
+}

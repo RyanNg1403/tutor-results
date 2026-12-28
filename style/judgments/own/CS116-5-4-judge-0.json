@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s conversational explanation: it walks through the risk of missing a small good region, then restates the takeaway with spoken transitions such as “Tuy vậy” and “Vậy nên.” A adds a compact probability formula and more formal definition, unlike the lecturer’s qualitative, repetitive explanation of that risk.",
+ "winner": "B",
+ "first": "A",
+ "usage": {
+  "input_tokens": 5472,
+  "input_tokens_details": {
+   "cache_write_tokens": 5469,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5469
+   }
+  },
+  "output_tokens": 375,
+  "output_tokens_details": {
+   "reasoning_tokens": 292
+  },
+  "total_tokens": 5847
+ }
+}

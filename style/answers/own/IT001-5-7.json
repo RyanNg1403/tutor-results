@@ -1,0 +1,48 @@
+{
+ "text": "Khi chương trình không ra kết quả như mình dự đoán, các em khoan kết luận là thuật toán sai nha. Mình kiểm tra từng cái, từng cái bước một trước đã. Ví dụ nhập n bằng 3, mình thử một bộ dữ liệu nhỏ thôi, rồi ghi ra xem biến nào đang có giá trị gì sau mỗi vòng lặp. Ở đây, điều kiện lặp còn đúng không, chỉ số mảng có vượt giới hạn không, mình cập nhật biến trước hay sau khi dùng nó? Nhiều khi cách giải nhìn có vẻ đúng, nhưng sai đúng một chỗ nhỏ như i nhỏ hơn n viết thành i nhỏ hơn hoặc bằng n, là nó truy cập dư một phần tử đó. Rồi kiểm tra đầu vào với đầu ra nữa: mình có đọc đúng dữ liệu không, có in đúng định dạng đề yêu cầu không? Nếu kết quả lệch, các bạn so từng bước với kết quả mong đợi để tìm chỗ lệch đầu tiên, đừng sửa đại nhiều chỗ cùng lúc, tại vì vậy mình không biết lỗi nằm ở đâu. Kiểm tra cả kiểu dữ liệu, giá trị khởi tạo, dấu ngoặc, dấu chấm phẩy; rồi đọc thông báo lỗi của trình biên dịch nếu có. Nghĩa là mình debug có thứ tự: tái hiện lỗi, lần theo giá trị, tìm nguyên nhân, sửa một chỗ rồi chạy lại. Thấy chưa, mình đang kiểm tra chương trình chứ không đoán mò nó đó.",
+ "words": 248,
+ "reads": [
+  {
+   "args": {
+    "class_code": "IT001",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1338,
+   "input_tokens_details": {
+    "cache_write_tokens": 128,
+    "cached_tokens": 1207,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 128
+    }
+   },
+   "output_tokens": 82,
+   "output_tokens_details": {
+    "reasoning_tokens": 45
+   },
+   "total_tokens": 1420
+  },
+  {
+   "input_tokens": 2142,
+   "input_tokens_details": {
+    "cache_write_tokens": 804,
+    "cached_tokens": 1335,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 804
+    }
+   },
+   "output_tokens": 409,
+   "output_tokens_details": {
+    "reasoning_tokens": 90
+   },
+   "total_tokens": 2551
+  }
+ ]
+}

@@ -1,0 +1,3350 @@
+{
+ "a9d794f9-589e-4d8f-af2a-e1e65c4ef861": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Mô hình học có giám sát tổng quát: hàm dự đoán, hàm lỗi và ba bước thiết kế",
+   "slide_pages": [
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 3
+    },
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 9
+    },
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 11
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 900,
+   "topic": "Thuật toán Gradient Descent: quy tắc cập nhật, learning rate và điều kiện dừng",
+   "slide_pages": [
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 4
+    },
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 5
+    },
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 6
+    },
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 7
+    },
+    {
+     "slide_id": "98c152aa-9c23-43ac-825e-f977c9758705",
+     "page": 55
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 1055,
+   "topic": "Nhiều điểm cực tiểu: khởi tạo nhiều lần, Momentum và Adam",
+   "slide_pages": [
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 8
+    }
+   ]
+  },
+  {
+   "start": 900,
+   "end": 1055,
+   "topic": "Mô hình học có giám sát tổng quát: hàm dự đoán, hàm lỗi và ba bước thiết kế",
+   "slide_pages": [
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 3
+    },
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 9
+    },
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 11
+    }
+   ]
+  },
+  {
+   "start": 900,
+   "end": 1055,
+   "topic": "Lựa chọn mô hình theo tính chất dữ liệu: Linear, Logistic, Softmax Regression và Neural Network",
+   "slide_pages": [
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 45
+    }
+   ]
+  }
+ ],
+ "f1783732-d1ab-4235-a483-fb598e770cac": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Mô hình học có giám sát tổng quát: hàm dự đoán, hàm lỗi và ba bước thiết kế",
+   "slide_pages": [
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 3
+    },
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 9
+    },
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 11
+    }
+   ]
+  },
+  {
+   "start": 0,
+   "end": 600,
+   "topic": "Hàm dự đoán tuyến tính và hàm lỗi Mean Squared Error",
+   "slide_pages": [
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 12
+    },
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 13
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 762,
+   "topic": "Đạo hàm hàm lỗi và huấn luyện Linear Regression bằng Gradient Descent",
+   "slide_pages": [
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 14
+    },
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 19
+    }
+   ]
+  }
+ ],
+ "a2c00768-59f7-4164-9932-62ba7a380b1f": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Dữ liệu phi tuyến, lớp ẩn và hàm kích hoạt phi tuyến",
+   "slide_pages": [
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 41
+    },
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 42
+    },
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 43
+    }
+   ]
+  },
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Hàm dự đoán dạng hàm hợp và hàm lỗi của Neural Network",
+   "slide_pages": [
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 43
+    },
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 44
+    }
+   ]
+  },
+  {
+   "start": 0,
+   "end": 758,
+   "topic": "Cài đặt Neural Network nhiều lớp bằng Keras",
+   "slide_pages": [
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 46
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 600,
+   "topic": "Nhiều điểm cực tiểu: khởi tạo nhiều lần, Momentum và Adam",
+   "slide_pages": [
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 8
+    }
+   ]
+  }
+ ],
+ "780c1b7b-a949-45f1-8819-d021b9a6809b": [
+  {
+   "start": 0,
+   "end": 938,
+   "topic": "Cài đặt mô hình bằng Keras: khung lớp build, train, save, load và predict",
+   "slide_pages": [
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 21
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 600,
+   "topic": "Nhiều điểm cực tiểu: khởi tạo nhiều lần, Momentum và Adam",
+   "slide_pages": [
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 8
+    }
+   ]
+  }
+ ],
+ "6b496b72-9199-419a-9618-8084cf01a19c": [
+  {
+   "start": 0,
+   "end": 600,
+   "topic": "Đạo hàm hàm lỗi và huấn luyện Linear Regression bằng Gradient Descent",
+   "slide_pages": [
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 14
+    },
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 19
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 1053,
+   "topic": "Tổng quát hóa và vector hóa Linear Regression",
+   "slide_pages": [
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 15
+    },
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 16
+    },
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 17
+    },
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 18
+    },
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 20
+    }
+   ]
+  }
+ ],
+ "a71ef581-89c0-4906-9fba-dd60ad6cb3c2": [
+  {
+   "start": 0,
+   "end": 785,
+   "topic": "Tổng quát hóa và vector hóa Linear Regression",
+   "slide_pages": [
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 15
+    },
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 16
+    },
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 17
+    },
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 18
+    },
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 20
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 785,
+   "topic": "Lựa chọn mô hình theo tính chất dữ liệu: Linear, Logistic, Softmax Regression và Neural Network",
+   "slide_pages": [
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 45
+    }
+   ]
+  }
+ ],
+ "612c47ae-62da-4e42-8b05-675d13c54388": [
+  {
+   "start": 0,
+   "end": 554,
+   "topic": "Cài đặt mô hình bằng Keras: khung lớp build, train, save, load và predict",
+   "slide_pages": [
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 21
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 554,
+   "topic": "Tổng quát hóa và vector hóa Linear Regression",
+   "slide_pages": [
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 15
+    },
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 16
+    },
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 17
+    },
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 18
+    },
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 20
+    }
+   ]
+  }
+ ],
+ "6e7d7e2b-345e-438d-9e29-29f7ad59bc4d": [
+  {
+   "start": 0,
+   "end": 600,
+   "topic": "Cài đặt mô hình bằng Keras: khung lớp build, train, save, load và predict",
+   "slide_pages": [
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 21
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 858,
+   "topic": "Hàm lỗi Binary Cross-Entropy và lý do không dùng MSE",
+   "slide_pages": [
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 27
+    },
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 28
+    },
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 29
+    },
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 30
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 858,
+   "topic": "Đường phân tách (decision boundary) từ tham số Logistic Regression",
+   "slide_pages": []
+  }
+ ],
+ "ea2ba2f8-4ac0-454e-8e52-276b46dd5641": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Phân loại đa lớp: nhãn one-hot và hạn chế của nhiều mô hình Logistic",
+   "slide_pages": [
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 32
+    },
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 33
+    },
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 34
+    }
+   ]
+  },
+  {
+   "start": 0,
+   "end": 600,
+   "topic": "Cài đặt mô hình bằng Keras: khung lớp build, train, save, load và predict",
+   "slide_pages": [
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 21
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 600,
+   "topic": "Hàm lỗi Cross-Entropy cho phân loại đa lớp",
+   "slide_pages": [
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 36
+    },
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 37
+    },
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 38
+    },
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 39
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 980,
+   "topic": "Hàm Softmax và không gian xác suất",
+   "slide_pages": [
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 35
+    }
+   ]
+  }
+ ],
+ "86c3511a-0952-49b0-80db-5c5bfc1e0707": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Đường phân tách (decision boundary) từ tham số Logistic Regression",
+   "slide_pages": []
+  },
+  {
+   "start": 0,
+   "end": 600,
+   "topic": "Hàm dự đoán của Logistic Regression và hàm sigmoid",
+   "slide_pages": [
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 23
+    },
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 24
+    },
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 25
+    },
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 26
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 1126,
+   "topic": "Hàm lỗi Binary Cross-Entropy và lý do không dùng MSE",
+   "slide_pages": [
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 27
+    },
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 28
+    },
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 29
+    },
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 30
+    }
+   ]
+  },
+  {
+   "start": 900,
+   "end": 1126,
+   "topic": "Lựa chọn mô hình theo tính chất dữ liệu: Linear, Logistic, Softmax Regression và Neural Network",
+   "slide_pages": [
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 45
+    }
+   ]
+  }
+ ],
+ "979bdc85-a96d-40ec-a1b5-becb10acd450": [
+  {
+   "start": 0,
+   "end": 600,
+   "topic": "Theo dõi loss trên tập train và validation",
+   "slide_pages": []
+  },
+  {
+   "start": 0,
+   "end": 647,
+   "topic": "Đường phân tách (decision boundary) từ tham số Logistic Regression",
+   "slide_pages": []
+  },
+  {
+   "start": 0,
+   "end": 647,
+   "topic": "Diễn giải lớp ẩn: mỗi neuron là một bộ phân lớp yếu",
+   "slide_pages": []
+  }
+ ],
+ "94d0888d-608c-45ac-8371-c6fa228881c0": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Phân loại đa lớp: nhãn one-hot và hạn chế của nhiều mô hình Logistic",
+   "slide_pages": [
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 32
+    },
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 33
+    },
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 34
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 900,
+   "topic": "Hàm Softmax và không gian xác suất",
+   "slide_pages": [
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 35
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 937,
+   "topic": "Hàm lỗi Cross-Entropy cho phân loại đa lớp",
+   "slide_pages": [
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 36
+    },
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 37
+    },
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 38
+    },
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 39
+    }
+   ]
+  }
+ ],
+ "c0fb0688-6de2-4634-825d-296c9c2a415e": [
+  {
+   "start": 0,
+   "end": 600,
+   "topic": "Dữ liệu phi tuyến, lớp ẩn và hàm kích hoạt phi tuyến",
+   "slide_pages": [
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 41
+    },
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 42
+    },
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 43
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 885,
+   "topic": "Hàm dự đoán dạng hàm hợp và hàm lỗi của Neural Network",
+   "slide_pages": [
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 43
+    },
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 44
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 885,
+   "topic": "Lựa chọn mô hình theo tính chất dữ liệu: Linear, Logistic, Softmax Regression và Neural Network",
+   "slide_pages": [
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 45
+    }
+   ]
+  }
+ ],
+ "49e15564-e1c4-4b28-bc16-608788c32e24": [
+  {
+   "start": 0,
+   "end": 600,
+   "topic": "Diễn giải lớp ẩn: mỗi neuron là một bộ phân lớp yếu",
+   "slide_pages": []
+  },
+  {
+   "start": 300,
+   "end": 620,
+   "topic": "Cài đặt Neural Network nhiều lớp bằng Keras",
+   "slide_pages": [
+    {
+     "slide_id": "36e9a62b-8ef3-4210-832e-353f53c433e3",
+     "page": 46
+    }
+   ]
+  }
+ ],
+ "56cee629-e839-4c8a-87ab-72875a6a3d6d": [
+  {
+   "start": 0,
+   "end": 841,
+   "topic": "Kết nối cục bộ và chia sẻ trọng số (locally connected, weight sharing)",
+   "slide_pages": [
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 3
+    },
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 4
+    },
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 5
+    },
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 6
+    },
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 7
+    },
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 8
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 841,
+   "topic": "Phép convolution và bộ lọc rút trích đặc trưng ảnh",
+   "slide_pages": [
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 9
+    },
+    {
+     "slide_id": "c7b3e4f4-1c8d-4341-bdb3-ae61b8431379",
+     "page": 4
+    }
+   ]
+  }
+ ],
+ "4da7486e-8d0f-4751-80d2-5b760d0cabea": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Phép convolution và bộ lọc rút trích đặc trưng ảnh",
+   "slide_pages": [
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 9
+    },
+    {
+     "slide_id": "c7b3e4f4-1c8d-4341-bdb3-ae61b8431379",
+     "page": 4
+    }
+   ]
+  },
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Kiến trúc phổ dụng của CNN: rút trích đặc trưng, flattening và fully connected",
+   "slide_pages": [
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 11
+    },
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 12
+    },
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 13
+    },
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 29
+    },
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 30
+    },
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 31
+    },
+    {
+     "slide_id": "c7b3e4f4-1c8d-4341-bdb3-ae61b8431379",
+     "page": 3
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 600,
+   "topic": "Kết nối cục bộ và chia sẻ trọng số (locally connected, weight sharing)",
+   "slide_pages": [
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 3
+    },
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 4
+    },
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 5
+    },
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 6
+    },
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 7
+    },
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 8
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 600,
+   "topic": "Tầng convolution: filter, feature và feature map",
+   "slide_pages": [
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 14
+    },
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 15
+    },
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 16
+    },
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 17
+    },
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 18
+    },
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 19
+    },
+    {
+     "slide_id": "c7b3e4f4-1c8d-4341-bdb3-ae61b8431379",
+     "page": 5
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 600,
+   "topic": "ImageNet, cuộc thi ILSVRC và các cột mốc phát triển của CNN",
+   "slide_pages": [
+    {
+     "slide_id": "c7b3e4f4-1c8d-4341-bdb3-ae61b8431379",
+     "page": 7
+    },
+    {
+     "slide_id": "c7b3e4f4-1c8d-4341-bdb3-ae61b8431379",
+     "page": 14
+    },
+    {
+     "slide_id": "c7b3e4f4-1c8d-4341-bdb3-ae61b8431379",
+     "page": 15
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 753,
+   "topic": "Kiến trúc mạng LeNet",
+   "slide_pages": [
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 34
+    },
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 35
+    },
+    {
+     "slide_id": "c7b3e4f4-1c8d-4341-bdb3-ae61b8431379",
+     "page": 8
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 753,
+   "topic": "Tầng pooling: max pooling và average pooling",
+   "slide_pages": [
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 27
+    },
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 28
+    }
+   ]
+  }
+ ],
+ "80d7ea1e-9fbc-44d8-a8c8-ea67a534c114": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Kiến trúc phổ dụng của CNN: rút trích đặc trưng, flattening và fully connected",
+   "slide_pages": [
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 11
+    },
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 12
+    },
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 13
+    },
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 29
+    },
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 30
+    },
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 31
+    },
+    {
+     "slide_id": "c7b3e4f4-1c8d-4341-bdb3-ae61b8431379",
+     "page": 3
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 600,
+   "topic": "Tầng convolution: filter, feature và feature map",
+   "slide_pages": [
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 14
+    },
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 15
+    },
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 16
+    },
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 17
+    },
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 18
+    },
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 19
+    },
+    {
+     "slide_id": "c7b3e4f4-1c8d-4341-bdb3-ae61b8431379",
+     "page": 5
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 900,
+   "topic": "Tầng convolution: filter, feature và feature map",
+   "slide_pages": [
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 14
+    },
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 15
+    },
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 16
+    },
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 17
+    },
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 18
+    },
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 19
+    },
+    {
+     "slide_id": "c7b3e4f4-1c8d-4341-bdb3-ae61b8431379",
+     "page": 5
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 1124,
+   "topic": "Stride và padding trong tầng convolution",
+   "slide_pages": [
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 20
+    },
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 21
+    },
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 22
+    },
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 23
+    }
+   ]
+  },
+  {
+   "start": 900,
+   "end": 1124,
+   "topic": "Tầng activation ReLU",
+   "slide_pages": [
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 24
+    },
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 25
+    },
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 26
+    }
+   ]
+  }
+ ],
+ "a6232380-fe98-497b-8d04-eed8573717e4": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Tầng activation ReLU",
+   "slide_pages": [
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 24
+    },
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 25
+    },
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 26
+    }
+   ]
+  },
+  {
+   "start": 0,
+   "end": 600,
+   "topic": "Tầng pooling: max pooling và average pooling",
+   "slide_pages": [
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 27
+    },
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 28
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 600,
+   "topic": "Kiến trúc phổ dụng của CNN: rút trích đặc trưng, flattening và fully connected",
+   "slide_pages": [
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 11
+    },
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 12
+    },
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 13
+    },
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 29
+    },
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 30
+    },
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 31
+    },
+    {
+     "slide_id": "c7b3e4f4-1c8d-4341-bdb3-ae61b8431379",
+     "page": 3
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 900,
+   "topic": "Kiến trúc phổ dụng của CNN: rút trích đặc trưng, flattening và fully connected",
+   "slide_pages": [
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 11
+    },
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 12
+    },
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 13
+    },
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 29
+    },
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 30
+    },
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 31
+    },
+    {
+     "slide_id": "c7b3e4f4-1c8d-4341-bdb3-ae61b8431379",
+     "page": 3
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 900,
+   "topic": "Huấn luyện mạng CNN với hàm loss cross-entropy và backpropagation",
+   "slide_pages": []
+  },
+  {
+   "start": 900,
+   "end": 979,
+   "topic": "Bài toán phát hiện đối tượng và ý tưởng từ feature map",
+   "slide_pages": [
+    {
+     "slide_id": "b7b15878-1cba-46dc-a024-9ba13570b4ce",
+     "page": 13
+    },
+    {
+     "slide_id": "b7b15878-1cba-46dc-a024-9ba13570b4ce",
+     "page": 14
+    }
+   ]
+  }
+ ],
+ "a9f9a114-bb21-43e2-a3cd-a29f104dc774": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Tầng activation ReLU",
+   "slide_pages": [
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 24
+    },
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 25
+    },
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 26
+    }
+   ]
+  },
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Tầng pooling: max pooling và average pooling",
+   "slide_pages": [
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 27
+    },
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 28
+    }
+   ]
+  },
+  {
+   "start": 0,
+   "end": 431,
+   "topic": "Thí nghiệm ablation về vai trò các thành phần của CNN",
+   "slide_pages": []
+  }
+ ],
+ "d3aaf6b6-511c-4c61-8003-4f03825167b0": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Tầng activation ReLU",
+   "slide_pages": [
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 24
+    },
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 25
+    },
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 26
+    }
+   ]
+  },
+  {
+   "start": 0,
+   "end": 600,
+   "topic": "Kiến trúc AlexNet: ReLU, data augmentation và GPU",
+   "slide_pages": [
+    {
+     "slide_id": "c7b3e4f4-1c8d-4341-bdb3-ae61b8431379",
+     "page": 9
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 817,
+   "topic": "Kiến trúc VGG: chuỗi filter 3x3 thay cho filter lớn",
+   "slide_pages": [
+    {
+     "slide_id": "c7b3e4f4-1c8d-4341-bdb3-ae61b8431379",
+     "page": 10
+    }
+   ]
+  }
+ ],
+ "7094a91e-871d-4460-b43e-8f619db15ac0": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Kiến trúc mạng LeNet",
+   "slide_pages": [
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 34
+    },
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 35
+    },
+    {
+     "slide_id": "c7b3e4f4-1c8d-4341-bdb3-ae61b8431379",
+     "page": 8
+    }
+   ]
+  },
+  {
+   "start": 0,
+   "end": 1003,
+   "topic": "Cài đặt và huấn luyện LeNet bằng Keras trên MNIST",
+   "slide_pages": [
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 34
+    },
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 35
+    }
+   ]
+  },
+  {
+   "start": 900,
+   "end": 1003,
+   "topic": "Huấn luyện mạng CNN với hàm loss cross-entropy và backpropagation",
+   "slide_pages": []
+  }
+ ],
+ "befb0ee2-375b-4835-bfe5-5577ba7fd4bf": [
+  {
+   "start": 0,
+   "end": 600,
+   "topic": "Cài đặt và huấn luyện LeNet bằng Keras trên MNIST",
+   "slide_pages": [
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 34
+    },
+    {
+     "slide_id": "a25b4903-1f16-445c-8bbb-1cb379034cc4",
+     "page": 35
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 600,
+   "topic": "Trực quan hóa feature map và filter của CNN",
+   "slide_pages": [
+    {
+     "slide_id": "b7b15878-1cba-46dc-a024-9ba13570b4ce",
+     "page": 13
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 765,
+   "topic": "Thí nghiệm ablation về vai trò các thành phần của CNN",
+   "slide_pages": []
+  }
+ ],
+ "c3cad652-08e5-4e79-80e1-d0f201472e4f": [
+  {
+   "start": 0,
+   "end": 600,
+   "topic": "Trực quan hóa feature map và filter của CNN",
+   "slide_pages": [
+    {
+     "slide_id": "b7b15878-1cba-46dc-a024-9ba13570b4ce",
+     "page": 13
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 801,
+   "topic": "Diễn giải concept của feature map ở tầng sâu",
+   "slide_pages": []
+  }
+ ],
+ "0e222835-29d8-4779-82f0-1509c996db7a": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Diễn giải concept của feature map ở tầng sâu",
+   "slide_pages": []
+  },
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Tính bất biến về trình tự không gian và tỉ lệ của feature map",
+   "slide_pages": [
+    {
+     "slide_id": "b7b15878-1cba-46dc-a024-9ba13570b4ce",
+     "page": 13
+    }
+   ]
+  },
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Bài toán phát hiện đối tượng và ý tưởng từ feature map",
+   "slide_pages": [
+    {
+     "slide_id": "b7b15878-1cba-46dc-a024-9ba13570b4ce",
+     "page": 13
+    },
+    {
+     "slide_id": "b7b15878-1cba-46dc-a024-9ba13570b4ce",
+     "page": 14
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 590,
+   "topic": "Diễn giải concept của feature map ở tầng sâu",
+   "slide_pages": []
+  }
+ ],
+ "73c487c2-f4ef-4d5c-bf21-e5262f819de8": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Tính bất biến về trình tự không gian và tỉ lệ của feature map",
+   "slide_pages": [
+    {
+     "slide_id": "b7b15878-1cba-46dc-a024-9ba13570b4ce",
+     "page": 13
+    }
+   ]
+  },
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Bài toán phát hiện đối tượng và ý tưởng từ feature map",
+   "slide_pages": [
+    {
+     "slide_id": "b7b15878-1cba-46dc-a024-9ba13570b4ce",
+     "page": 13
+    },
+    {
+     "slide_id": "b7b15878-1cba-46dc-a024-9ba13570b4ce",
+     "page": 14
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 600,
+   "topic": "Phát hiện đối tượng hai giai đoạn: Faster R-CNN",
+   "slide_pages": [
+    {
+     "slide_id": "b7b15878-1cba-46dc-a024-9ba13570b4ce",
+     "page": 15
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 938,
+   "topic": "Phát hiện đối tượng một giai đoạn: YOLO và đánh đổi tốc độ, độ chính xác",
+   "slide_pages": [
+    {
+     "slide_id": "b7b15878-1cba-46dc-a024-9ba13570b4ce",
+     "page": 16
+    },
+    {
+     "slide_id": "b7b15878-1cba-46dc-a024-9ba13570b4ce",
+     "page": 17
+    }
+   ]
+  }
+ ],
+ "5b17f0d2-e8a7-4e0b-bead-4c138cad5576": [
+  {
+   "start": 0,
+   "end": 600,
+   "topic": "GoogLeNet: lớp bottleneck 1x1 convolution",
+   "slide_pages": [
+    {
+     "slide_id": "c7b3e4f4-1c8d-4341-bdb3-ae61b8431379",
+     "page": 11
+    },
+    {
+     "slide_id": "c7b3e4f4-1c8d-4341-bdb3-ae61b8431379",
+     "page": 12
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 600,
+   "topic": "ImageNet, cuộc thi ILSVRC và các cột mốc phát triển của CNN",
+   "slide_pages": [
+    {
+     "slide_id": "c7b3e4f4-1c8d-4341-bdb3-ae61b8431379",
+     "page": 7
+    },
+    {
+     "slide_id": "c7b3e4f4-1c8d-4341-bdb3-ae61b8431379",
+     "page": 14
+    },
+    {
+     "slide_id": "c7b3e4f4-1c8d-4341-bdb3-ae61b8431379",
+     "page": 15
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 600,
+   "topic": "GoogLeNet: module Inception",
+   "slide_pages": [
+    {
+     "slide_id": "c7b3e4f4-1c8d-4341-bdb3-ae61b8431379",
+     "page": 11
+    },
+    {
+     "slide_id": "c7b3e4f4-1c8d-4341-bdb3-ae61b8431379",
+     "page": 13
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 600,
+   "topic": "ResNet: skip connection và residual module",
+   "slide_pages": [
+    {
+     "slide_id": "c7b3e4f4-1c8d-4341-bdb3-ae61b8431379",
+     "page": 14
+    },
+    {
+     "slide_id": "c7b3e4f4-1c8d-4341-bdb3-ae61b8431379",
+     "page": 15
+    },
+    {
+     "slide_id": "c7b3e4f4-1c8d-4341-bdb3-ae61b8431379",
+     "page": 16
+    },
+    {
+     "slide_id": "c7b3e4f4-1c8d-4341-bdb3-ae61b8431379",
+     "page": 17
+    },
+    {
+     "slide_id": "c7b3e4f4-1c8d-4341-bdb3-ae61b8431379",
+     "page": 18
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 1023,
+   "topic": "ResNet: skip connection và residual module",
+   "slide_pages": [
+    {
+     "slide_id": "c7b3e4f4-1c8d-4341-bdb3-ae61b8431379",
+     "page": 14
+    },
+    {
+     "slide_id": "c7b3e4f4-1c8d-4341-bdb3-ae61b8431379",
+     "page": 15
+    },
+    {
+     "slide_id": "c7b3e4f4-1c8d-4341-bdb3-ae61b8431379",
+     "page": 16
+    },
+    {
+     "slide_id": "c7b3e4f4-1c8d-4341-bdb3-ae61b8431379",
+     "page": 17
+    },
+    {
+     "slide_id": "c7b3e4f4-1c8d-4341-bdb3-ae61b8431379",
+     "page": 18
+    }
+   ]
+  }
+ ],
+ "de79585a-4d85-48c8-a35d-239cd752bd1b": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "MobileNet: depthwise separable convolution",
+   "slide_pages": [
+    {
+     "slide_id": "c7b3e4f4-1c8d-4341-bdb3-ae61b8431379",
+     "page": 19
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 743,
+   "topic": "Overfitting và vanishing gradient qua các cải tiến kiến trúc CNN",
+   "slide_pages": [
+    {
+     "slide_id": "c7b3e4f4-1c8d-4341-bdb3-ae61b8431379",
+     "page": 20
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 743,
+   "topic": "ResNet: skip connection và residual module",
+   "slide_pages": [
+    {
+     "slide_id": "c7b3e4f4-1c8d-4341-bdb3-ae61b8431379",
+     "page": 14
+    },
+    {
+     "slide_id": "c7b3e4f4-1c8d-4341-bdb3-ae61b8431379",
+     "page": 15
+    },
+    {
+     "slide_id": "c7b3e4f4-1c8d-4341-bdb3-ae61b8431379",
+     "page": 16
+    },
+    {
+     "slide_id": "c7b3e4f4-1c8d-4341-bdb3-ae61b8431379",
+     "page": 17
+    },
+    {
+     "slide_id": "c7b3e4f4-1c8d-4341-bdb3-ae61b8431379",
+     "page": 18
+    }
+   ]
+  }
+ ],
+ "e7b83ea8-730e-4629-81c0-7f6065cc820c": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Sử dụng trực tiếp mạng huấn luyện sẵn",
+   "slide_pages": [
+    {
+     "slide_id": "c7b3e4f4-1c8d-4341-bdb3-ae61b8431379",
+     "page": 22
+    }
+   ]
+  },
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Rút trích đặc trưng bằng mạng huấn luyện sẵn",
+   "slide_pages": [
+    {
+     "slide_id": "c7b3e4f4-1c8d-4341-bdb3-ae61b8431379",
+     "page": 23
+    }
+   ]
+  },
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Truy vấn ảnh dùng CNN làm bộ rút trích đặc trưng",
+   "slide_pages": [
+    {
+     "slide_id": "b7b15878-1cba-46dc-a024-9ba13570b4ce",
+     "page": 9
+    },
+    {
+     "slide_id": "b7b15878-1cba-46dc-a024-9ba13570b4ce",
+     "page": 10
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 636,
+   "topic": "Transfer learning: đóng băng và fine-tune mạng huấn luyện sẵn",
+   "slide_pages": [
+    {
+     "slide_id": "c7b3e4f4-1c8d-4341-bdb3-ae61b8431379",
+     "page": 24
+    },
+    {
+     "slide_id": "c7b3e4f4-1c8d-4341-bdb3-ae61b8431379",
+     "page": 25
+    }
+   ]
+  }
+ ],
+ "af289732-af56-430c-9e2d-722f6e04b5b8": [
+  {
+   "start": 0,
+   "end": 600,
+   "topic": "Các ứng dụng phân loại ảnh: fine-grained, nhận diện gương mặt và ảnh y khoa",
+   "slide_pages": [
+    {
+     "slide_id": "b7b15878-1cba-46dc-a024-9ba13570b4ce",
+     "page": 3
+    },
+    {
+     "slide_id": "b7b15878-1cba-46dc-a024-9ba13570b4ce",
+     "page": 4
+    },
+    {
+     "slide_id": "b7b15878-1cba-46dc-a024-9ba13570b4ce",
+     "page": 5
+    },
+    {
+     "slide_id": "b7b15878-1cba-46dc-a024-9ba13570b4ce",
+     "page": 6
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 900,
+   "topic": "Angular margin loss cho nhận diện gương mặt",
+   "slide_pages": [
+    {
+     "slide_id": "b7b15878-1cba-46dc-a024-9ba13570b4ce",
+     "page": 7
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 900,
+   "topic": "Trực quan hóa mô hình bằng CAM và Grad-CAM cho ảnh y khoa",
+   "slide_pages": [
+    {
+     "slide_id": "b7b15878-1cba-46dc-a024-9ba13570b4ce",
+     "page": 7
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 900,
+   "topic": "Truy vấn ảnh dùng CNN làm bộ rút trích đặc trưng",
+   "slide_pages": [
+    {
+     "slide_id": "b7b15878-1cba-46dc-a024-9ba13570b4ce",
+     "page": 9
+    },
+    {
+     "slide_id": "b7b15878-1cba-46dc-a024-9ba13570b4ce",
+     "page": 10
+    }
+   ]
+  },
+  {
+   "start": 900,
+   "end": 1163,
+   "topic": "Truy vấn ảnh với đặc trưng DELF",
+   "slide_pages": [
+    {
+     "slide_id": "b7b15878-1cba-46dc-a024-9ba13570b4ce",
+     "page": 11
+    }
+   ]
+  }
+ ],
+ "46b00850-02fc-4f6a-bd8c-7a20eddfa10b": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Phân đoạn ngữ nghĩa đối tượng và kiến trúc U-Net",
+   "slide_pages": [
+    {
+     "slide_id": "b7b15878-1cba-46dc-a024-9ba13570b4ce",
+     "page": 19
+    },
+    {
+     "slide_id": "b7b15878-1cba-46dc-a024-9ba13570b4ce",
+     "page": 20
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 600,
+   "topic": "Phép upsampling: unpooling và deconvolution",
+   "slide_pages": [
+    {
+     "slide_id": "b7b15878-1cba-46dc-a024-9ba13570b4ce",
+     "page": 20
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 900,
+   "topic": "DeepLab-v3: atrous (dilated) convolution và Atrous Spatial Pyramid Pooling",
+   "slide_pages": [
+    {
+     "slide_id": "b7b15878-1cba-46dc-a024-9ba13570b4ce",
+     "page": 21
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 900,
+   "topic": "Truy vấn ảnh dùng CNN làm bộ rút trích đặc trưng",
+   "slide_pages": [
+    {
+     "slide_id": "b7b15878-1cba-46dc-a024-9ba13570b4ce",
+     "page": 9
+    },
+    {
+     "slide_id": "b7b15878-1cba-46dc-a024-9ba13570b4ce",
+     "page": 10
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 900,
+   "topic": "Phân đoạn ngữ nghĩa đối tượng và kiến trúc U-Net",
+   "slide_pages": [
+    {
+     "slide_id": "b7b15878-1cba-46dc-a024-9ba13570b4ce",
+     "page": 19
+    },
+    {
+     "slide_id": "b7b15878-1cba-46dc-a024-9ba13570b4ce",
+     "page": 20
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 1004,
+   "topic": "Một số ứng dụng khác của CNN: super resolution, style transfer, object tracking",
+   "slide_pages": [
+    {
+     "slide_id": "b7b15878-1cba-46dc-a024-9ba13570b4ce",
+     "page": 22
+    }
+   ]
+  }
+ ],
+ "323d189f-89f8-45de-a87d-e37fb9c2220a": [
+  {
+   "start": 0,
+   "end": 600,
+   "topic": "Xử lý ngôn ngữ tự nhiên (NLP) và các thách thức",
+   "slide_pages": [
+    {
+     "slide_id": "81e89c55-876f-45ac-8820-aa0233d42b95",
+     "page": 3
+    },
+    {
+     "slide_id": "81e89c55-876f-45ac-8820-aa0233d42b95",
+     "page": 4
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 931,
+   "topic": "Các ứng dụng của NLP",
+   "slide_pages": [
+    {
+     "slide_id": "81e89c55-876f-45ac-8820-aa0233d42b95",
+     "page": 5
+    },
+    {
+     "slide_id": "81e89c55-876f-45ac-8820-aa0233d42b95",
+     "page": 6
+    },
+    {
+     "slide_id": "81e89c55-876f-45ac-8820-aa0233d42b95",
+     "page": 7
+    }
+   ]
+  }
+ ],
+ "c07a7f82-7576-402b-9e51-603d162ee4e1": [
+  {
+   "start": 0,
+   "end": 456,
+   "topic": "Hướng tiếp cận Deep Learning trong NLP",
+   "slide_pages": [
+    {
+     "slide_id": "81e89c55-876f-45ac-8820-aa0233d42b95",
+     "page": 9
+    },
+    {
+     "slide_id": "81e89c55-876f-45ac-8820-aa0233d42b95",
+     "page": 10
+    }
+   ]
+  }
+ ],
+ "46ed5df1-2b57-474f-9c26-3d72f2c86820": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Biểu diễn từ bằng One-hot vector và hạn chế",
+   "slide_pages": [
+    {
+     "slide_id": "81e89c55-876f-45ac-8820-aa0233d42b95",
+     "page": 12
+    },
+    {
+     "slide_id": "81e89c55-876f-45ac-8820-aa0233d42b95",
+     "page": 13
+    },
+    {
+     "slide_id": "81e89c55-876f-45ac-8820-aa0233d42b95",
+     "page": 14
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 574,
+   "topic": "Biểu diễn từ bằng ngữ cảnh: Word vector và Word embedding",
+   "slide_pages": [
+    {
+     "slide_id": "81e89c55-876f-45ac-8820-aa0233d42b95",
+     "page": 15
+    },
+    {
+     "slide_id": "81e89c55-876f-45ac-8820-aa0233d42b95",
+     "page": 16
+    },
+    {
+     "slide_id": "81e89c55-876f-45ac-8820-aa0233d42b95",
+     "page": 17
+    }
+   ]
+  }
+ ],
+ "e9ae7869-3a39-42fb-9e54-ee30fc153812": [
+  {
+   "start": 0,
+   "end": 919,
+   "topic": "Dùng Word2Vec huấn luyện sẵn với Gensim để so sánh từ",
+   "slide_pages": []
+  },
+  {
+   "start": 300,
+   "end": 600,
+   "topic": "Biểu diễn từ bằng ngữ cảnh: Word vector và Word embedding",
+   "slide_pages": [
+    {
+     "slide_id": "81e89c55-876f-45ac-8820-aa0233d42b95",
+     "page": 15
+    },
+    {
+     "slide_id": "81e89c55-876f-45ac-8820-aa0233d42b95",
+     "page": 16
+    },
+    {
+     "slide_id": "81e89c55-876f-45ac-8820-aa0233d42b95",
+     "page": 17
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 600,
+   "topic": "Huấn luyện Word2Vec và tra cứu word vector trong ma trận embedding",
+   "slide_pages": [
+    {
+     "slide_id": "81e89c55-876f-45ac-8820-aa0233d42b95",
+     "page": 26
+    }
+   ]
+  }
+ ],
+ "c29586d1-c16a-4549-8df3-aa849b2c3875": [
+  {
+   "start": 0,
+   "end": 600,
+   "topic": "Skip-gram: ý tưởng, cửa sổ ngữ cảnh và hàm loss",
+   "slide_pages": [
+    {
+     "slide_id": "81e89c55-876f-45ac-8820-aa0233d42b95",
+     "page": 19
+    },
+    {
+     "slide_id": "81e89c55-876f-45ac-8820-aa0233d42b95",
+     "page": 20
+    },
+    {
+     "slide_id": "81e89c55-876f-45ac-8820-aa0233d42b95",
+     "page": 21
+    },
+    {
+     "slide_id": "81e89c55-876f-45ac-8820-aa0233d42b95",
+     "page": 22
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 825,
+   "topic": "Kiến trúc mạng một lớp ẩn và Softmax của Skip-gram",
+   "slide_pages": [
+    {
+     "slide_id": "81e89c55-876f-45ac-8820-aa0233d42b95",
+     "page": 22
+    },
+    {
+     "slide_id": "81e89c55-876f-45ac-8820-aa0233d42b95",
+     "page": 23
+    }
+   ]
+  }
+ ],
+ "ca17241a-1802-42ed-806d-1efb0df2c428": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Mô hình Continuous Bag-of-Words (CBOW)",
+   "slide_pages": [
+    {
+     "slide_id": "81e89c55-876f-45ac-8820-aa0233d42b95",
+     "page": 24
+    },
+    {
+     "slide_id": "81e89c55-876f-45ac-8820-aa0233d42b95",
+     "page": 25
+    }
+   ]
+  },
+  {
+   "start": 0,
+   "end": 600,
+   "topic": "Huấn luyện Word2Vec và tra cứu word vector trong ma trận embedding",
+   "slide_pages": [
+    {
+     "slide_id": "81e89c55-876f-45ac-8820-aa0233d42b95",
+     "page": 26
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 865,
+   "topic": "Quan hệ ngữ nghĩa qua phép toán trên word vector",
+   "slide_pages": [
+    {
+     "slide_id": "81e89c55-876f-45ac-8820-aa0233d42b95",
+     "page": 27
+    },
+    {
+     "slide_id": "81e89c55-876f-45ac-8820-aa0233d42b95",
+     "page": 28
+    },
+    {
+     "slide_id": "81e89c55-876f-45ac-8820-aa0233d42b95",
+     "page": 29
+    }
+   ]
+  }
+ ],
+ "071c0035-b82d-4126-8ebd-f7b00a8f27da": [
+  {
+   "start": 0,
+   "end": 625,
+   "topic": "Quan hệ ngữ nghĩa qua phép toán trên word vector",
+   "slide_pages": [
+    {
+     "slide_id": "81e89c55-876f-45ac-8820-aa0233d42b95",
+     "page": 27
+    },
+    {
+     "slide_id": "81e89c55-876f-45ac-8820-aa0233d42b95",
+     "page": 28
+    },
+    {
+     "slide_id": "81e89c55-876f-45ac-8820-aa0233d42b95",
+     "page": 29
+    }
+   ]
+  }
+ ],
+ "c1ae9935-7390-4aa7-a26b-df672d987020": [
+  {
+   "start": 0,
+   "end": 930,
+   "topic": "Dữ liệu dạng chuỗi và hạn chế của Neural Network truyền thống",
+   "slide_pages": [
+    {
+     "slide_id": "0356458c-7894-4c30-b3cf-d79532ee8eef",
+     "page": 3
+    },
+    {
+     "slide_id": "0356458c-7894-4c30-b3cf-d79532ee8eef",
+     "page": 4
+    },
+    {
+     "slide_id": "0356458c-7894-4c30-b3cf-d79532ee8eef",
+     "page": 5
+    }
+   ]
+  }
+ ],
+ "2af60cf7-d37e-43e3-915d-61a1607d0530": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Cơ chế hồi quy và trạng thái ẩn trong RNN",
+   "slide_pages": [
+    {
+     "slide_id": "0356458c-7894-4c30-b3cf-d79532ee8eef",
+     "page": 7
+    },
+    {
+     "slide_id": "34b8d6b3-aeb7-4dfb-875b-9dccea3325d7",
+     "page": 2
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 942,
+   "topic": "Hàm mô hình RNN và kích thước các ma trận U, V, W",
+   "slide_pages": [
+    {
+     "slide_id": "0356458c-7894-4c30-b3cf-d79532ee8eef",
+     "page": 8
+    },
+    {
+     "slide_id": "0356458c-7894-4c30-b3cf-d79532ee8eef",
+     "page": 9
+    }
+   ]
+  }
+ ],
+ "1955d895-b9f9-48d9-a809-f251a0c8a062": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Cơ chế hồi quy và trạng thái ẩn trong RNN",
+   "slide_pages": [
+    {
+     "slide_id": "0356458c-7894-4c30-b3cf-d79532ee8eef",
+     "page": 7
+    },
+    {
+     "slide_id": "34b8d6b3-aeb7-4dfb-875b-9dccea3325d7",
+     "page": 2
+    }
+   ]
+  },
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Các tình huống sử dụng RNN: one-to-one, one-to-many, many-to-one, many-to-many",
+   "slide_pages": [
+    {
+     "slide_id": "0356458c-7894-4c30-b3cf-d79532ee8eef",
+     "page": 11
+    },
+    {
+     "slide_id": "34b8d6b3-aeb7-4dfb-875b-9dccea3325d7",
+     "page": 3
+    }
+   ]
+  },
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Nguyên nhân Vanishing/Exploding Gradient trong RNN",
+   "slide_pages": [
+    {
+     "slide_id": "0356458c-7894-4c30-b3cf-d79532ee8eef",
+     "page": 14
+    },
+    {
+     "slide_id": "0356458c-7894-4c30-b3cf-d79532ee8eef",
+     "page": 15
+    },
+    {
+     "slide_id": "0356458c-7894-4c30-b3cf-d79532ee8eef",
+     "page": 18
+    }
+   ]
+  },
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Vấn đề phụ thuộc dài (long-term dependency) trong RNN",
+   "slide_pages": [
+    {
+     "slide_id": "0356458c-7894-4c30-b3cf-d79532ee8eef",
+     "page": 16
+    },
+    {
+     "slide_id": "0356458c-7894-4c30-b3cf-d79532ee8eef",
+     "page": 17
+    },
+    {
+     "slide_id": "34b8d6b3-aeb7-4dfb-875b-9dccea3325d7",
+     "page": 7
+    }
+   ]
+  },
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "So sánh RNN và LSTM trong việc khắc phục Vanishing Gradient",
+   "slide_pages": [
+    {
+     "slide_id": "34b8d6b3-aeb7-4dfb-875b-9dccea3325d7",
+     "page": 6
+    },
+    {
+     "slide_id": "34b8d6b3-aeb7-4dfb-875b-9dccea3325d7",
+     "page": 7
+    },
+    {
+     "slide_id": "34b8d6b3-aeb7-4dfb-875b-9dccea3325d7",
+     "page": 14
+    }
+   ]
+  }
+ ],
+ "571074da-3ffa-47a6-a397-e48f858d78c1": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Hàm độ lỗi cross-entropy và lan truyền ngược qua thời gian trong RNN",
+   "slide_pages": [
+    {
+     "slide_id": "0356458c-7894-4c30-b3cf-d79532ee8eef",
+     "page": 10
+    },
+    {
+     "slide_id": "0356458c-7894-4c30-b3cf-d79532ee8eef",
+     "page": 13
+    }
+   ]
+  },
+  {
+   "start": 0,
+   "end": 447,
+   "topic": "Các tình huống sử dụng RNN: one-to-one, one-to-many, many-to-one, many-to-many",
+   "slide_pages": [
+    {
+     "slide_id": "0356458c-7894-4c30-b3cf-d79532ee8eef",
+     "page": 11
+    },
+    {
+     "slide_id": "34b8d6b3-aeb7-4dfb-875b-9dccea3325d7",
+     "page": 3
+    }
+   ]
+  }
+ ],
+ "0528a77b-93c0-4f41-be44-bd4a12c8950d": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Hàm độ lỗi cross-entropy và lan truyền ngược qua thời gian trong RNN",
+   "slide_pages": [
+    {
+     "slide_id": "0356458c-7894-4c30-b3cf-d79532ee8eef",
+     "page": 10
+    },
+    {
+     "slide_id": "0356458c-7894-4c30-b3cf-d79532ee8eef",
+     "page": 13
+    }
+   ]
+  },
+  {
+   "start": 0,
+   "end": 562,
+   "topic": "Nguyên nhân Vanishing/Exploding Gradient trong RNN",
+   "slide_pages": [
+    {
+     "slide_id": "0356458c-7894-4c30-b3cf-d79532ee8eef",
+     "page": 14
+    },
+    {
+     "slide_id": "0356458c-7894-4c30-b3cf-d79532ee8eef",
+     "page": 15
+    },
+    {
+     "slide_id": "0356458c-7894-4c30-b3cf-d79532ee8eef",
+     "page": 18
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 562,
+   "topic": "Vấn đề phụ thuộc dài (long-term dependency) trong RNN",
+   "slide_pages": [
+    {
+     "slide_id": "0356458c-7894-4c30-b3cf-d79532ee8eef",
+     "page": 16
+    },
+    {
+     "slide_id": "0356458c-7894-4c30-b3cf-d79532ee8eef",
+     "page": 17
+    },
+    {
+     "slide_id": "34b8d6b3-aeb7-4dfb-875b-9dccea3325d7",
+     "page": 7
+    }
+   ]
+  }
+ ],
+ "ddba38b3-5b48-479a-887b-064057e3f81b": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Vấn đề phụ thuộc dài (long-term dependency) trong RNN",
+   "slide_pages": [
+    {
+     "slide_id": "0356458c-7894-4c30-b3cf-d79532ee8eef",
+     "page": 16
+    },
+    {
+     "slide_id": "0356458c-7894-4c30-b3cf-d79532ee8eef",
+     "page": 17
+    },
+    {
+     "slide_id": "34b8d6b3-aeb7-4dfb-875b-9dccea3325d7",
+     "page": 7
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 600,
+   "topic": "Nguyên nhân Vanishing/Exploding Gradient trong RNN",
+   "slide_pages": [
+    {
+     "slide_id": "0356458c-7894-4c30-b3cf-d79532ee8eef",
+     "page": 14
+    },
+    {
+     "slide_id": "0356458c-7894-4c30-b3cf-d79532ee8eef",
+     "page": 15
+    },
+    {
+     "slide_id": "0356458c-7894-4c30-b3cf-d79532ee8eef",
+     "page": 18
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 600,
+   "topic": "ReLU và khởi tạo ma trận đơn vị để hạn chế Vanishing Gradient",
+   "slide_pages": [
+    {
+     "slide_id": "0356458c-7894-4c30-b3cf-d79532ee8eef",
+     "page": 19
+    },
+    {
+     "slide_id": "0356458c-7894-4c30-b3cf-d79532ee8eef",
+     "page": 20
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 699,
+   "topic": "Gradient clipping để hạn chế Exploding Gradient",
+   "slide_pages": []
+  },
+  {
+   "start": 600,
+   "end": 699,
+   "topic": "Cell có cổng như LSTM để điều tiết thông tin trong RNN",
+   "slide_pages": [
+    {
+     "slide_id": "0356458c-7894-4c30-b3cf-d79532ee8eef",
+     "page": 21
+    }
+   ]
+  }
+ ],
+ "25a1678d-c1a2-43f1-a807-796b0bc8231b": [
+  {
+   "start": 0,
+   "end": 600,
+   "topic": "Kiến trúc LSTM: context cell và các cổng forget, input, output",
+   "slide_pages": [
+    {
+     "slide_id": "34b8d6b3-aeb7-4dfb-875b-9dccea3325d7",
+     "page": 5
+    },
+    {
+     "slide_id": "34b8d6b3-aeb7-4dfb-875b-9dccea3325d7",
+     "page": 8
+    },
+    {
+     "slide_id": "34b8d6b3-aeb7-4dfb-875b-9dccea3325d7",
+     "page": 9
+    },
+    {
+     "slide_id": "34b8d6b3-aeb7-4dfb-875b-9dccea3325d7",
+     "page": 10
+    },
+    {
+     "slide_id": "34b8d6b3-aeb7-4dfb-875b-9dccea3325d7",
+     "page": 11
+    },
+    {
+     "slide_id": "34b8d6b3-aeb7-4dfb-875b-9dccea3325d7",
+     "page": 12
+    },
+    {
+     "slide_id": "34b8d6b3-aeb7-4dfb-875b-9dccea3325d7",
+     "page": 13
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 658,
+   "topic": "So sánh RNN và LSTM trong việc khắc phục Vanishing Gradient",
+   "slide_pages": [
+    {
+     "slide_id": "34b8d6b3-aeb7-4dfb-875b-9dccea3325d7",
+     "page": 6
+    },
+    {
+     "slide_id": "34b8d6b3-aeb7-4dfb-875b-9dccea3325d7",
+     "page": 7
+    },
+    {
+     "slide_id": "34b8d6b3-aeb7-4dfb-875b-9dccea3325d7",
+     "page": 14
+    }
+   ]
+  }
+ ],
+ "5f245a81-16c8-49e6-a575-b39d81446d2c": [
+  {
+   "start": 0,
+   "end": 600,
+   "topic": "Deep-stacked RNN và Deep-stacked Bidirectional RNN",
+   "slide_pages": [
+    {
+     "slide_id": "34b8d6b3-aeb7-4dfb-875b-9dccea3325d7",
+     "page": 21
+    },
+    {
+     "slide_id": "34b8d6b3-aeb7-4dfb-875b-9dccea3325d7",
+     "page": 22
+    },
+    {
+     "slide_id": "34b8d6b3-aeb7-4dfb-875b-9dccea3325d7",
+     "page": 23
+    },
+    {
+     "slide_id": "34b8d6b3-aeb7-4dfb-875b-9dccea3325d7",
+     "page": 24
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 900,
+   "topic": "Bidirectional RNN: tổng hợp ngữ cảnh từ hai phía",
+   "slide_pages": [
+    {
+     "slide_id": "34b8d6b3-aeb7-4dfb-875b-9dccea3325d7",
+     "page": 16
+    },
+    {
+     "slide_id": "34b8d6b3-aeb7-4dfb-875b-9dccea3325d7",
+     "page": 17
+    },
+    {
+     "slide_id": "34b8d6b3-aeb7-4dfb-875b-9dccea3325d7",
+     "page": 18
+    },
+    {
+     "slide_id": "34b8d6b3-aeb7-4dfb-875b-9dccea3325d7",
+     "page": 19
+    },
+    {
+     "slide_id": "34b8d6b3-aeb7-4dfb-875b-9dccea3325d7",
+     "page": 25
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 1024,
+   "topic": "Mẹo thực hành chọn số tầng và skip connection cho RNN sâu",
+   "slide_pages": [
+    {
+     "slide_id": "34b8d6b3-aeb7-4dfb-875b-9dccea3325d7",
+     "page": 25
+    }
+   ]
+  },
+  {
+   "start": 900,
+   "end": 1024,
+   "topic": "Kiến trúc LSTM: context cell và các cổng forget, input, output",
+   "slide_pages": [
+    {
+     "slide_id": "34b8d6b3-aeb7-4dfb-875b-9dccea3325d7",
+     "page": 5
+    },
+    {
+     "slide_id": "34b8d6b3-aeb7-4dfb-875b-9dccea3325d7",
+     "page": 8
+    },
+    {
+     "slide_id": "34b8d6b3-aeb7-4dfb-875b-9dccea3325d7",
+     "page": 9
+    },
+    {
+     "slide_id": "34b8d6b3-aeb7-4dfb-875b-9dccea3325d7",
+     "page": 10
+    },
+    {
+     "slide_id": "34b8d6b3-aeb7-4dfb-875b-9dccea3325d7",
+     "page": 11
+    },
+    {
+     "slide_id": "34b8d6b3-aeb7-4dfb-875b-9dccea3325d7",
+     "page": 12
+    },
+    {
+     "slide_id": "34b8d6b3-aeb7-4dfb-875b-9dccea3325d7",
+     "page": 13
+    }
+   ]
+  },
+  {
+   "start": 900,
+   "end": 1024,
+   "topic": "So sánh RNN và LSTM trong việc khắc phục Vanishing Gradient",
+   "slide_pages": [
+    {
+     "slide_id": "34b8d6b3-aeb7-4dfb-875b-9dccea3325d7",
+     "page": 6
+    },
+    {
+     "slide_id": "34b8d6b3-aeb7-4dfb-875b-9dccea3325d7",
+     "page": 7
+    },
+    {
+     "slide_id": "34b8d6b3-aeb7-4dfb-875b-9dccea3325d7",
+     "page": 14
+    }
+   ]
+  }
+ ],
+ "137ea904-af98-4c23-b9f1-b167d549fd2b": [
+  {
+   "start": 0,
+   "end": 947,
+   "topic": "Cài đặt và huấn luyện SimpleRNN và LSTM với Keras cho phân loại cảm xúc",
+   "slide_pages": []
+  },
+  {
+   "start": 600,
+   "end": 900,
+   "topic": "So sánh RNN và LSTM trong việc khắc phục Vanishing Gradient",
+   "slide_pages": [
+    {
+     "slide_id": "34b8d6b3-aeb7-4dfb-875b-9dccea3325d7",
+     "page": 6
+    },
+    {
+     "slide_id": "34b8d6b3-aeb7-4dfb-875b-9dccea3325d7",
+     "page": 7
+    },
+    {
+     "slide_id": "34b8d6b3-aeb7-4dfb-875b-9dccea3325d7",
+     "page": 14
+    }
+   ]
+  }
+ ],
+ "080608e6-4a06-4117-a57f-20db84527c8b": [
+  {
+   "start": 0,
+   "end": 650,
+   "topic": "Bidirectional RNN: tổng hợp ngữ cảnh từ hai phía",
+   "slide_pages": [
+    {
+     "slide_id": "34b8d6b3-aeb7-4dfb-875b-9dccea3325d7",
+     "page": 16
+    },
+    {
+     "slide_id": "34b8d6b3-aeb7-4dfb-875b-9dccea3325d7",
+     "page": 17
+    },
+    {
+     "slide_id": "34b8d6b3-aeb7-4dfb-875b-9dccea3325d7",
+     "page": 18
+    },
+    {
+     "slide_id": "34b8d6b3-aeb7-4dfb-875b-9dccea3325d7",
+     "page": 19
+    },
+    {
+     "slide_id": "34b8d6b3-aeb7-4dfb-875b-9dccea3325d7",
+     "page": 25
+    }
+   ]
+  }
+ ],
+ "6020c813-d5dd-46f3-9b45-2a95cbfada6e": [
+  {
+   "start": 0,
+   "end": 799,
+   "topic": "Tiền xử lý dữ liệu IMDB và padding chuỗi cho RNN",
+   "slide_pages": []
+  },
+  {
+   "start": 600,
+   "end": 799,
+   "topic": "Cài đặt và huấn luyện SimpleRNN và LSTM với Keras cho phân loại cảm xúc",
+   "slide_pages": []
+  }
+ ],
+ "07fdbe6f-36b4-4feb-b00d-5a05e75cc12f": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Bài toán dịch máy và Neural Machine Translation",
+   "slide_pages": [
+    {
+     "slide_id": "e6e23296-bb22-443b-bc35-ef292ec0bdd1",
+     "page": 5
+    },
+    {
+     "slide_id": "e6e23296-bb22-443b-bc35-ef292ec0bdd1",
+     "page": 6
+    },
+    {
+     "slide_id": "e6e23296-bb22-443b-bc35-ef292ec0bdd1",
+     "page": 11
+    },
+    {
+     "slide_id": "e6e23296-bb22-443b-bc35-ef292ec0bdd1",
+     "page": 14
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 784,
+   "topic": "Mô hình Seq2Seq với Encoder và Decoder",
+   "slide_pages": [
+    {
+     "slide_id": "e6e23296-bb22-443b-bc35-ef292ec0bdd1",
+     "page": 6
+    },
+    {
+     "slide_id": "e6e23296-bb22-443b-bc35-ef292ec0bdd1",
+     "page": 7
+    },
+    {
+     "slide_id": "e6e23296-bb22-443b-bc35-ef292ec0bdd1",
+     "page": 8
+    }
+   ]
+  }
+ ],
+ "f895fd59-f3ee-4850-b568-7f024054c953": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Bài toán dịch máy và Neural Machine Translation",
+   "slide_pages": [
+    {
+     "slide_id": "e6e23296-bb22-443b-bc35-ef292ec0bdd1",
+     "page": 5
+    },
+    {
+     "slide_id": "e6e23296-bb22-443b-bc35-ef292ec0bdd1",
+     "page": 6
+    },
+    {
+     "slide_id": "e6e23296-bb22-443b-bc35-ef292ec0bdd1",
+     "page": 11
+    },
+    {
+     "slide_id": "e6e23296-bb22-443b-bc35-ef292ec0bdd1",
+     "page": 14
+    }
+   ]
+  },
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Huấn luyện NMT bằng cross-entropy và lan truyền ngược",
+   "slide_pages": [
+    {
+     "slide_id": "e6e23296-bb22-443b-bc35-ef292ec0bdd1",
+     "page": 9
+    }
+   ]
+  },
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Kiến trúc Deep-stacked Encoder-Decoder",
+   "slide_pages": [
+    {
+     "slide_id": "e6e23296-bb22-443b-bc35-ef292ec0bdd1",
+     "page": 10
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 600,
+   "topic": "Đánh giá dịch máy bằng độ đo BLEU",
+   "slide_pages": [
+    {
+     "slide_id": "e6e23296-bb22-443b-bc35-ef292ec0bdd1",
+     "page": 12
+    },
+    {
+     "slide_id": "e6e23296-bb22-443b-bc35-ef292ec0bdd1",
+     "page": 13
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 708,
+   "topic": "Bài toán dịch máy và Neural Machine Translation",
+   "slide_pages": [
+    {
+     "slide_id": "e6e23296-bb22-443b-bc35-ef292ec0bdd1",
+     "page": 5
+    },
+    {
+     "slide_id": "e6e23296-bb22-443b-bc35-ef292ec0bdd1",
+     "page": 6
+    },
+    {
+     "slide_id": "e6e23296-bb22-443b-bc35-ef292ec0bdd1",
+     "page": 11
+    },
+    {
+     "slide_id": "e6e23296-bb22-443b-bc35-ef292ec0bdd1",
+     "page": 14
+    }
+   ]
+  }
+ ],
+ "78359535-2c36-4496-9e28-21b88da40dce": [
+  {
+   "start": 0,
+   "end": 615,
+   "topic": "Cơ chế Attention trong Seq2Seq",
+   "slide_pages": [
+    {
+     "slide_id": "e6e23296-bb22-443b-bc35-ef292ec0bdd1",
+     "page": 16
+    },
+    {
+     "slide_id": "e6e23296-bb22-443b-bc35-ef292ec0bdd1",
+     "page": 17
+    },
+    {
+     "slide_id": "e6e23296-bb22-443b-bc35-ef292ec0bdd1",
+     "page": 18
+    },
+    {
+     "slide_id": "e6e23296-bb22-443b-bc35-ef292ec0bdd1",
+     "page": 19
+    },
+    {
+     "slide_id": "e6e23296-bb22-443b-bc35-ef292ec0bdd1",
+     "page": 20
+    },
+    {
+     "slide_id": "e6e23296-bb22-443b-bc35-ef292ec0bdd1",
+     "page": 21
+    },
+    {
+     "slide_id": "e6e23296-bb22-443b-bc35-ef292ec0bdd1",
+     "page": 22
+    },
+    {
+     "slide_id": "e6e23296-bb22-443b-bc35-ef292ec0bdd1",
+     "page": 23
+    }
+   ]
+  }
+ ],
+ "005d8939-1a33-40b1-8bc8-e59bb410871a": [
+  {
+   "start": 0,
+   "end": 600,
+   "topic": "Công thức tính Attention và kích thước các vector",
+   "slide_pages": [
+    {
+     "slide_id": "e6e23296-bb22-443b-bc35-ef292ec0bdd1",
+     "page": 24
+    },
+    {
+     "slide_id": "e6e23296-bb22-443b-bc35-ef292ec0bdd1",
+     "page": 25
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 715,
+   "topic": "Ưu điểm của Attention",
+   "slide_pages": [
+    {
+     "slide_id": "e6e23296-bb22-443b-bc35-ef292ec0bdd1",
+     "page": 26
+    }
+   ]
+  }
+ ],
+ "59947748-33aa-4731-b3a6-c031f8d387d0": [
+  {
+   "start": 0,
+   "end": 910,
+   "topic": "Các biến thể tính Attention score",
+   "slide_pages": [
+    {
+     "slide_id": "e6e23296-bb22-443b-bc35-ef292ec0bdd1",
+     "page": 28
+    },
+    {
+     "slide_id": "e6e23296-bb22-443b-bc35-ef292ec0bdd1",
+     "page": 29
+    },
+    {
+     "slide_id": "e6e23296-bb22-443b-bc35-ef292ec0bdd1",
+     "page": 30
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 910,
+   "topic": "Attention như một kỹ thuật tổng quát: query và values",
+   "slide_pages": [
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 2
+    },
+    {
+     "slide_id": "e6e23296-bb22-443b-bc35-ef292ec0bdd1",
+     "page": 31
+    }
+   ]
+  }
+ ],
+ "55e3db2d-c394-4f76-82f3-d57e8b857695": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Attention như một kỹ thuật tổng quát: query và values",
+   "slide_pages": [
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 2
+    },
+    {
+     "slide_id": "e6e23296-bb22-443b-bc35-ef292ec0bdd1",
+     "page": 31
+    }
+   ]
+  },
+  {
+   "start": 0,
+   "end": 400,
+   "topic": "Động lực của Transformer: độ dài tương tác và tính toán song song",
+   "slide_pages": [
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 3
+    },
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 5
+    },
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 6
+    },
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 7
+    }
+   ]
+  }
+ ],
+ "bdb505f6-1af5-4604-8d74-2caa61a1e4ae": [
+  {
+   "start": 0,
+   "end": 432,
+   "topic": "Động lực của Transformer: độ dài tương tác và tính toán song song",
+   "slide_pages": [
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 3
+    },
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 5
+    },
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 6
+    },
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 7
+    }
+   ]
+  }
+ ],
+ "3ef0a6b0-e916-4041-80bb-9c6b8c8154ef": [
+  {
+   "start": 0,
+   "end": 232,
+   "topic": "Cơ chế Self-Attention",
+   "slide_pages": [
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 8
+    },
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 9
+    },
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 10
+    },
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 11
+    }
+   ]
+  }
+ ],
+ "890efb5e-72b5-4dc1-a749-67d1a98fb837": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Cơ chế Self-Attention",
+   "slide_pages": [
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 8
+    },
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 9
+    },
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 10
+    },
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 11
+    }
+   ]
+  },
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Query, Key, Value và công thức Self-Attention",
+   "slide_pages": [
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 12
+    },
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 13
+    },
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 14
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 863,
+   "topic": "Query, Key, Value và công thức Self-Attention",
+   "slide_pages": [
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 12
+    },
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 13
+    },
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 14
+    }
+   ]
+  }
+ ],
+ "991c8b06-41fe-434d-94c8-371f4cf501f1": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Lớp Feed-forward trong Transformer",
+   "slide_pages": [
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 15
+    }
+   ]
+  },
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Chồng nhiều lớp trong Transformer",
+   "slide_pages": [
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 16
+    }
+   ]
+  },
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Residual connection trong Transformer",
+   "slide_pages": [
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 16
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 600,
+   "topic": "Layer Normalization trong Transformer",
+   "slide_pages": [
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 19
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 600,
+   "topic": "Scaled Dot-Product Attention",
+   "slide_pages": [
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 20
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 600,
+   "topic": "Positional Embedding và biểu diễn vị trí bằng hàm sin",
+   "slide_pages": [
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 21
+    },
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 22
+    },
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 23
+    },
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 24
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 900,
+   "topic": "Positional Embedding và biểu diễn vị trí bằng hàm sin",
+   "slide_pages": [
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 21
+    },
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 22
+    },
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 23
+    },
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 24
+    }
+   ]
+  }
+ ],
+ "2f0e8681-261b-4e67-bf6c-58fdddca5779": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Positional Embedding và biểu diễn vị trí bằng hàm sin",
+   "slide_pages": [
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 21
+    },
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 22
+    },
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 23
+    },
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 24
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 600,
+   "topic": "Scaled Dot-Product Attention",
+   "slide_pages": [
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 20
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 600,
+   "topic": "Multi-head Self-Attention",
+   "slide_pages": [
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 25
+    },
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 26
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 644,
+   "topic": "Masked Multi-head Self-Attention trong Decoder",
+   "slide_pages": [
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 27
+    },
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 28
+    },
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 29
+    },
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 30
+    },
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 31
+    }
+   ]
+  }
+ ],
+ "54d6b805-b608-4751-8105-814c28110153": [
+  {
+   "start": 0,
+   "end": 600,
+   "topic": "Masked Multi-head Self-Attention trong Decoder",
+   "slide_pages": [
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 27
+    },
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 28
+    },
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 29
+    },
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 30
+    },
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 31
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 813,
+   "topic": "Cross-Attention trong Decoder",
+   "slide_pages": [
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 32
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 813,
+   "topic": "Các lớp Feed-forward và xác suất đầu ra của Decoder",
+   "slide_pages": [
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 33
+    }
+   ]
+  }
+ ],
+ "70606e03-0bca-42fe-bf60-7be20d876ada": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Hạn chế của biểu diễn vị trí và các hướng cải tiến",
+   "slide_pages": [
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 35
+    }
+   ]
+  },
+  {
+   "start": 0,
+   "end": 478,
+   "topic": "Chi phí tính toán bậc hai và các cách giảm chi phí Self-Attention",
+   "slide_pages": [
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 35
+    },
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 36
+    },
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 37
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 478,
+   "topic": "Tính ổn định của kiến trúc Transformer",
+   "slide_pages": [
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 38
+    }
+   ]
+  }
+ ],
+ "19ba9fff-6281-4277-910d-08c262feaba1": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Mô hình tiền huấn luyện BERT và GPT",
+   "slide_pages": [
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 40
+    },
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 41
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 600,
+   "topic": "Fine-tuning mô hình tiền huấn luyện: readout heads và adapter",
+   "slide_pages": [
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 42
+    },
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 43
+    },
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 44
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 900,
+   "topic": "Fine-tuning mô hình tiền huấn luyện: readout heads và adapter",
+   "slide_pages": [
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 42
+    },
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 43
+    },
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 44
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 900,
+   "topic": "Prompting và học từ ngữ cảnh (In-context learning)",
+   "slide_pages": [
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 42
+    },
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 45
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 900,
+   "topic": "Instruction tuning",
+   "slide_pages": [
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 46
+    }
+   ]
+  },
+  {
+   "start": 900,
+   "end": 1137,
+   "topic": "Instruction tuning",
+   "slide_pages": [
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 46
+    }
+   ]
+  },
+  {
+   "start": 900,
+   "end": 1137,
+   "topic": "Transformer cho dữ liệu chuỗi khác: âm thanh, ảnh và đa thể thức",
+   "slide_pages": [
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 47
+    },
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 48
+    },
+    {
+     "slide_id": "a149a1e2-1ae6-413f-9612-ba13682c573b",
+     "page": 49
+    }
+   ]
+  }
+ ]
+}

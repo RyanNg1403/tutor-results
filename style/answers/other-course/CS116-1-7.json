@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, để hạn chế overfitting, tức là mô hình học quá sát điểm nhiễu, chúng ta không chỉ nhìn lỗi trên tập train mà giữ tập validation để kiểm tra khả năng tổng quát hóa. Rồi, một cái biện pháp quan trọng là regularization, tức là phạt trọng số quá lớn để mô hình bớt phức tạp, không chạy theo từng điểm lẻ. Chúng ta cũng có thể dùng dropout, tức là tạm tắt ngẫu nhiên một số neuron khi huấn luyện. Rồi, early stopping cũng hữu ích: theo dõi lỗi validation và dừng khi nó bắt đầu tăng, dù lỗi train còn giảm. Nếu có thể thì bổ sung dữ liệu đại diện, tăng cường dữ liệu, và rà soát nhãn nhiễu. Tóm lại, mình muốn mô hình học xu hướng chung, chứ không học thuộc nhiễu; thử trên dữ liệu chưa thấy mới biết nó tổng quát hóa tốt không.",
+ "words": 152,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "emphasis",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1474,
+   "input_tokens_details": {
+    "cache_write_tokens": 1471,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 1471
+    }
+   },
+   "output_tokens": 134,
+   "output_tokens_details": {
+    "reasoning_tokens": 100
+   },
+   "total_tokens": 1608
+  },
+  {
+   "input_tokens": 2200,
+   "input_tokens_details": {
+    "cache_write_tokens": 726,
+    "cached_tokens": 1471,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 726
+    }
+   },
+   "output_tokens": 2544,
+   "output_tokens_details": {
+    "reasoning_tokens": 2332
+   },
+   "total_tokens": 4744
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer: it uses the lecturer’s conversational repetition and directly mirrors the transcript’s n = 1, n < 10 decrement example, then emphasizes the algorithm’s “tính dừng,” as the lecturer does. A is clearer and more neatly structured, but its count-to-five example and checklist style are less characteristic of the transcripts.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 7985,
+  "input_tokens_details": {
+   "cache_write_tokens": 7982,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 7982
+   }
+  },
+  "output_tokens": 337,
+  "output_tokens_details": {
+   "reasoning_tokens": 251
+  },
+  "total_tokens": 8322
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, ở đây mình cần hiểu một filter đã học như thế nào khi diễn giải cái đặc trưng mà nó phát hiện. Filter, hay bộ lọc, là một cái tập trọng số nhỏ trượt trên ảnh; khi nó gặp một mẫu phù hợp với các trọng số đó thì đầu ra ở vị trí tương ứng sẽ có giá trị lớn. Nghĩa là sao? Ví dụ như một filter có thể phản ứng mạnh với một cạnh sáng-tối theo một hướng nhất định. Khi trượt qua ảnh, chỗ nào có cạnh giống vậy thì nó kích hoạt, và các giá trị kích hoạt này tạo thành feature map, tức là bản đồ đặc trưng. Nhưng lưu ý, mình không nên nhìn một filter rồi khẳng định ngay rằng “filter này nhận diện cái mắt” hay “cái xe”, đúng không? Tại vì các trọng số được học từ dữ liệu và mục tiêu huấn luyện; một filter thường mã hóa một mẫu nào đó, chứ không nhất thiết có một nhãn dễ gọi tên bằng lời. Ở các lớp convolution đầu tiên, các mẫu có thể là cạnh, màu hoặc họa tiết đơn giản. Rồi ở những lớp sâu hơn, các đặc trưng có thể kết hợp lại thành bộ phận hay cấu trúc phức tạp hơn. Chúng ta có thể xem trọng số của filter, hoặc xem vùng ảnh làm nó kích hoạt mạnh, để đoán nó nhạy với cái gì. Nhưng đó là cách diễn giải có căn cứ, không phải lúc nào cũng là ý nghĩa duy nhất. Như vậy thì, mình diễn giải filter qua mẫu nó phản ứng và ngữ cảnh của cả mạng, chứ không gán cho nó một ý nghĩa cứng nhắc ha.",
+ "words": 290,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1586,
+   "input_tokens_details": {
+    "cache_write_tokens": 1583,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 1583
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1621
+  },
+  {
+   "input_tokens": 2223,
+   "input_tokens_details": {
+    "cache_write_tokens": 637,
+    "cached_tokens": 1583,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 637
+    }
+   },
+   "output_tokens": 523,
+   "output_tokens_details": {
+    "reasoning_tokens": 159
+   },
+   "total_tokens": 2746
+  }
+ ]
+}

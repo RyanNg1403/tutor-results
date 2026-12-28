@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s spoken, figure-led walkthrough: it repeatedly uses “thì/ở đây/chúng ta,” points to positions in a diagram, counts the steps aloud, and closes by restating Attention’s main idea. A is more polished and uses an extended analogy and caveat not characteristic of these excerpts.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 6157,
+  "input_tokens_details": {
+   "cache_write_tokens": 6154,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 6154
+   }
+  },
+  "output_tokens": 175,
+  "output_tokens_details": {
+   "reasoning_tokens": 92
+  },
+  "total_tokens": 6332
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, các bạn thử tưởng tượng mình có hai cái ảnh xám đặt cạnh nhau nha. Cái ảnh thứ nhất thì bên trái là một vùng tối, bên phải là một vùng sáng, và giữa hai vùng đó có một cái biên dọc rất rõ. Cái ảnh thứ hai thì mình đảo lại: bên trái sáng, bên phải tối. Đó, cả hai ảnh đều có biên dọc, nhưng cái hướng chuyển sáng tối thì ngược nhau.\n\nBây giờ mình đưa cả hai ảnh qua hai cái bộ lọc nhỏ. Bộ lọc thứ nhất thì phản ứng mạnh khi đi từ tối sang sáng; bộ lọc thứ hai thì giống như cái bản đảo ngược của nó, phản ứng mạnh khi đi từ sáng sang tối. Mình có thể hình dung mỗi bộ lọc như một cái khuôn nhỏ trượt ngang qua ảnh, để ý xem độ sáng bên này có khác bên kia không. Cái biên nằm dọc thì độ sáng thay đổi theo chiều ngang, nên cả hai bộ lọc đều có thể nhận ra vị trí của biên đó.\n\nNhưng lưu ý, phản ứng của hai cái feature map, tức là bản đồ đặc trưng, không giống nhau. Với ảnh tối bên trái, sáng bên phải, map thứ nhất sẽ sáng rõ ngay tại đường biên, còn map thứ hai thì phản ứng yếu, hoặc cho giá trị âm trước khi qua ReLU. Đổi chiều sáng tối thì ngược lại: map thứ hai sáng lên, map thứ nhất yếu đi. Vậy nên, nói hai map cùng nhận ra biên dọc là đúng, nhưng chúng nhạy với hai hướng chuyển sáng tối khác nhau. Đó là điểm mình muốn các bạn nhìn thấy.",
+ "words": 284,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "examples_and_analogies",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1597,
+   "input_tokens_details": {
+    "cache_write_tokens": 139,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 139
+    }
+   },
+   "output_tokens": 93,
+   "output_tokens_details": {
+    "reasoning_tokens": 56
+   },
+   "total_tokens": 1690
+  },
+  {
+   "input_tokens": 2326,
+   "input_tokens_details": {
+    "cache_write_tokens": 729,
+    "cached_tokens": 1594,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 729
+    }
+   },
+   "output_tokens": 607,
+   "output_tokens_details": {
+    "reasoning_tokens": 247
+   },
+   "total_tokens": 2933
+  }
+ ]
+}

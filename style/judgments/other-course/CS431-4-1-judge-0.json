@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer to the lecturer’s conversational, step-by-step style: it uses a rhetorical “Nghĩa là sao?” and explains the point through neighboring-word context, much like the lecturer’s repeated questions and same-context substitution examples. B is similarly relevant but more compact and neatly framed.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 5731,
+  "input_tokens_details": {
+   "cache_write_tokens": 5728,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5728
+   }
+  },
+  "output_tokens": 455,
+  "output_tokens_details": {
+   "reasoning_tokens": 379
+  },
+  "total_tokens": 6186
+ }
+}

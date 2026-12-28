@@ -1,0 +1,590 @@
+[
+ {
+  "video_id": "96e09e8d-5ee3-4b56-9f71-26b91ccc4740",
+  "title": "Video 1.1: Giới thiệu môn học",
+  "duration_seconds": 847,
+  "block_starts": [
+   0,
+   300,
+   600,
+   846
+  ]
+ },
+ {
+  "video_id": "325ea717-99a5-4cd7-8c9c-5e26331ef954",
+  "title": "Video 1.2.1: Lập trình Python - Biến và kiểu dữ liệu (P1)",
+  "duration_seconds": 407,
+  "block_starts": [
+   0,
+   300,
+   406
+  ]
+ },
+ {
+  "video_id": "86cc7292-b158-4ef6-ad01-3a847b0a92f3",
+  "title": "Video 1.2.2: Lập trình Python - Biến và kiểu dữ liệu (P2)",
+  "duration_seconds": 719,
+  "block_starts": [
+   0,
+   300,
+   600,
+   718
+  ]
+ },
+ {
+  "video_id": "5a80cf1f-fee5-4cb2-a46a-b43f23659ddf",
+  "title": "Video 1.2.3: Lập trình Python - Biến và kiểu dữ liệu (P3)",
+  "duration_seconds": 539,
+  "block_starts": [
+   0,
+   300,
+   538
+  ]
+ },
+ {
+  "video_id": "913c2063-a263-4029-b967-9f88d6ed3629",
+  "title": "Video 1.5: Lập trình Python - Hàm",
+  "duration_seconds": 360,
+  "block_starts": [
+   0,
+   300,
+   359
+  ]
+ },
+ {
+  "video_id": "26e8066b-8172-41d1-adeb-ce7bd2e9a134",
+  "title": "Video 1.6.1: Lập trình Python - Hướng đối tượng (P1)",
+  "duration_seconds": 639,
+  "block_starts": [
+   0,
+   300,
+   600,
+   639
+  ]
+ },
+ {
+  "video_id": "5fda5124-4d7b-4d8a-a119-fbcf03c2048b",
+  "title": "Video 10.1: Giới thiệu mô hình tổ hợp ensemble model",
+  "duration_seconds": 762,
+  "block_starts": [
+   0,
+   300,
+   600,
+   762
+  ]
+ },
+ {
+  "video_id": "99be0b3c-8ecc-45c1-bac0-d30ffa119323",
+  "title": "Video 10.2: Một số kỹ thuật cơ bản trong ensemble learning",
+  "duration_seconds": 534,
+  "block_starts": [
+   0,
+   300,
+   534
+  ]
+ },
+ {
+  "video_id": "e96d8a4a-2fa7-44d2-8de4-9215ff21e7ec",
+  "title": "Video 10.3: Các kỹ thuật Stacking, Blending, Bagging (phần 1/2)",
+  "duration_seconds": 454,
+  "block_starts": [
+   0,
+   300,
+   454
+  ]
+ },
+ {
+  "video_id": "a73f250d-dd94-4584-9aa1-97ddaa61afb7",
+  "title": "Video 10.3: Các kỹ thuật Stacking, Blending, Bagging (phần 2/2)",
+  "duration_seconds": 792,
+  "block_starts": [
+   0,
+   300,
+   600,
+   792
+  ]
+ },
+ {
+  "video_id": "fa758576-9b2d-48e9-8075-807679891ddb",
+  "title": "Video 10.4: Kỹ thuật Boosting",
+  "duration_seconds": 953,
+  "block_starts": [
+   0,
+   300,
+   600,
+   900,
+   953
+  ]
+ },
+ {
+  "video_id": "11485087-906d-4ef9-a9ba-aad850329ef4",
+  "title": "Video 11.1: Giới thiệu Triển khai mô hình máy học (phần 1/2)",
+  "duration_seconds": 728,
+  "block_starts": [
+   0,
+   300,
+   600,
+   728
+  ]
+ },
+ {
+  "video_id": "a35cfbd2-0d66-4284-ad25-f967a6553366",
+  "title": "Video 11.2: Một số cách tiếp cận triển khai trong thực tế (phần 1/3)",
+  "duration_seconds": 493,
+  "block_starts": [
+   0,
+   300,
+   492
+  ]
+ },
+ {
+  "video_id": "f7f8475d-7579-4784-90de-692227153461",
+  "title": "Video 11.2: Một số cách tiếp cận triển khai trong thực tế (phần 3/3)",
+  "duration_seconds": 441,
+  "block_starts": [
+   0,
+   300,
+   441
+  ]
+ },
+ {
+  "video_id": "e154fcfb-f120-46d5-96a3-730e437e7a94",
+  "title": "Video 11.3: Triển khai mô hình dạng ứng dụng web (phần 1/3)",
+  "duration_seconds": 611,
+  "block_starts": [
+   0,
+   300,
+   600,
+   610
+  ]
+ },
+ {
+  "video_id": "26b2460b-5241-469b-be2f-d7f37d3796e8",
+  "title": "Video 11.3: Triển khai mô hình dạng ứng dụng web (phần 2/3)",
+  "duration_seconds": 727,
+  "block_starts": [
+   0,
+   300,
+   600,
+   727
+  ]
+ },
+ {
+  "video_id": "3e72a2b4-4875-459c-8118-40b82ad04cb1",
+  "title": "Video 11.3: Triển khai mô hình dạng ứng dụng web (phần 3/3)",
+  "duration_seconds": 260,
+  "block_starts": [
+   0,
+   260
+  ]
+ },
+ {
+  "video_id": "2099cee4-4fac-476e-94ce-49e559c0dca9",
+  "title": "Video 11.4: Triển khai mô hình dạng dịch vụ API",
+  "duration_seconds": 642,
+  "block_starts": [
+   0,
+   300,
+   600,
+   642
+  ]
+ },
+ {
+  "video_id": "a7ed0cdd-98fa-45f7-b5a0-5fe53676b152",
+  "title": "Video 11.5: Giám sát mô hình (phần 1/3)",
+  "duration_seconds": 788,
+  "block_starts": [
+   0,
+   300,
+   600,
+   788
+  ]
+ },
+ {
+  "video_id": "4c964d5a-fcd3-4254-b448-217704dccd3d",
+  "title": "Video 11.5: Giám sát mô hình (phần 2/3)",
+  "duration_seconds": 883,
+  "block_starts": [
+   0,
+   300,
+   600,
+   882
+  ]
+ },
+ {
+  "video_id": "cced8a68-3151-4824-8876-7f9c3d30d574",
+  "title": "Video 11.5: Giám sát mô hình (phần 3/3)",
+  "duration_seconds": 262,
+  "block_starts": [
+   0,
+   261
+  ]
+ },
+ {
+  "video_id": "979ef12c-ace7-4f36-ba02-53903c08999a",
+  "title": "Video 2.1: Numpy",
+  "duration_seconds": 531,
+  "block_starts": [
+   0,
+   300,
+   530
+  ]
+ },
+ {
+  "video_id": "b5de6d9c-c2be-4d3a-ae04-fedc65befd20",
+  "title": "Video 2.2: Matplotlib",
+  "duration_seconds": 213,
+  "block_starts": [
+   0,
+   213
+  ]
+ },
+ {
+  "video_id": "b18634ae-4975-4478-a1e4-e1da070944d0",
+  "title": "Video 2.3: Pandas",
+  "duration_seconds": 805,
+  "block_starts": [
+   0,
+   300,
+   600,
+   804
+  ]
+ },
+ {
+  "video_id": "9bee6984-a723-4290-a425-5593088fd732",
+  "title": "Video 2.4: Tutorial Numpy (phần 1/2)",
+  "duration_seconds": 1181,
+  "block_starts": [
+   0,
+   300,
+   600,
+   900,
+   1180
+  ]
+ },
+ {
+  "video_id": "407fd8c8-26eb-456f-82b1-91410eb5920f",
+  "title": "Video 2.4: Tutorial Numpy (phần 2/2)",
+  "duration_seconds": 1111,
+  "block_starts": [
+   0,
+   300,
+   600,
+   900,
+   1110
+  ]
+ },
+ {
+  "video_id": "4ed20eeb-6496-4745-9013-8e873842ecf4",
+  "title": "Video 2.5: Tutorial Matplotlib",
+  "duration_seconds": 457,
+  "block_starts": [
+   0,
+   300,
+   457
+  ]
+ },
+ {
+  "video_id": "25d01eef-343e-4e1a-9e37-1389d663ee84",
+  "title": "Video 2.6: Tutorial Pandas",
+  "duration_seconds": 550,
+  "block_starts": [
+   0,
+   300,
+   549
+  ]
+ },
+ {
+  "video_id": "536a36f4-4710-48f8-bde4-a400b392f6b8",
+  "title": "Video 3.1: Giới thiệu Machine Pipeline",
+  "duration_seconds": 382,
+  "block_starts": [
+   0,
+   300,
+   382
+  ]
+ },
+ {
+  "video_id": "33d5a5a9-9465-4ce2-aedc-c25ef737d661",
+  "title": "Video 3.2: Các thành phần của Machine Learning Pipeline",
+  "duration_seconds": 936,
+  "block_starts": [
+   0,
+   300,
+   600,
+   900,
+   936
+  ]
+ },
+ {
+  "video_id": "d452c415-d1e1-4c0b-886d-fa6ce083d090",
+  "title": "Video 3.3: Exploratory Data Analysis EDA (phần 1/2)",
+  "duration_seconds": 859,
+  "block_starts": [
+   0,
+   300,
+   600,
+   859
+  ]
+ },
+ {
+  "video_id": "fc2c55b8-04b4-4e77-9b1f-d1b71374a3be",
+  "title": "Video 3.3: Exploratory Data Analysis EDA (phần 2/2)",
+  "duration_seconds": 835,
+  "block_starts": [
+   0,
+   300,
+   600,
+   834
+  ]
+ },
+ {
+  "video_id": "95557229-81e8-4514-8c67-90621e3e5906",
+  "title": "Video 4.1: Xử lý dữ liệu bị thiếu process missing data",
+  "duration_seconds": 881,
+  "block_starts": [
+   0,
+   300,
+   600,
+   880
+  ]
+ },
+ {
+  "video_id": "b5433989-e79a-4e56-8eda-9c5fb03a2629",
+  "title": "Video 4.2: Xử lý dữ liệu nhiễu process outlier",
+  "duration_seconds": 492,
+  "block_starts": [
+   0,
+   300,
+   492
+  ]
+ },
+ {
+  "video_id": "85d45ba7-3d7f-4384-afe0-493770f5fe0c",
+  "title": "Video 4.3: Tạo mới đặc trưng Feature extraction",
+  "duration_seconds": 773,
+  "block_starts": [
+   0,
+   300,
+   600,
+   773
+  ]
+ },
+ {
+  "video_id": "78fb8656-b134-4e0d-b1f0-c4727434b86d",
+  "title": "Video 4.6: Tutorial Feature extraction (phần 1/2)",
+  "duration_seconds": 658,
+  "block_starts": [
+   0,
+   300,
+   600,
+   657
+  ]
+ },
+ {
+  "video_id": "9bc8ab98-6b87-4b2b-a74a-ba0625d6f6ab",
+  "title": "Video 4.6: Tutorial Feature extraction (phần 2/2)",
+  "duration_seconds": 662,
+  "block_starts": [
+   0,
+   300,
+   600,
+   661
+  ]
+ },
+ {
+  "video_id": "e5d281ff-0775-4881-aed6-7cc0cd9fdc33",
+  "title": "Video 5.1: Phân biệt bài toán Hồi quy và Phân loại",
+  "duration_seconds": 741,
+  "block_starts": [
+   0,
+   300,
+   600,
+   741
+  ]
+ },
+ {
+  "video_id": "c721132e-df7a-4c4e-a941-d4e55155661f",
+  "title": "Video 5.2: Độ đo cho bài toán Hồi quy",
+  "duration_seconds": 488,
+  "block_starts": [
+   0,
+   300,
+   487
+  ]
+ },
+ {
+  "video_id": "97655d0a-a66f-4e37-affa-a35b4ca2d048",
+  "title": "Video 5.3: Độ đo cho bài toán Phân loại (phần 1/2)",
+  "duration_seconds": 540,
+  "block_starts": [
+   0,
+   300,
+   539
+  ]
+ },
+ {
+  "video_id": "c22b6a9a-8c90-42f9-8ef3-3fc82e88a11c",
+  "title": "Video 6.1: Giới thiệu học không giám sát",
+  "duration_seconds": 759,
+  "block_starts": [
+   0,
+   300,
+   600,
+   759
+  ]
+ },
+ {
+  "video_id": "ef1dc424-1415-4e13-9b4a-4076244cbb3b",
+  "title": "Video 6.2: Gom nhóm (phần 1/2)",
+  "duration_seconds": 723,
+  "block_starts": [
+   0,
+   300,
+   600,
+   723
+  ]
+ },
+ {
+  "video_id": "ccebeb7c-04d4-4ee6-a291-b32d274af4d3",
+  "title": "Video 6.2: Gom nhóm (phần 2/2)",
+  "duration_seconds": 712,
+  "block_starts": [
+   0,
+   300,
+   600,
+   711
+  ]
+ },
+ {
+  "video_id": "d48dbb26-0736-46ac-be7e-18971edc4327",
+  "title": "Video 6.3: Giảm chiều dữ liệu (phần 1/2)",
+  "duration_seconds": 996,
+  "block_starts": [
+   0,
+   300,
+   600,
+   900,
+   996
+  ]
+ },
+ {
+  "video_id": "bf55fc81-062a-4e51-98d0-ce4997d05e6e",
+  "title": "Video 6.3: Giảm chiều dữ liệu (phần 2/2)",
+  "duration_seconds": 430,
+  "block_starts": [
+   0,
+   300,
+   429
+  ]
+ },
+ {
+  "video_id": "ef76630a-d279-4080-8178-c6a0b0e6b905",
+  "title": "Video 7.0: Giới thiệu học có giám sát",
+  "duration_seconds": 260,
+  "block_starts": [
+   0,
+   259
+  ]
+ },
+ {
+  "video_id": "fdc92c84-ba89-4f52-a12c-e7f307981e3d",
+  "title": "Video 7.10: Tutorial Decision Tree",
+  "duration_seconds": 781,
+  "block_starts": [
+   0,
+   300,
+   600,
+   781
+  ]
+ },
+ {
+  "video_id": "6114fe47-ddaf-401c-9251-badfe1226920",
+  "title": "Video 7.3: Lasso, Ridge, Elastic Net",
+  "duration_seconds": 726,
+  "block_starts": [
+   0,
+   300,
+   600,
+   725
+  ]
+ },
+ {
+  "video_id": "c5046f3b-ce1d-49fb-8c0c-113d1971e31a",
+  "title": "Video 7.6: Các mô hình phân loại khác (phần 1/2)",
+  "duration_seconds": 905,
+  "block_starts": [
+   0,
+   300,
+   600,
+   900,
+   905
+  ]
+ },
+ {
+  "video_id": "7c60d334-f812-4071-87f8-ea2d280b054a",
+  "title": "Video 7.6: Các mô hình phân loại khác (phần 2/2)",
+  "duration_seconds": 691,
+  "block_starts": [
+   0,
+   300,
+   600,
+   691
+  ]
+ },
+ {
+  "video_id": "f50a47db-8d5d-48c9-9b4a-a38d41127ada",
+  "title": "Video 7.7: Tutorial Linear Regression (phần 1/2)",
+  "duration_seconds": 742,
+  "block_starts": [
+   0,
+   300,
+   600,
+   742
+  ]
+ },
+ {
+  "video_id": "05ae4b24-3663-4621-86c3-719ce438d7b3",
+  "title": "Video 7.7: Tutorial Linear Regression (phần 2/2)",
+  "duration_seconds": 607,
+  "block_starts": [
+   0,
+   300,
+   600,
+   607
+  ]
+ },
+ {
+  "video_id": "dcd740aa-5059-4946-a369-03d6b7cc2dc6",
+  "title": "Video 7.8: Tutorial Logistic Regression voi du lieu Linear",
+  "duration_seconds": 823,
+  "block_starts": [
+   0,
+   300,
+   600,
+   823
+  ]
+ },
+ {
+  "video_id": "8233745b-ac8c-4995-8407-adf2642a09b8",
+  "title": "Video 7.9: Tutorial Logistic Regression và Neural Network cho dữ liệu phi tuyến",
+  "duration_seconds": 678,
+  "block_starts": [
+   0,
+   300,
+   600,
+   677
+  ]
+ },
+ {
+  "video_id": "6b0bb83b-5c32-4f59-90f3-63efc04c8cab",
+  "title": "Video 9.1: Tại sao cần phải tinh chỉnh tham số Parameter Tuning",
+  "duration_seconds": 664,
+  "block_starts": [
+   0,
+   300,
+   600,
+   664
+  ]
+ }
+]

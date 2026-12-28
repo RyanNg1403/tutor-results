@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the transcripts’ conversational lecture style: it walks through a concrete example, explains a term as it goes, and uses audience-facing phrases like “right?” and “picture it,” much like the lecturer’s repeated examples and explanatory asides.",
+ "winner": "B",
+ "first": "A",
+ "usage": {
+  "input_tokens": 8966,
+  "input_tokens_details": {
+   "cache_write_tokens": 8963,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8963
+   }
+  },
+  "output_tokens": 320,
+  "output_tokens_details": {
+   "reasoning_tokens": 252
+  },
+  "total_tokens": 9286
+ }
+}

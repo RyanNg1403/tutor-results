@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely echoes the lecturer’s habit of introducing the concept, then walking through a concrete example and explaining what the 1 and 0 positions mean. Its “Rồi… Thì…” transitions also match the transcripts’ spoken teaching style more than B’s opening framing.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 5694,
+  "input_tokens_details": {
+   "cache_write_tokens": 5691,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5691
+   }
+  },
+  "output_tokens": 578,
+  "output_tokens_details": {
+   "reasoning_tokens": 506
+  },
+  "total_tokens": 6272
+ }
+}

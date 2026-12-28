@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer: it uses the lecturer’s recurring “Rồi” transitions, addresses the audience directly, and walks through a repeated example step by step before recapping the contrast. A is clear, but its polished, standalone explanation and extra alternative sentence feel less like the lecturer’s pattern.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 11190,
+  "input_tokens_details": {
+   "cache_write_tokens": 11187,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 11187
+   }
+  },
+  "output_tokens": 449,
+  "output_tokens_details": {
+   "reasoning_tokens": 374
+  },
+  "total_tokens": 11639
+ }
+}

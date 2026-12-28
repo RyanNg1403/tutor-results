@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, đầu tiên chúng ta phân biệt một cái feature với một cái feature map ha. Feature, hay còn gọi là đặc trưng, nghĩa là cái kiểu mẫu mà filter đang tìm trong ảnh, ví dụ như một cạnh dọc, một góc, hay một vùng sáng tối nào đó. Còn feature map, tức là bản đồ đặc trưng, là cái kết quả mình nhận được sau khi cho filter trượt qua ảnh và tính toán ở từng vị trí. Rồi, nói nôm na thì feature là “cái gì đang được tìm”, còn feature map là “tìm thấy nó ở đâu và mạnh tới mức nào”. Rồi, chúng ta thử nhìn trường hợp một filter trước. Filter này có các trọng số của mình, nó quét qua ảnh, ở vị trí nào gặp mẫu mà nó nhận ra thì giá trị đầu ra ở vị trí đó sẽ lớn hơn. Ghép tất cả các giá trị đầu ra theo các vị trí lại, chúng ta có một feature map. Lưu ý là feature map không phải chính cái cạnh hay cái góc; nó là một cái bản đồ các phản hồi về cạnh hay góc đó trên ảnh. Rồi, nếu dùng nhiều filter thì sao? Thì mỗi filter thường học cách phản hồi với một kiểu feature khác nhau. Một filter có thể nhạy với cạnh dọc, filter khác nhạy với cạnh ngang, một filter khác nữa nhận ra kết cấu, chẳng hạn. Mỗi filter quét qua cùng một đầu vào và tạo ra một feature map riêng. Rồi, các feature map này được xếp chồng theo chiều kênh, thành đầu ra của convolution; ví dụ mình dùng ba filter thì thường có ba feature map, tức là ba kênh đầu ra. Như vậy, nhiều filter không có nghĩa là một feature map lớn duy nhất; chúng ta có nhiều bản đồ, mỗi bản đồ cho biết phản hồi của một filter. Rồi, có một chỗ dễ lẫn: đôi khi người ta nói “feature” để chỉ luôn thông tin được biểu diễn trong các feature map. Nhưng để phân biệt cho rõ, nhớ rằng filter phát hiện feature, còn feature map ghi lại vị trí và mức độ phát hiện đó.",
+ "words": 370,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "terminology",
+    "limit": 3
+   },
+   "returned": 3
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1468,
+   "input_tokens_details": {
+    "cache_write_tokens": 127,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 127
+    }
+   },
+   "output_tokens": 32,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1500
+  },
+  {
+   "input_tokens": 1791,
+   "input_tokens_details": {
+    "cache_write_tokens": 323,
+    "cached_tokens": 1465,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 323
+    }
+   },
+   "output_tokens": 626,
+   "output_tokens_details": {
+    "reasoning_tokens": 165
+   },
+   "total_tokens": 2417
+  }
+ ]
+}

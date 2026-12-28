@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, ở đây mình đang giả định cái đầu ra y thay đổi theo cái đầu vào x theo một đường cong bậc ba, tức là quan hệ giữa x với y không còn là đường thẳng nữa, đúng không? Vậy hồi quy tuyến tính làm sao mô tả được? Đầu tiên, mình lấy cái feature x ban đầu, rồi từ nó tạo thêm các feature mới: x bình phương và x mũ ba. Ví dụ x là số giờ học thì mình có giờ học, giờ học bình phương, giờ học mũ ba trong ba cột khác nhau. Tiếp theo, mình đưa các cột đó vào mô hình, và mô hình học một công thức dạng y bằng beta không cộng beta một nhân x, cộng beta hai nhân x bình phương, cộng beta ba nhân x mũ ba. Đó, nhìn theo x thì đường dự đoán cong; nhưng nhìn theo các hệ số beta thì mô hình vẫn tuyến tính, tức là tuyến tính theo tham số chứ không nhất thiết tuyến tính theo dữ liệu đầu vào. Feature engineering ở đây chính là biến đổi đầu vào để cái mô hình có thêm thông tin cần thiết. Cuối cùng, mình fit các hệ số từ dữ liệu rồi dùng công thức để dự đoán. Như vậy thì hồi quy tuyến tính không tự biến thành mô hình khác; mình mở rộng các feature để nó biểu diễn được quan hệ bậc ba đó, còn độ cong cụ thể thì dữ liệu sẽ quyết định qua các hệ số đã học.",
+ "words": 263,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1600,
+   "input_tokens_details": {
+    "cache_write_tokens": 142,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 142
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1635
+  },
+  {
+   "input_tokens": 2237,
+   "input_tokens_details": {
+    "cache_write_tokens": 637,
+    "cached_tokens": 1597,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 637
+    }
+   },
+   "output_tokens": 949,
+   "output_tokens_details": {
+    "reasoning_tokens": 632
+   },
+   "total_tokens": 3186
+  }
+ ]
+}

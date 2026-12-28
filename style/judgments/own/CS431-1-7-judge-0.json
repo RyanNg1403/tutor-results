@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely matches the lecturer’s repeated, step-by-step explanations: it distinguishes training, storage, and deployment costs, restates the key contrast, and ends with a recap. B is more compact and conversational.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 7935,
+  "input_tokens_details": {
+   "cache_write_tokens": 7932,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 7932
+   }
+  },
+  "output_tokens": 576,
+  "output_tokens_details": {
+   "reasoning_tokens": 516
+  },
+  "total_tokens": 8511
+ }
+}

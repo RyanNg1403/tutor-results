@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer: it uses the lecturer’s recurring “Rồi” transitions, addresses the audience with “chúng ta,” and expands points through repetition and clarification (“Nghĩa là sao? Tức là…”).",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 8160,
+  "input_tokens_details": {
+   "cache_write_tokens": 8157,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8157
+   }
+  },
+  "output_tokens": 249,
+  "output_tokens_details": {
+   "reasoning_tokens": 186
+  },
+  "total_tokens": 8409
+ }
+}

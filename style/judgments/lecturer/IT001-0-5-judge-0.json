@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely matches the lecturer’s conversational, repetitive walkthrough: it steps through splitting digits with phrases like “nè” and “đúng chưa?” and pauses to state the x = 0 return case, much like Transcript 3. B is more neatly structured and adds side explanations and caveats not reflected in the lecturer’s examples.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 10841,
+  "input_tokens_details": {
+   "cache_write_tokens": 10838,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 10838
+   }
+  },
+  "output_tokens": 256,
+  "output_tokens_details": {
+   "reasoning_tokens": 171
+  },
+  "total_tokens": 11097
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, hôm nay mình sẽ làm rõ contextual embedding là gì, rồi tại sao biểu diễn một từ lại cần nhìn vào ngữ cảnh xung quanh, ha. Contextual embedding, tức là biểu diễn từ phụ thuộc vào ngữ cảnh, là một vector mà mô hình tạo ra cho từ dựa trên những từ đứng trước, đứng sau nó. Rồi, các bạn thử nghĩ đến từ “bank” trong tiếng Anh. “I deposited money at the bank” thì bank là ngân hàng; còn “sat on the river bank” thì là bờ sông. Nếu chúng ta dùng một cái biểu diễn cố định cho bank, hai câu này sẽ nhận cùng một vector, như vậy mô hình khó biết đang nói nghĩa nào. Rồi, với contextual embedding, mô hình đọc cả câu, chú ý đến các từ liên quan, rồi tạo biểu diễn khác nhau cho bank trong từng câu. Cái quá trình chú ý đó thường dùng self-attention, tức là cơ chế giúp mỗi từ cân nhắc các từ khác trong câu. Tại sao việc này quan trọng? Vì nghĩa của từ không phải lúc nào cũng nằm riêng trong bản thân từ; ngữ cảnh còn giúp mô hình nhận ra vai trò ngữ pháp và ý định của câu nữa. Rồi, tóm lại, cùng một từ, nhưng đặt trong ngữ cảnh khác nhau thì vector của mình cũng có thể khác nhau.",
+ "words": 231,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1467,
+   "input_tokens_details": {
+    "cache_write_tokens": 126,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 126
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1502
+  },
+  {
+   "input_tokens": 2096,
+   "input_tokens_details": {
+    "cache_write_tokens": 629,
+    "cached_tokens": 1464,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 629
+    }
+   },
+   "output_tokens": 550,
+   "output_tokens_details": {
+    "reasoning_tokens": 258
+   },
+   "total_tokens": 2646
+  }
+ ]
+}

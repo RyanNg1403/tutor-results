@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer to the lecturer’s repeated, step-by-step contrast: it explains that prompting changes the input without updating weights, then describes fine-tuning and explicitly notes that only part of the parameters may be updated, as in the transcript’s adapter discussion. Its “Rồi” and “nói chính xác hơn” also echo the lecturer’s verbal transitions and clarifications.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 7820,
+  "input_tokens_details": {
+   "cache_write_tokens": 7817,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 7817
+   }
+  },
+  "output_tokens": 588,
+  "output_tokens_details": {
+   "reasoning_tokens": 496
+  },
+  "total_tokens": 8408
+ }
+}

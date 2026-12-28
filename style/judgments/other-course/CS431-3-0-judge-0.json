@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely matches the lecturer’s step-by-step, repetitive delivery: it uses cues like “Rồi” and “Lưu ý,” then restates what each operation does, much like the transcripts’ repeated explanations and clarifications.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 8671,
+  "input_tokens_details": {
+   "cache_write_tokens": 8668,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8668
+   }
+  },
+  "output_tokens": 694,
+  "output_tokens_details": {
+   "reasoning_tokens": 630
+  },
+  "total_tokens": 9365
+ }
+}

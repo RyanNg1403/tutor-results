@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, ở đây mình lưu ý một cái điểm: positional embedding dạng sin thì hỗ trợ tính ra vị trí cho những chuỗi dài hơn, tức là mình không cần học sẵn một cái vector riêng cho từng vị trí. Nhưng điều đó không có nghĩa là mô hình tự nhiên xử lý chuỗi dài thật tốt nha. Cái embedding sin là cố định, nó không được cập nhật theo dữ liệu train, nên nó không thể tự điều chỉnh cách biểu diễn vị trí cho phù hợp với bài toán của mình. Với lại, đây là cách biểu diễn vị trí tuyệt đối, tức là nó cho biết token đang ở vị trí nào, chứ không trực tiếp nói hai token cách nhau bao xa. Mô hình phải tự học mối quan hệ đó từ những cái mẫu trong dữ liệu. Rồi, thêm một ý nữa, mỗi thành phần sin hoặc cos thì có tính tuần hoàn; ở những vị trí xa, một số thành phần có thể có giá trị gần nhau. Không phải toàn bộ vector nhất thiết lặp lại y hệt, nhưng đây vẫn là điểm mình cần để ý. Như vậy thì dù công thức tính được cho chuỗi dài, nếu lúc train chỉ thấy chuỗi ngắn, khả năng khái quát sang chuỗi dài vẫn có thể hạn chế, đúng không?",
+ "words": 226,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "emphasis",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1586,
+   "input_tokens_details": {
+    "cache_write_tokens": 128,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 128
+    }
+   },
+   "output_tokens": 110,
+   "output_tokens_details": {
+    "reasoning_tokens": 76
+   },
+   "total_tokens": 1696
+  },
+  {
+   "input_tokens": 2327,
+   "input_tokens_details": {
+    "cache_write_tokens": 741,
+    "cached_tokens": 1583,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 741
+    }
+   },
+   "output_tokens": 664,
+   "output_tokens_details": {
+    "reasoning_tokens": 390
+   },
+   "total_tokens": 2991
+  }
+ ]
+}

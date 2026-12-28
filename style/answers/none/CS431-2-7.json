@@ -1,0 +1,23 @@
+{
+ "text": "Rồi, với KNN thì mình hình dung thế này nhé: khi có một feature mới, tức là một mẫu mới chưa biết nhãn, mình đem nó so với các mẫu đã có nhãn trong dữ liệu. Trước hết chọn cách đo khoảng cách, thường gặp là Euclid, rồi tính xem mẫu mới gần những mẫu nào nhất. À, nhưng trước khi đo thì nhớ để ý thang đo các feature nha; nếu một feature có giá trị rất lớn còn feature khác rất nhỏ, mình nên chuẩn hóa dữ liệu, không thì khoảng cách có thể bị lệch. Tiếp theo, mình chọn k, tức là số láng giềng gần nhất sẽ hỏi ý kiến. Ví dụ chọn k bằng năm, thì lấy năm mẫu gần nhất, xem mỗi mẫu thuộc lớp nào rồi cho chúng bỏ phiếu. Lớp nào có nhiều phiếu nhất thì mình gán lớp đó cho mẫu mới. Nói đơn giản là gần ai thì nghe ý kiến của người đó, mà nghe một nhóm gần nhất. Nếu hai lớp hòa phiếu thì có thể chọn k lẻ, hoặc xét khoảng cách để mẫu gần hơn có trọng số lớn hơn. Càng gần thì tiếng nói càng nặng ký. Cuối cùng, mình nhớ thử vài giá trị k để chọn mức phù hợp, vì k quá nhỏ dễ nhiễu, còn k quá lớn có thể làm mờ ranh giới giữa các lớp.",
+ "words": 235,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 172,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 382,
+   "output_tokens_details": {
+    "reasoning_tokens": 85
+   },
+   "total_tokens": 554
+  }
+ ]
+}

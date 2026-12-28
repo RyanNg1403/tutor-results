@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely follows the lecturer’s pattern of introducing the idea, walking through the steps with a concrete example, and ending with a “Như vậy” recap. Its repeated transitions such as “Rồi” and “Như vậy thì” also echo the transcripts’ conversational, recap-heavy delivery.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 8400,
+  "input_tokens_details": {
+   "cache_write_tokens": 8397,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8397
+   }
+  },
+  "output_tokens": 522,
+  "output_tokens_details": {
+   "reasoning_tokens": 445
+  },
+  "total_tokens": 8922
+ }
+}

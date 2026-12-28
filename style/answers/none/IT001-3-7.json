@@ -1,0 +1,23 @@
+{
+ "text": "Ừm, các em hình dung con trỏ giống như một mảnh giấy ghi địa chỉ nhà vậy. Mình muốn ghi dữ liệu vào một địa chỉ thì trước hết phải chắc chắn địa chỉ đó có thật, có căn nhà ở đó, và mình được phép vào. Chứ nếu con trỏ chưa được gán địa chỉ nào, hoặc đang chứa một địa chỉ linh tinh, mà mình viết qua nó, thì chương trình đang cố ghi vào một chỗ mình không biết là chỗ nào. Có khi chương trình bị dừng ngay, có khi lại ghi đè lên dữ liệu của biến khác, làm kết quả sai rất khó tìm. Đây là hành vi không xác định, tức là mình không thể đoán chắc chương trình sẽ làm gì. Ví dụ trong C, viết `*p = 10` nghĩa là đi tới địa chỉ mà `p` đang giữ rồi ghi số 10 vào đó. Nếu `p` chưa được khởi tạo thì địa chỉ ấy có thể là rác. Nếu `p` là con trỏ null thì nó cũng không trỏ tới vùng nhớ hợp lệ để mình ghi. Vậy nên, trước khi dùng con trỏ, việc đầu tiên là khởi tạo nó một cách rõ ràng, chẳng hạn cho nó trỏ tới một biến còn đang tồn tại, hoặc cấp phát vùng nhớ phù hợp. Sau đó phải kiểm tra việc cấp phát có thành công không; nếu con trỏ vẫn là null thì đừng truy cập. Rồi mình cũng cần để ý vùng nhớ đó còn sống hay không, có bị giải phóng rồi không, kích thước có đủ để ghi không, kiểu dữ liệu có phù hợp không. À, chỗ này hay nhầm nhé: giải phóng vùng nhớ xong thì con trỏ có thể vẫn giữ địa chỉ cũ, nhưng địa chỉ đó không còn được dùng nữa. Đừng thấy con trỏ khác null là kết luận nó an toàn. Nói gọn lại, trước khi đọc hay ghi qua con trỏ, hãy xác nhận nó trỏ đến vùng nhớ hợp lệ, còn tồn tại, đủ chỗ và mình có quyền truy cập. Cẩn thận bước đó thì tránh được rất nhiều lỗi khó chịu.",
+ "words": 364,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 175,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 581,
+   "output_tokens_details": {
+    "reasoning_tokens": 118
+   },
+   "total_tokens": 756
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "text": "Rồi, hôm nay mình nói về mã giả nhé. Mã giả, hiểu đơn giản, là cách mình mô tả các bước giải một bài toán bằng ngôn ngữ gần với lời nói, nhưng vẫn có trật tự giống như một chương trình. Ví dụ, mình muốn tính tổng hai số thì có thể viết: nhập hai số, cộng chúng lại, rồi in kết quả. Đấy là mã giả, người đọc nhìn vào hiểu chương trình định làm gì, dù cách viết không nhất thiết theo quy tắc của một ngôn ngữ cụ thể. À, nói “không theo quy tắc” không có nghĩa là viết lung tung nha; mình vẫn cần trình bày rõ bước nào làm trước, điều kiện nào kiểm tra, vòng lặp chạy ra sao. Còn mã của một ngôn ngữ lập trình, chẳng hạn Python hay C++, thì phải tuân thủ cú pháp của chính ngôn ngữ đó. Thiếu dấu ngoặc, viết sai từ khóa, đặt dấu hai chấm không đúng chỗ, chương trình có thể báo lỗi và không chạy được. Mã giả thì thường không thể đem thẳng vào máy để chạy; mục đích chính của nó là giúp mình suy nghĩ, trao đổi và thiết kế thuật toán trước. Nói gọn lại, mã giả tập trung vào ý tưởng và các bước giải, còn mã chương trình phải diễn đạt những bước ấy theo đúng cú pháp máy tính yêu cầu. Hai cái có thể trông giống nhau, nhưng mức độ bắt buộc tuân thủ cú pháp thì khác hẳn.",
+ "words": 256,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 177,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 441,
+   "output_tokens_details": {
+    "reasoning_tokens": 109
+   },
+   "total_tokens": 618
+  }
+ ]
+}

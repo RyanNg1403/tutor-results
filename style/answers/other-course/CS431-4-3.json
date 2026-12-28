@@ -1,0 +1,23 @@
+{
+ "text": "Rồi thì mình tách hai cái này ra nha. 300D tức là mỗi từ được biểu diễn bằng một vector có 300 chiều, chứ không phải 300 từ. Ví dụ từ “mèo” thì ứng với 300 con số trong không gian biểu diễn. Còn “một triệu” thường nói về số lượng từ trong vốn từ của mô hình. Tức là chúng ta hình dung cái ma trận embedding có kích thước một triệu nhân 300, nên có khoảng 300 triệu giá trị số. Lưu ý, mỗi từ lấy một hàng, và các chiều này được học từ ngữ cảnh, không có nhãn cố định.",
+ "words": 104,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 1587,
+   "input_tokens_details": {
+    "cache_write_tokens": 129,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 129
+    }
+   },
+   "output_tokens": 1235,
+   "output_tokens_details": {
+    "reasoning_tokens": 1092
+   },
+   "total_tokens": 2822
+  }
+ ]
+}

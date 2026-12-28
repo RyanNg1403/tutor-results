@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, ở đây mình cần lưu ý một cái điểm là Grid Search thì nó phân bổ số lần thử đồng đều theo cái lưới giá trị mình đưa vào, chứ nó không biết siêu tham số nào quan trọng hơn, ha. Tức là mình chọn sẵn các giá trị cho từng siêu tham số, rồi Grid Search thử tất cả các tổ hợp của chúng. Ví dụ như mình có learning rate với max depth, mỗi cái có mười giá trị, thì tổng cộng có một trăm tổ hợp cần thử. Nhưng mà không có nghĩa là mỗi cái siêu tham số đều đáng được quan tâm như nhau, đúng không? Có khi mô hình nhạy với learning rate, còn max depth trong cái khoảng mình chọn thì thay đổi không ảnh hưởng mấy. Grid Search vẫn thử hết các giá trị max depth đó, vẫn tốn thời gian như thường. Đó là chỗ hơi lãng phí, nhất là khi mình có nhiều siêu tham số, vì số tổ hợp tăng rất nhanh. Và mình cũng lưu ý thêm, số giá trị mình chọn cho mỗi siêu tham số là do mình quyết định trước; Grid Search không tự nhìn kết quả rồi chuyển thêm lượt thử sang cái nào có vẻ quan trọng. Nếu phạm vi chọn chưa phù hợp thì nó cũng không tìm ra được cái tốt nằm ngoài phạm vi đó. Như vậy thì Grid Search có cái lợi là thử có hệ thống, nhưng số lượt thử được chia theo lưới đã định, không theo mức độ quan trọng thực tế của từng siêu tham số.",
+ "words": 272,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "way_of_explaining",
+    "limit": 3
+   },
+   "returned": 3
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1584,
+   "input_tokens_details": {
+    "cache_write_tokens": 126,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 126
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1619
+  },
+  {
+   "input_tokens": 1975,
+   "input_tokens_details": {
+    "cache_write_tokens": 391,
+    "cached_tokens": 1581,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 391
+    }
+   },
+   "output_tokens": 748,
+   "output_tokens_details": {
+    "reasoning_tokens": 422
+   },
+   "total_tokens": 2723
+  }
+ ]
+}

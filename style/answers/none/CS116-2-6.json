@@ -1,0 +1,23 @@
+{
+ "text": "Các em để ý nhé, khi xây dựng mô hình, mình hay nghĩ rằng loss dùng lúc huấn luyện phải giống hệt độ đo dùng lúc đánh giá. Nhưng không, không nhất thiết như vậy. Hai cái này có vai trò khác nhau. Loss là thứ mô hình nhìn vào để biết mình cần điều chỉnh tham số theo hướng nào; độ đo đánh giá thì giúp mình trả lời câu hỏi mô hình làm tốt đến đâu theo mục tiêu của bài toán. Nói dễ hiểu là loss giống như tín hiệu chỉ đường trong lúc học, còn metric là thước đo kết quả cuối cùng. Mà tín hiệu chỉ đường không phải lúc nào cũng cần giống cái thước mình dùng để chấm.\n\nVí dụ, bài toán phân loại thì mình thường dùng cross-entropy làm loss. Nó phạt dự đoán sai dựa trên xác suất mô hình gán cho từng lớp, và có tính chất thuận tiện để tối ưu bằng gradient. Nhưng lúc báo cáo kết quả, mình có thể quan tâm accuracy, F1, precision hay recall. Mấy độ đo đó sát với điều người dùng cần hơn, nhưng nhiều cái lại không trơn, hoặc không dễ lấy đạo hàm trực tiếp để tối ưu. Chẳng hạn accuracy chỉ đổi khi nhãn dự đoán đổi, nên nếu đưa thẳng vào quá trình huấn luyện thì gradient không cung cấp được tín hiệu hữu ích. Vì vậy ta dùng một loss dễ tối ưu làm đại diện, rồi dùng metric phù hợp để đánh giá.\n\nTuy nhiên, chỗ này cần cẩn thận: loss và metric khác nhau thì có thể dẫn mô hình đến những ưu tiên khác nhau. Nếu dữ liệu mất cân bằng lớp, accuracy cao chưa chắc đã tốt; mô hình đoán gần hết là lớp phổ biến vẫn có thể đạt điểm nhìn khá đẹp, nhưng lại bỏ sót lớp hiếm. Khi ấy mình nên nhìn thêm recall, F1, hoặc metric đúng với mục tiêu thực tế. Rồi còn ngưỡng phân loại nữa nhé: loss có thể huấn luyện mô hình dự đoán xác suất, nhưng metric như F1 thay đổi theo ngưỡng mình chọn. Cho nên không phải cứ huấn luyện xong là lấy một ngưỡng mặc định rồi kết luận.\n\nVậy khi chọn, các em hỏi hai câu: trong lúc học, loss có tối ưu được và có tạo tín hiệu ổn định không; còn khi đánh giá, metric có phản ánh đúng điều mình thật sự quan tâm không? Sau đó theo dõi cả loss lẫn metric trên tập validation, xem chúng có đi cùng nhau không. Nếu loss giảm mà metric đứng yên hoặc tệ đi, mình cần kiểm tra dữ liệu, cách đặt ngưỡng, mục tiêu tối ưu, chứ đừng vội kết luận mô hình đang tốt lên chỉ vì loss đẹp hơn.",
+ "words": 474,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 177,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 688,
+   "output_tokens_details": {
+    "reasoning_tokens": 102
+   },
+   "total_tokens": 865
+  }
+ ]
+}

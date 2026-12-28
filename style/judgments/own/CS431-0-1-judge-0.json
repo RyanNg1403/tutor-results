@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely echoes the lecturer’s conversational scaffolding: it poses a simple contrast, walks through a concrete example, uses a spoken check-in (“đúng không”), and restates the distinction for emphasis, much like the lecturer’s repeated explanatory transitions and examples.",
+ "winner": "B",
+ "first": "A",
+ "usage": {
+  "input_tokens": 11279,
+  "input_tokens_details": {
+   "cache_write_tokens": 11276,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 11276
+   }
+  },
+  "output_tokens": 1187,
+  "output_tokens_details": {
+   "reasoning_tokens": 1118
+  },
+  "total_tokens": 12466
+ }
+}

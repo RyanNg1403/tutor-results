@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, đầu tiên chúng ta hiểu list comprehension, tức là cách viết gọn một cái vòng lặp để tạo ra một cái danh sách mới. Bình thường mình tạo danh sách rỗng, rồi duyệt từng phần tử, xử lý nó rồi thêm vào. Còn ở đây, mình gộp các bước đó vào một dòng: [x * 2 for x in numbers]. Ví dụ, từ danh sách số, dòng này tạo danh sách mới mà mỗi số được nhân đôi. Rồi, nếu chỉ muốn lấy số chẵn, chúng ta thêm if x % 2 == 0 ở cuối. Nghĩa là sao? Vừa duyệt, vừa biến đổi, có thể vừa lọc nữa. Như vậy code ngắn hơn, đỡ phải viết append nhiều lần. Lưu ý là logic dài quá thì dùng for bình thường sẽ dễ đọc hơn, ha.",
+ "words": 137,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "way_of_explaining",
+    "limit": 3
+   },
+   "returned": 3
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1464,
+   "input_tokens_details": {
+    "cache_write_tokens": 123,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 123
+    }
+   },
+   "output_tokens": 125,
+   "output_tokens_details": {
+    "reasoning_tokens": 88
+   },
+   "total_tokens": 1589
+  },
+  {
+   "input_tokens": 1970,
+   "input_tokens_details": {
+    "cache_write_tokens": 506,
+    "cached_tokens": 1461,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 506
+    }
+   },
+   "output_tokens": 827,
+   "output_tokens_details": {
+    "reasoning_tokens": 637
+   },
+   "total_tokens": 2797
+  }
+ ]
+}

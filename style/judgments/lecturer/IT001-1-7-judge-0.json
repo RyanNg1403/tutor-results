@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer: like the lecturer’s goto segment, it explains the label and goto and emphasizes using goto to make a loop, then cautions that the flow is hard to follow. B gives a more concise destination analogy and adds details not present in the transcripts.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 6729,
+  "input_tokens_details": {
+   "cache_write_tokens": 6726,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 6726
+   }
+  },
+  "output_tokens": 296,
+  "output_tokens_details": {
+   "reasoning_tokens": 226
+  },
+  "total_tokens": 7025
+ }
+}

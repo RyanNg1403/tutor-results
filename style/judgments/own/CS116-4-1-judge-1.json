@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s habit of walking through a procedure with “Rồi,” checking understanding with “đúng không?”, and pairing technical terms with brief explanations, as in the transcripts. It also uses a concrete five-fold example and a caveat, while A’s “các em… cô” framing is unlike the lecturer’s usual “mình/chúng ta” voice.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 11409,
+  "input_tokens_details": {
+   "cache_write_tokens": 11406,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 11406
+   }
+  },
+  "output_tokens": 714,
+  "output_tokens_details": {
+   "reasoning_tokens": 619
+  },
+  "total_tokens": 12123
+ }
+}

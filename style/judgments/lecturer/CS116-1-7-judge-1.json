@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer: like the lecturer, it repeatedly frames the explanation as “we will” take two solutions, then walks through a visual model-and-noise example and explains the effect of each step. A gives a more compact checklist of techniques and caveats.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 8118,
+  "input_tokens_details": {
+   "cache_write_tokens": 8115,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8115
+   }
+  },
+  "output_tokens": 255,
+  "output_tokens_details": {
+   "reasoning_tokens": 186
+  },
+  "total_tokens": 8373
+ }
+}

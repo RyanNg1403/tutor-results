@@ -1,0 +1,23 @@
+{
+ "text": "Các em hình dung thế này nhé: mình có một đầu vào, gọi là x, đưa qua một vài lớp để biến đổi, thì phần đó tạo ra một đầu ra, thường mình ký hiệu là F của x. Với kết nối residual, mình không chỉ lấy riêng F của x đâu, mà còn lấy chính đầu vào x, cộng thẳng vào đầu ra đó. Thành kết quả là F của x cộng x. Nói lại cho rõ: đầu vào được “đi tắt” qua các lớp, rồi gặp đầu ra của phép biến đổi ở cuối để cộng lại. Nếu kích thước hai phần chưa khớp thì cần điều chỉnh, chẳng hạn dùng một phép chiếu, để cộng được.\n\nVì sao cách này hữu ích khi mạng sâu? Khi mạng có rất nhiều lớp, tín hiệu và gradient đôi khi khó truyền ngược về những lớp đầu; việc học cũng có thể trở nên khó hơn. Đường tắt cho phép thông tin đi qua dễ hơn, nên gradient có thêm con đường để lan truyền. Với lại, các lớp không nhất thiết phải học lại toàn bộ ánh xạ từ đầu vào đến đầu ra; chúng có thể học phần cần thay đổi thêm, tức phần residual F của x. Nếu biến đổi chưa giúp ích, mạng vẫn có thể giữ lại x gần như nguyên vẹn. Nhờ vậy, mình thường huấn luyện mạng sâu ổn định, hiệu quả hơn—chứ không phải cứ thêm lớp là tự động tốt lên nhé.",
+ "words": 251,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 173,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 399,
+   "output_tokens_details": {
+    "reasoning_tokens": 88
+   },
+   "total_tokens": 572
+  }
+ ]
+}

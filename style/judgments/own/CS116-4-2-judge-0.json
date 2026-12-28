@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely echoes the lecturer’s step-by-step clarification: it defines the service, pauses to correct a possible misunderstanding about retraining, then contrasts when predictions are made and weighs tradeoffs before ending with “tùy bài toán,” like the lecturer’s conditional wrap-ups.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 11022,
+  "input_tokens_details": {
+   "cache_write_tokens": 11019,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 11019
+   }
+  },
+  "output_tokens": 964,
+  "output_tokens_details": {
+   "reasoning_tokens": 892
+  },
+  "total_tokens": 11986
+ }
+}

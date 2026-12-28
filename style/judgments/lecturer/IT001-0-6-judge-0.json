@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely follows the lecturer’s informal, step-by-step style, using “mình thấy” and walking through enum names and default values in sequence. B is more polished and adds a general readability analogy and advice that aren’t characteristic of the transcript’s enum explanation.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 10665,
+  "input_tokens_details": {
+   "cache_write_tokens": 10662,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 10662
+   }
+  },
+  "output_tokens": 275,
+  "output_tokens_details": {
+   "reasoning_tokens": 204
+  },
+  "total_tokens": 10940
+ }
+}

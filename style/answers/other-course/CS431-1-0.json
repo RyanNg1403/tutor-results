@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, hôm nay mình cùng nhìn vào câu hỏi là vì sao cái kiến trúc xử lý tuần tự, ví dụ như RNN, lại gặp khó khi phải học cái mối liên hệ giữa hai từ cách nhau rất xa trong câu, đúng không? Đầu tiên, mình nhắc lại cách nó đọc câu đã. Với kiến trúc tuần tự thì mô hình đi từ trái sang phải, đọc từng từ một, và ở mỗi bước nó cập nhật cái trạng thái ẩn, tức là cái thông tin nó đang giữ về những từ đã đọc trước đó. Nghe thì có vẻ hợp lý, vì từ sau có thể dựa vào từ trước. Nhưng mà, chỗ khó nằm ở đây: cái trạng thái ẩn đó phải liên tục mang theo thông tin qua rất nhiều bước, và mỗi lần cập nhật thì thông tin cũ có thể bị làm yếu đi, hoặc bị trộn với thông tin mới. Ví dụ như câu “Tôi sinh ra ở Pháp, lớn lên ở đó, và nói tiếng Pháp rất trôi chảy”. Mô hình đọc đến “tiếng” thì muốn hiểu từ “Pháp” ở trước liên quan thế nào, nhưng ở giữa đã có nhiều từ khác đi qua rồi. Nếu cái thông tin về “Pháp” không còn được giữ tốt trong trạng thái ẩn, thì mô hình sẽ khó nối được hai chỗ đó với nhau. Mà đây chưa phải là nguyên nhân sâu nhất nha, nguyên nhân quan trọng là hiện tượng tiêu biến gradient, tiếng Anh là vanishing gradient. Khi train RNN, mô hình dùng lan truyền ngược qua thời gian để điều chỉnh các cái trọng số, và cái tín hiệu lỗi phải đi ngược từ những bước cuối về những bước đầu. Cứ hình dung tín hiệu đó đi qua từng bước tuần tự; ở mỗi bước nó lại nhân với một hệ số. Nếu nhiều hệ số có độ lớn nhỏ hơn một, thì nhân lặp đi lặp lại sẽ làm cái tín hiệu nhỏ dần, nhỏ dần, đến mức gần như bằng không. Tức là cái từ xuất hiện sớm nhận được tín hiệu học rất yếu, nên mô hình không biết cần điều chỉnh thế nào để giữ thông tin của từ đó cho tới tận cuối câu. Đó thì đây là điểm mấu chốt: không phải mô hình hoàn toàn không thể nhận ra quan hệ xa, mà là việc học quan hệ đó trở nên rất khó vì tín hiệu cập nhật bị suy giảm qua nhiều bước. Cũng có trường hợp ngược lại, gradient tăng quá lớn, gọi là exploding gradient, nhưng với câu hỏi về mối liên hệ xa thì mình đang nhấn mạnh vanishing gradient. Như vậy, kiến trúc tuần tự vừa phải chuyển thông tin qua một chuỗi dài, vừa dễ làm mất tín hiệu học trên đường truyền; vì vậy các từ ở xa nhau khó được liên kết hiệu quả. Rồi, sau này các bạn sẽ thấy những kiến trúc như LSTM, GRU được thiết kế để giữ thông tin quan trọng lâu hơn, chứ không phải chỉ nhồi mọi thứ vào một cái trạng thái rồi hy vọng nó còn nguyên, ha.",
+ "words": 533,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "way_of_explaining",
+    "limit": 3
+   },
+   "returned": 3
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1596,
+   "input_tokens_details": {
+    "cache_write_tokens": 138,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 138
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1631
+  },
+  {
+   "input_tokens": 1987,
+   "input_tokens_details": {
+    "cache_write_tokens": 391,
+    "cached_tokens": 1593,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 391
+    }
+   },
+   "output_tokens": 881,
+   "output_tokens_details": {
+    "reasoning_tokens": 226
+   },
+   "total_tokens": 2868
+  }
+ ]
+}

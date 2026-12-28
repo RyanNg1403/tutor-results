@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, khi chúng ta nhìn vào một cái feature map, tức là bản đồ đặc trưng, và thấy một vùng phát sáng, thì lưu ý là mình chưa thể kết luận ngay rằng nó nhận diện một cái đối tượng chung, chẳng hạn như “đây là con mèo” hay “đây là cái xe”, nha. Rồi, phát sáng ở đây trước hết chỉ có nghĩa là tại vị trí đó, một cái bộ lọc trong mạng phản hồi mạnh với một dạng mẫu nào đó mà nó đã học được. Mẫu đó có thể là một cái biên dọc, một góc, một mảng màu, hay một cái kết cấu lặp lại. Nó cũng có thể là một tổ hợp đặc trưng phức tạp hơn, nhưng vẫn chưa chắc là toàn bộ đối tượng. Chúng ta thử hình dung cái tờ giấy này đi qua trước camera. Nếu bộ lọc đang nhạy với biên theo chiều dọc, thì khi cái biên đó xuất hiện ở một vị trí, vùng tương ứng trên feature map sẽ sáng lên. Rồi, mình đưa một vật khác có cùng biên dọc qua, nó cũng có thể sáng. Như vậy, vùng sáng cho chúng ta biết bộ lọc phản hồi với cái gì ở vùng nhìn cục bộ đó, chứ không tự động nói rằng mạng đã nhận diện đúng một đối tượng hoàn chỉnh. Tại sao mình phải cẩn thận? Vì rất nhiều đối tượng khác nhau có thể cùng chứa một cái cạnh, cùng màu, hoặc cùng kiểu kết cấu; mà một mảng nền thôi đôi khi cũng tạo ra mẫu tương tự. Với các tầng sâu hơn, feature map có thể phản hồi với các cái bộ phận hoặc tổ hợp đặc trưng gắn với đối tượng nhiều hơn, nhưng một mình vùng sáng vẫn chưa đủ để chứng minh ý nghĩa cụ thể của nó. Yếu tố thực sự kích hoạt nó là mức độ khớp giữa mẫu trong vùng tiếp nhận và đặc trưng mà bộ lọc đã học, chẳng hạn như biên, kết cấu, hình dạng nhỏ hay tổ hợp của chúng. Rồi, tóm lại, đừng nhìn màu sáng rồi gán ngay nhãn “đối tượng này”; chúng ta cần hỏi bộ lọc có thể đang phản hồi với cái mẫu nào, và kiểm tra thêm bằng các ví dụ khác.",
+ "words": 389,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "examples_and_analogies",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1485,
+   "input_tokens_details": {
+    "cache_write_tokens": 1482,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 1482
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1520
+  },
+  {
+   "input_tokens": 2192,
+   "input_tokens_details": {
+    "cache_write_tokens": 707,
+    "cached_tokens": 1482,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 707
+    }
+   },
+   "output_tokens": 737,
+   "output_tokens_details": {
+    "reasoning_tokens": 245
+   },
+   "total_tokens": 2929
+  }
+ ]
+}

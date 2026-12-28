@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, các bạn hình dung thế này ha: cái tầng convolution thì lấy các cái kernel quét qua ảnh, kết hợp các giá trị đầu vào để tìm ra những đặc trưng như cạnh, góc, hay hoa văn. Nhưng bản thân phép convolution, nếu xét cùng bias, vẫn là một phép biến đổi tuyến tính, hoặc chính xác hơn là affine. Thì tại sao mình cần đặt cái tầng activation phi tuyến ngay sau nó? Tại vì nếu chúng ta cứ xếp nhiều tầng convolution liên tiếp mà không có activation, thì phép biến đổi này với phép biến đổi kia ghép lại vẫn chỉ tương đương một phép biến đổi tuyến tính lớn hơn thôi. Mạng có nhiều tầng nhìn thì sâu, nhưng về khả năng biểu diễn thì không mạnh hơn bao nhiêu, tức là nó khó học được các cái quan hệ phức tạp trong ảnh. Ví dụ như đặc trưng của một vật không nhất thiết chỉ phụ thuộc vào việc cộng các điểm ảnh theo một quy luật đơn giản; nó có thể phụ thuộc vào cách nhiều cạnh, nhiều vùng kết hợp với nhau. Activation phi tuyến thì giúp mạng học được những quan hệ đó. Rồi, ReLU là gì? ReLU lấy giá trị đầu vào, nếu nhỏ hơn không thì đưa về không, còn nếu lớn hơn không thì giữ nguyên. Tức là mình viết gọn là lấy giá trị lớn hơn giữa không và đầu vào. Ở đây cái ReLU bẻ gãy đường thẳng tại số không, nên nó đưa tính phi tuyến vào giữa các tầng convolution. Vậy ReLU còn giúp huấn luyện như thế nào? Với các giá trị dương, độ dốc của nó bằng một, nghĩa là gradient có thể đi ngược qua tầng này mà không bị co nhỏ như thường gặp với sigmoid ở vùng bị bão hòa. Nhờ vậy việc cập nhật các cái trọng số ở những tầng trước có thể thuận lợi hơn, nhất là khi mạng sâu. ReLU còn tạo ra nhiều đầu ra bằng không, nên các đặc trưng không cần thiết trong một lượt xử lý không nhất thiết phải được kích hoạt; cái này cũng làm tính toán khá đơn giản. Nhưng lưu ý nha, không phải cứ dùng ReLU là mọi vấn đề huấn luyện biến mất. Nếu một neuron liên tục nhận đầu vào âm thì đầu ra bằng không, gradient cũng bằng không, nó có thể gần như ngừng học, mình thường gọi là dead ReLU. Như vậy thì convolution giúp trích xuất đặc trưng, còn activation phi tuyến giúp kết hợp đặc trưng theo cách phong phú hơn; ReLU thì thường giúp gradient truyền thuận lợi, nhưng mình vẫn cần chọn cấu hình mạng phù hợp.",
+ "words": 460,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1589,
+   "input_tokens_details": {
+    "cache_write_tokens": 131,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 131
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1624
+  },
+  {
+   "input_tokens": 2226,
+   "input_tokens_details": {
+    "cache_write_tokens": 637,
+    "cached_tokens": 1586,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 637
+    }
+   },
+   "output_tokens": 1037,
+   "output_tokens_details": {
+    "reasoning_tokens": 480
+   },
+   "total_tokens": 3263
+  }
+ ]
+}

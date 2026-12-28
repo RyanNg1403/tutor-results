@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer to the lecturer’s conversational, step-by-step style: it uses a simple example, rhetorical questions, and explains benefits in everyday terms, much like the transcripts. B is more compressed and list-like.",
+ "winner": "A",
+ "first": "B",
+ "usage": {
+  "input_tokens": 7988,
+  "input_tokens_details": {
+   "cache_write_tokens": 7985,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 7985
+   }
+  },
+  "output_tokens": 267,
+  "output_tokens_details": {
+   "reasoning_tokens": 207
+  },
+  "total_tokens": 8255
+ }
+}

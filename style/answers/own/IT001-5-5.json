@@ -1,0 +1,48 @@
+{
+ "text": "Xin chào các em, mình lấy một cái mảng nhỏ thôi nha, để mình lần theo địa chỉ ô nhớ cho dễ thấy. Giả sử cô có cái mảng số nguyên hai chiều gồm ba hàng, bốn cột, tên là a. Mình giả sử địa chỉ của ô đầu tiên a[0][0] là 1000, mỗi số nguyên chiếm bốn byte. Bây giờ, các em tưởng tượng bộ nhớ là một dãy địa chỉ liên tiếp, mỗi ô dữ liệu nằm ở một địa chỉ cụ thể. a[0][0] ở 1000, a[0][1] ở 1004, a[0][2] ở 1008, a[0][3] ở 1012. Rồi, hết hàng thứ nhất thì hàng kế tiếp nằm ngay sau đó, không phải là mình quay về một chỗ khác nha. Cho nên a[1][0] ở địa chỉ 1016, a[1][1] ở 1020, a[1][2] ở 1024, a[1][3] ở 1028. Thấy chưa, cả hàng thứ nhất nằm liền trước cả hàng thứ hai; rồi hàng thứ hai lại nằm liền trước hàng thứ ba. Cái cách bố trí này gọi là theo hàng, hay row-major, nghĩa là mình lưu lần lượt hết các phần tử của một hàng rồi mới chuyển qua hàng kế tiếp. À, cô nói lại chỗ này một chút: chỉ số hàng thay đổi thì mình đi qua nguyên bốn phần tử của hàng trước, chứ không phải các phần tử cùng cột được đặt cạnh nhau. Vậy nếu các bạn muốn tính địa chỉ a[i][j], thì mình đi qua i hàng, mỗi hàng có bốn phần tử, rồi đi thêm j phần tử trong hàng hiện tại. Nên địa chỉ là 1000 cộng với (i nhân 4 cộng j) nhân 4 byte. Ví dụ a[2][1], mình đi qua tám phần tử, rồi thêm một phần tử nữa, tổng cộng chín phần tử tính từ ô đầu, vậy địa chỉ là 1000 cộng 36, bằng 1036. Lưu ý, đây là cách xếp theo hàng trong C++, nè; nhớ số cột để tính bước nhảy nha. Cô xin chào các bạn.",
+ "words": 330,
+ "reads": [
+  {
+   "args": {
+    "class_code": "IT001",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1345,
+   "input_tokens_details": {
+    "cache_write_tokens": 135,
+    "cached_tokens": 1207,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 135
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1380
+  },
+  {
+   "input_tokens": 2102,
+   "input_tokens_details": {
+    "cache_write_tokens": 757,
+    "cached_tokens": 1342,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 757
+    }
+   },
+   "output_tokens": 701,
+   "output_tokens_details": {
+    "reasoning_tokens": 203
+   },
+   "total_tokens": 2803
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, chúng ta cùng nhìn cái câu hỏi này ha: tại sao bỏ bớt các cái đặc trưng dư thừa hoặc nhiễu thì cái mô hình có thể dự đoán tốt hơn? Trước hết, đặc trưng dư thừa là các cái cột chứa thông tin gần như đã có ở cột khác. Ví dụ như mình có cột chiều dài tính bằng centimet, rồi lại có cột chiều dài tính bằng milimet; hai cái này khác đơn vị thôi, chứ thông tin thì gần như giống nhau. Còn đặc trưng nhiễu là những cái cột không giúp ích cho bài toán, hoặc chỉ tình cờ có vẻ liên quan trong tập dữ liệu mình đang có.\n\nThì các bạn thử nghĩ xem, khi mình đưa quá nhiều cột dư thừa, dư thừa và nhiễu vào, mô hình phải xử lý thêm các cái thông tin không cần thiết. Tại vì sao điều đó lại có thể làm giảm độ chính xác? Tại vì trong dữ liệu huấn luyện, một cột nhiễu đôi khi tình cờ đi cùng với nhãn cần dự đoán. Mô hình thấy cái sự trùng hợp đó thì có thể học theo nó, tưởng rằng đó là một quy luật thật. Nhưng khi gặp dữ liệu mới, cái sự trùng hợp đó không còn nữa, thành ra dự đoán sai. Đó là một con đường dẫn tới overfitting, tức là mô hình làm rất tốt trên dữ liệu train nhưng lại kém trên dữ liệu chưa từng thấy.\n\nRồi, còn nhiều đặc trưng quá thì mô hình cũng có thể học những cái quy luật phức tạp không cần thiết, kiểu như cố nhớ cả những dao động nhỏ, những cái sai số riêng của tập train, thay vì học cái xu hướng chính. Mình bỏ bớt các cột không có ích thì mô hình tập trung hơn vào những đặc trưng thật sự liên quan, và thường tổng quát hóa tốt hơn, tức là dự đoán ổn hơn trên dữ liệu mới. Ngoài ra, mình cũng giảm được độ phức tạp của dữ liệu đầu vào, có thể giúp quá trình train gọn hơn.\n\nNhưng lưu ý nha, không phải cứ giảm thật nhiều đặc trưng là chắc chắn tăng độ chính xác. Nếu mình lỡ bỏ mất một đặc trưng quan trọng thì mô hình lại thiếu thông tin. Cho nên chúng ta cần dựa vào hiểu biết về dữ liệu, hoặc dùng cách đánh giá phù hợp trên dữ liệu validation để kiểm tra. Như vậy thì mục tiêu không phải là giữ ít cột nhất, mà là giữ những cái đặc trưng có ích, loại cái dư thừa, cái nhiễu, để mô hình học đúng tín hiệu hơn.",
+ "words": 455,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "emphasis",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1590,
+   "input_tokens_details": {
+    "cache_write_tokens": 132,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 132
+    }
+   },
+   "output_tokens": 32,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1622
+  },
+  {
+   "input_tokens": 2253,
+   "input_tokens_details": {
+    "cache_write_tokens": 663,
+    "cached_tokens": 1587,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 663
+    }
+   },
+   "output_tokens": 726,
+   "output_tokens_details": {
+    "reasoning_tokens": 146
+   },
+   "total_tokens": 2979
+  }
+ ]
+}

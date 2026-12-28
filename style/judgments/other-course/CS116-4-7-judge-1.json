@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s spoken scaffolding: it uses transitions like “Rồi,” and “Tức là,” rhetorical checks such as “đúng không?”, and explains each point step by step. The transcripts repeatedly use these habits, while A feels more like a neatly packaged checklist.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 10864,
+  "input_tokens_details": {
+   "cache_write_tokens": 10861,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 10861
+   }
+  },
+  "output_tokens": 344,
+  "output_tokens_details": {
+   "reasoning_tokens": 268
+  },
+  "total_tokens": 11208
+ }
+}

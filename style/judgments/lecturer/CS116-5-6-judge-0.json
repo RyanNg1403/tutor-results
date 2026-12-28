@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer: it uses the lecturer’s repeated “thì/đó” framing and walks through a visual example of noisy points shifting the decision boundary, much like the transcripts’ diagram-based explanations. B is more neatly organized and adds advice and examples such as regularization and a confusion matrix that do not reflect the lecturer’s habits in the supplied passages.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 5327,
+  "input_tokens_details": {
+   "cache_write_tokens": 5324,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5324
+   }
+  },
+  "output_tokens": 248,
+  "output_tokens_details": {
+   "reasoning_tokens": 159
+  },
+  "total_tokens": 5575
+ }
+}

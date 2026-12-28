@@ -1,0 +1,23 @@
+{
+ "text": "Ừ, khi dùng Random Search thì mình cần nhớ một điểm rất quan trọng: nó có thể tìm được điểm tối ưu toàn cục, nhưng không có gì bảo đảm là sẽ tìm ra trong một số lần thử hữu hạn. Nói cách khác, mình lấy mẫu ngẫu nhiên trong không gian tham số; nếu tình cờ rơi vào vùng có nghiệm rất tốt thì may mắn, còn vùng đó nhỏ quá thì có thể chạy nhiều lần mà vẫn chưa chạm tới. Mà trong không gian lớn, nhất là có nhiều tham số, chuyện này càng đáng lưu ý, vì các điểm thử bị phân tán ra rộng hơn. Tuy vậy, Random Search thường hiệu quả hơn Grid Search khi chỉ một vài tham số thực sự ảnh hưởng mạnh đến kết quả, bởi nó thử nhiều giá trị khác nhau cho từng tham số thay vì chia lưới cứng nhắc. Mình nên chọn khoảng tìm kiếm hợp lý, dành đủ ngân sách cho số lần thử, rồi theo dõi kết quả tốt nhất qua từng lượt. Cứ tăng số lần lấy mẫu thì xác suất gặp vùng tốt thường tăng, nhưng tăng chậm hay nhanh còn tùy vùng đó lớn đến đâu và cách mình lấy mẫu. Vậy nên đừng hiểu là ngẫu nhiên thì tự động tìm ra tối ưu toàn cục nhé.",
+ "words": 226,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 170,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 407,
+   "output_tokens_details": {
+    "reasoning_tokens": 131
+   },
+   "total_tokens": 577
+  }
+ ]
+}

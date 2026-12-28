@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, ở đây mình nhìn một feature map thì trước hết mình nhớ là nó cho thấy mức độ kích hoạt của một kênh, tại từng vị trí trong ảnh, chứ nó không tự nói bằng lời rằng “tôi đang thấy cái mèo” hay “tôi đang thấy cái xe”, ha. Vùng nào sáng thì tức là phép tính của kênh đó cho ra mức phản hồi cao tại vùng ấy. Nhưng từ phản hồi cao mà kết luận ngay nó nhận diện một đối tượng chung thì mình nhảy cóc một bước rồi, các bạn. Tại vì một vùng sáng có thể xuất hiện do cái chi tiết cụ thể nằm trong vùng tiếp nhận của bộ lọc, tức là receptive field, chứ không phải vì cả đối tượng đã được nhận diện.\n\nVí dụ như chúng ta thấy một kênh sáng lên ở chỗ có cái mèo. Mình khoan nói kênh này nhận diện mèo nha. Có thể nó đang phản hồi với một cái cạnh cong, một hướng đường viền, một mảng tương phản sáng-tối, hoặc cái texture lông có vằn. Mấy đặc trưng đó xuất hiện trên con mèo thì kênh sáng; mà, ờ, nếu một cái áo có họa tiết vằn giống vậy thì nó cũng có thể sáng lên. Thành ra yếu tố thực sự kích hoạt nó có khi là một mẫu hình nhỏ, chẳng hạn đường chéo tối trên nền sáng, chứ chưa chắc là cái đối tượng mình nhìn thấy bằng mắt thường.\n\nMình còn lưu ý là quá trình học có thể khiến kênh bám vào một dấu hiệu thường đi kèm đối tượng trong tập huấn luyện, kể cả dấu hiệu nền. Nếu mèo trong dữ liệu hay nằm trên cỏ, kênh có thể phản hồi với texture của cỏ nữa. Đó thì khi diễn giải, chúng ta nên xem nhiều ảnh làm kênh sáng, nhìn chính xác vùng ảnh tương ứng, rồi thử thay đổi hoặc che cái chi tiết nghi ngờ để xem mức kích hoạt đổi ra sao. Như vậy mình mới có bằng chứng tốt hơn về đặc trưng mà kênh nhạy với. Tóm lại, feature map cho mình thấy kênh phản hồi ở đâu; còn nó có thật sự nhận diện một đối tượng tổng quát hay không thì chỉ nhìn một vùng sáng là chưa đủ.",
+ "words": 392,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1602,
+   "input_tokens_details": {
+    "cache_write_tokens": 144,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 144
+    }
+   },
+   "output_tokens": 126,
+   "output_tokens_details": {
+    "reasoning_tokens": 89
+   },
+   "total_tokens": 1728
+  },
+  {
+   "input_tokens": 2330,
+   "input_tokens_details": {
+    "cache_write_tokens": 728,
+    "cached_tokens": 1599,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 728
+    }
+   },
+   "output_tokens": 884,
+   "output_tokens_details": {
+    "reasoning_tokens": 381
+   },
+   "total_tokens": 3214
+  }
+ ]
+}

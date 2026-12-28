@@ -1,0 +1,23 @@
+{
+ "text": "Rồi, mình hình dung thế này nhé: Attention so query với từng key để tạo điểm số tương đồng. Điểm cao cho thấy vị trí ấy liên quan hơn, nhưng điểm số chưa phải trọng số trộn thông tin. Softmax đổi các điểm thành giá trị dương có tổng bằng một, tức tỉ lệ chú ý dành cho từng vị trí. Điểm cao thường nhận phần lớn hơn; nói nôm na, các vị trí cạnh tranh sự chú ý. Sau đó, lấy mỗi trọng số nhân với value tương ứng, rồi cộng các vector kết quả lại. À, nói cách khác, cộng các value đã nhân trọng số. Vector cuối cùng gom thông tin từ nhiều vị trí, nhưng vị trí quan trọng hơn đóng góp nhiều hơn. Đó, quy trình là vậy.",
+ "words": 133,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 168,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 2238,
+   "output_tokens_details": {
+    "reasoning_tokens": 2070
+   },
+   "total_tokens": 2406
+  }
+ ]
+}

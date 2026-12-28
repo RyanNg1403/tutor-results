@@ -1,0 +1,21 @@
+{
+ "reason": "A uses the lecturer’s recurring conversational “thì… nè” walkthrough, lists possible arguments, and traces a small example step by step. B is more compact and formal, with terms like operator overloads and compiler-selected versions that aren’t characteristic of the transcripts.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 14324,
+  "input_tokens_details": {
+   "cache_write_tokens": 14321,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 14321
+   }
+  },
+  "output_tokens": 303,
+  "output_tokens_details": {
+   "reasoning_tokens": 232
+  },
+  "total_tokens": 14627
+ }
+}

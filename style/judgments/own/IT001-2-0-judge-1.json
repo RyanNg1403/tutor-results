@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s conversational, step-by-step style: it uses phrases like “Rồi,” “cái biến,” and “các bạn nhớ nè,” then walks through repeated calls with concrete values. A is more polished and abstract in its concluding distinction between scope and lifetime.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 6236,
+  "input_tokens_details": {
+   "cache_write_tokens": 6233,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 6233
+   }
+  },
+  "output_tokens": 294,
+  "output_tokens_details": {
+   "reasoning_tokens": 217
+  },
+  "total_tokens": 6530
+ }
+}

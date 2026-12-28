@@ -1,0 +1,23 @@
+{
+ "text": "Ừm, các em thử hình dung lớp mình khảo sát số giờ ôn thi và điểm kiểm tra nhé. Phần lớn bạn học từ một đến sáu giờ, điểm thường tăng dần theo số giờ ôn. Mình vẽ hồi quy tuyến tính để mô tả xu hướng đó. Nhưng có một bạn ghi là ôn hai mươi giờ, mà điểm lại chỉ được ba mươi, vì hôm thi bạn ấy bị ốm chẳng hạn. Điểm này vừa nằm rất xa về phía số giờ ôn, vừa lệch khỏi xu hướng chung. Khi đưa nó vào mô hình, đường hồi quy có thể bị kéo nghiêng xuống, làm cho độ dốc nhỏ đi, thậm chí khiến mình kết luận rằng ôn nhiều không giúp tăng điểm. À, nói chính xác hơn, mô hình không tự biết bạn ấy bị ốm; nó chỉ cố tìm đường phù hợp với các điểm đã cho. Vì vậy, một điểm bất thường đôi khi ảnh hưởng mạnh đến đường hồi quy và làm dự đoán cho những bạn khác kém chính xác.",
+ "words": 177,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 169,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 433,
+   "output_tokens_details": {
+    "reasoning_tokens": 204
+   },
+   "total_tokens": 602
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s spoken, step-by-step style: it uses cues like “Rồi” and “tức là,” explains the technical terms as it goes, and reiterates how each new observation updates the next choice, as the transcripts often do.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 8880,
+  "input_tokens_details": {
+   "cache_write_tokens": 8877,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8877
+   }
+  },
+  "output_tokens": 371,
+  "output_tokens_details": {
+   "reasoning_tokens": 300
+  },
+  "total_tokens": 9251
+ }
+}

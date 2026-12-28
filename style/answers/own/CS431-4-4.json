@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, bây giờ mình lấy một cái câu thật đơn giản để chúng ta nhìn thấy ý này nha. Câu là: “Tôi uống cà phê vào buổi sáng.” Rồi, chúng ta thử thay cái từ “cà phê” bằng “trà”, thành “Tôi uống trà vào buổi sáng.” Thì các bạn thấy không, câu vẫn tự nhiên, vẫn đúng ngữ pháp, và các từ “cà phê” với “trà” đều đứng được trong cùng một vị trí, ở giữa “Tôi uống” và “vào buổi sáng”. Như vậy, chúng ta có thể nói hai từ này xuất hiện trong những ngữ cảnh khá giống nhau, tức là các từ xung quanh chúng có thể giống nhau. Rồi, lưu ý là điều này không có nghĩa “trà” với “cà phê” giống hệt nhau, hay thay thế được cho nhau trong mọi câu. Ví dụ, “hạt cà phê” thì mình không thể cứ đổi thành “hạt trà” mà ý nghĩa vẫn y nguyên được. Ý chính ở đây là nhìn vào các câu, các ngữ cảnh mà từ xuất hiện. Nếu nhiều lần chúng ta thay một từ bằng từ kia mà câu vẫn phù hợp, thì hai từ đó có thể được xem là có ngữ cảnh sử dụng tương tự, đúng không?",
+ "words": 208,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "examples_and_analogies",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1474,
+   "input_tokens_details": {
+    "cache_write_tokens": 133,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 133
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1509
+  },
+  {
+   "input_tokens": 2181,
+   "input_tokens_details": {
+    "cache_write_tokens": 707,
+    "cached_tokens": 1471,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 707
+    }
+   },
+   "output_tokens": 658,
+   "output_tokens_details": {
+    "reasoning_tokens": 366
+   },
+   "total_tokens": 2839
+  }
+ ]
+}

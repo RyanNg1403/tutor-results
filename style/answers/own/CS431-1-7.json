@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, khi chọn cách tinh chỉnh tiết kiệm tài nguyên, các bạn đừng chỉ nhìn vào câu hỏi là phương pháp nào rẻ hơn, mà chúng ta phải xem chi phí nằm ở đâu. Fine-tuning toàn bộ, tức là cập nhật tất cả tham số của mô hình, thường tốn bộ nhớ hơn vì ngoài trọng số còn phải lưu gradient và trạng thái của optimizer cho rất nhiều tham số. Rồi, thời gian huấn luyện cũng có thể cao hơn, và nếu mình tạo nhiều phiên bản cho nhiều tác vụ thì phải lưu nhiều mô hình đã tinh chỉnh, đúng không? Adapter thì khác, adapter chỉ thêm và huấn luyện một cái số lượng tham số nhỏ, còn phần lớn mô hình nền được giữ cố định. Như vậy, mình giảm đáng kể bộ nhớ cần cho gradient, optimizer, và thường giảm chi phí lưu riêng mỗi phiên bản tác vụ. Nhưng lưu ý là adapter không làm cho mọi chi phí biến mất. Trong lúc huấn luyện, dữ liệu vẫn phải đi qua các lớp của mô hình nền, nên phần tính toán của lượt chạy vẫn còn; hơn nữa, khi suy luận có thể phát sinh thêm một chút độ trễ do adapter. Rồi, nếu cần chất lượng tối đa hoặc muốn cập nhật toàn bộ mô hình theo dữ liệu chuyên biệt, fine-tuning toàn bộ có thể đáng cân nhắc, nhưng mình phải có tài nguyên tương ứng. Còn nếu cần nhiều phiên bản gọn nhẹ, dễ quản lý, adapter thường hợp lý hơn. Tóm lại, so chi phí huấn luyện, lưu trữ và triển khai, chứ đừng chỉ so số tham số được cập nhật. Cái mẹo là tính cả lúc dùng lâu dài, không chỉ lúc train.",
+ "words": 294,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "emphasis",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1472,
+   "input_tokens_details": {
+    "cache_write_tokens": 131,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 131
+    }
+   },
+   "output_tokens": 32,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1504
+  },
+  {
+   "input_tokens": 2096,
+   "input_tokens_details": {
+    "cache_write_tokens": 624,
+    "cached_tokens": 1469,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 624
+    }
+   },
+   "output_tokens": 561,
+   "output_tokens_details": {
+    "reasoning_tokens": 198
+   },
+   "total_tokens": 2657
+  }
+ ]
+}

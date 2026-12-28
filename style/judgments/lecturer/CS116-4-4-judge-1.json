@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely echoes the lecturer’s repeated “tức là…”, rhetorical “đúng không?”, and explanation through third-party organizations using the same API; A is smoother and adds clarifications and details not typical of these excerpts.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 10641,
+  "input_tokens_details": {
+   "cache_write_tokens": 10638,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 10638
+   }
+  },
+  "output_tokens": 204,
+  "output_tokens_details": {
+   "reasoning_tokens": 141
+  },
+  "total_tokens": 10845
+ }
+}

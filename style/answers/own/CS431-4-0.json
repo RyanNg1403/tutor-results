@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, các bạn, tại sao Attention, tức là cơ chế chú ý, lại giúp bộ giải mã lấy thông tin từ những từ ở xa với ít bước biến đổi hơn? Đầu tiên chúng ta nhìn cách cũ, cách truyền trạng thái tuần tự. Bộ mã hóa đọc từng từ một, rồi cập nhật trạng thái ẩn: đọc từ thứ nhất, trạng thái đi sang từ thứ hai, rồi sang từ thứ ba. Nếu ý nghĩa của một từ đầu câu cần tới bộ giải mã ở cuối câu, thì thông tin đó phải đi qua rất nhiều lần cập nhật trạng thái. Nhiều bước, nhiều chỗ thông tin có thể bị làm yếu đi hoặc khó giữ lại, đúng không? Rồi, Attention đổi cách lấy thông tin. Thay vì chỉ đưa cho bộ giải mã một trạng thái cuối cùng, chúng ta giữ lại các trạng thái ẩn ứng với từng từ nguồn. Ở mỗi bước sinh từ, bộ giải mã so trạng thái hiện tại của nó với từng trạng thái ấy, tính điểm liên quan, rồi dùng các điểm đó để tạo một tổ hợp có trọng số. Tức là nó có thể chú ý mạnh vào một từ cụ thể, kể cả từ đó nằm khá xa trong câu. Rồi, các bạn hình dung câu có cụm “ở Paris” nằm xa một từ chỉ địa điểm cần dịch. Không cần thông tin đi tuần tự qua mọi trạng thái ở giữa; bộ giải mã có thể nhìn thẳng vào biểu diễn của từ liên quan và đưa nó vào ngữ cảnh hiện tại. Như vậy, đường đi của thông tin ngắn hơn: từ biểu diễn của từ nguồn, qua Attention, tới bộ giải mã, thay vì phải dựa vào một chuỗi dài cập nhật trạng thái. Lưu ý là “ít bước biến đổi” không có nghĩa Attention chẳng cần tính toán gì: nó vẫn tính điểm cho các từ. Và bộ giải mã sinh câu vẫn thường đi từng bước một. Nhưng Attention giảm cái nút thắt phải nén cả câu vào một trạng thái duy nhất, giúp lấy đúng thông tin ở xa dễ hơn. Rồi, tóm lại, chúng ta vẫn xử lý câu, nhưng bộ giải mã không còn phải lần theo một đường tuần tự dài mới chạm được từ mình cần.",
+ "words": 389,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1474,
+   "input_tokens_details": {
+    "cache_write_tokens": 133,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 133
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1509
+  },
+  {
+   "input_tokens": 2103,
+   "input_tokens_details": {
+    "cache_write_tokens": 629,
+    "cached_tokens": 1471,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 629
+    }
+   },
+   "output_tokens": 904,
+   "output_tokens_details": {
+    "reasoning_tokens": 432
+   },
+   "total_tokens": 3007
+  }
+ ]
+}

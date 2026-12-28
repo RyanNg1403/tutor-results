@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, các em, mình lấy ví dụ nha: cần tính diện tích hình chữ nhật. Nếu viết hết trong main thì nhập dữ liệu, tính toán, in kết quả cứ dồn một chỗ, nhìn hơi rối ha. Trong C++, hàm là một nhóm câu lệnh được đặt tên để làm một nhiệm vụ nhất định. Chẳng hạn, hàm dienTich nhận chiều dài với chiều rộng, tính rồi trả lại kết quả; mình gọi tên hàm trong main khi cần dùng, khỏi chép phép tính nhiều lần. Có hàm chỉ thực hiện công việc thôi, không trả giá trị, thì mình dùng void nha. Chia chương trình thành các hàm thì mỗi hàm lo một phần, nên main gọn hơn, mình đọc cũng dễ hiểu luồng chạy hơn. Rồi nếu có lỗi, các bạn kiểm tra từng hàm, sửa đúng chỗ; hàm dùng lại được thì gọi lại, không viết lại từ đầu. Tóm lại, hàm giúp chương trình rõ ràng, dễ kiểm tra, dễ tái sử dụng. Cái ý chính là vậy đó nha.",
+ "words": 174,
+ "reads": [
+  {
+   "args": {
+    "class_code": "IT001",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1336,
+   "input_tokens_details": {
+    "cache_write_tokens": 126,
+    "cached_tokens": 1207,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 126
+    }
+   },
+   "output_tokens": 73,
+   "output_tokens_details": {
+    "reasoning_tokens": 36
+   },
+   "total_tokens": 1409
+  },
+  {
+   "input_tokens": 2131,
+   "input_tokens_details": {
+    "cache_write_tokens": 795,
+    "cached_tokens": 1333,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 795
+    }
+   },
+   "output_tokens": 2337,
+   "output_tokens_details": {
+    "reasoning_tokens": 2099
+   },
+   "total_tokens": 4468
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s repeated spoken transitions (“Rồi,” “thì”), step-by-step explanation, and restating a point in simpler terms (“Chuyển, tức là…”), followed by an example and recap. A also explains clearly, but leans more on an extended flashlight analogy.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 7866,
+  "input_tokens_details": {
+   "cache_write_tokens": 7863,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 7863
+   }
+  },
+  "output_tokens": 574,
+  "output_tokens_details": {
+   "reasoning_tokens": 495
+  },
+  "total_tokens": 8440
+ }
+}

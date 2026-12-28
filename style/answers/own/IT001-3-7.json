@@ -1,0 +1,48 @@
+{
+ "text": "Cô lấy một ví dụ nhỏ nha các bạn. Mình khai báo `int* p;` thì ở đây `p` là một con trỏ, nghĩa là nó dùng để giữ địa chỉ của một vùng nhớ chứa số nguyên. Nhưng khai báo như vậy không có nghĩa là máy tự tạo ra vùng nhớ cho số nguyên đó đâu. Cái `p` lúc này chưa được khởi tạo, bên trong nó có thể là một địa chỉ linh tinh, mình không biết nó đang chỉ đi đâu. Rồi nếu mình viết `*p = 10;` thì dấu sao ở đây có nghĩa là đi tới địa chỉ mà `p` giữ và ghi số 10 vào đó. Mà địa chỉ đó chưa chắc thuộc về chương trình mình, cho nên là mình có thể ghi đè dữ liệu của chỗ khác, làm chương trình chạy sai, bị treo, hoặc báo lỗi như segmentation fault. Lưu ý nha, không phải lần nào cũng báo lỗi ngay; có khi chạy tưởng đúng rồi, nhưng kết quả sai ở một chỗ khác, rất khó gỡ lỗi đó.\n\nVậy trước khi dùng con trỏ, mình cần làm gì? Trước hết là khởi tạo nó. Nếu hiện tại chưa có địa chỉ hợp lệ để gán thì mình cho nó bằng `nullptr`, để thể hiện rõ là nó chưa trỏ tới vùng nhớ nào. Nhưng nhớ, `nullptr` cũng không phải địa chỉ để mình ghi dữ liệu vào nha; mình phải kiểm tra nó khác `nullptr` rồi mới giải tham chiếu, tức là mới dùng `*p`. Còn nếu đã có một biến, mình có thể cho con trỏ nhận địa chỉ của biến đó, chẳng hạn `int x = 5; int* p = &x;`, rồi mới ghi qua `*p`. Ở đây địa chỉ hợp lệ là địa chỉ của `x`, và `x` vẫn còn tồn tại trong lúc mình dùng con trỏ, đó.\n\nTiếp theo là mình kiểm tra thời gian sống của vùng nhớ: vùng nhớ đã bị giải phóng chưa, con trỏ có còn trỏ vào nó không; nếu dùng mảng thì chỉ truy cập trong giới hạn mảng. Sau khi `delete` vùng nhớ động rồi thì đừng dùng con trỏ cũ nữa, mình có thể gán nó về `nullptr`. Tóm lại, con trỏ phải được khởi tạo, trỏ tới vùng nhớ hợp lệ, còn tồn tại, và mình kiểm tra trước khi ghi nha.",
+ "words": 397,
+ "reads": [
+  {
+   "args": {
+    "class_code": "IT001",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1347,
+   "input_tokens_details": {
+    "cache_write_tokens": 137,
+    "cached_tokens": 1207,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 137
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1382
+  },
+  {
+   "input_tokens": 2104,
+   "input_tokens_details": {
+    "cache_write_tokens": 757,
+    "cached_tokens": 1344,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 757
+    }
+   },
+   "output_tokens": 708,
+   "output_tokens_details": {
+    "reasoning_tokens": 185
+   },
+   "total_tokens": 2812
+  }
+ ]
+}

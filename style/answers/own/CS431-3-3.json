@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, khi biểu diễn vị trí cho self-attention, các bạn đừng chỉ nhìn token này đang ở vị trí tuyệt đối số mấy, mà quan trọng hơn là quan hệ vị trí giữa các token, tức là relative position. Rồi, tại sao? Vì mô hình cần biết một token đứng trước hay sau token kia, và cách nhau bao xa, để nhận ra cấu trúc trong câu. Ví dụ, một từ có thể xuất hiện ở đầu câu này, ở giữa câu khác, nhưng quan hệ với từ bên cạnh vẫn tương tự. Nếu mình chỉ dựa vào chỉ số tuyệt đối thì vị trí đó đổi là mô hình có thể khó áp dụng điều đã học. Như vậy, chúng ta muốn attention nắm được thứ tự và khoảng cách, chứ không chỉ số thứ tự, ha.",
+ "words": 138,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1471,
+   "input_tokens_details": {
+    "cache_write_tokens": 130,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 130
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1506
+  },
+  {
+   "input_tokens": 2100,
+   "input_tokens_details": {
+    "cache_write_tokens": 629,
+    "cached_tokens": 1468,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 629
+    }
+   },
+   "output_tokens": 326,
+   "output_tokens_details": {
+    "reasoning_tokens": 152
+   },
+   "total_tokens": 2426
+  }
+ ]
+}

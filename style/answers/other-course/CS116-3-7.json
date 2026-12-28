@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, đầu tiên chúng ta chia dữ liệu thành ba phần: tập huấn luyện, tập validation, tức là tập xác thực, và tập kiểm tra. Khi tinh chỉnh siêu tham số, mình dùng tập huấn luyện để học mô hình, còn tập validation để so sánh các cấu hình và chọn cấu hình tốt nhất. Lưu ý là không được xem kết quả trên tập kiểm tra rồi quay lại đổi cấu hình, vì như vậy tập kiểm tra đã tham gia vào việc lựa chọn, nên kết quả sẽ lạc quan hơn thực tế. Rồi, nếu dữ liệu ít, chúng ta có thể dùng cross-validation, tức là chia tập huấn luyện thành nhiều phần để đánh giá ổn định hơn; còn tập kiểm tra thì vẫn để riêng. Chú ý là nếu dữ liệu có nhóm, như nhiều mẫu của cùng một người, hoặc có thứ tự thời gian, cách chia phải giữ đúng cấu trúc đó, tránh để thông tin rò rỉ giữa các tập. Sau khi chọn xong cấu hình, chúng ta có thể huấn luyện lại mô hình trên tập huấn luyện cộng tập validation, rồi đánh giá một lần trên tập kiểm tra bằng metric đã chọn trước. Tóm lại, test chỉ dùng để ước lượng khả năng tổng quát hóa cuối cùng, chứ không dùng để chọn mô hình.",
+ "words": 225,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "way_of_explaining",
+    "limit": 3
+   },
+   "returned": 3
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1473,
+   "input_tokens_details": {
+    "cache_write_tokens": 132,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 132
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1508
+  },
+  {
+   "input_tokens": 1889,
+   "input_tokens_details": {
+    "cache_write_tokens": 416,
+    "cached_tokens": 1470,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 416
+    }
+   },
+   "output_tokens": 875,
+   "output_tokens_details": {
+    "reasoning_tokens": 594
+   },
+   "total_tokens": 2764
+  }
+ ]
+}

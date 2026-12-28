@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, ở đây mình hình dung cái ảnh đầu vào như một cái ma trận ha. Đầu tiên, tại mỗi vị trí, cái nơ-ron đầu ra chỉ nhìn vào một vùng nhỏ quanh đó, chứ không nối với toàn bộ ảnh; đó là kết nối cục bộ. Tiếp theo, mình lấy cùng một bộ lọc, hay kernel, trượt qua từng vùng nhỏ ấy. Ở mỗi vùng, mình nhân các giá trị đầu vào với trọng số tương ứng rồi cộng lại để ra một giá trị đầu ra. Cùng bộ trọng số đó được dùng lại ở mọi vị trí, tức là chia sẻ trọng số. Kết hợp hai ý này thì ta có phép convolution, và các giá trị đầu ra tạo thành feature map, tức bản đồ đặc trưng.",
+ "words": 131,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1587,
+   "input_tokens_details": {
+    "cache_write_tokens": 129,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 129
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1622
+  },
+  {
+   "input_tokens": 2224,
+   "input_tokens_details": {
+    "cache_write_tokens": 637,
+    "cached_tokens": 1584,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 637
+    }
+   },
+   "output_tokens": 685,
+   "output_tokens_details": {
+    "reasoning_tokens": 516
+   },
+   "total_tokens": 2909
+  }
+ ]
+}

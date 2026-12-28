@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer to the lecturer’s hands-on style: it uses a concrete code-editing example and names the “Build and Run” action, which the lecturer demonstrates in Code::Blocks. B gives a more general source-versus-executable explanation and adds a terminal command not used in the transcripts.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 14764,
+  "input_tokens_details": {
+   "cache_write_tokens": 14761,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 14761
+   }
+  },
+  "output_tokens": 306,
+  "output_tokens_details": {
+   "reasoning_tokens": 229
+  },
+  "total_tokens": 15070
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely echoes the lecturer’s conversational, repetitive delivery: it uses “Rồi,” walks through the ideas in spoken steps, and restates the point (“À, nói lại nhé”), much like the lecturer’s frequent rephrasing and transitions. A is more compact and neatly structured.",
+ "winner": "B",
+ "first": "A",
+ "usage": {
+  "input_tokens": 5203,
+  "input_tokens_details": {
+   "cache_write_tokens": 5200,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5200
+   }
+  },
+  "output_tokens": 390,
+  "output_tokens_details": {
+   "reasoning_tokens": 315
+  },
+  "total_tokens": 5593
+ }
+}

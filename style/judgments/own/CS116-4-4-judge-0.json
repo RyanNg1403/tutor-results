@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer to the lecturer’s habit of walking through a concrete example step by step, then restating the point with terms like API, input data, and multiple organizations. That also echoes the transcript’s explicit example of a model service being offered to third parties; B is more compact and conversational.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 10677,
+  "input_tokens_details": {
+   "cache_write_tokens": 10674,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 10674
+   }
+  },
+  "output_tokens": 494,
+  "output_tokens_details": {
+   "reasoning_tokens": 417
+  },
+  "total_tokens": 11171
+ }
+}

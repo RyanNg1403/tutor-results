@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s repeated “Rồi,” “ha,” and “Nghĩa là sao?” transitions, step-by-step unpacking, and recap (“Như vậy…”). It also explains the window with a concrete sentence, as the lecturer does in the transcripts.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 10059,
+  "input_tokens_details": {
+   "cache_write_tokens": 10056,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 10056
+   }
+  },
+  "output_tokens": 241,
+  "output_tokens_details": {
+   "reasoning_tokens": 166
+  },
+  "total_tokens": 10300
+ }
+}

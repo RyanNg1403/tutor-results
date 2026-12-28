@@ -1,0 +1,6744 @@
+{
+ "c3798a50-4640-4e93-b385-6c3d7e4e9001": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Máy tính, thông tin và dữ liệu",
+   "slide_pages": [
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 6
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 7
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 600,
+   "topic": "Kiến trúc phần cứng và vai trò của các thành phần",
+   "slide_pages": [
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 9
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 10
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 11
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 12
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 13
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 14
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 15
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 16
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 17
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 900,
+   "topic": "Phần mềm và cách phân loại",
+   "slide_pages": [
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 18
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 19
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 20
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 21
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 22
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 23
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 24
+    }
+   ]
+  },
+  {
+   "start": 900,
+   "end": 955,
+   "topic": "Phần mềm và cách phân loại",
+   "slide_pages": [
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 18
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 19
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 20
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 21
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 22
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 23
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 24
+    }
+   ]
+  }
+ ],
+ "eec5fd81-cf2e-4115-ac74-d4064b0ad7ec": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Biểu diễn thông tin và chuyển đổi hệ đếm",
+   "slide_pages": [
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 25
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 26
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 27
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 28
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 29
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 30
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 31
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 32
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 33
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 34
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 536,
+   "topic": "Biểu diễn thông tin và chuyển đổi hệ đếm",
+   "slide_pages": [
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 25
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 26
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 27
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 28
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 29
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 30
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 31
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 32
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 33
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 34
+    }
+   ]
+  }
+ ],
+ "dc19b30d-df82-4d2a-bba3-9495adf585dc": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Chương trình, lập trình và quy trình phát triển",
+   "slide_pages": [
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 37
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 38
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 39
+    }
+   ]
+  },
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Mã nguồn, ngôn ngữ lập trình và chương trình dịch",
+   "slide_pages": [
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 41
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 42
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 43
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 44
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 45
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 48
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 49
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 50
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 51
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 52
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 53
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 54
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 347,
+   "topic": "Mã nguồn, ngôn ngữ lập trình và chương trình dịch",
+   "slide_pages": [
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 41
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 42
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 43
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 44
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 45
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 48
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 49
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 50
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 51
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 52
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 53
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 54
+    }
+   ]
+  }
+ ],
+ "c1c3447c-a146-4f70-80d2-41a6750a753c": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Mã nguồn, ngôn ngữ lập trình và chương trình dịch",
+   "slide_pages": [
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 41
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 42
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 43
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 44
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 45
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 48
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 49
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 50
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 51
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 52
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 53
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 54
+    }
+   ]
+  }
+ ],
+ "53183b00-04b1-43d4-a849-8444239494b6": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Đặc điểm và ứng dụng của C++",
+   "slide_pages": [
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 59
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 60
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 61
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 62
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 63
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 631,
+   "topic": "IDE và quy trình biên dịch C++",
+   "slide_pages": [
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 64
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 65
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 66
+    },
+    {
+     "slide_id": "38643730-3b9a-4fdc-8169-cb821ff75c83",
+     "page": 67
+    }
+   ]
+  }
+ ],
+ "917aa1f3-ce93-43a6-962b-a79adefeb424": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Mô hình hóa bài toán bằng đầu vào, đầu ra và ràng buộc",
+   "slide_pages": [
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 5
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 6
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 7
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 8
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 9
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 600,
+   "topic": "Quy trình giải bài toán bằng máy tính",
+   "slide_pages": [
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 11
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 47
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 48
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 49
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 50
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 738,
+   "topic": "Quy trình giải bài toán bằng máy tính",
+   "slide_pages": [
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 11
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 47
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 48
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 49
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 50
+    }
+   ]
+  }
+ ],
+ "3ec199dc-3508-41a2-8605-a1ba3de51f4b": [
+  {
+   "start": 0,
+   "end": 600,
+   "topic": "Giải thuật Euclid tìm ước chung lớn nhất",
+   "slide_pages": [
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 13
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 14
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 15
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 16
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 17
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 754,
+   "topic": "Khái niệm và vai trò của thuật toán",
+   "slide_pages": [
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 18
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 19
+    }
+   ]
+  }
+ ],
+ "6d8f60c7-4ab9-4050-9001-25e10fe1d28a": [
+  {
+   "start": 0,
+   "end": 310,
+   "topic": "Tiêu chuẩn và mở rộng heuristic của thuật toán",
+   "slide_pages": [
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 21
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 22
+    }
+   ]
+  }
+ ],
+ "6e497d9d-e2c9-4a6a-9c11-bf8ebf46a69c": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Biểu diễn thuật toán bằng ngôn ngữ tự nhiên và mã giả",
+   "slide_pages": [
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 26
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 27
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 42
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 43
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 44
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 45
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 46
+    }
+   ]
+  },
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Lưu đồ biểu diễn trình tự, rẽ nhánh và lặp",
+   "slide_pages": [
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 29
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 30
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 31
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 32
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 33
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 34
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 35
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 36
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 37
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 38
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 39
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 40
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 64
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 65
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 66
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 67
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 68
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 69
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 600,
+   "topic": "Lưu đồ biểu diễn trình tự, rẽ nhánh và lặp",
+   "slide_pages": [
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 29
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 30
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 31
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 32
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 33
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 34
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 35
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 36
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 37
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 38
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 39
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 40
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 64
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 65
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 66
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 67
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 68
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 69
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 834,
+   "topic": "Biểu diễn thuật toán bằng ngôn ngữ tự nhiên và mã giả",
+   "slide_pages": [
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 26
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 27
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 42
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 43
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 44
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 45
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 46
+    }
+   ]
+  }
+ ],
+ "6b282b3f-ffc1-4eb5-94cd-7775be3acf5e": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Lựa chọn thuật toán và đánh giá thực nghiệm",
+   "slide_pages": [
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 52
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 53
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 54
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 55
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 56
+    }
+   ]
+  },
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Độ phức tạp tiệm cận và ký hiệu Big-O",
+   "slide_pages": [
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 53
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 54
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 57
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 58
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 59
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 60
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 61
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 600,
+   "topic": "Lựa chọn thuật toán và đánh giá thực nghiệm",
+   "slide_pages": [
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 52
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 53
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 54
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 55
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 56
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 900,
+   "topic": "Lựa chọn thuật toán và đánh giá thực nghiệm",
+   "slide_pages": [
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 52
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 53
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 54
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 55
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 56
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 900,
+   "topic": "Độ phức tạp tiệm cận và ký hiệu Big-O",
+   "slide_pages": [
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 53
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 54
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 57
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 58
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 59
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 60
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 61
+    }
+   ]
+  },
+  {
+   "start": 900,
+   "end": 1007,
+   "topic": "Độ phức tạp tiệm cận và ký hiệu Big-O",
+   "slide_pages": [
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 53
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 54
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 57
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 58
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 59
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 60
+    },
+    {
+     "slide_id": "61f57c0a-3a97-4d9e-be6d-a37fd74e124b",
+     "page": 61
+    }
+   ]
+  }
+ ],
+ "52f51070-228f-4dbb-877f-e8f65fc1ec91": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Cấu trúc chương trình C++",
+   "slide_pages": [
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 5
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 6
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 7
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 777,
+   "topic": "Từ vựng, định danh và chú thích trong mã nguồn",
+   "slide_pages": [
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 10
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 11
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 12
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 13
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 14
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 15
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 16
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 17
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 18
+    }
+   ]
+  }
+ ],
+ "39de4613-bdc4-41b6-b530-ae0aebb65bc9": [
+  {
+   "start": 0,
+   "end": 824,
+   "topic": "Biên dịch, chạy và chẩn đoán chương trình",
+   "slide_pages": []
+  }
+ ],
+ "98bc426d-a581-4323-af66-0c6ea3d321e3": [
+  {
+   "start": 0,
+   "end": 600,
+   "topic": "Xuất dữ liệu bằng cout và ký tự điều khiển",
+   "slide_pages": [
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 8
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 9
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 10
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 11
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 12
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 13
+    }
+   ]
+  },
+  {
+   "start": 900,
+   "end": 1118,
+   "topic": "Biên dịch, chạy và chẩn đoán chương trình",
+   "slide_pages": []
+  }
+ ],
+ "f9b40bb4-20a0-4254-956b-06a083603445": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Kiểu char và mã ASCII",
+   "slide_pages": [
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 23
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 24
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 25
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 26
+    },
+    {
+     "slide_id": "e1f407fc-0257-45a1-b876-076ad6524bf7",
+     "page": 3
+    },
+    {
+     "slide_id": "e1f407fc-0257-45a1-b876-076ad6524bf7",
+     "page": 4
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 900,
+   "topic": "Số nguyên có dấu, không dấu và miền giá trị",
+   "slide_pages": [
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 24
+    },
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 25
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 27
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 28
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 29
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 30
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 38
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 39
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 40
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 900,
+   "topic": "Kiểu số thực và độ chính xác",
+   "slide_pages": [
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 31
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 32
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 38
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 41
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 42
+    }
+   ]
+  },
+  {
+   "start": 900,
+   "end": 1180,
+   "topic": "Nhận diện kiểu cơ sở, kiểu thư viện và bí danh kiểu",
+   "slide_pages": [
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 21
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 22
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 33
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 34
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 35
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 36
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 37
+    }
+   ]
+  }
+ ],
+ "ff7a1f17-d54b-48d1-832f-4cad4c108c36": [
+  {
+   "start": 0,
+   "end": 900,
+   "topic": "Kiểu char và mã ASCII",
+   "slide_pages": [
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 23
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 24
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 25
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 26
+    },
+    {
+     "slide_id": "e1f407fc-0257-45a1-b876-076ad6524bf7",
+     "page": 3
+    },
+    {
+     "slide_id": "e1f407fc-0257-45a1-b876-076ad6524bf7",
+     "page": 4
+    }
+   ]
+  }
+ ],
+ "bb6887b5-824d-49f7-872e-d81d917122e5": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Đánh giá biểu thức quan hệ và luận lý",
+   "slide_pages": [
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 19
+    },
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 20
+    },
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 21
+    },
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 22
+    },
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 23
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 600,
+   "topic": "Đánh giá biểu thức quan hệ và luận lý",
+   "slide_pages": [
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 19
+    },
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 20
+    },
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 21
+    },
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 22
+    },
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 23
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 805,
+   "topic": "Số nguyên có dấu, không dấu và miền giá trị",
+   "slide_pages": [
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 24
+    },
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 25
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 27
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 28
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 29
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 30
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 38
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 39
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 40
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 805,
+   "topic": "Biểu thức và các dạng viết toán tử",
+   "slide_pages": [
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 12
+    },
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 26
+    },
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 27
+    },
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 30
+    },
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 31
+    },
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 32
+    }
+   ]
+  }
+ ],
+ "a62bf2d5-2de2-4fa2-a2da-09efa54854a9": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Khai báo, khởi tạo và phép gán cho biến",
+   "slide_pages": [
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 47
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 48
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 49
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 826,
+   "topic": "Địa chỉ và phạm vi của biến",
+   "slide_pages": [
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 50
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 51
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 52
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 53
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 54
+    }
+   ]
+  }
+ ],
+ "b5e0932b-028d-4f84-a1cf-eae67b586f6c": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Khai báo, khởi tạo và phép gán cho biến",
+   "slide_pages": [
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 47
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 48
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 49
+    }
+   ]
+  },
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Phép gán và các biểu thức cập nhật biến",
+   "slide_pages": [
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 6
+    },
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 10
+    },
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 11
+    },
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 13
+    }
+   ]
+  },
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Các phép toán số học",
+   "slide_pages": [
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 7
+    }
+   ]
+  },
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Ép kiểu trước phép tính số học",
+   "slide_pages": [
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 7
+    },
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 8
+    },
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 9
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 78
+    },
+    {
+     "slide_id": "e1f407fc-0257-45a1-b876-076ad6524bf7",
+     "page": 4
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 600,
+   "topic": "Phép gán và các biểu thức cập nhật biến",
+   "slide_pages": [
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 6
+    },
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 10
+    },
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 11
+    },
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 13
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 600,
+   "topic": "Biểu thức và các dạng viết toán tử",
+   "slide_pages": [
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 12
+    },
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 26
+    },
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 27
+    },
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 30
+    },
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 31
+    },
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 32
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 900,
+   "topic": "Toán tử thao tác trên bit",
+   "slide_pages": [
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 14
+    },
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 15
+    },
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 16
+    },
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 17
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 900,
+   "topic": "Toán tử điều kiện ba ngôi",
+   "slide_pages": [
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 18
+    }
+   ]
+  },
+  {
+   "start": 900,
+   "end": 1071,
+   "topic": "Toán tử điều kiện ba ngôi",
+   "slide_pages": [
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 18
+    }
+   ]
+  },
+  {
+   "start": 900,
+   "end": 1071,
+   "topic": "Đánh giá biểu thức quan hệ và luận lý",
+   "slide_pages": [
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 19
+    },
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 20
+    },
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 21
+    },
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 22
+    },
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 23
+    }
+   ]
+  }
+ ],
+ "e153414e-250d-4490-83ac-91d78739efbc": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Literal và hằng được đặt tên",
+   "slide_pages": [
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 63
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 64
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 65
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 66
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 67
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 68
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 69
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 70
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 71
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 72
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 73
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 900,
+   "topic": "Literal và hằng được đặt tên",
+   "slide_pages": [
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 63
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 64
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 65
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 66
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 67
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 68
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 69
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 70
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 71
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 72
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 73
+    }
+   ]
+  },
+  {
+   "start": 900,
+   "end": 935,
+   "topic": "Literal và hằng được đặt tên",
+   "slide_pages": [
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 63
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 64
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 65
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 66
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 67
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 68
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 69
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 70
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 71
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 72
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 73
+    }
+   ]
+  }
+ ],
+ "23502491-1466-49af-bb14-fbdbe604a5d3": [
+  {
+   "start": 0,
+   "end": 622,
+   "topic": "Ép kiểu trước phép tính số học",
+   "slide_pages": [
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 7
+    },
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 8
+    },
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 9
+    },
+    {
+     "slide_id": "d4b975c9-46f3-4909-b8ff-88c5fda81d57",
+     "page": 78
+    },
+    {
+     "slide_id": "e1f407fc-0257-45a1-b876-076ad6524bf7",
+     "page": 4
+    }
+   ]
+  },
+  {
+   "start": 0,
+   "end": 622,
+   "topic": "Định dạng đầu ra với cout",
+   "slide_pages": [
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 14
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 15
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 16
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 17
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 18
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 19
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 20
+    }
+   ]
+  }
+ ],
+ "3ba96dcc-5d5d-4632-a4d4-34f5c9abd852": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Biểu thức và các dạng viết toán tử",
+   "slide_pages": [
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 12
+    },
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 26
+    },
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 27
+    },
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 30
+    },
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 31
+    },
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 32
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 846,
+   "topic": "Độ ưu tiên và chiều kết hợp của toán tử",
+   "slide_pages": [
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 33
+    },
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 34
+    },
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 35
+    },
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 36
+    },
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 37
+    },
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 38
+    },
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 39
+    },
+    {
+     "slide_id": "28c56f53-6f88-4209-83ba-039438bdccbe",
+     "page": 40
+    }
+   ]
+  }
+ ],
+ "5018c469-67ab-4c92-ab67-6854511cdfae": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Xuất dữ liệu bằng cout và ký tự điều khiển",
+   "slide_pages": [
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 8
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 9
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 10
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 11
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 12
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 13
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 600,
+   "topic": "Xuất dữ liệu bằng cout và ký tự điều khiển",
+   "slide_pages": [
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 8
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 9
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 10
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 11
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 12
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 13
+    }
+   ]
+  }
+ ],
+ "bf2fa1f2-61aa-466a-ad18-15065d3819dc": [
+  {
+   "start": 0,
+   "end": 600,
+   "topic": "Nhập một ký tự từ stream",
+   "slide_pages": [
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 36
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 37
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 38
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 39
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 40
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 41
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 882,
+   "topic": "Nhập giá trị theo token bằng cin và scanf",
+   "slide_pages": [
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 31
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 32
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 33
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 34
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 35
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 42
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 882,
+   "topic": "Nhập chuỗi theo dòng",
+   "slide_pages": [
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 31
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 32
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 33
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 42
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 43
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 44
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 45
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 46
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 47
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 48
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 49
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 50
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 51
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 52
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 53
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 882,
+   "topic": "Xử lý ký tự còn trong bộ đệm",
+   "slide_pages": [
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 55
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 56
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 57
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 58
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 59
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 60
+    }
+   ]
+  }
+ ],
+ "a5295bfd-ba6d-424c-b7b4-5ff4953dcf8c": [
+  {
+   "start": 0,
+   "end": 600,
+   "topic": "Xử lý ký tự còn trong bộ đệm",
+   "slide_pages": [
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 55
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 56
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 57
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 58
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 59
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 60
+    }
+   ]
+  },
+  {
+   "start": 0,
+   "end": 600,
+   "topic": "Nhập và xuất hồ sơ sinh viên",
+   "slide_pages": [
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 55
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 56
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 57
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 58
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 59
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 60
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 61
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 62
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 63
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 64
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 65
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 66
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 67
+    },
+    {
+     "slide_id": "e1f407fc-0257-45a1-b876-076ad6524bf7",
+     "page": 4
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 828,
+   "topic": "Nhập và xuất hồ sơ sinh viên",
+   "slide_pages": [
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 55
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 56
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 57
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 58
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 59
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 60
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 61
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 62
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 63
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 64
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 65
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 66
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 67
+    },
+    {
+     "slide_id": "e1f407fc-0257-45a1-b876-076ad6524bf7",
+     "page": 4
+    }
+   ]
+  }
+ ],
+ "4675d4ec-92c1-4574-bff0-167ccf851e01": [
+  {
+   "start": 0,
+   "end": 1212,
+   "topic": "Hàm nhập xuất và phân rã xử lý mảng cấu trúc",
+   "slide_pages": [
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 49
+    },
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 52
+    },
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 53
+    },
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 54
+    },
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 55
+    }
+   ]
+  },
+  {
+   "start": 900,
+   "end": 1200,
+   "topic": "Xử lý ký tự còn trong bộ đệm",
+   "slide_pages": [
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 55
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 56
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 57
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 58
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 59
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 60
+    }
+   ]
+  }
+ ],
+ "088329c8-c4b9-4aad-a59e-d08313262167": [
+  {
+   "start": 0,
+   "end": 744,
+   "topic": "Nhập và xuất hồ sơ sinh viên",
+   "slide_pages": [
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 55
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 56
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 57
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 58
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 59
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 60
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 61
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 62
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 63
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 64
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 65
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 66
+    },
+    {
+     "slide_id": "ddaa5c95-2a92-473d-9ad2-51f207aa65b7",
+     "page": 67
+    },
+    {
+     "slide_id": "e1f407fc-0257-45a1-b876-076ad6524bf7",
+     "page": 4
+    }
+   ]
+  }
+ ],
+ "7e85ccf6-d2f0-48b2-95a3-fc93a6231efb": [
+  {
+   "start": 0,
+   "end": 491,
+   "topic": "Câu lệnh, khối lệnh và phạm vi biến",
+   "slide_pages": [
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 5
+    },
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 6
+    },
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 7
+    },
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 8
+    },
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 9
+    }
+   ]
+  }
+ ],
+ "75d056df-4171-4ac0-ace4-18f72ed6c5dc": [
+  {
+   "start": 0,
+   "end": 600,
+   "topic": "Câu lệnh if và if-else",
+   "slide_pages": [
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 11
+    },
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 12
+    },
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 13
+    },
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 14
+    },
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 15
+    },
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 16
+    },
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 18
+    },
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 19
+    },
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 20
+    },
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 21
+    },
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 22
+    },
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 23
+    },
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 24
+    },
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 25
+    },
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 26
+    },
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 27
+    },
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 28
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 600,
+   "topic": "Chuỗi điều kiện loại trừ lẫn nhau",
+   "slide_pages": [
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 23
+    },
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 24
+    },
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 25
+    },
+    {
+     "slide_id": "e1f407fc-0257-45a1-b876-076ad6524bf7",
+     "page": 5
+    }
+   ]
+  },
+  {
+   "start": 900,
+   "end": 1095,
+   "topic": "Câu lệnh if và if-else",
+   "slide_pages": [
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 11
+    },
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 12
+    },
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 13
+    },
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 14
+    },
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 15
+    },
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 16
+    },
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 18
+    },
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 19
+    },
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 20
+    },
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 21
+    },
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 22
+    },
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 23
+    },
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 24
+    },
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 25
+    },
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 26
+    },
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 27
+    },
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 28
+    }
+   ]
+  }
+ ],
+ "6fb306fc-8749-4e72-af82-747db3d4feef": [
+  {
+   "start": 0,
+   "end": 600,
+   "topic": "Chuỗi điều kiện loại trừ lẫn nhau",
+   "slide_pages": [
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 23
+    },
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 24
+    },
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 25
+    },
+    {
+     "slide_id": "e1f407fc-0257-45a1-b876-076ad6524bf7",
+     "page": 5
+    }
+   ]
+  }
+ ],
+ "ceec3286-4747-4d28-a2bd-c1ab81060707": [
+  {
+   "start": 0,
+   "end": 577,
+   "topic": "Chọn nhánh bằng switch-case",
+   "slide_pages": [
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 30
+    },
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 31
+    },
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 32
+    },
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 33
+    },
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 34
+    },
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 35
+    },
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 36
+    },
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 37
+    },
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 38
+    },
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 39
+    },
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 40
+    },
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 41
+    },
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 42
+    },
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 43
+    },
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 44
+    },
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 45
+    },
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 46
+    },
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 47
+    },
+    {
+     "slide_id": "8c902862-f27f-48c7-b2b6-80465d90bac9",
+     "page": 48
+    }
+   ]
+  }
+ ],
+ "b0361a52-8723-472d-883d-50c1f4657939": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Cách hoạt động và ứng dụng của for",
+   "slide_pages": [
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 7
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 8
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 9
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 10
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 11
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 12
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 13
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 14
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 15
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 16
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 17
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 18
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 19
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 20
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 21
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 22
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 23
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 24
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 25
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 26
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 27
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 28
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 29
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 30
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 31
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 66
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 67
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 600,
+   "topic": "Cách hoạt động và ứng dụng của for",
+   "slide_pages": [
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 7
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 8
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 9
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 10
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 11
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 12
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 13
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 14
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 15
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 16
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 17
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 18
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 19
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 20
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 21
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 22
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 23
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 24
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 25
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 26
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 27
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 28
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 29
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 30
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 31
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 66
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 67
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 842,
+   "topic": "Cách hoạt động và ứng dụng của for",
+   "slide_pages": [
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 7
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 8
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 9
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 10
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 11
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 12
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 13
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 14
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 15
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 16
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 17
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 18
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 19
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 20
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 21
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 22
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 23
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 24
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 25
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 26
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 27
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 28
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 29
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 30
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 31
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 66
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 67
+    }
+   ]
+  }
+ ],
+ "09d9ef79-ff16-4e42-9133-89b4829c9976": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Vòng lặp while kiểm tra điều kiện trước",
+   "slide_pages": [
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 33
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 34
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 35
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 36
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 37
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 38
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 39
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 40
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 41
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 42
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 43
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 44
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 45
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 46
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 47
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 48
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 49
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 50
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 51
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 52
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 53
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 54
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 55
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 56
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 57
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 58
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 59
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 60
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 667,
+   "topic": "Vòng lặp do-while",
+   "slide_pages": [
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 62
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 63
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 64
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 65
+    }
+   ]
+  }
+ ],
+ "89b5db73-d1fc-4eb3-90fa-56c85d83d3af": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Thoát vòng lặp bằng break",
+   "slide_pages": [
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 69
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 70
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 77
+    },
+    {
+     "slide_id": "e1f407fc-0257-45a1-b876-076ad6524bf7",
+     "page": 6
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 597,
+   "topic": "Bỏ qua phần còn lại bằng continue",
+   "slide_pages": [
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 71
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 72
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 77
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 597,
+   "topic": "Chuyển điều khiển bằng goto và return",
+   "slide_pages": [
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 73
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 74
+    },
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 75
+    }
+   ]
+  }
+ ],
+ "36381980-8fab-44de-a9dc-6fe630012681": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Kiểm tra số nguyên tố bằng vòng lặp",
+   "slide_pages": [
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 77
+    },
+    {
+     "slide_id": "e1f407fc-0257-45a1-b876-076ad6524bf7",
+     "page": 6
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 600,
+   "topic": "Kiểm tra số nguyên tố bằng vòng lặp",
+   "slide_pages": [
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 77
+    },
+    {
+     "slide_id": "e1f407fc-0257-45a1-b876-076ad6524bf7",
+     "page": 6
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 900,
+   "topic": "Kiểm tra số nguyên tố bằng vòng lặp",
+   "slide_pages": [
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 77
+    },
+    {
+     "slide_id": "e1f407fc-0257-45a1-b876-076ad6524bf7",
+     "page": 6
+    }
+   ]
+  },
+  {
+   "start": 900,
+   "end": 1148,
+   "topic": "Kiểm tra số nguyên tố bằng vòng lặp",
+   "slide_pages": [
+    {
+     "slide_id": "7b32de18-ea4c-4a2e-8bc7-9dcfed7ec4e2",
+     "page": 77
+    },
+    {
+     "slide_id": "e1f407fc-0257-45a1-b876-076ad6524bf7",
+     "page": 6
+    }
+   ]
+  }
+ ],
+ "e0060b8d-6662-42a3-8b12-1baf3b4cc462": [
+  {
+   "start": 0,
+   "end": 911,
+   "topic": "Tìm chữ số nhỏ nhất bằng vòng lặp while",
+   "slide_pages": [
+    {
+     "slide_id": "e1f407fc-0257-45a1-b876-076ad6524bf7",
+     "page": 6
+    }
+   ]
+  }
+ ],
+ "4bd65d52-55e9-4174-894c-52754dd0d87c": [
+  {
+   "start": 0,
+   "end": 318,
+   "topic": "Xây dựng và sử dụng hàm",
+   "slide_pages": [
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 5
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 6
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 7
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 8
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 9
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 11
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 12
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 13
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 15
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 16
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 18
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 20
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 21
+    }
+   ]
+  }
+ ],
+ "ed290dbf-0653-40a4-af08-375ddc48dcc3": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Xây dựng và sử dụng hàm",
+   "slide_pages": [
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 5
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 6
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 7
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 8
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 9
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 11
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 12
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 13
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 15
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 16
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 18
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 20
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 21
+    }
+   ]
+  },
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Xây dựng và sử dụng hàm",
+   "slide_pages": [
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 5
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 6
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 7
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 8
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 9
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 11
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 12
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 13
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 15
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 16
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 18
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 20
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 21
+    }
+   ]
+  },
+  {
+   "start": 0,
+   "end": 600,
+   "topic": "Xây dựng và sử dụng hàm",
+   "slide_pages": [
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 5
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 6
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 7
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 8
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 9
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 11
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 12
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 13
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 15
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 16
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 18
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 20
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 21
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 600,
+   "topic": "Xây dựng và sử dụng hàm",
+   "slide_pages": [
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 5
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 6
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 7
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 8
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 9
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 11
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 12
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 13
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 15
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 16
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 18
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 20
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 21
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 784,
+   "topic": "Phạm vi của biến trong hàm",
+   "slide_pages": [
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 23
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 24
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 25
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 26
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 27
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 28
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 29
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 30
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 31
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 32
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 33
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 34
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 35
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 36
+    }
+   ]
+  }
+ ],
+ "62804cb4-8373-444b-b011-fba011750788": [
+  {
+   "start": 0,
+   "end": 480,
+   "topic": "Nhập xuất số nguyên và ký tự bằng hàm",
+   "slide_pages": [
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 15
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 16
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 17
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 18
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 19
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 20
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 21
+    },
+    {
+     "slide_id": "e1f407fc-0257-45a1-b876-076ad6524bf7",
+     "page": 7
+    }
+   ]
+  }
+ ],
+ "b8c57a8f-210d-43d4-b5b6-5d416e2c7390": [
+  {
+   "start": 0,
+   "end": 1286,
+   "topic": "Tổ chức lời giải thành các hàm phụ trợ",
+   "slide_pages": [
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 11
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 12
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 13
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 14
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 15
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 16
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 17
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 18
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 19
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 20
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 21
+    },
+    {
+     "slide_id": "e1f407fc-0257-45a1-b876-076ad6524bf7",
+     "page": 7
+    }
+   ]
+  }
+ ],
+ "3214f38b-e178-44b1-bed2-8cc7e3711f0a": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Tham số, đối số và tham số mặc định",
+   "slide_pages": [
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 40
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 41
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 42
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 43
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 600,
+   "topic": "Truyền đối số theo giá trị",
+   "slide_pages": [
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 45
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 46
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 47
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 48
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 49
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 50
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 900,
+   "topic": "Truyền đối số theo tham chiếu, có thể chỉ đọc",
+   "slide_pages": [
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 52
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 53
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 54
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 55
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 56
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 57
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 58
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 59
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 60
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 61
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 62
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 63
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 64
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 65
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 66
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 75
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 76
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 77
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 78
+    }
+   ]
+  },
+  {
+   "start": 900,
+   "end": 1151,
+   "topic": "Truyền đối số theo tham chiếu, có thể chỉ đọc",
+   "slide_pages": [
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 52
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 53
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 54
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 55
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 56
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 57
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 58
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 59
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 60
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 61
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 62
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 63
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 64
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 65
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 66
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 75
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 76
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 77
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 78
+    }
+   ]
+  },
+  {
+   "start": 900,
+   "end": 1151,
+   "topic": "Truyền đối số theo con trỏ",
+   "slide_pages": [
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 68
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 69
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 70
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 71
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 72
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 73
+    }
+   ]
+  }
+ ],
+ "42a96285-3a45-4a71-80ee-378c3b50eab8": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Hàm trả về giá trị, void và main",
+   "slide_pages": [
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 82
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 83
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 84
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 85
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 98
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 600,
+   "topic": "Hàm trả về tham chiếu hoặc con trỏ",
+   "slide_pages": [
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 87
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 88
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 89
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 90
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 91
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 92
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 94
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 95
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 96
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 728,
+   "topic": "Hàm trả về tham chiếu hoặc con trỏ",
+   "slide_pages": [
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 87
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 88
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 89
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 90
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 91
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 92
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 94
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 95
+    },
+    {
+     "slide_id": "4dc6bd1c-0328-4ed8-89ba-764d15d0a0a2",
+     "page": 96
+    }
+   ]
+  }
+ ],
+ "b11d135f-ddbe-4f26-bd0c-07645de6d687": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Thiết kế lời giải đệ quy và trường hợp dừng",
+   "slide_pages": [
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 6
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 7
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 8
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 9
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 10
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 11
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 12
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 21
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 28
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 29
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 49
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 50
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 811,
+   "topic": "Các dạng đệ quy",
+   "slide_pages": [
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 14
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 15
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 16
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 17
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 18
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 19
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 811,
+   "topic": "Thiết kế lời giải đệ quy và trường hợp dừng",
+   "slide_pages": [
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 6
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 7
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 8
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 9
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 10
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 11
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 12
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 21
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 28
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 29
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 49
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 50
+    }
+   ]
+  }
+ ],
+ "b4e83760-9c42-4315-b5af-b8fc6e0bf9d5": [
+  {
+   "start": 0,
+   "end": 900,
+   "topic": "Theo dõi lời gọi đệ quy bằng stack và cây đệ quy",
+   "slide_pages": [
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 23
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 24
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 25
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 26
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 27
+    }
+   ]
+  },
+  {
+   "start": 900,
+   "end": 1031,
+   "topic": "Thiết kế lời giải đệ quy và trường hợp dừng",
+   "slide_pages": [
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 6
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 7
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 8
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 9
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 10
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 11
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 12
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 21
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 28
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 29
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 49
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 50
+    }
+   ]
+  }
+ ],
+ "1caf5447-1c6c-4275-9679-0822a6ae5cfb": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Hệ thức truy hồi",
+   "slide_pages": [
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 40
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 41
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 42
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 600,
+   "topic": "Chia để trị",
+   "slide_pages": [
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 43
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 44
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 45
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 46
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 900,
+   "topic": "Lần ngược để tìm lời giải",
+   "slide_pages": [
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 47
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 48
+    }
+   ]
+  },
+  {
+   "start": 900,
+   "end": 965,
+   "topic": "Thiết kế lời giải đệ quy và trường hợp dừng",
+   "slide_pages": [
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 6
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 7
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 8
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 9
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 10
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 11
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 12
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 21
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 28
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 29
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 49
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 50
+    }
+   ]
+  }
+ ],
+ "1b623996-8949-465d-93d6-e215a97a8506": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Xây dựng lời giải số bằng đệ quy",
+   "slide_pages": [
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 31
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 32
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 33
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 34
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 35
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 36
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 37
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 600,
+   "topic": "Xây dựng lời giải số bằng đệ quy",
+   "slide_pages": [
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 31
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 32
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 33
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 34
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 35
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 36
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 37
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 855,
+   "topic": "Xây dựng lời giải số bằng đệ quy",
+   "slide_pages": [
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 31
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 32
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 33
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 34
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 35
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 36
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 37
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 855,
+   "topic": "Xây dựng lời giải số bằng đệ quy",
+   "slide_pages": [
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 31
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 32
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 33
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 34
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 35
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 36
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 37
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 855,
+   "topic": "Xây dựng lời giải số bằng đệ quy",
+   "slide_pages": [
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 31
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 32
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 33
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 34
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 35
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 36
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 37
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 855,
+   "topic": "Xây dựng lời giải số bằng đệ quy",
+   "slide_pages": [
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 31
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 32
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 33
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 34
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 35
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 36
+    },
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 37
+    }
+   ]
+  }
+ ],
+ "1a5e0005-1f63-461f-97b0-61825102001d": [
+  {
+   "start": 0,
+   "end": 640,
+   "topic": "Cài đặt tổng chữ số chẵn bằng tham chiếu và giá trị trả về",
+   "slide_pages": [
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 36
+    },
+    {
+     "slide_id": "e1f407fc-0257-45a1-b876-076ad6524bf7",
+     "page": 8
+    }
+   ]
+  }
+ ],
+ "8568f17a-adcf-44bc-a7fb-2bba1cf06a72": [
+  {
+   "start": 0,
+   "end": 754,
+   "topic": "Cài đặt tổng chữ số chẵn bằng tham chiếu và giá trị trả về",
+   "slide_pages": [
+    {
+     "slide_id": "9af5e7a4-e09b-4c58-ad09-ef9ed162343e",
+     "page": 36
+    },
+    {
+     "slide_id": "e1f407fc-0257-45a1-b876-076ad6524bf7",
+     "page": 8
+    }
+   ]
+  }
+ ],
+ "a0f78174-a4ff-4e60-90cb-98ad69a6253b": [
+  {
+   "start": 0,
+   "end": 600,
+   "topic": "Khai báo, biểu diễn bộ nhớ và truy xuất mảng một chiều",
+   "slide_pages": [
+    {
+     "slide_id": "81365faa-0cd8-4848-a4ae-98122ae3c1ba",
+     "page": 9
+    },
+    {
+     "slide_id": "81365faa-0cd8-4848-a4ae-98122ae3c1ba",
+     "page": 10
+    },
+    {
+     "slide_id": "81365faa-0cd8-4848-a4ae-98122ae3c1ba",
+     "page": 11
+    },
+    {
+     "slide_id": "81365faa-0cd8-4848-a4ae-98122ae3c1ba",
+     "page": 20
+    },
+    {
+     "slide_id": "81365faa-0cd8-4848-a4ae-98122ae3c1ba",
+     "page": 21
+    },
+    {
+     "slide_id": "81365faa-0cd8-4848-a4ae-98122ae3c1ba",
+     "page": 22
+    },
+    {
+     "slide_id": "81365faa-0cd8-4848-a4ae-98122ae3c1ba",
+     "page": 23
+    },
+    {
+     "slide_id": "81365faa-0cd8-4848-a4ae-98122ae3c1ba",
+     "page": 24
+    },
+    {
+     "slide_id": "81365faa-0cd8-4848-a4ae-98122ae3c1ba",
+     "page": 25
+    },
+    {
+     "slide_id": "81365faa-0cd8-4848-a4ae-98122ae3c1ba",
+     "page": 26
+    },
+    {
+     "slide_id": "81365faa-0cd8-4848-a4ae-98122ae3c1ba",
+     "page": 27
+    },
+    {
+     "slide_id": "81365faa-0cd8-4848-a4ae-98122ae3c1ba",
+     "page": 28
+    },
+    {
+     "slide_id": "81365faa-0cd8-4848-a4ae-98122ae3c1ba",
+     "page": 29
+    },
+    {
+     "slide_id": "81365faa-0cd8-4848-a4ae-98122ae3c1ba",
+     "page": 30
+    },
+    {
+     "slide_id": "81365faa-0cd8-4848-a4ae-98122ae3c1ba",
+     "page": 31
+    },
+    {
+     "slide_id": "81365faa-0cd8-4848-a4ae-98122ae3c1ba",
+     "page": 32
+    }
+   ]
+  }
+ ],
+ "deb1b6c5-b264-45ea-a0f3-39695238d3a1": [
+  {
+   "start": 0,
+   "end": 600,
+   "topic": "Khai báo, biểu diễn bộ nhớ và truy xuất mảng một chiều",
+   "slide_pages": [
+    {
+     "slide_id": "81365faa-0cd8-4848-a4ae-98122ae3c1ba",
+     "page": 9
+    },
+    {
+     "slide_id": "81365faa-0cd8-4848-a4ae-98122ae3c1ba",
+     "page": 10
+    },
+    {
+     "slide_id": "81365faa-0cd8-4848-a4ae-98122ae3c1ba",
+     "page": 11
+    },
+    {
+     "slide_id": "81365faa-0cd8-4848-a4ae-98122ae3c1ba",
+     "page": 20
+    },
+    {
+     "slide_id": "81365faa-0cd8-4848-a4ae-98122ae3c1ba",
+     "page": 21
+    },
+    {
+     "slide_id": "81365faa-0cd8-4848-a4ae-98122ae3c1ba",
+     "page": 22
+    },
+    {
+     "slide_id": "81365faa-0cd8-4848-a4ae-98122ae3c1ba",
+     "page": 23
+    },
+    {
+     "slide_id": "81365faa-0cd8-4848-a4ae-98122ae3c1ba",
+     "page": 24
+    },
+    {
+     "slide_id": "81365faa-0cd8-4848-a4ae-98122ae3c1ba",
+     "page": 25
+    },
+    {
+     "slide_id": "81365faa-0cd8-4848-a4ae-98122ae3c1ba",
+     "page": 26
+    },
+    {
+     "slide_id": "81365faa-0cd8-4848-a4ae-98122ae3c1ba",
+     "page": 27
+    },
+    {
+     "slide_id": "81365faa-0cd8-4848-a4ae-98122ae3c1ba",
+     "page": 28
+    },
+    {
+     "slide_id": "81365faa-0cd8-4848-a4ae-98122ae3c1ba",
+     "page": 29
+    },
+    {
+     "slide_id": "81365faa-0cd8-4848-a4ae-98122ae3c1ba",
+     "page": 30
+    },
+    {
+     "slide_id": "81365faa-0cd8-4848-a4ae-98122ae3c1ba",
+     "page": 31
+    },
+    {
+     "slide_id": "81365faa-0cd8-4848-a4ae-98122ae3c1ba",
+     "page": 32
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 707,
+   "topic": "Gán dữ liệu giữa các mảng",
+   "slide_pages": [
+    {
+     "slide_id": "81365faa-0cd8-4848-a4ae-98122ae3c1ba",
+     "page": 34
+    },
+    {
+     "slide_id": "81365faa-0cd8-4848-a4ae-98122ae3c1ba",
+     "page": 35
+    }
+   ]
+  }
+ ],
+ "1a3d900d-eaa1-4c76-96a5-1898ad323305": [
+  {
+   "start": 0,
+   "end": 600,
+   "topic": "Truyền mảng cho hàm",
+   "slide_pages": [
+    {
+     "slide_id": "81365faa-0cd8-4848-a4ae-98122ae3c1ba",
+     "page": 39
+    },
+    {
+     "slide_id": "81365faa-0cd8-4848-a4ae-98122ae3c1ba",
+     "page": 40
+    },
+    {
+     "slide_id": "81365faa-0cd8-4848-a4ae-98122ae3c1ba",
+     "page": 41
+    },
+    {
+     "slide_id": "81365faa-0cd8-4848-a4ae-98122ae3c1ba",
+     "page": 42
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 809,
+   "topic": "Tìm kiếm và tìm giá trị nhỏ nhất, lớn nhất",
+   "slide_pages": [
+    {
+     "slide_id": "81365faa-0cd8-4848-a4ae-98122ae3c1ba",
+     "page": 47
+    },
+    {
+     "slide_id": "81365faa-0cd8-4848-a4ae-98122ae3c1ba",
+     "page": 48
+    }
+   ]
+  }
+ ],
+ "88e60e9a-50f7-4c93-b8e9-3930eebe4645": [
+  {
+   "start": 0,
+   "end": 600,
+   "topic": "Nhập và xuất mảng",
+   "slide_pages": [
+    {
+     "slide_id": "81365faa-0cd8-4848-a4ae-98122ae3c1ba",
+     "page": 45
+    },
+    {
+     "slide_id": "81365faa-0cd8-4848-a4ae-98122ae3c1ba",
+     "page": 46
+    },
+    {
+     "slide_id": "e1f407fc-0257-45a1-b876-076ad6524bf7",
+     "page": 9
+    }
+   ]
+  }
+ ],
+ "353dc3dd-c254-429a-9c1b-023c2a622935": [
+  {
+   "start": 0,
+   "end": 1204,
+   "topic": "Sắp xếp bằng Selection Sort",
+   "slide_pages": [
+    {
+     "slide_id": "e1f407fc-0257-45a1-b876-076ad6524bf7",
+     "page": 9
+    },
+    {
+     "slide_id": "e1f407fc-0257-45a1-b876-076ad6524bf7",
+     "page": 10
+    }
+   ]
+  }
+ ],
+ "246ef5a0-8b71-4330-8875-9ec9a3791d46": [
+  {
+   "start": 0,
+   "end": 900,
+   "topic": "Chèn, xóa và sửa phần tử",
+   "slide_pages": [
+    {
+     "slide_id": "81365faa-0cd8-4848-a4ae-98122ae3c1ba",
+     "page": 26
+    },
+    {
+     "slide_id": "81365faa-0cd8-4848-a4ae-98122ae3c1ba",
+     "page": 59
+    },
+    {
+     "slide_id": "81365faa-0cd8-4848-a4ae-98122ae3c1ba",
+     "page": 60
+    },
+    {
+     "slide_id": "81365faa-0cd8-4848-a4ae-98122ae3c1ba",
+     "page": 61
+    },
+    {
+     "slide_id": "81365faa-0cd8-4848-a4ae-98122ae3c1ba",
+     "page": 62
+    },
+    {
+     "slide_id": "e1f407fc-0257-45a1-b876-076ad6524bf7",
+     "page": 10
+    }
+   ]
+  }
+ ],
+ "6c6c8c58-4c43-4ef5-985f-f346765c8d0a": [
+  {
+   "start": 0,
+   "end": 900,
+   "topic": "Khai báo, biểu diễn bộ nhớ và truy xuất mảng hai chiều",
+   "slide_pages": [
+    {
+     "slide_id": "5712ca9b-e669-46d6-bee8-c5d4eb110d01",
+     "page": 7
+    },
+    {
+     "slide_id": "5712ca9b-e669-46d6-bee8-c5d4eb110d01",
+     "page": 8
+    },
+    {
+     "slide_id": "5712ca9b-e669-46d6-bee8-c5d4eb110d01",
+     "page": 9
+    },
+    {
+     "slide_id": "5712ca9b-e669-46d6-bee8-c5d4eb110d01",
+     "page": 10
+    },
+    {
+     "slide_id": "5712ca9b-e669-46d6-bee8-c5d4eb110d01",
+     "page": 11
+    },
+    {
+     "slide_id": "5712ca9b-e669-46d6-bee8-c5d4eb110d01",
+     "page": 12
+    },
+    {
+     "slide_id": "5712ca9b-e669-46d6-bee8-c5d4eb110d01",
+     "page": 13
+    },
+    {
+     "slide_id": "5712ca9b-e669-46d6-bee8-c5d4eb110d01",
+     "page": 14
+    },
+    {
+     "slide_id": "5712ca9b-e669-46d6-bee8-c5d4eb110d01",
+     "page": 15
+    },
+    {
+     "slide_id": "5712ca9b-e669-46d6-bee8-c5d4eb110d01",
+     "page": 16
+    },
+    {
+     "slide_id": "5712ca9b-e669-46d6-bee8-c5d4eb110d01",
+     "page": 17
+    },
+    {
+     "slide_id": "5712ca9b-e669-46d6-bee8-c5d4eb110d01",
+     "page": 18
+    },
+    {
+     "slide_id": "5712ca9b-e669-46d6-bee8-c5d4eb110d01",
+     "page": 19
+    },
+    {
+     "slide_id": "5712ca9b-e669-46d6-bee8-c5d4eb110d01",
+     "page": 20
+    },
+    {
+     "slide_id": "5712ca9b-e669-46d6-bee8-c5d4eb110d01",
+     "page": 21
+    },
+    {
+     "slide_id": "5712ca9b-e669-46d6-bee8-c5d4eb110d01",
+     "page": 22
+    },
+    {
+     "slide_id": "5712ca9b-e669-46d6-bee8-c5d4eb110d01",
+     "page": 23
+    },
+    {
+     "slide_id": "5712ca9b-e669-46d6-bee8-c5d4eb110d01",
+     "page": 24
+    }
+   ]
+  },
+  {
+   "start": 900,
+   "end": 1086,
+   "topic": "Đặc trưng và thao tác trên đường chéo ma trận vuông",
+   "slide_pages": [
+    {
+     "slide_id": "5712ca9b-e669-46d6-bee8-c5d4eb110d01",
+     "page": 26
+    },
+    {
+     "slide_id": "5712ca9b-e669-46d6-bee8-c5d4eb110d01",
+     "page": 27
+    },
+    {
+     "slide_id": "5712ca9b-e669-46d6-bee8-c5d4eb110d01",
+     "page": 42
+    },
+    {
+     "slide_id": "5712ca9b-e669-46d6-bee8-c5d4eb110d01",
+     "page": 43
+    },
+    {
+     "slide_id": "5712ca9b-e669-46d6-bee8-c5d4eb110d01",
+     "page": 44
+    }
+   ]
+  }
+ ],
+ "5dc7ad02-f56b-49c6-b5f1-f5769a1bcc66": [
+  {
+   "start": 0,
+   "end": 600,
+   "topic": "Nhập và xuất mảng hai chiều",
+   "slide_pages": [
+    {
+     "slide_id": "5712ca9b-e669-46d6-bee8-c5d4eb110d01",
+     "page": 15
+    },
+    {
+     "slide_id": "5712ca9b-e669-46d6-bee8-c5d4eb110d01",
+     "page": 34
+    },
+    {
+     "slide_id": "5712ca9b-e669-46d6-bee8-c5d4eb110d01",
+     "page": 35
+    },
+    {
+     "slide_id": "e1f407fc-0257-45a1-b876-076ad6524bf7",
+     "page": 11
+    }
+   ]
+  }
+ ],
+ "e507ec2f-af0f-4c0c-a0d4-7718d61efab8": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Truyền mảng hai chiều cho hàm",
+   "slide_pages": [
+    {
+     "slide_id": "5712ca9b-e669-46d6-bee8-c5d4eb110d01",
+     "page": 29
+    },
+    {
+     "slide_id": "5712ca9b-e669-46d6-bee8-c5d4eb110d01",
+     "page": 30
+    },
+    {
+     "slide_id": "5712ca9b-e669-46d6-bee8-c5d4eb110d01",
+     "page": 31
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 560,
+   "topic": "Tìm kiếm, kiểm tra và tính tổng trên ma trận",
+   "slide_pages": [
+    {
+     "slide_id": "5712ca9b-e669-46d6-bee8-c5d4eb110d01",
+     "page": 36
+    },
+    {
+     "slide_id": "5712ca9b-e669-46d6-bee8-c5d4eb110d01",
+     "page": 37
+    },
+    {
+     "slide_id": "5712ca9b-e669-46d6-bee8-c5d4eb110d01",
+     "page": 38
+    },
+    {
+     "slide_id": "5712ca9b-e669-46d6-bee8-c5d4eb110d01",
+     "page": 39
+    },
+    {
+     "slide_id": "5712ca9b-e669-46d6-bee8-c5d4eb110d01",
+     "page": 40
+    },
+    {
+     "slide_id": "5712ca9b-e669-46d6-bee8-c5d4eb110d01",
+     "page": 41
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 560,
+   "topic": "Đặc trưng và thao tác trên đường chéo ma trận vuông",
+   "slide_pages": [
+    {
+     "slide_id": "5712ca9b-e669-46d6-bee8-c5d4eb110d01",
+     "page": 26
+    },
+    {
+     "slide_id": "5712ca9b-e669-46d6-bee8-c5d4eb110d01",
+     "page": 27
+    },
+    {
+     "slide_id": "5712ca9b-e669-46d6-bee8-c5d4eb110d01",
+     "page": 42
+    },
+    {
+     "slide_id": "5712ca9b-e669-46d6-bee8-c5d4eb110d01",
+     "page": 43
+    },
+    {
+     "slide_id": "5712ca9b-e669-46d6-bee8-c5d4eb110d01",
+     "page": 44
+    }
+   ]
+  }
+ ],
+ "2b8eb285-3d14-41ee-8223-eb3f86b06411": [
+  {
+   "start": 0,
+   "end": 332,
+   "topic": "Khai báo, biểu diễn và truy xuất mảng nhiều chiều",
+   "slide_pages": [
+    {
+     "slide_id": "5712ca9b-e669-46d6-bee8-c5d4eb110d01",
+     "page": 47
+    },
+    {
+     "slide_id": "5712ca9b-e669-46d6-bee8-c5d4eb110d01",
+     "page": 48
+    },
+    {
+     "slide_id": "5712ca9b-e669-46d6-bee8-c5d4eb110d01",
+     "page": 49
+    },
+    {
+     "slide_id": "5712ca9b-e669-46d6-bee8-c5d4eb110d01",
+     "page": 50
+    },
+    {
+     "slide_id": "5712ca9b-e669-46d6-bee8-c5d4eb110d01",
+     "page": 51
+    },
+    {
+     "slide_id": "5712ca9b-e669-46d6-bee8-c5d4eb110d01",
+     "page": 52
+    },
+    {
+     "slide_id": "5712ca9b-e669-46d6-bee8-c5d4eb110d01",
+     "page": 53
+    },
+    {
+     "slide_id": "5712ca9b-e669-46d6-bee8-c5d4eb110d01",
+     "page": 54
+    }
+   ]
+  }
+ ],
+ "87689890-bc7a-4473-9d67-c0c3972c0c1a": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Biểu diễn, khai báo và khởi tạo chuỗi C-string",
+   "slide_pages": [
+    {
+     "slide_id": "12018caf-6794-4bb8-8dae-9432fa0aebcf",
+     "page": 7
+    },
+    {
+     "slide_id": "12018caf-6794-4bb8-8dae-9432fa0aebcf",
+     "page": 8
+    },
+    {
+     "slide_id": "12018caf-6794-4bb8-8dae-9432fa0aebcf",
+     "page": 9
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 600,
+   "topic": "Nhập và xuất chuỗi",
+   "slide_pages": [
+    {
+     "slide_id": "12018caf-6794-4bb8-8dae-9432fa0aebcf",
+     "page": 11
+    },
+    {
+     "slide_id": "12018caf-6794-4bb8-8dae-9432fa0aebcf",
+     "page": 12
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 600,
+   "topic": "Gán và truyền chuỗi cho hàm",
+   "slide_pages": [
+    {
+     "slide_id": "12018caf-6794-4bb8-8dae-9432fa0aebcf",
+     "page": 14
+    },
+    {
+     "slide_id": "12018caf-6794-4bb8-8dae-9432fa0aebcf",
+     "page": 15
+    },
+    {
+     "slide_id": "12018caf-6794-4bb8-8dae-9432fa0aebcf",
+     "page": 16
+    },
+    {
+     "slide_id": "12018caf-6794-4bb8-8dae-9432fa0aebcf",
+     "page": 17
+    },
+    {
+     "slide_id": "12018caf-6794-4bb8-8dae-9432fa0aebcf",
+     "page": 18
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 847,
+   "topic": "Đếm ký tự và đổi chữ hoa, chữ thường",
+   "slide_pages": [
+    {
+     "slide_id": "12018caf-6794-4bb8-8dae-9432fa0aebcf",
+     "page": 21
+    },
+    {
+     "slide_id": "12018caf-6794-4bb8-8dae-9432fa0aebcf",
+     "page": 22
+    },
+    {
+     "slide_id": "12018caf-6794-4bb8-8dae-9432fa0aebcf",
+     "page": 23
+    },
+    {
+     "slide_id": "12018caf-6794-4bb8-8dae-9432fa0aebcf",
+     "page": 24
+    },
+    {
+     "slide_id": "12018caf-6794-4bb8-8dae-9432fa0aebcf",
+     "page": 25
+    },
+    {
+     "slide_id": "12018caf-6794-4bb8-8dae-9432fa0aebcf",
+     "page": 44
+    },
+    {
+     "slide_id": "e1f407fc-0257-45a1-b876-076ad6524bf7",
+     "page": 11
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 847,
+   "topic": "Liệt kê từ, xử lý khoảng trắng và kiểm tra đối xứng",
+   "slide_pages": [
+    {
+     "slide_id": "12018caf-6794-4bb8-8dae-9432fa0aebcf",
+     "page": 26
+    },
+    {
+     "slide_id": "12018caf-6794-4bb8-8dae-9432fa0aebcf",
+     "page": 27
+    },
+    {
+     "slide_id": "12018caf-6794-4bb8-8dae-9432fa0aebcf",
+     "page": 28
+    }
+   ]
+  }
+ ],
+ "5031e247-ded1-4ecc-841d-9ac558c9440a": [
+  {
+   "start": 0,
+   "end": 431,
+   "topic": "Đếm ký tự và đổi chữ hoa, chữ thường",
+   "slide_pages": [
+    {
+     "slide_id": "12018caf-6794-4bb8-8dae-9432fa0aebcf",
+     "page": 21
+    },
+    {
+     "slide_id": "12018caf-6794-4bb8-8dae-9432fa0aebcf",
+     "page": 22
+    },
+    {
+     "slide_id": "12018caf-6794-4bb8-8dae-9432fa0aebcf",
+     "page": 23
+    },
+    {
+     "slide_id": "12018caf-6794-4bb8-8dae-9432fa0aebcf",
+     "page": 24
+    },
+    {
+     "slide_id": "12018caf-6794-4bb8-8dae-9432fa0aebcf",
+     "page": 25
+    },
+    {
+     "slide_id": "12018caf-6794-4bb8-8dae-9432fa0aebcf",
+     "page": 44
+    },
+    {
+     "slide_id": "e1f407fc-0257-45a1-b876-076ad6524bf7",
+     "page": 11
+    }
+   ]
+  }
+ ],
+ "b882d29a-d7ac-4b49-b72a-922253995992": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Độ dài, sao chép và chuyển đổi chuỗi bằng hàm thư viện",
+   "slide_pages": [
+    {
+     "slide_id": "12018caf-6794-4bb8-8dae-9432fa0aebcf",
+     "page": 30
+    },
+    {
+     "slide_id": "12018caf-6794-4bb8-8dae-9432fa0aebcf",
+     "page": 31
+    },
+    {
+     "slide_id": "12018caf-6794-4bb8-8dae-9432fa0aebcf",
+     "page": 32
+    },
+    {
+     "slide_id": "12018caf-6794-4bb8-8dae-9432fa0aebcf",
+     "page": 33
+    },
+    {
+     "slide_id": "12018caf-6794-4bb8-8dae-9432fa0aebcf",
+     "page": 34
+    },
+    {
+     "slide_id": "12018caf-6794-4bb8-8dae-9432fa0aebcf",
+     "page": 35
+    },
+    {
+     "slide_id": "12018caf-6794-4bb8-8dae-9432fa0aebcf",
+     "page": 36
+    },
+    {
+     "slide_id": "12018caf-6794-4bb8-8dae-9432fa0aebcf",
+     "page": 43
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 1091,
+   "topic": "So sánh, nối và tìm chuỗi",
+   "slide_pages": [
+    {
+     "slide_id": "12018caf-6794-4bb8-8dae-9432fa0aebcf",
+     "page": 37
+    },
+    {
+     "slide_id": "12018caf-6794-4bb8-8dae-9432fa0aebcf",
+     "page": 38
+    },
+    {
+     "slide_id": "12018caf-6794-4bb8-8dae-9432fa0aebcf",
+     "page": 39
+    },
+    {
+     "slide_id": "12018caf-6794-4bb8-8dae-9432fa0aebcf",
+     "page": 40
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 1091,
+   "topic": "Đếm ký tự và đổi chữ hoa, chữ thường",
+   "slide_pages": [
+    {
+     "slide_id": "12018caf-6794-4bb8-8dae-9432fa0aebcf",
+     "page": 21
+    },
+    {
+     "slide_id": "12018caf-6794-4bb8-8dae-9432fa0aebcf",
+     "page": 22
+    },
+    {
+     "slide_id": "12018caf-6794-4bb8-8dae-9432fa0aebcf",
+     "page": 23
+    },
+    {
+     "slide_id": "12018caf-6794-4bb8-8dae-9432fa0aebcf",
+     "page": 24
+    },
+    {
+     "slide_id": "12018caf-6794-4bb8-8dae-9432fa0aebcf",
+     "page": 25
+    },
+    {
+     "slide_id": "12018caf-6794-4bb8-8dae-9432fa0aebcf",
+     "page": 44
+    },
+    {
+     "slide_id": "e1f407fc-0257-45a1-b876-076ad6524bf7",
+     "page": 11
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 1091,
+   "topic": "Độ dài, sao chép và chuyển đổi chuỗi bằng hàm thư viện",
+   "slide_pages": [
+    {
+     "slide_id": "12018caf-6794-4bb8-8dae-9432fa0aebcf",
+     "page": 30
+    },
+    {
+     "slide_id": "12018caf-6794-4bb8-8dae-9432fa0aebcf",
+     "page": 31
+    },
+    {
+     "slide_id": "12018caf-6794-4bb8-8dae-9432fa0aebcf",
+     "page": 32
+    },
+    {
+     "slide_id": "12018caf-6794-4bb8-8dae-9432fa0aebcf",
+     "page": 33
+    },
+    {
+     "slide_id": "12018caf-6794-4bb8-8dae-9432fa0aebcf",
+     "page": 34
+    },
+    {
+     "slide_id": "12018caf-6794-4bb8-8dae-9432fa0aebcf",
+     "page": 35
+    },
+    {
+     "slide_id": "12018caf-6794-4bb8-8dae-9432fa0aebcf",
+     "page": 36
+    },
+    {
+     "slide_id": "12018caf-6794-4bb8-8dae-9432fa0aebcf",
+     "page": 43
+    }
+   ]
+  }
+ ],
+ "0079b45d-d4b9-408b-b70d-9363ca3e82fe": [
+  {
+   "start": 0,
+   "end": 1160,
+   "topic": "Xóa khoảng trắng trước dấu chấm câu",
+   "slide_pages": [
+    {
+     "slide_id": "e1f407fc-0257-45a1-b876-076ad6524bf7",
+     "page": 12
+    }
+   ]
+  }
+ ],
+ "f25a9b42-146a-46a3-ab63-7314ef41f164": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Địa chỉ bộ nhớ và ý nghĩa của con trỏ",
+   "slide_pages": [
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 6
+    },
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 7
+    },
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 8
+    },
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 9
+    },
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 10
+    },
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 11
+    },
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 12
+    }
+   ]
+  }
+ ],
+ "581adfc7-2588-4d44-9eee-43f6a26a0187": [
+  {
+   "start": 0,
+   "end": 600,
+   "topic": "Khai báo và giải tham chiếu con trỏ",
+   "slide_pages": [
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 15
+    },
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 16
+    },
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 17
+    },
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 18
+    },
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 19
+    },
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 20
+    },
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 21
+    },
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 22
+    },
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 23
+    },
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 24
+    },
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 25
+    },
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 26
+    },
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 27
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 900,
+   "topic": "Phân biệt gán địa chỉ và gán giá trị",
+   "slide_pages": [
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 29
+    },
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 30
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 1241,
+   "topic": "Kích thước và phép toán trên con trỏ",
+   "slide_pages": [
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 28
+    },
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 29
+    },
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 30
+    },
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 31
+    },
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 32
+    }
+   ]
+  }
+ ],
+ "9135c5c6-f857-430c-a2e6-9a5940cecc54": [
+  {
+   "start": 0,
+   "end": 600,
+   "topic": "Con trỏ void và nullptr",
+   "slide_pages": [
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 35
+    },
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 36
+    },
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 37
+    },
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 38
+    },
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 39
+    },
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 40
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 770,
+   "topic": "Từ khóa const trong khai báo con trỏ",
+   "slide_pages": [
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 42
+    },
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 43
+    },
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 44
+    },
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 45
+    },
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 46
+    },
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 47
+    }
+   ]
+  }
+ ],
+ "76b01125-514e-4237-a237-c375d4983d0c": [
+  {
+   "start": 0,
+   "end": 827,
+   "topic": "Duyệt mảng một chiều bằng con trỏ",
+   "slide_pages": [
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 50
+    },
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 51
+    },
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 52
+    },
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 53
+    },
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 54
+    },
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 55
+    },
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 56
+    },
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 57
+    },
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 58
+    },
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 59
+    },
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 60
+    },
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 61
+    },
+    {
+     "slide_id": "e1f407fc-0257-45a1-b876-076ad6524bf7",
+     "page": 12
+    },
+    {
+     "slide_id": "e1f407fc-0257-45a1-b876-076ad6524bf7",
+     "page": 13
+    }
+   ]
+  }
+ ],
+ "26ec88a5-5027-4fb9-9ae9-2ccaeee88766": [
+  {
+   "start": 0,
+   "end": 1018,
+   "topic": "Duyệt mảng một chiều bằng con trỏ",
+   "slide_pages": [
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 50
+    },
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 51
+    },
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 52
+    },
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 53
+    },
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 54
+    },
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 55
+    },
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 56
+    },
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 57
+    },
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 58
+    },
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 59
+    },
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 60
+    },
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 61
+    },
+    {
+     "slide_id": "e1f407fc-0257-45a1-b876-076ad6524bf7",
+     "page": 12
+    },
+    {
+     "slide_id": "e1f407fc-0257-45a1-b876-076ad6524bf7",
+     "page": 13
+    }
+   ]
+  },
+  {
+   "start": 0,
+   "end": 1018,
+   "topic": "Mảng một chiều cấp phát động",
+   "slide_pages": [
+    {
+     "slide_id": "09a3463b-ec80-450f-b83f-08a17f51af71",
+     "page": 21
+    },
+    {
+     "slide_id": "09a3463b-ec80-450f-b83f-08a17f51af71",
+     "page": 22
+    },
+    {
+     "slide_id": "09a3463b-ec80-450f-b83f-08a17f51af71",
+     "page": 23
+    },
+    {
+     "slide_id": "09a3463b-ec80-450f-b83f-08a17f51af71",
+     "page": 24
+    },
+    {
+     "slide_id": "09a3463b-ec80-450f-b83f-08a17f51af71",
+     "page": 25
+    },
+    {
+     "slide_id": "e1f407fc-0257-45a1-b876-076ad6524bf7",
+     "page": 12
+    },
+    {
+     "slide_id": "e1f407fc-0257-45a1-b876-076ad6524bf7",
+     "page": 13
+    }
+   ]
+  }
+ ],
+ "a14ea1d9-5707-4999-bd82-de6fd648cfb5": [
+  {
+   "start": 0,
+   "end": 600,
+   "topic": "Truy xuất mảng hai chiều có sẵn",
+   "slide_pages": [
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 64
+    },
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 65
+    },
+    {
+     "slide_id": "52e87827-ed19-4787-bc4f-e62185ac92bc",
+     "page": 66
+    },
+    {
+     "slide_id": "e1f407fc-0257-45a1-b876-076ad6524bf7",
+     "page": 13
+    }
+   ]
+  }
+ ],
+ "b5bf10de-38bc-4e2a-967d-6c85a637104f": [
+  {
+   "start": 0,
+   "end": 900,
+   "topic": "Cấp phát và giải phóng một vùng nhớ động",
+   "slide_pages": [
+    {
+     "slide_id": "09a3463b-ec80-450f-b83f-08a17f51af71",
+     "page": 7
+    },
+    {
+     "slide_id": "09a3463b-ec80-450f-b83f-08a17f51af71",
+     "page": 8
+    },
+    {
+     "slide_id": "09a3463b-ec80-450f-b83f-08a17f51af71",
+     "page": 9
+    },
+    {
+     "slide_id": "09a3463b-ec80-450f-b83f-08a17f51af71",
+     "page": 10
+    },
+    {
+     "slide_id": "09a3463b-ec80-450f-b83f-08a17f51af71",
+     "page": 11
+    },
+    {
+     "slide_id": "09a3463b-ec80-450f-b83f-08a17f51af71",
+     "page": 12
+    },
+    {
+     "slide_id": "09a3463b-ec80-450f-b83f-08a17f51af71",
+     "page": 13
+    },
+    {
+     "slide_id": "09a3463b-ec80-450f-b83f-08a17f51af71",
+     "page": 14
+    },
+    {
+     "slide_id": "09a3463b-ec80-450f-b83f-08a17f51af71",
+     "page": 15
+    },
+    {
+     "slide_id": "09a3463b-ec80-450f-b83f-08a17f51af71",
+     "page": 16
+    },
+    {
+     "slide_id": "09a3463b-ec80-450f-b83f-08a17f51af71",
+     "page": 17
+    },
+    {
+     "slide_id": "09a3463b-ec80-450f-b83f-08a17f51af71",
+     "page": 18
+    },
+    {
+     "slide_id": "09a3463b-ec80-450f-b83f-08a17f51af71",
+     "page": 19
+    }
+   ]
+  }
+ ],
+ "c1040644-1dff-4cb1-9a52-43e211bd3875": [
+  {
+   "start": 0,
+   "end": 674,
+   "topic": "Mảng một chiều cấp phát động",
+   "slide_pages": [
+    {
+     "slide_id": "09a3463b-ec80-450f-b83f-08a17f51af71",
+     "page": 21
+    },
+    {
+     "slide_id": "09a3463b-ec80-450f-b83f-08a17f51af71",
+     "page": 22
+    },
+    {
+     "slide_id": "09a3463b-ec80-450f-b83f-08a17f51af71",
+     "page": 23
+    },
+    {
+     "slide_id": "09a3463b-ec80-450f-b83f-08a17f51af71",
+     "page": 24
+    },
+    {
+     "slide_id": "09a3463b-ec80-450f-b83f-08a17f51af71",
+     "page": 25
+    },
+    {
+     "slide_id": "e1f407fc-0257-45a1-b876-076ad6524bf7",
+     "page": 12
+    },
+    {
+     "slide_id": "e1f407fc-0257-45a1-b876-076ad6524bf7",
+     "page": 13
+    }
+   ]
+  }
+ ],
+ "1abce65d-30bd-4ecb-b5a1-7a95e8e5efd9": [
+  {
+   "start": 0,
+   "end": 356,
+   "topic": "Chuỗi C-string qua con trỏ",
+   "slide_pages": [
+    {
+     "slide_id": "09a3463b-ec80-450f-b83f-08a17f51af71",
+     "page": 27
+    },
+    {
+     "slide_id": "09a3463b-ec80-450f-b83f-08a17f51af71",
+     "page": 28
+    },
+    {
+     "slide_id": "e1f407fc-0257-45a1-b876-076ad6524bf7",
+     "page": 13
+    },
+    {
+     "slide_id": "e1f407fc-0257-45a1-b876-076ad6524bf7",
+     "page": 14
+    }
+   ]
+  }
+ ],
+ "3836f561-c30e-43a5-b551-8f8601472f65": [
+  {
+   "start": 0,
+   "end": 1079,
+   "topic": "Chuỗi C-string qua con trỏ",
+   "slide_pages": [
+    {
+     "slide_id": "09a3463b-ec80-450f-b83f-08a17f51af71",
+     "page": 27
+    },
+    {
+     "slide_id": "09a3463b-ec80-450f-b83f-08a17f51af71",
+     "page": 28
+    },
+    {
+     "slide_id": "e1f407fc-0257-45a1-b876-076ad6524bf7",
+     "page": 13
+    },
+    {
+     "slide_id": "e1f407fc-0257-45a1-b876-076ad6524bf7",
+     "page": 14
+    }
+   ]
+  }
+ ],
+ "2742a9a0-0b96-443a-bcfd-4937a7b7e2a2": [
+  {
+   "start": 0,
+   "end": 671,
+   "topic": "Mảng hai chiều cấp phát động",
+   "slide_pages": [
+    {
+     "slide_id": "09a3463b-ec80-450f-b83f-08a17f51af71",
+     "page": 30
+    },
+    {
+     "slide_id": "09a3463b-ec80-450f-b83f-08a17f51af71",
+     "page": 31
+    },
+    {
+     "slide_id": "09a3463b-ec80-450f-b83f-08a17f51af71",
+     "page": 32
+    },
+    {
+     "slide_id": "09a3463b-ec80-450f-b83f-08a17f51af71",
+     "page": 33
+    },
+    {
+     "slide_id": "e1f407fc-0257-45a1-b876-076ad6524bf7",
+     "page": 13
+    }
+   ]
+  }
+ ],
+ "f8ff269b-ea1a-4668-8219-0773999ace51": [
+  {
+   "start": 0,
+   "end": 413,
+   "topic": "Mảng hai chiều cấp phát động",
+   "slide_pages": [
+    {
+     "slide_id": "09a3463b-ec80-450f-b83f-08a17f51af71",
+     "page": 30
+    },
+    {
+     "slide_id": "09a3463b-ec80-450f-b83f-08a17f51af71",
+     "page": 31
+    },
+    {
+     "slide_id": "09a3463b-ec80-450f-b83f-08a17f51af71",
+     "page": 32
+    },
+    {
+     "slide_id": "09a3463b-ec80-450f-b83f-08a17f51af71",
+     "page": 33
+    },
+    {
+     "slide_id": "e1f407fc-0257-45a1-b876-076ad6524bf7",
+     "page": 13
+    }
+   ]
+  }
+ ],
+ "9b4483a7-a322-4c24-8d62-8b6f46885ada": [
+  {
+   "start": 0,
+   "end": 1136,
+   "topic": "Tham số và kết quả con trỏ trong hàm",
+   "slide_pages": [
+    {
+     "slide_id": "09a3463b-ec80-450f-b83f-08a17f51af71",
+     "page": 37
+    },
+    {
+     "slide_id": "09a3463b-ec80-450f-b83f-08a17f51af71",
+     "page": 38
+    },
+    {
+     "slide_id": "09a3463b-ec80-450f-b83f-08a17f51af71",
+     "page": 39
+    },
+    {
+     "slide_id": "09a3463b-ec80-450f-b83f-08a17f51af71",
+     "page": 40
+    },
+    {
+     "slide_id": "09a3463b-ec80-450f-b83f-08a17f51af71",
+     "page": 41
+    },
+    {
+     "slide_id": "09a3463b-ec80-450f-b83f-08a17f51af71",
+     "page": 42
+    },
+    {
+     "slide_id": "09a3463b-ec80-450f-b83f-08a17f51af71",
+     "page": 43
+    },
+    {
+     "slide_id": "09a3463b-ec80-450f-b83f-08a17f51af71",
+     "page": 44
+    },
+    {
+     "slide_id": "09a3463b-ec80-450f-b83f-08a17f51af71",
+     "page": 45
+    },
+    {
+     "slide_id": "09a3463b-ec80-450f-b83f-08a17f51af71",
+     "page": 46
+    },
+    {
+     "slide_id": "09a3463b-ec80-450f-b83f-08a17f51af71",
+     "page": 47
+    },
+    {
+     "slide_id": "09a3463b-ec80-450f-b83f-08a17f51af71",
+     "page": 48
+    },
+    {
+     "slide_id": "09a3463b-ec80-450f-b83f-08a17f51af71",
+     "page": 49
+    },
+    {
+     "slide_id": "09a3463b-ec80-450f-b83f-08a17f51af71",
+     "page": 50
+    }
+   ]
+  }
+ ],
+ "ff8d5474-c479-4b8b-a93a-6c78676cb123": [
+  {
+   "start": 0,
+   "end": 600,
+   "topic": "Khai báo kiểu cấu trúc và định nghĩa bí danh typedef",
+   "slide_pages": [
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 4
+    },
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 5
+    },
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 6
+    },
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 7
+    },
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 8
+    },
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 9
+    },
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 10
+    },
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 11
+    },
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 12
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 1166,
+   "topic": "Kích thước bộ nhớ, canh biên và chỉ thị pack",
+   "slide_pages": [
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 13
+    },
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 14
+    },
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 15
+    },
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 16
+    },
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 17
+    },
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 18
+    }
+   ]
+  },
+  {
+   "start": 900,
+   "end": 1166,
+   "topic": "Truy xuất thành phần và phép gán dữ liệu cấu trúc",
+   "slide_pages": [
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 19
+    },
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 20
+    },
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 21
+    },
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 22
+    },
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 23
+    }
+   ]
+  }
+ ],
+ "bad91e08-8e6d-431f-bc03-8c6c0f2cd0c8": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Mảng cấu trúc và cấu trúc phức hợp",
+   "slide_pages": [
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 24
+    },
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 25
+    },
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 26
+    },
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 27
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 798,
+   "topic": "Cấu trúc tự trỏ và liên kết đối tượng",
+   "slide_pages": [
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 28
+    },
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 29
+    },
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 30
+    }
+   ]
+  }
+ ],
+ "9720b265-e819-4b59-94ac-df44f80577b2": [
+  {
+   "start": 0,
+   "end": 648,
+   "topic": "Kiểu hợp nhất union và cơ chế dùng chung bộ nhớ",
+   "slide_pages": [
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 31
+    },
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 32
+    },
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 33
+    },
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 34
+    },
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 35
+    },
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 36
+    },
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 37
+    }
+   ]
+  }
+ ],
+ "4df57107-9e7c-400e-8170-b064194bd14f": [
+  {
+   "start": 0,
+   "end": 626,
+   "topic": "Con trỏ cấu trúc và cấp phát bộ nhớ động",
+   "slide_pages": [
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 38
+    },
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 39
+    },
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 40
+    },
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 41
+    },
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 42
+    },
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 43
+    },
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 44
+    }
+   ]
+  }
+ ],
+ "8321a187-0191-4dfe-8abd-7687f78aed8e": [
+  {
+   "start": 0,
+   "end": 600,
+   "topic": "Truyền cấu trúc cho hàm và hàm trả về cấu trúc",
+   "slide_pages": [
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 45
+    },
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 46
+    },
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 47
+    },
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 48
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 703,
+   "topic": "Hàm nhập xuất và phân rã xử lý mảng cấu trúc",
+   "slide_pages": [
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 49
+    },
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 52
+    },
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 53
+    },
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 54
+    },
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 55
+    }
+   ]
+  }
+ ],
+ "c014a4e6-8e9c-4824-9521-cddfb9a97c1f": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Sắp xếp và chèn phần tử trong mảng cấu trúc",
+   "slide_pages": [
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 51
+    },
+    {
+     "slide_id": "e1f407fc-0257-45a1-b876-076ad6524bf7",
+     "page": 16
+    },
+    {
+     "slide_id": "e1f407fc-0257-45a1-b876-076ad6524bf7",
+     "page": 17
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 600,
+   "topic": "Hàm nhập xuất và phân rã xử lý mảng cấu trúc",
+   "slide_pages": [
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 49
+    },
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 52
+    },
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 53
+    },
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 54
+    },
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 55
+    }
+   ]
+  }
+ ],
+ "2a0905ff-635c-450b-8aea-6ffb1808bd35": [
+  {
+   "start": 0,
+   "end": 522,
+   "topic": "Hàm nhập xuất và phân rã xử lý mảng cấu trúc",
+   "slide_pages": [
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 49
+    },
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 52
+    },
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 53
+    },
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 54
+    },
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 55
+    }
+   ]
+  }
+ ],
+ "3f84b641-3293-4d0e-aa0a-aaf6d1691b06": [
+  {
+   "start": 0,
+   "end": 1075,
+   "topic": "Sắp xếp và chèn phần tử trong mảng cấu trúc",
+   "slide_pages": [
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 51
+    },
+    {
+     "slide_id": "e1f407fc-0257-45a1-b876-076ad6524bf7",
+     "page": 16
+    },
+    {
+     "slide_id": "e1f407fc-0257-45a1-b876-076ad6524bf7",
+     "page": 17
+    }
+   ]
+  }
+ ],
+ "868ee227-7f7c-483f-840d-f64fd8f59173": [
+  {
+   "start": 0,
+   "end": 1075,
+   "topic": "Sắp xếp và chèn phần tử trong mảng cấu trúc",
+   "slide_pages": [
+    {
+     "slide_id": "e11ebd7a-9a54-4f15-bb5c-5d40fb8ec115",
+     "page": 51
+    },
+    {
+     "slide_id": "e1f407fc-0257-45a1-b876-076ad6524bf7",
+     "page": 16
+    },
+    {
+     "slide_id": "e1f407fc-0257-45a1-b876-076ad6524bf7",
+     "page": 17
+    }
+   ]
+  }
+ ]
+}

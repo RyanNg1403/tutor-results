@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s step-by-step, repetitive narration: it repeatedly frames the explanation with “thì ở đây” and “Rồi,” then walks through a small numerical example, much like the transcripts’ worked examples and repeated restatements. A is more neatly structured and formula-focused.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 12498,
+  "input_tokens_details": {
+   "cache_write_tokens": 12495,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 12495
+   }
+  },
+  "output_tokens": 280,
+  "output_tokens_details": {
+   "reasoning_tokens": 202
+  },
+  "total_tokens": 12778
+ }
+}

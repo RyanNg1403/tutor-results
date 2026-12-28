@@ -1,0 +1,234 @@
+{
+ "course": "CS116",
+ "videos": [
+  "73c904d6-b5f1-46d5-9fe3-8c80f465eff2",
+  "5410c398-ed0d-4788-8974-1213615abb53",
+  "a2a66ef0-ac4b-4abe-aeff-91266397aedb",
+  "5b87ca4b-40bb-4c77-bc6f-67e43dfbfd6a"
+ ],
+ "transcripts": [
+  "Một cái thành phần khác cũng rất là quan trọng trong cái ngôn ngữ lập trình Python và riêng vào các cái ngôn ngữ lập trình khác, đó chính là cấu trúc rẽ nhánh khi chúng ta thực hiện một cái câu lệnh tuần tự nào đó, đúng không? Thì đến một cái thời điểm nào đó chúng ta sẽ không đi theo một cái con đường nhất định mà nó sẽ phụ thuộc vô cái điều kiện tại cái thời điểm kết thúc gần nhất và chúng ta có thể rẽ ra nhiều cái nhánh, nhánh đi, thì đây là cái cấu trúc rẽ nhánh. Và trong Python thì chúng ta sẽ có các cái từ khóa để giúp cho chúng ta thực hiện được cái công việc này đó chính là dùng cái từ khóa là if, elif và else. Nếu như chúng ta thỏa mãn một cái điều kiện nào đó, đây là cái điều kiện thì chúng ta sẽ thực hiện một cái thao tác biến đổi. Ngược lại, ngược lại tức là không thỏa mãn cái điều kiện này thì chúng ta sẽ xét tiếp các cái điều kiện tiếp theo. Rồi, và cứ như vậy không thỏa mãn thì chúng ta lại tiếp tục xét các điều kiện tiếp theo và cuối cùng đây chính là còn lại. Đó, còn lại thì chúng ta sẽ thực hiện cái câu lệnh này. Thì đó là cái ý nghĩa của if và trong Python thì nó sẽ không có cái cấu trúc switch case, nó sẽ không có switch case giống như là C cộng cộng mà nó chỉ dùng ba từ khóa là if, elif và else. \n[...]\n. Và ở đây thì chúng ta sẽ tiến hành lập trình thử cái yêu cầu trên ha. Chúng ta sẽ có một cái nó gọi là result, đó, thì cái result này để ví dụ như chúng ta có là 7.5 và chúng ta sẽ if result mà lớn hơn hoặc bằng 8 thì chúng ta sẽ in ra cái kết luận đó là excellent. Đó, ngược lại, tức là nếu như không lớn hơn hoặc bằng 8 thì lúc này chúng ta sẽ kiểm tra là nó có lớn hơn bằng 6 hay không. Vì nó không lớn hơn hoặc bằng 8 do đó chúng ta sẽ không cần thiết phải đưa vô cái điều kiện tra cái điều kiện là lớn hơn 6 và bé hơn 8 nữa. Chúng ta chỉ cần là nó có lớn hơn hoặc bằng 6 hay không. Rồi, chúng ta sẽ in ra đó là well pass. Rồi, trường hợp còn lại, tức là chúng ta không lớn hơn 6, tức là bé hơn 6 thì chúng ta sẽ in ra là fail. Rồi, thì chúng ta sẽ chạy thử. Ở đây thì nó sẽ đưa ra một cái thông báo à ở đây chúng ta sẽ viết sai đúng không, là name result, tức là cái biến result chưa được định nghĩa ở đây là do ở đây chúng ta viết thiếu cái chữ t. Đó, ví dụ 7.5 thì nó sẽ là well pass, nếu như ở đây là 5.5 thì là fail và ở đây là 9.5 thì ở đây nó kết quả nó sẽ là pass, excellent thì pass tức là hoàn thành xuất sắc. Rồi, cấu trúc tiếp theo đó chính là cấu trúc lặp thì ở đây chúng ta có một cái hình ảnh minh họa vui là thế nào là một cái cấu trúc lặp thì cái hình trên cái điện thoại ở đây chúng ta sẽ lặp đi lặp lại nhiều lần. Và cấu trúc lặp thì nó sẽ có hai dạng, dạng đầu tiên đó là vòng for, for một cái value in một cái iterable tức là một tập hợp và một cái danh sách mà có cái tính lặp đi lặp lại. Thứ hai đó là for một cái index nằm trong một cái dãy giá trị nào đó thì đây\nlà cái cách thức chúng ta sẽ sử dụng vòng for. Ngoài ra thì trong Python nó cũng sẽ có cái cấu trúc gọi là while kiểm tra nếu thỏa mãn một cái điều kiện nào đó, tức là trong khi mà cái điều kiện này nó vẫn được thỏa mãn thì lúc đó chúng ta sẽ thực hiện cái câu lệnh này. Thì ở đây chúng ta sẽ xét một cái ví dụ là chúng ta sẽ khởi tạo một cái số Pi là 3.14 và tính diện tích hình tròn với danh sách các cái bán kính như nêu trên. Rồi, thì ở đây chúng ta sẽ khởi tạo số Pi này. Rồi sau đó chúng ta sẽ có một cái list radius và bao gồm các cái giá trị là 24, 5, 8, 10. Rồi, và cái cách đơn giản nhất để chúng ta có thể tạo ra danh sách các cái diện tích tương ứng với các cái bán kính này đó chính là for r in radius. Đó, thì cái ngôn ngữ Python nó cũng cho phép chúng ta hiểu nó rất là gần với cái ngôn ngữ tự nhiên, tức là với mỗi cái r nằm trong cái danh sách radius này thì mình thực hiện cái lệnh gì đó. Chúng ta sẽ in ra là cái thông tin diện tích. Rồi, thì đây chính là cái danh sách các cái diện tích tương ứng với các cái bán kính trong cái biến, trong cái list radius. \n[...]\n. Thì cái cấu pháp nó cũng cực kỳ đơn giản đó là area ví dụ và đây là tên biến ha sẽ ra bằng một cái list và trong cái list này thì chúng ta sẽ for r in radius và chúng ta sẽ thực hiện cái gì với cái r này thì chúng ta sẽ thực hiện là bán kính nhân bán kính à ở đây chúng ta có thể thử dùng là r bình phương đi ha. Rồi sau đó thì chúng ta sẽ lấy số Pi nhân với lại r bình phương. Lưu ý đó là cái câu lệnh mà chúng ta sẽ thực hiện với cái biến lặp này là chúng ta sẽ để đằng trước cái for. Rồi thì lúc này chúng ta sẽ phải in ra Đó, thì toàn bộ các cái diện tích ở đây nó đã được đóng gói lại vào bên trong một cái kiểu là list thì đây chính nó gọi là comprehency loop.",
+  "Trong các bài tuần trước thì chúng ta được tìm hiểu về các cái mô hình học có giám sát trên dữ liệu dạng bảng, thì trong thời gian gần đây chúng ta được nghe nói rất nhiều về những cái loại dữ liệu như là hình ảnh, văn bản và âm thanh. Và những cái loại dữ liệu này thì để có thể giải quyết và xử lý được thì chúng ta sẽ phải cần những cái mô hình đặc biệt hơn. Đó chính là các cái mô hình học sâu hay còn gọi là Deep Learning. Thì trong phạm vi của bài ngày hôm nay thì chúng ta sẽ cùng tìm hiểu về một trong những kiến trúc mạng rất là nổi tiếng đó chính là mạng CNN. Thì sau đây là những cái nội dung mà chúng ta sẽ cùng tìm hiểu. Đầu tiên đó là chúng ta sẽ tìm hiểu về bài toán phân loại ảnh với mạng Neural Network. Đây sẽ là cái tiền đề để dẫn dắt cho cái mạng CNN về sau. Đầu tiên đó là chúng ta sẽ cùng hiểu khái niệm hình ảnh. Thì nếu như dữ liệu dạng bảng của chúng ta biểu diễn dưới dạng là các cái cột và các cái dòng, thì các cái cột này nó sẽ phải là số lượng cố định và kiểu dữ liệu cũng phải là thống nhất. \n[...]\n thì chúng ta sẽ có thêm một chiều nữa đó là chiều độ sâu là chiều depth. Và tương ứng nó sẽ là ba cái ma trận chồng lên nhau. Thì bây giờ chúng ta sẽ giả sử chúng ta sử dụng một cái mạng đã được biết trước đó đó chính là mạng neural network để giải quyết cái bài toán đó là phân loại hình ảnh. Bài toán phân loại hình ảnh này thì đầu vào của mình sẽ là một ảnh và đầu ra sẽ là phân vào các cái loại ví dụ như ở đây là xe cộ, nhà cửa và con người. Thì đây là một cái bài toán phân loại đa lớp và chúng ta sẽ xét một cái mạng có cái kiến trúc rất là đơn giản với kiến trúc gọi là fully connected thì giả sử như cái ảnh đầu vào cũng rất là nhỏ, ảnh này thực sự mà nói là rất là nhỏ so với lại những cái ảnh cái độ phân giải ảnh hiện nay nó có thể lên đến là 100 thậm chí là hàng ngàn pixel nhưng với một hàng ngàn pixel thì ở đây chúng ta lấy là cái ảnh có kích thước là 200 x 200. Giờ giả sử như cái mạng neural network này thì cũng rất là đơn giản đó là chỉ có duy nhất một cái hidden layer tức là một cái lớp ẩn và thôi và số neuron của lớp ẩn này đúng bằng với lại cái số pixel thì ở đây tổng số lượng tham số của mình nó sẽ là 200 x 200 x cho 40.000 tức là 1,6 tỷ thì với cái kiến trúc mạng rất là đơn giản và với cái ảnh rất là nhỏ này thì nó sẽ dẫn đến là một cái cái vấn đề đó là nó có quá nhiều tham số và cái việc quá nhiều tham số này thì sẽ dẫn đến cái hiện tượng đó là overfitting tức là cái mô hình của mình nó quá phức tạp để có thể học được overfitting Và để giải quyết vấn đề này thì chúng ta sẽ sử dụng một cái mạng neuron với cái cơ chế chia sẻ trọng số và kết nối cục bộ thì kết nối đầu tiên đó là kết nối cục bộ tức là \n[...]\n và cái số tham số của mình lúc này nó chỉ còn là 10x10 tức là bằng 100 tham số nó ít hơn rất nhiều so với lại cái con số đó là khoảng hơn một tỷ một tỷ tham số thì đây chính là cái mở đầu cho kiến trúc mạng CNN với cái phép biến đổi thay vì là fully connected thì chúng ta sẽ thay thế bằng cái phép biến đổi là convolution và\nÝ nghĩa của cái phép biến đổi convolution này đó là chúng ta sẽ lọc ra được một cái đặc trưng, đây là một cái đặc trưng. Sau khi thực hiện được với cái bộ lọc như vậy và cái bộ lọc này thì được thiết kế, nó được thiết kế bởi một cái nhà khoa học. thì trong cái kiến thức mạng học sâu Deep Learning Và cụ thể ở đây là mạng CNN thì cái bộ trọng số cho cái filter này sau này nó sẽ không được thiết kế bởi nhà khoa học nữa mà nó sẽ được học từ dữ liệu. Thì đó chính là cái ý tưởng lớn nhất của mạng CNN.",
+  "phương pháp tiếp theo mà chúng ta sẽ cùng tìm hiểu đó chính là phương pháp Random Search hay là tìm kiếm phần ngẫu nhiên thì ý tưởng của phương pháp này nó cũng rất là đơn giản, tương tự như là cái phương pháp trước đó. Thay vì chúng ta vét cạn trên tất cả các cái không gian tham số, ví dụ như chúng ta thử nghiệm ở đây, sau đó chúng ta thử ở đây, thử ở đây và thử ở đây thì không. Phương pháp này nó sẽ ngẫu nhiên, nó sẽ chọn ngẫu nhiên các cái tổ hợp tham số, thay vì là lấy mẫu đều chúng ta di từ trái qua phải, từ trên xuống dưới thì chúng ta không làm như vậy nữa mà chúng ta sẽ nhảy đến những cái cấu hình tham số bất kỳ. Rồi sau đó chúng ta cũng lần lượt thử và chọn ra cái tổ hợp mà cho cái mô hình tốt nhất. Ví dụ như sau khi chúng ta thử với rất nhiều những cái lần Random thì chúng ta thấy là tại đây cho cái độ chính xác của mình là tốt nhất, như vậy thì chúng ta sẽ lấy cái siêu tham số này để đi huấn luyện lại trên đầy đủ toàn bộ cái dữ liệu train của mình. \n[...]\n. Và một lần nữa thì chúng ta sẽ cùng bình luận về những cái ưu điểm và khuyết điểm của cái mô hình Random Search này. Về ưu điểm thì cũng tương tự như Research thì phương pháp này rất là đơn giản, dễ cài đặt và nó rất là hiệu quả đối với cái không gian tìm kiếm lớn. Nếu như đối với cái phương pháp Research số lượng tham số mà nhiều, đồng thời đó là các cái dãy giá trị mà chúng ta lấy rất là dài thì dẫn đến là số phép thử của mình cực kỳ lớn hay nói cách khác là số cái không gian tìm kiếm của mình rất là lớn. Còn đối với cái phương pháp Random Search chúng ta chỉ cần cho nó biết trước cái số lần thử và cứ mỗi lần thử thì chúng ta sẽ Random. Như vậy thì nó không có phụ thuộc vào cái không gian tìm kiếm của mình, không gian tìm kiếm lớn như thế nào thì nó cũng chỉ thử với lại cái số lượng tối đa mà mình chấp nhận để có thể thử cho cho cái việc là tìm kiếm cái siêu tham số này mà thôi. Và khuyết điểm của mô hình này đó là nếu như cái không gian tìm kiếm của mình mà nó lớn thì nó khó tìm được cái điểm tối ưu toàn cục. Rõ ràng rồi, chúng ta biết là cái yếu tố về mặt xác suất rồi đúng không? Cái điểm tối ưu toàn cục thông thường nó rất là ít. Sau khi đó nếu cái không gian tìm kiếm này mà càng phức tạp thì cái xác suất để mà chúng ta tìm ra được với cái phương pháp ngẫu nhiên này nó là gần như là bằng không. Do đó thì cái việc tối ưu này nó cũng sẽ không hiệu quả khi cái không gian tìm kiếm của mình nó quá lớn. Và nó còn một cái điểm yếu nữa cũng kế thừa từ cái Research đó chính là các cái lần thử độc lập, nó độc lập nhau, dẫn đến là nó không kế thừa được thông tin của lần thử trước. Với thuật toán Research thì cái lần thử tại đây nó không hề cung cấp thêm thông tin bổ ích cho cái lần thử này để mà chúng ta có thể bỏ qua cái bước này để mà nhảy xa hơn để tìm những cái khu vực khác nó hiệu quả hơn và có khả năng tìm được cái điểm tối ưu hơn. Và Random Search cũng vậy. Ví dụ chúng ta tìm ở đây xong, sau đó chúng ta sẽ nhảy qua đây thì cái thông tin tại đây và thông tin tại đây nó cũng không có cái sự bổ trợ cho nhau mà nó hoàn toàn là độc lập nhau. Nếu như mà chúng ta tìm thấy một cái giá trị nào đó mà cho cái độ chính xác tăng đột biến thì lẽ ra là chúng ta nên khoanh vùng nó lại và tìm nó sát hơn, tìm nó kỹ hơn trong cái khu vực đó thì biết đâu thì chúng ta tìm ra được một cái mô hình cho cái độ chính xác còn tối ưu hơn. Và do là cái yếu tố random, tức là một cái yếu tố ngẫu nhiên, yếu tố ngẫu nhiên nên có khả năng là kết quả nó sẽ không nhất quán khi chúng ta thử nghiệm trên những cái lần thử khác nhau. Nếu như chúng ta thử ba lần ở ba cái môi trường khác nhau thì có khả năng là cái độ chính xác của mình cho\ncái sự sai lệch rất là cao vì khi tôi ngẫu nhiên này.",
+  "Chúng ta sẽ cùng đến phần cuối cùng của học có giám sát, đó chính là mô hình phân lớp Classification. Thì vị trí của cái bài học này, đó là chúng ta sẽ nội dung của cái bài học có giám sát và mô hình hồi quy cũng như là mô hình phân lớp thì đều nằm trong cái bước gọi là model training, tức là chúng ta sẽ tiến hành xây dựng và huấn luyện cái mô hình của mình từ cái tập dữ liệu đã được chuẩn bị ở cái bước trước đó. Thì đối với cái mô hình hồi quy hoặc là mô hình phân lớp thì đều mục tiêu đó là chúng ta sẽ phải ước lượng cái hàm fx sao cho nó đưa ra được cái giá trị dự đoán y. Và giá trị này thì chúng ta mong muốn đó là nó sẽ xấp xỉ với lại cái giá trị thực tế. Thì đó là mục tiêu của học có giám sát. Và như vậy để có thể học ra được cái hàm f này, chúng ta cần phải có các cái cặp giá trị là x, y, bao gồm là x là đặc trưng đầu vào và y là cái nhãn đầu ra. Thì đối với cái mô hình về phân loại thì chúng ta sẽ học về mô hình logistic regression và một số mô hình cho cái loại dữ liệu có quan hệ phi tuyến. Đối với mô hình logistic regression thì đây là một cái mô hình để giải quyết cho cái trường hợp mà dữ liệu y của mình nó sẽ có một cái mối quan hệ tuyến tính, f của mình trong trường hợp này đó là một cái hàm tuyến tính. Còn trong trường hợp f là một cái hàm phi tuyến thì chúng ta phải sử dụng những cái mô hình phức tạp hơn. \n[...]\n. Thì đây chính là cái tính chất tuyến tính của cái bài toán của mình, tức là các cái tập điểm có thể được chia cắt bởi một cái đường thẳng tuyến tính, một cái đường thẳng thì nó gọi là bài toán tuyến tính cho bài toán phân lớp. Và trên cái đường thẳng này thì nó sẽ có cái phương trình là beta mũ x là bằng không. Và những cái điểm nào mà màu xanh, tất cả những điểm nào mà nằm về một nửa phía cùng phía với màu xanh chứ không nhất thiết là những điểm màu xanh, ví dụ cái điểm ở đây cũng được, thì khi chúng ta thế nó vào, thế cái tọa độ nó vào cái công thức beta mũ x thì nó sẽ cho cái giá trị là lớn hơn không. Và cái giá trị này nó có thể là tiến đến vô cùng cộng vô cùng. Và tương tự như vậy, những cái điểm nào mà nằm về cùng một phía với cái điểm màu cam, ví dụ như điểm này, thì khi chúng ta thế cái tọa độ nó vào đây thì chúng ta cũng sẽ ra một cái giá trị là bé hơn không. Và miền giá trị của beta x này nó có thể tiến đến trừ vô cùng cộng vô cùng. \n[...]\n. Và nếu như nó chạm được đến cái giá trị là không, tức là chúng ta đang đưa ra cái quyết định phân loại đó là một cam. Và nếu như nó chạm đến cái giá trị là một, tức là chúng ta đang xác định cái nhãn của nó chính là màu xanh. Thì đó chính là cái mô hình logistic regression. Và với mô hình logistic regression thì chúng ta sẽ có cái hàm độ lỗi. Hàm độ lỗi này là thể hiện cái sai số giữa giá trị dự đoán và giá trị thực tế. Thì công thức của hàm độ lỗi này đó chính là Binary Cross Entropy. Binary Cross Entropy này đó là một cái công thức đặc biệt cho cái trường hợp tổng quát của cái công thức Loss.\nthì cái công thức loss này đó là bằng tổng của y gạch với KL chạy từ một cho đến K, trong đó y và y gạch ở đây y và y gạch đều là một cái vector có K chiều. Ví dụ như chúng ta đang cần phân lớp 3 lớp thì cái K này của mình nó sẽ là bằng 3 và lúc đó y của mình nó sẽ là một cái vector 3 thành phần. Nếu như chúng ta phân lớp cho cái bài toán mà 10 lớp thì K của mình bằng 10 và ở đây sẽ là vector có cái kích thước là 10. Còn trong trường hợp phân lớp dị phân thì chúng ta không cần phải tạo ra y và y gạch là vector tới K là bằng 2, tức là vector 2 chiều. Tại vì ở đây chúng ta chỉ cần một giá trị đầu ra thôi thì giá trị này nó sẽ nhận giá trị trên cái đoạn là từ 0 cho đến 1. Tương ứng nó sẽ là cái 2 cái trạng thái của cái giá trị đầu ra của mình rồi. Do đó thì không nhất thiết mình phải dùng một cái vector 2 chiều mà mình chỉ cần dùng duy nhất một cái giá trị output. Tại vì output nó sẽ có 2 trạng thái là 0 và 1 thì nó tương ứng là 2 cái lớp rồi. Rồi và công thức của mình cho cái trường hợp mà nó có nhiều lớp thì ở đây nếu mà đúng là chúng ta nên có cái trung bình cộng, chúng ta sẽ để cái dấu trừ đằng trước, tức là trung bình cộng. Rồi y y log y mũi rồi cộng cho 1 trừ y y log của 1 trừ y thì cái công thức này nó sẽ thỏa mãn đó là nếu như cái giá trị dự đoán mà đoán trúng thì cái loss của một cái loss của mình nó sẽ tiến về 0. Còn trong trường hợp mà chúng ta đoán sai ví dụ như y y bằng 1 và y mũi y của mình mà bằng 0 thì cái loss này của mình nó sẽ tiến đến cộng vô cùng, tức là sai số rất là lớn thì điều này nó sẽ ép cho cái mô hình nó học sẽ nhanh hơn. Như vậy thì cái mô hình logistic regression nó cũng sẽ có những cái đặc điểm về ưu điểm và khuyết điểm. Thứ nhất đó là mô hình này cũng tương đối là đơn giản và dễ cài đặt và thậm chí trong scikit-learn thì chúng ta cũng đã có cái mô đun tên là logistic regression luôn, chúng ta đã có cái cài đặt sẵn trong thư viện scikit-learn rồi và chúng ta hoàn toàn có thể dễ dàng mở rộng mô hình logistic regression này cho các cái bài toán phân loại nhiều lớp bằng cách thay vì chúng ta sử dụng cái y là bằng sigmoid của beta mũ x chúng ta thay cái hàm này bằng một cái hàm softmax và với cái hàm softmax này thì cái output của mình nó không nhất thiết là ra một giá trị từ 0 đến 1 mà nó có thể ra một cái vector ở dạng là one hot để giúp cho chúng ta có thể giải quyết được cái bài toán là phân lớp nhiều lớp. \n[...]\n."
+ ],
+ "items": [
+  {
+   "type": "way_of_explaining",
+   "video": "73c904d6-b5f1-46d5-9fe3-8c80f465eff2",
+   "question": "Khi xếp loại điểm bằng if/elif/else, vì sao sau khi kiểm tra điểm từ 8 trở lên chỉ cần kiểm tra tiếp điểm từ 6 trở lên, và các trường hợp còn lại được xử lý thế nào?",
+   "passage": "Thì ở đây chúng ta sẽ xét một cái ví dụ đó là nếu như sinh viên làm bài cuối khóa được điểm là hơn 8 thì ở đây chúng ta hiểu là lớn hơn bằng 8 đi ha thì học viên sẽ qua môn với cái kết quả đó là excellent pass, tức là hoàn thành xuất sắc. Còn nếu như sinh viên làm bài cuối khóa với cái điểm số là từ 6 cho đến 8 thì học viên này là qua môn và ngược lại, tức là tất cả những trường hợp còn lại thì sẽ được gọi là fail. Thì lưu ý ở đây chúng ta sẽ không dùng cái tư duy mặc định sẵn giống như là cái quy ước sinh trường của mình. Đó, thì ở đây nếu như cái đầu bài nó yêu cầu như thế nào thì chúng ta sẽ tiến hành cài đặt đúng như theo cái yêu cầu ở trên.",
+   "words": 160,
+   "edits": 0,
+   "edit_rate": 0.0,
+   "start": 282,
+   "end": 442
+  },
+  {
+   "type": "terminology",
+   "video": "73c904d6-b5f1-46d5-9fe3-8c80f465eff2",
+   "question": "Python comprehension loop là gì, và nó giúp ích thế nào khi muốn tạo một danh sách mới?",
+   "passage": "Và trong Python thì nó sẽ có một cái gọi là comprehency loop. Comprehency loop. Nó cho phép là đóng gói cái vòng for này và đưa vào bên trong các cái cấu trúc dữ liệu như là list và dictionary v.v. để chi? để cho cái câu lệnh của mình nó gọn gàng hơn. Thì ở trong cái ví dụ ở đây chúng ta sẽ cùng làm một cái ví dụ về comprehency loop thay vì chúng ta in ra tất cả các giá trị diện tích ở đây thì chúng ta sẽ đóng gói tất cả các cái diện tích này vào bên trong một cái list.",
+   "words": 109,
+   "edits": 0,
+   "edit_rate": 0.0,
+   "start": 1089,
+   "end": 1199
+  },
+  {
+   "type": "examples_and_analogies",
+   "video": "5410c398-ed0d-4788-8974-1213615abb53",
+   "question": "Hãy dùng cách hình dung bằng ma trận để giải thích ảnh xám và ảnh màu có thể được biểu diễn như thế nào.",
+   "passage": "Thì đối với dữ liệu dạng ảnh thì chúng ta cũng sẽ biểu diễn dưới dạng là một ma trận. Tuy nhiên cái bề ngang và bề cao của ảnh nó sẽ có kích thước thay đổi. Thì trong cái hình ảnh ở đây chúng ta minh họa ra một cái ảnh xám, tức là ảnh không có màu sắc thì nó biểu diễn biểu trưng bởi một cái ma trận như bên tay phải. Và đối với trường hợp ảnh màu thì chúng ta sẽ có ba kênh màu là màu red, green và blue. Tương ứng là ba kênh màu màu đỏ, màu xanh lá và màu xanh dương.",
+   "words": 111,
+   "edits": 1,
+   "edit_rate": 0.009,
+   "start": 236,
+   "end": 347
+  },
+  {
+   "type": "way_of_explaining",
+   "video": "5410c398-ed0d-4788-8974-1213615abb53",
+   "question": "Trong CNN, kết nối cục bộ và chia sẻ trọng số kết hợp với nhau như thế nào để tạo thành phép convolution?",
+   "passage": "Các cái neuron này sẽ thay vì kết nối với tất cả toàn bộ các pixel ở trong ảnh đầu vào thì chúng ta sẽ chỉ kết nối với một cái vùng cục bộ thì giả sử như cái vùng cục bộ này có kích thước là 10x10 và các cái neuron này nó đều chia sẻ trọng số với nhau nó đều sử dụng chung một cái bộ trọng số. Như vậy thì bản chất của cái phép biến đổi này tức là chúng ta sử dụng một cái bộ trọng số chúng ta duyệt lên trên toàn bộ cái tấm hình thì đây chính là cái phép biến đổi convolution của mình.",
+   "words": 114,
+   "edits": 0,
+   "edit_rate": 0.0,
+   "start": 745,
+   "end": 859
+  },
+  {
+   "type": "emphasis",
+   "video": "a2a66ef0-ac4b-4abe-aeff-91266397aedb",
+   "question": "Khi dùng Random Search, cần lưu ý điều gì về khả năng tìm được điểm tối ưu toàn cục trong một không gian tham số lớn?",
+   "passage": "Và để so sánh cái phương pháp Research với lại cái phương pháp Random Search thì chúng ta sẽ có một cái hình ảnh minh họa như sau. Đối với cái phương pháp Research thì cái không gian tham số của mình là lấy mẫu đều và lấy trên tất cả những cái khả năng mà có thể xảy ra cho từng cái trục của cái siêu tham số. Thì với cái phương pháp lấy mẫu đều thì đâu đó chúng ta vẫn có khả năng là chúng ta bỏ sót những cái điểm mà cho cái hiệu quả của mô hình nó cao nhất. Còn phương pháp Random, phương pháp Random thì nó sẽ lấy ngẫu nhiên và nó sẽ có cái khả năng là nó đạt được cái khu vực mà cho cái độ hiệu quả cao của cái mô hình của mình. Tuy nhiên nếu như cái không gian tham số của mình nó quá lớn thì rõ ràng là cái việc Random này nó cũng không chắc chắn, không có gì đảm bảo rằng là nó sẽ đến được đến cái điểm tối ưu toàn cục của cái mô hình của mình.",
+   "words": 196,
+   "edits": 0,
+   "edit_rate": 0.0,
+   "start": 226,
+   "end": 422
+  },
+  {
+   "type": "terminology",
+   "video": "5b87ca4b-40bb-4c77-bc6f-67e43dfbfd6a",
+   "question": "Vì sao logistic regression dùng hàm sigmoid, và hàm này làm gì với đầu ra của biểu thức tuyến tính?",
+   "passage": "Nhưng ở đây chúng ta đã biểu diễn các cái giá trị y và các cái giá trị tương ứng với lại hai cái phân lớp là xanh và cam của mình là bởi hai cái giá trị là một và không. Do đó thì chúng ta sẽ phải tìm cách để ép cái miền giá trị của beta x về cái đoạn là từ không cho đến một. Đó thì may quá chúng ta sẽ có một cái hàm sigmoid. Hàm sigmoid này sẽ giúp cho chúng ta ép cái miền giá trị của beta x từ trừ vô cùng cộng vô cùng. Nó sẽ đưa về cái miền giá trị là từ không cho đến một.",
+   "words": 118,
+   "edits": 0,
+   "edit_rate": 0.0,
+   "start": 740,
+   "end": 858
+  },
+  {
+   "type": "emphasis",
+   "video": "5b87ca4b-40bb-4c77-bc6f-67e43dfbfd6a",
+   "question": "Khi dùng logistic regression, cần chú ý những hạn chế nào nếu dữ liệu có quan hệ phi tuyến hoặc chứa điểm nhiễu?",
+   "passage": "Và khuyết điểm của mô hình này đó chính là nó không giải quyết được những cái trường hợp là dữ liệu nó phức tạp, nghĩa là dữ liệu của mình nó có mối quan hệ phi tuyến và nó rất dễ bị ảnh hưởng bởi những cái điểm nhiễu, bởi những cái dữ liệu nhiễu. Điều gì xảy ra nếu như trong cái tập dữ liệu của mình, ở đây chúng ta sẽ có những cái điểm nhiễu là những cái điểm mà nằm ở đây thì nó sẽ kéo cái mô hình của mình lật về phía này dẫn đến là mất đi cái tính tổng quát mô hình của mình nó sẽ bị mất đi cái tính tổng quát. Trong khi đó lẽ ra cái mô hình đúng của mình nó nên là cái đường như thế này thì nó sẽ trung dung hơn và thuật toán SVM là một trong những thuật toán nó giúp cho mình loại bỏ được những cái điểm nhiễu tốt hơn.",
+   "words": 170,
+   "edits": 0,
+   "edit_rate": 0.0,
+   "start": 1571,
+   "end": 1741
+  },
+  {
+   "type": "examples_and_analogies",
+   "video": "5b87ca4b-40bb-4c77-bc6f-67e43dfbfd6a",
+   "question": "Hãy nêu một tình huống cụ thể minh họa vì sao nhãn phân lớp dạng chữ cần được biểu diễn bằng số trước khi đưa vào mô hình.",
+   "passage": "Đầu tiên đó là mô hình logistic thì chúng ta xét hai cái tập điểm là màu xanh và màu cam. Nếu như chúng ta sử dụng hai cái chuỗi ký tự là xanh và cam này để đưa vào mô hình học thì rõ ràng là mô hình nó sẽ không học được do hai cái giá trị này nó không phải là các con số. Do đó thì chúng ta sẽ biểu diễn bằng cách đó là màu xanh thì chúng ta sẽ biểu diễn bằng y là bằng một, và màu cam thì chúng ta sẽ biểu diễn bằng số không. Tương ứng là như trên cái biểu đồ như sau. Và ở đây, trong cái không gian hai chiều này thì hai cái thành phần x1 và x2 chính là cái đặc trưng của cái dữ liệu của mình. Đó là đặc trưng của cái dữ liệu của mình. Và chúng ta sẽ có cái mô hình dự đoán y mũ sẽ là bằng sigmoid của beta x. Trong đó hai cái tập điểm màu xanh và màu cam này thì nó sẽ được chia cắt bởi một cái đường thẳng.",
+   "words": 195,
+   "edits": 0,
+   "edit_rate": 0.0,
+   "start": 319,
+   "end": 514
+  }
+ ],
+ "log": [
+  {
+   "attempt": 0,
+   "number": 1,
+   "type": "way_of_explaining",
+   "words": 160,
+   "problem": null
+  },
+  {
+   "attempt": 0,
+   "number": 2,
+   "type": "terminology",
+   "words": 109,
+   "problem": null
+  },
+  {
+   "attempt": 0,
+   "number": 3,
+   "type": "examples_and_analogies",
+   "words": 111,
+   "problem": null
+  },
+  {
+   "attempt": 0,
+   "number": 4,
+   "type": "way_of_explaining",
+   "words": 114,
+   "problem": null
+  },
+  {
+   "attempt": 0,
+   "number": 5,
+   "type": "emphasis",
+   "words": 196,
+   "problem": null
+  },
+  {
+   "attempt": 0,
+   "number": 6,
+   "type": "terminology",
+   "words": 118,
+   "problem": null
+  },
+  {
+   "attempt": 0,
+   "number": 7,
+   "type": "examples_and_analogies",
+   "words": 98,
+   "problem": "the passage has 98 words; it must have 100 to 700."
+  },
+  {
+   "attempt": 0,
+   "number": 8,
+   "type": "emphasis",
+   "words": 170,
+   "problem": null
+  },
+  {
+   "attempt": 0,
+   "usage": {
+    "input_tokens": 6510,
+    "input_tokens_details": {
+     "cache_write_tokens": 6507,
+     "cached_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 6507
+     }
+    },
+    "output_tokens": 18265,
+    "output_tokens_details": {
+     "reasoning_tokens": 16647
+    },
+    "total_tokens": 24775
+   }
+  },
+  {
+   "attempt": 1,
+   "number": 1,
+   "type": "examples_and_analogies",
+   "words": 323,
+   "problem": "the passages would take out more than half of transcript 2; use another video."
+  },
+  {
+   "attempt": 1,
+   "usage": {
+    "input_tokens": 8189,
+    "input_tokens_details": {
+     "cache_write_tokens": 1679,
+     "cached_tokens": 6507,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 1679
+     }
+    },
+    "output_tokens": 2221,
+    "output_tokens_details": {
+     "reasoning_tokens": 1793
+    },
+    "total_tokens": 10410
+   }
+  },
+  {
+   "attempt": 2,
+   "number": 1,
+   "type": "examples_and_analogies",
+   "words": 195,
+   "problem": null
+  },
+  {
+   "attempt": 2,
+   "usage": {
+    "input_tokens": 8679,
+    "input_tokens_details": {
+     "cache_write_tokens": 490,
+     "cached_tokens": 8186,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 490
+     }
+    },
+    "output_tokens": 1267,
+    "output_tokens_details": {
+     "reasoning_tokens": 982
+    },
+    "total_tokens": 9946
+   }
+  }
+ ]
+}

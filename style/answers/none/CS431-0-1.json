@@ -1,0 +1,23 @@
+{
+ "text": "Ừ, khi nói đến phân loại đối tượng, mình hiểu đơn giản thế này nhé: mô hình nhìn vào một hình ảnh rồi quyết định nó thuộc nhóm nào. Với phân loại rộng, hay phân loại thô, các nhóm khá khác nhau, chẳng hạn ảnh này là chó, mèo hay ô tô. Chỉ cần nhận ra những đặc điểm lớn, tổng quát là thường đã đủ. Còn fine-grained classification, tức là phân loại ở mức rất chi tiết, thì mình không dừng ở “đây là chó”, mà hỏi tiếp: giống chó nào? Ví dụ chó husky hay chó malamute. Hai loại này nhìn khá giống nhau, đúng không, nên mô hình phải chú ý những khác biệt nhỏ như dáng tai, màu lông, khuôn mặt. Nói lại cho dễ nhớ, phân loại rộng là phân biệt các nhóm lớn; fine-grained là phân biệt những loại nhỏ nằm bên trong cùng một nhóm lớn. Vì vậy, bài toán fine-grained thường khó hơn: khác biệt giữa các loại rất tinh tế, còn các cá thể cùng loại thì lại có thể trông khác nhau nhiều.",
+ "words": 183,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 171,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 364,
+   "output_tokens_details": {
+    "reasoning_tokens": 124
+   },
+   "total_tokens": 535
+  }
+ ]
+}

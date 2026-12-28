@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s conversational, repetitive teaching style: it walks through the shortcut step by step, restates the idea for clarity, and uses informal transitions like “với lại” and “nhé,” much like the transcripts’ repeated explanations and spoken asides.",
+ "winner": "B",
+ "first": "A",
+ "usage": {
+  "input_tokens": 11431,
+  "input_tokens_details": {
+   "cache_write_tokens": 11428,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 11428
+   }
+  },
+  "output_tokens": 716,
+  "output_tokens_details": {
+   "reasoning_tokens": 643
+  },
+  "total_tokens": 12147
+ }
+}

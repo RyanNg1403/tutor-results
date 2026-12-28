@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s conversational teaching style: it opens with “Cô lấy một ví dụ,” walks through a concrete route problem, repeats the key caution, and ends with a short recap. That resembles the lecturer’s route example and repeated emphasis on the speed-versus-accuracy tradeoff.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 10452,
+  "input_tokens_details": {
+   "cache_write_tokens": 10449,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 10449
+   }
+  },
+  "output_tokens": 460,
+  "output_tokens_details": {
+   "reasoning_tokens": 382
+  },
+  "total_tokens": 10912
+ }
+}

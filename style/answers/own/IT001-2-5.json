@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, mình lấy cái trò chơi làm ví dụ trước nha. Khi các em chơi Fortnite, chẳng hạn, trò chơi này dùng Unreal Engine, mà bên trong cái engine đó có rất nhiều phần được viết bằng C++. C++ xử lý những việc cần chạy nhanh như đồ họa, vật lý va chạm, rồi tính xem nhân vật di chuyển ra sao. Nghĩa là bấm nút một cái thì máy phải cập nhật hình ảnh, âm thanh, phản ứng của trò chơi gần như ngay lập tức, đúng không? Còn trong phần mềm thì mình có thể nhìn Chrome, trình duyệt web mà nhiều bạn đang dùng đó. Một số thành phần của Chrome được viết bằng C++, vì nó cần xử lý trang web và nhiều tác vụ khá nặng. Rồi Blender, phần mềm làm mô hình ba chiều, cũng dùng C++ trong các phần quan trọng của nó. Nói lại một chút, không phải cứ thấy phần mềm là toàn bộ đều viết bằng C++; người ta thường chọn C++ cho cái phần cần tốc độ, cần kiểm soát tài nguyên. Vậy nên C++ có mặt trong game, trình duyệt, phần mềm đồ họa nữa, đó.",
+ "words": 198,
+ "reads": [
+  {
+   "args": {
+    "class_code": "IT001",
+    "aspect": "examples_and_analogies",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1334,
+   "input_tokens_details": {
+    "cache_write_tokens": 124,
+    "cached_tokens": 1207,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 124
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1369
+  },
+  {
+   "input_tokens": 2134,
+   "input_tokens_details": {
+    "cache_write_tokens": 800,
+    "cached_tokens": 1331,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 800
+    }
+   },
+   "output_tokens": 420,
+   "output_tokens_details": {
+    "reasoning_tokens": 168
+   },
+   "total_tokens": 2554
+  }
+ ]
+}

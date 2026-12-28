@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely matches the lecturer’s step-by-step, conversational style: the lecturer explains recursion through a stopping case and a changing parameter that moves toward it, with frequent checks like “đúng không?” and “thấy chưa.” A uses the same two-part emphasis and a worked countdown example; B is also relevant but adds a more formal, broader warning about every branch.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 7965,
+  "input_tokens_details": {
+   "cache_write_tokens": 7962,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 7962
+   }
+  },
+  "output_tokens": 520,
+  "output_tokens_details": {
+   "reasoning_tokens": 428
+  },
+  "total_tokens": 8485
+ }
+}

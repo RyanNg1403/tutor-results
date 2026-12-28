@@ -1,0 +1,21 @@
+{
+ "reason": "A echoes the lecturer’s recurring “chúng ta… thì” explanation, names the method in alternate ways, and walks through trying every parameter combination before choosing the best. B is more casually addressed and adds a compact example and caveat in a style less evident in the transcripts.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 8921,
+  "input_tokens_details": {
+   "cache_write_tokens": 8918,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8918
+   }
+  },
+  "output_tokens": 236,
+  "output_tokens_details": {
+   "reasoning_tokens": 163
+  },
+  "total_tokens": 9157
+ }
+}

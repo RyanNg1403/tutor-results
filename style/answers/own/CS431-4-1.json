@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, chúng ta nhớ Word2Vec học cách dự đoán các từ xung quanh, chứ không tra nghĩa từ điển. Nghĩa là sao? Nếu Love thường đi gần “movie”, “person”, còn Hate cũng xuất hiện trong những ngữ cảnh giống vậy, hai vector có thể nằm gần nhau. Ví dụ “I love this movie”, “I hate this movie”: các từ xung quanh gần như y hệt, rồi mô hình gom chúng lại theo cách dùng. Còn Like, trong một corpus cụ thể, có thể xuất hiện nhiều ở ngữ cảnh khác, như “I would like…”. Chú ý là không phải lúc nào cũng vậy; tùy dữ liệu. Word2Vec thấy mẫu xuất hiện, chứ không hiểu trái nghĩa—à, hiểu theo nghĩa từ điển ấy.",
+ "words": 122,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "examples_and_analogies",
+    "limit": 3
+   },
+   "returned": 3
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1474,
+   "input_tokens_details": {
+    "cache_write_tokens": 133,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 133
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1509
+  },
+  {
+   "input_tokens": 1908,
+   "input_tokens_details": {
+    "cache_write_tokens": 434,
+    "cached_tokens": 1471,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 434
+    }
+   },
+   "output_tokens": 1484,
+   "output_tokens_details": {
+    "reasoning_tokens": 1307
+   },
+   "total_tokens": 3392
+  }
+ ]
+}

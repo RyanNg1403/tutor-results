@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer: it repeats the lecturer’s “ý tưởng…”, “Như vậy” structure and explains SkipGram through the same indexed center-word and surrounding-word predictions used in Transcript 1. B is more conversational and adds training details not shown in the transcripts.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 9955,
+  "input_tokens_details": {
+   "cache_write_tokens": 9952,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 9952
+   }
+  },
+  "output_tokens": 168,
+  "output_tokens_details": {
+   "reasoning_tokens": 97
+  },
+  "total_tokens": 10123
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer: it uses the lecturer’s recurring “Rồi” and “ha,” walks through a concrete numerical example, then restates the mechanism and its consequence. Its explicit clarification about squared error also resembles the lecturer’s habit of unpacking how a model’s procedure leads to an outcome.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 8027,
+  "input_tokens_details": {
+   "cache_write_tokens": 8024,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8024
+   }
+  },
+  "output_tokens": 460,
+  "output_tokens_details": {
+   "reasoning_tokens": 384
+  },
+  "total_tokens": 8487
+ }
+}

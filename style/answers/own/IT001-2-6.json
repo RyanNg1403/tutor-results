@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, mình lấy cái ví dụ nhỏ nè: nếu hàm tính tổng hai số thì mình đặt tên là `tinhTong`, chứ không đặt là `ham1` hay `x`, đúng không? Tên hàm nên nói được nó làm việc gì, thường bắt đầu bằng động từ, ngắn gọn nhưng đủ rõ, và mình dùng cách viết thống nhất trong cả chương trình nha. Tránh tên quá chung chung, vì vài tuần sau nhìn lại mình cũng không biết cái hàm đó làm gì. Rồi, các thành phần của hàm thì mình xét xem nó nhận đầu vào nào, tức là tham số; nó cần trả về kết quả gì, tức là kiểu trả về; rồi phần thân hàm thực hiện đúng chức năng đã nêu trong tên. Nếu hàm chỉ in thông tin, không trả kết quả, thì có thể dùng `void`. Các bạn nhớ, tham số nên có tên dễ hiểu nữa, để người đọc biết dữ liệu đó có ý nghĩa gì. Nói gọn lại, tên hàm, đầu vào và đầu ra phải khớp với việc hàm thực sự làm, ha.",
+ "words": 181,
+ "reads": [
+  {
+   "args": {
+    "class_code": "IT001",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1347,
+   "input_tokens_details": {
+    "cache_write_tokens": 137,
+    "cached_tokens": 1207,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 137
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1382
+  },
+  {
+   "input_tokens": 2104,
+   "input_tokens_details": {
+    "cache_write_tokens": 757,
+    "cached_tokens": 1344,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 757
+    }
+   },
+   "output_tokens": 381,
+   "output_tokens_details": {
+    "reasoning_tokens": 138
+   },
+   "total_tokens": 2485
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s repeated “thì,” “các cái” phrasing, restatement of key points, and use of technical terms such as fine-tuning, prompting, and readout head; the transcripts explain the same contrast by distinguishing parameter changes from changing how the model is used.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 7792,
+  "input_tokens_details": {
+   "cache_write_tokens": 7789,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 7789
+   }
+  },
+  "output_tokens": 227,
+  "output_tokens_details": {
+   "reasoning_tokens": 148
+  },
+  "total_tokens": 8019
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "text": "Các em hình dung nha, mình cần tính tổng hai số, thì dãy chỉ thị có thể là: nhận hai số vào, cộng chúng lại, rồi đưa kết quả ra. Vậy thuật toán, nói đơn giản, là một dãy hữu hạn các bước rõ ràng để giải một bài toán đó. Rõ ràng nghĩa là ở mỗi bước mình biết phải làm gì, không đoán mò; rồi phải có điểm dừng, chứ cứ làm hoài thì chưa giải được. Dãy chỉ thị cũng cần thực hiện được từng bước và cho ra kết quả đúng với yêu cầu. Đầu vào là dữ liệu mình nhận, đầu ra là kết quả cần tìm. Các bạn nhớ thêm, thuật toán nên áp dụng được cho nhiều trường hợp cùng dạng, không chỉ đúng với một ví dụ cụ thể nha.",
+ "words": 138,
+ "reads": [
+  {
+   "args": {
+    "class_code": "IT001",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1341,
+   "input_tokens_details": {
+    "cache_write_tokens": 131,
+    "cached_tokens": 1207,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 131
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1376
+  },
+  {
+   "input_tokens": 2098,
+   "input_tokens_details": {
+    "cache_write_tokens": 757,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 757
+    }
+   },
+   "output_tokens": 304,
+   "output_tokens_details": {
+    "reasoning_tokens": 129
+   },
+   "total_tokens": 2402
+  }
+ ]
+}

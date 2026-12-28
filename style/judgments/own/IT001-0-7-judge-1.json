@@ -1,0 +1,21 @@
+{
+ "reason": "B better matches the lecturer’s step-by-step style: it uses “Rồi,” walks through a concrete macro substitution, and checks understanding with “thấy chưa,” much like the transcripts. A adds a more formal aside about `constexpr` that the lecturer does not use in the supplied material.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 10445,
+  "input_tokens_details": {
+   "cache_write_tokens": 10442,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 10442
+   }
+  },
+  "output_tokens": 241,
+  "output_tokens_details": {
+   "reasoning_tokens": 165
+  },
+  "total_tokens": 10686
+ }
+}

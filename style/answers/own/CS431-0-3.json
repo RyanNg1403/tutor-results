@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, các bạn nhìn một nhóm từ này nhé: “do you understand?” Rồi nếu chúng ta sắp xếp lại những từ ấy thành “you do understand,” thì câu nghe thành một lời khẳng định: “bạn hiểu mà.” Rồi, lưu ý là mình không đổi từ vựng, không thêm ý mới; cái thay đổi nằm ở thứ tự từ. Ở câu đầu, “do” đứng trước “you”, nên nó giúp tạo câu hỏi, tức là mình hỏi các bạn có hiểu không. Còn khi “you” đứng trước “do”, “do” trở thành từ nhấn ý, câu nói rằng các bạn thật sự hiểu. Rồi, cùng một nhóm từ, nhưng đảo vị trí thôi mà sắc thái đổi hẳn. Tưởng tượng mình xếp cùng bộ thẻ theo thứ tự khác nhau ha; nghĩa là thứ tự từ có thể làm đổi ý nghĩa của cả câu.",
+ "words": 142,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "examples_and_analogies",
+    "limit": 3
+   },
+   "returned": 3
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1475,
+   "input_tokens_details": {
+    "cache_write_tokens": 134,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 134
+    }
+   },
+   "output_tokens": 156,
+   "output_tokens_details": {
+    "reasoning_tokens": 119
+   },
+   "total_tokens": 1631
+  },
+  {
+   "input_tokens": 2030,
+   "input_tokens_details": {
+    "cache_write_tokens": 555,
+    "cached_tokens": 1472,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 555
+    }
+   },
+   "output_tokens": 1514,
+   "output_tokens_details": {
+    "reasoning_tokens": 1315
+   },
+   "total_tokens": 3544
+  }
+ ]
+}

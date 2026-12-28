@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely echoes the lecturer’s step-by-step spoken style: it uses “Rồi,” walks through a concrete example, names and explains an English technical term (“one-hot encoding”), and adds a caution about the encoding—much like the transcripts’ explanations of classification labels and model outputs.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 5519,
+  "input_tokens_details": {
+   "cache_write_tokens": 5516,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5516
+   }
+  },
+  "output_tokens": 348,
+  "output_tokens_details": {
+   "reasoning_tokens": 273
+  },
+  "total_tokens": 5867
+ }
+}

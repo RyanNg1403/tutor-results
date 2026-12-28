@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely matches the lecturer’s diagram-led, repetitive style: it points to visual elements (“the dashed line,” “the position here”), restates terms in Vietnamese and English, and walks through the sequence of observations. B is more polished and systematically introduces extra examples and technical details, unlike the lecturer’s more meandering explanation.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 8731,
+  "input_tokens_details": {
+   "cache_write_tokens": 8728,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8728
+   }
+  },
+  "output_tokens": 224,
+  "output_tokens_details": {
+   "reasoning_tokens": 141
+  },
+  "total_tokens": 8955
+ }
+}

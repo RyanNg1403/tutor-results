@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, đầu tiên chúng ta có các cái điểm số tương đồng giữa query và key, tức là mức độ phù hợp của từng vị trí với thông tin mình đang tìm. Sau đó, mình đưa các điểm số này qua softmax. Softmax có tác dụng gì? Nó biến điểm số thành các trọng số dương, tổng các trọng số bằng một; điểm nào lớn hơn thì thường nhận trọng số lớn hơn, nên mình biết nên chú ý vào đâu nhiều hơn. Rồi, từ các trọng số đó, chúng ta lấy từng trọng số nhân với vector value tương ứng. Nhân rồi cộng các kết quả lại với nhau, thì thu được một vector tổng hợp thông tin. Nghĩa là sao? Mỗi value đóng góp một phần, nhiều hay ít tùy trọng số attention của nó. Như vậy, softmax không tự tạo nội dung mới, nó phân phối mức chú ý để mình trộn các value lại thành đầu ra, một cái biểu diễn đã gom thông tin liên quan.",
+ "words": 171,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1471,
+   "input_tokens_details": {
+    "cache_write_tokens": 130,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 130
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1506
+  },
+  {
+   "input_tokens": 2100,
+   "input_tokens_details": {
+    "cache_write_tokens": 629,
+    "cached_tokens": 1468,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 629
+    }
+   },
+   "output_tokens": 441,
+   "output_tokens_details": {
+    "reasoning_tokens": 229
+   },
+   "total_tokens": 2541
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+Phân loại đối tượng
+
+
+•  Một sốkỹthuật ứng dụng mạng CNN cho bài toán phân lớp
+    ▪  Cải tiến hàm loss. VD: ArcFace, SphereFace sửdụng angular margin loss
+   →mô hình cốhọc đặc trưng phân biệt cao giữa các gương mặt tương tự
+
+
+
+
+
+    ▪  Trực quan hóa với CAM và GradCAM. Ví dụ: phân loại ảnh y khoa
+
+
+
+
+
+                                                                                                                                                                                                                                7

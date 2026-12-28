@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s conversational style: it uses cues like “Rồi,” “nè,” and rhetorical questions, and walks through a concrete example before summarizing. A is more generic and adds a cross-language caveat not reflected in these transcripts.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 7035,
+  "input_tokens_details": {
+   "cache_write_tokens": 7032,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 7032
+   }
+  },
+  "output_tokens": 180,
+  "output_tokens_details": {
+   "reasoning_tokens": 110
+  },
+  "total_tokens": 7215
+ }
+}

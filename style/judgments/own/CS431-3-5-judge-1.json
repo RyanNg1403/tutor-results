@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer: it uses the lecturer’s recurring “Rồi” transitions and rhetorical question (“Vậy chúng ta làm sao?”), then connects the map analogy to vector dimensions, projection, and comparing the results—much like the lecturer’s Earth/Mars/Moon explanation of mapping vectors into a shared space. Its note that projection should preserve useful information also echoes the lecturer’s practical explanation of low-rank projections.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 9038,
+  "input_tokens_details": {
+   "cache_write_tokens": 9035,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 9035
+   }
+  },
+  "output_tokens": 697,
+  "output_tokens_details": {
+   "reasoning_tokens": 597
+  },
+  "total_tokens": 9735
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s repeated step-by-step framing: it uses “Rồi,” poses a rhetorical question, explains the distinction through an example, and ends by restating the processing direction. A is more streamlined and polished by comparison.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 9952,
+  "input_tokens_details": {
+   "cache_write_tokens": 9949,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 9949
+   }
+  },
+  "output_tokens": 240,
+  "output_tokens_details": {
+   "reasoning_tokens": 174
+  },
+  "total_tokens": 10192
+ }
+}

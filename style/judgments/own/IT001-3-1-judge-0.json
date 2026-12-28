@@ -1,0 +1,21 @@
+{
+ "reason": "A better matches the lecturer’s conversational “các em” address, use of “ha,” and step-by-step explanation through a valid and invalid example. B is more compact and calls the speaker “thầy,” unlike the transcripts’ “cô.”",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 14297,
+  "input_tokens_details": {
+   "cache_write_tokens": 14294,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 14294
+   }
+  },
+  "output_tokens": 224,
+  "output_tokens_details": {
+   "reasoning_tokens": 155
+  },
+  "total_tokens": 14521
+ }
+}

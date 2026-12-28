@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely matches the lecturer’s repeated “variance thấp thể hiện…” framing, restatement, and beta/dataset comparison. B is more polished and qualified, with caveats and extra evaluation advice that are not characteristic of the transcripts.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 8322,
+  "input_tokens_details": {
+   "cache_write_tokens": 8319,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8319
+   }
+  },
+  "output_tokens": 166,
+  "output_tokens_details": {
+   "reasoning_tokens": 102
+  },
+  "total_tokens": 8488
+ }
+}

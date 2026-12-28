@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely echoes the lecturer’s conversational pattern: it starts with “Rồi,” walks through a concrete example step by step, adds a “lưu ý” clarification, and wraps up with “Như vậy” and “đúng không?”—habits that recur in the transcripts. Its example also makes reuse across organizations concrete, as the lecturer does when describing a service available to third parties.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 10693,
+  "input_tokens_details": {
+   "cache_write_tokens": 10690,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 10690
+   }
+  },
+  "output_tokens": 513,
+  "output_tokens_details": {
+   "reasoning_tokens": 415
+  },
+  "total_tokens": 11206
+ }
+}

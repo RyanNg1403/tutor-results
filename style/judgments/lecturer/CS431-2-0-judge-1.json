@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s repeated, step-by-step explanation using t and neighboring-word indices, as in Transcript 1. A is clearer and more conversational, with a cat example and extra details about vector updates, which are not characteristic of these passages.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 9955,
+  "input_tokens_details": {
+   "cache_write_tokens": 9952,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 9952
+   }
+  },
+  "output_tokens": 152,
+  "output_tokens_details": {
+   "reasoning_tokens": 83
+  },
+  "total_tokens": 10107
+ }
+}

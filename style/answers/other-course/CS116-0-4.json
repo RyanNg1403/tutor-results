@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, các bạn tưởng tượng chúng ta đang viết chương trình quản lý phương tiện giao thông nha. Đầu tiên mình có một lớp tổng quát tên là PhuongTien. Lớp này giữ những thông tin mà nhiều phương tiện đều có, chẳng hạn như một cái màu sắc, một cái tốc độ hiện tại, rồi có các hành động chung như di chuyển hoặc dừng lại. Rồi, bây giờ chúng ta cần mô tả ô tô. Mình tạo lớp OTo kế thừa từ PhuongTien, tức là ô tô là một loại phương tiện, và nó nhận lại các thuộc tính, các phương thức chung đó. Như vậy mình không cần viết lại màu sắc, tốc độ, hay cái hàm dừng xe thêm một lần nữa. Tái sử dụng mã, nghĩa là sao? Nghĩa là phần đã viết ở lớp tổng quát thì lớp chuyên biệt dùng lại được. Rồi, nhưng ô tô có thêm số chỗ ngồi, có thể có phương thức bật điều hòa; xe đạp thì có số bánh, có phương thức đạp. Mấy đặc điểm riêng này mình thêm vào lớp chuyên biệt. Nếu một phương thức chung cần hoạt động khác đi, ví dụ mỗi loại phương tiện phát ra âm thanh khác nhau, thì lớp con có thể viết lại phương thức đó. Chú ý là kế thừa không có nghĩa là chép nguyên cả lớp; chúng ta mở rộng lớp cha. Tóm lại, lớp tổng quát gom phần chung, lớp chuyên biệt dùng lại phần chung rồi bổ sung phần riêng.",
+ "words": 257,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "examples_and_analogies",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1479,
+   "input_tokens_details": {
+    "cache_write_tokens": 1476,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 1476
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1514
+  },
+  {
+   "input_tokens": 2186,
+   "input_tokens_details": {
+    "cache_write_tokens": 707,
+    "cached_tokens": 1476,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 707
+    }
+   },
+   "output_tokens": 570,
+   "output_tokens_details": {
+    "reasoning_tokens": 240
+   },
+   "total_tokens": 2756
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "text": "Khi xây dựng hàm loss cho SkipGram, các em nhớ là với mỗi từ trung tâm, mô hình cố gắng dự đoán những từ ngữ cảnh xung quanh nó. Vậy trên cả tập dữ liệu, ta cần xét xác suất mà mô hình gán cho tất cả các cặp từ trung tâm–từ ngữ cảnh quan sát được. Nếu giả sử các cặp đó độc lập với nhau, thì likelihood của toàn bộ dữ liệu sẽ là tích các xác suất ấy. Nói cách khác, mỗi cặp đóng góp một xác suất, rồi mình nhân tất cả lại. Nhân, chứ không phải cộng ở bước likelihood nhé.\n\nNhưng mà, nếu có rất nhiều cặp, mỗi xác suất thường nhỏ hơn một, nên tích của chúng sẽ nhỏ li ti. Nhỏ đến mức máy tính có thể bị tràn số, hoặc làm tròn thành không. Đây là vấn đề tính toán số học, chứ không phải mô hình bỗng dưng học sai, nha. Vì vậy ta lấy log của likelihood. Log biến tích thành tổng, bởi vì log của tích bằng tổng các log. Như thế tính toán ổn định hơn, mà cộng các hạng tử cũng thuận tiện hơn nhiều.\n\nRồi mục tiêu ban đầu là làm likelihood lớn nhất. Lấy log không đổi điểm cực đại, vì log là hàm tăng: likelihood nào lớn hơn thì log-likelihood của nó cũng lớn hơn. Tuy nhiên, khi huấn luyện, ta thường quen dùng bài toán tối thiểu hóa loss. Thế là ta lấy âm của log-likelihood, gọi là negative log-likelihood, rồi tối thiểu hóa nó. Nhớ giùm thầy chỗ dấu âm này: tối đa hóa log-likelihood tương đương với tối thiểu hóa âm log-likelihood, chứ không phải cứ lấy log rồi tự nhiên thành tối thiểu hóa. Vậy loss SkipGram về cơ bản là tổng âm log xác suất các từ ngữ cảnh thật, có điều khi dùng softmax thì xác suất đó được tính từ điểm số của mô hình.",
+ "words": 329,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 170,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 550,
+   "output_tokens_details": {
+    "reasoning_tokens": 113
+   },
+   "total_tokens": 720
+  }
+ ]
+}

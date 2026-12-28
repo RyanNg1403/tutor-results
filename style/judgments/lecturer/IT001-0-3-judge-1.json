@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer: the lecturer often teaches through “Rồi” transitions, rhetorical questions, and step-by-step checks of cases, including correcting or restating a condition as she goes. B uses that same conversational, iterative style, while A is more polished and neatly summarized.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 10700,
+  "input_tokens_details": {
+   "cache_write_tokens": 10697,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 10697
+   }
+  },
+  "output_tokens": 206,
+  "output_tokens_details": {
+   "reasoning_tokens": 134
+  },
+  "total_tokens": 10906
+ }
+}

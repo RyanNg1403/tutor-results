@@ -1,0 +1,21 @@
+{
+ "reason": "A echoes the lecturer’s repeated “ví dụ…”, “thì…”, and terminology such as “tính giải thích được,” and explains the point through the same kind of step-by-step framing. B is more polished and adds examples and cautions not reflected in the transcripts.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 11462,
+  "input_tokens_details": {
+   "cache_write_tokens": 11459,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 11459
+   }
+  },
+  "output_tokens": 254,
+  "output_tokens_details": {
+   "reasoning_tokens": 180
+  },
+  "total_tokens": 11716
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, đầu tiên chúng ta hiểu đúng cái ý “phân bổ số lần thử đồng đều” ở Grid Search, tức là tìm kiếm theo lưới. Mình chọn trước một số giá trị cho từng siêu tham số, rồi thử tất cả các tổ hợp có thể có. Ví dụ, có hai siêu tham số, mỗi cái chọn ba giá trị, thì chúng ta sẽ chạy ba nhân ba, tức là chín lần thử. Rồi, mỗi giá trị của siêu tham số thứ nhất sẽ được ghép với mọi giá trị của siêu tham số thứ hai. Như vậy, grid phủ đều các giá trị mình đã định ra, chứ không phải là nó biết siêu tham số nào quan trọng hơn.\n\nTại sao cần lưu ý điểm này? Vì trong thực tế, có thể một siêu tham số ảnh hưởng rất mạnh đến kết quả, còn một cái khác ảnh hưởng ít thôi. Nhưng Grid Search vẫn thử các tổ hợp theo lưới như nhau; mình có thể tốn nhiều lượt thử vào những giá trị không giúp cải thiện bao nhiêu. Với lại, số tổ hợp tăng rất nhanh: thêm siêu tham số, hoặc thêm lựa chọn cho mỗi cái, là số lần huấn luyện mô hình tăng lên đáng kể. Rồi, cái lưới mình chọn cũng quan trọng nữa, chọn quá thưa thì có thể bỏ lỡ vùng tốt, chọn quá dày thì chạy rất lâu.\n\nTóm lại, Grid Search cho cách thử có hệ thống, nhưng không tự ưu tiên siêu tham số quan trọng. Khi ngân sách tính toán có hạn, chúng ta nên cân nhắc Random Search để thử nhiều giá trị khác nhau hơn ở những siêu tham số có ảnh hưởng lớn.",
+ "words": 289,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1467,
+   "input_tokens_details": {
+    "cache_write_tokens": 126,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 126
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1502
+  },
+  {
+   "input_tokens": 2096,
+   "input_tokens_details": {
+    "cache_write_tokens": 629,
+    "cached_tokens": 1464,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 629
+    }
+   },
+   "output_tokens": 555,
+   "output_tokens_details": {
+    "reasoning_tokens": 190
+   },
+   "total_tokens": 2651
+  }
+ ]
+}

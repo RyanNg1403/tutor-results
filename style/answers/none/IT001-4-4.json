@@ -1,0 +1,23 @@
+{
+ "text": "Các em thử lấy số 4827 nhé. Mình tách từng chữ số ra: 4, 8, 2, rồi 7. Bây giờ đề bài yêu cầu cộng riêng các chữ số chẵn, thì mình kiểm tra từng số một: 4 chẵn, cộng vào; 8 chẵn, cũng cộng vào; 2 chẵn, tiếp tục cộng; còn 7 là số lẻ, nên mình bỏ qua. Vậy tổng cần tìm là 4 cộng 8 cộng 2, bằng 14. Nếu mình cứ cộng mọi chữ số thì lại ra 4 cộng 8 cộng 2 cộng 7, bằng 21. Hai kết quả khác nhau hẳn, đúng không? Đây chính là chỗ dễ nhầm: chương trình vẫn phải đọc qua tất cả chữ số, nhưng không có nghĩa là chữ số nào cũng được cộng. Mỗi lần lấy ra một chữ số, mình cần hỏi nó có chia hết cho 2 không. Nếu có thì mới cộng vào biến tổng; nếu không thì thôi, chuyển sang chữ số kế tiếp. À, nói lại cho rõ: mình không bỏ qua việc kiểm tra số 7, mà chỉ không cộng số 7 vào tổng các chữ số chẵn. Vậy nên điều kiện kiểm tra là rất quan trọng.",
+ "words": 197,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 169,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 401,
+   "output_tokens_details": {
+    "reasoning_tokens": 125
+   },
+   "total_tokens": 570
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "text": "Khi viết hàm đệ quy, điều đầu tiên mình phải nhớ là phải có điều kiện dừng, hay còn gọi là trường hợp cơ sở, nhé. Nghĩa là đến một lúc nào đó, hàm không gọi lại chính nó nữa mà trả về kết quả luôn. Ví dụ tính giai thừa thì khi n bằng 0, mình trả về 1. Nếu quên trường hợp này, hàm cứ gọi tiếp, gọi mãi, cuối cùng có thể tràn ngăn xếp và chương trình lỗi. Nhưng có điều kiện dừng thôi vẫn chưa đủ đâu, mình còn phải bảo đảm mỗi lần gọi, dữ liệu tiến gần hơn tới điều kiện dừng. Chẳng hạn, gọi với n trừ 1, chứ không phải lại gọi với đúng n như ban đầu. À, cũng cần xem các nhánh điều kiện nữa: mọi trường hợp có thể xảy ra đều phải dẫn tới chỗ dừng, không được để sót một nhánh gọi đệ quy vô hạn. Nói gọn lại, phải có điểm dừng và phải tiến về điểm dừng.",
+ "words": 173,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 171,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 318,
+   "output_tokens_details": {
+    "reasoning_tokens": 82
+   },
+   "total_tokens": 489
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s step-by-step, example-led style: it uses cues like “Rồi,” “Đó,” and “thì,” introduces labeled examples in a prompt, then works through a new case and names the relevant concept. That resembles the transcripts’ repeated setup-and-demonstration pattern for prompting and downstream tasks.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 7947,
+  "input_tokens_details": {
+   "cache_write_tokens": 7944,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 7944
+   }
+  },
+  "output_tokens": 344,
+  "output_tokens_details": {
+   "reasoning_tokens": 258
+  },
+  "total_tokens": 8291
+ }
+}

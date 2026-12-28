@@ -1,0 +1,23 @@
+{
+ "text": "Ừm, nếu phải chọn một ý cần nhớ nhất trong DeepLabV3 thì đó là mô-đun ASPP, viết đầy đủ là Atrous Spatial Pyramid Pooling. Nói nôm na, mô hình cần hiểu một điểm ảnh không chỉ dựa vào vùng rất sát quanh nó, mà còn phải nhìn rộng ra để biết nó đang nằm trong bối cảnh nào. Ví dụ một vùng màu xanh có thể là chiếc lá, nhưng nhìn thêm vùng rộng hơn thì ta mới nhận ra nó nằm trên cái cây; còn nhìn quá rộng thì chi tiết nhỏ lại dễ mất. Vậy nên DeepLabV3 cố gắng kết hợp nhiều phạm vi nhìn khác nhau cùng lúc.\n\nCụ thể là đặc trưng từ mạng chính được đưa qua vài nhánh song song. Có nhánh tích chập một-một, tức là xử lý thông tin tại vị trí đó mà không mở rộng vùng nhìn; rồi có các nhánh tích chập ba-ba dùng atrous convolution, với những atrous rate, hay tốc độ giãn, khác nhau. À, chỗ này cần phân biệt một chút: atrous convolution không phải là mình phóng to ảnh lên. Nó chèn khoảng trống giữa các phần tử của bộ lọc, để bộ lọc lấy thông tin từ những vị trí xa nhau hơn. Nhờ vậy vùng tiếp nhận, tức receptive field, rộng ra mà số tham số không tăng nhiều, và ta cũng không phải giảm độ phân giải của đặc trưng thêm nữa.\n\nCác nhánh dùng rate khác nhau sẽ nhìn ở những tầm khác nhau. Rate nhỏ thì giữ được thông tin cục bộ, chẳng hạn rìa của vật thể; rate lớn hơn thì gom được ngữ cảnh rộng hơn, có thể giúp nhận ra một vật thể lớn hoặc phân biệt nó với nền. Nhưng đừng hiểu là nhánh này xử lý xong rồi mới chuyển sang nhánh kia nhé. Không phải vậy. Chúng chạy song song, mỗi nhánh thu một kiểu thông tin, sau đó các kết quả được ghép lại, thường là nối theo chiều kênh, rồi dùng tích chập để trộn thành biểu diễn chung.\n\nDeepLabV3 còn có một nhánh lấy thông tin toàn cục bằng cách gộp trung bình trên cả bản đồ đặc trưng. Nhánh này hơi khác: nó không tập trung vào một ô lân cận cụ thể, mà tóm tắt bối cảnh của toàn ảnh, rồi đưa thông tin đó trở lại để các vị trí khác tham khảo. Thế là mô hình có cả chi tiết nhỏ, ngữ cảnh trung bình, ngữ cảnh lớn, và thêm cái nhìn toàn cảnh. Nói lại cho chắc: ý tưởng chính không chỉ là dùng một bộ lọc lớn, mà là kết hợp nhiều vùng nhìn bằng các nhánh atrous song song, cộng với thông tin toàn ảnh. Sau cùng, bộ phân loại dùng đặc trưng đã trộn đó để dự đoán nhãn cho từng điểm ảnh. Đây là cách DeepLabV3 xử lý chuyện vật thể trong ảnh có kích thước rất khác nhau.",
+ "words": 497,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 168,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 856,
+   "output_tokens_details": {
+    "reasoning_tokens": 211
+   },
+   "total_tokens": 1024
+  }
+ ]
+}

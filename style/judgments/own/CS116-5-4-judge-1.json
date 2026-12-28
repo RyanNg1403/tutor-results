@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s repeated “Rồi,” “tức là” framing, defines a term before explaining it, and follows a formal explanation with a plain-language restatement. A is more like a concise checklist of practical advice.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 5472,
+  "input_tokens_details": {
+   "cache_write_tokens": 5469,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5469
+   }
+  },
+  "output_tokens": 218,
+  "output_tokens_details": {
+   "reasoning_tokens": 152
+  },
+  "total_tokens": 5690
+ }
+}

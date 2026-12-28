@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, đầu tiên chúng ta xác định một chút là giải mã tuần tự, hay autoregressive decoding, tức là mô hình tạo token tiếp theo dựa trên các token đã có trước đó. Ví dụ mình có câu “Hôm nay trời”, thì ở bước này mô hình dự đoán “đẹp”, chứ chưa được nhìn thấy từ “đẹp” rồi mới nói là dự đoán nó, đúng không? Rồi, tại sao phải ngăn vị trí đang dự đoán nhận thông tin từ các token tương lai? Bởi vì khi mình chạy mô hình thật, tương lai chưa xuất hiện. Chúng ta đang sinh từng token một, nên mô hình chỉ có phần tiền tố của câu để dựa vào thôi. Rồi, nếu lúc huấn luyện mình cho vị trí đó nhìn luôn các token phía sau, thì mô hình có thể học cách nhìn đáp án để đoán đáp án. Nghĩa là sao? Giả sử vị trí cần dự đoán là từ thứ tư, mà attention, tức là cơ chế chú ý, cho phép nó đọc từ thứ năm, thứ sáu, thì cái thông tin đó bị rò rỉ vào phép dự đoán. Kết quả nhìn trên dữ liệu huấn luyện có thể rất đẹp, nhưng thực ra mô hình chưa học đúng cách dự đoán từ phần đã biết. Rồi đến lúc triển khai, các token tương lai không có sẵn cho nó nhìn nữa, thế là hiệu năng tụt xuống. Chỗ này các bạn lưu ý là không phải mình ngăn mô hình nhìn tất cả những gì phía trước theo nghĩa mọi token trong câu đều bị che. Mỗi vị trí vẫn được nhìn chính nó hoặc, thường là, các token trước nó; cái cần chặn là những vị trí nằm sau vị trí đang tính. Rồi kỹ thuật này gọi là causal mask, hay mặt nạ nhân quả, thường được thể hiện bằng một ma trận mask trong self-attention. Khi huấn luyện, mình vẫn có thể đưa cả chuỗi vào tính toán cùng lúc, nhưng mask đảm bảo vị trí thứ tư chỉ dùng thông tin hợp lệ đến đó thôi. Như vậy, cách huấn luyện khớp với cách sinh câu từng bước khi suy luận. Tóm lại, mình che token tương lai để tránh lộ đáp án và để mô hình học đúng việc: dùng quá khứ đã có, dự đoán token kế tiếp.",
+ "words": 397,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1470,
+   "input_tokens_details": {
+    "cache_write_tokens": 129,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 129
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1505
+  },
+  {
+   "input_tokens": 2099,
+   "input_tokens_details": {
+    "cache_write_tokens": 629,
+    "cached_tokens": 1467,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 629
+    }
+   },
+   "output_tokens": 735,
+   "output_tokens_details": {
+    "reasoning_tokens": 232
+   },
+   "total_tokens": 2834
+  }
+ ]
+}

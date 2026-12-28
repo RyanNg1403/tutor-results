@@ -1,0 +1,16 @@
+Phân đoạn ngữnghĩa đối tượng
+
+
+•  DeepLab-v3
+
+
+
+
+
+                          Phép convolution                                                  Phép Atrous/Dilated convolution
+
+
+
+
+
+                                                                                                                                                                                                                                21                                Kiến trúc mạng DeepLab-v3

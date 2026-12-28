@@ -1,0 +1,48 @@
+{
+ "text": "Khi đưa cái ảnh vào predict của CNN thì các bạn lưu ý cái hình dạng đầu vào trước nha. Một cái ảnh nhìn bằng mắt thì thường có chiều cao, chiều rộng, rồi số kênh màu; ảnh màu RGB là ba kênh, ảnh xám thì thường là một kênh. Nhưng mà model thường không nhận riêng cái ảnh có dạng cao, rộng, kênh, mà còn cần thêm chiều batch ở phía trước, tức là mình đưa một ảnh thì hình dạng sẽ kiểu như một, cao, rộng, ba, nếu model dùng channels-last. Còn một số model dùng channels-first thì thứ tự khác, nên phải xem lúc train model mình đã dùng kiểu nào. Rồi, ảnh cũng phải được resize, đổi màu, chuẩn hóa giống hệt dữ liệu lúc train, chứ không phải train một kiểu mà predict một kiểu. Tiếp theo là đọc nhãn đầu ra. Nếu đầu ra là các xác suất cho từng lớp thì mình lấy vị trí có xác suất lớn nhất, rồi dùng vị trí đó tra lại tên lớp tương ứng. Đừng nhầm cái số vị trí với tên nhãn nha. Còn bài toán nhị phân có thể đầu ra là một xác suất, thì mình áp ngưỡng phù hợp. Như vậy, kiểm tra shape và cách ánh xạ nhãn là hai cái rất quan trọng.",
+ "words": 223,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1587,
+   "input_tokens_details": {
+    "cache_write_tokens": 129,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 129
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1622
+  },
+  {
+   "input_tokens": 2224,
+   "input_tokens_details": {
+    "cache_write_tokens": 637,
+    "cached_tokens": 1584,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 637
+    }
+   },
+   "output_tokens": 527,
+   "output_tokens_details": {
+    "reasoning_tokens": 240
+   },
+   "total_tokens": 2751
+  }
+ ]
+}

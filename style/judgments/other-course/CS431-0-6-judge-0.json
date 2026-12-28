@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer to the lecturer’s conversational, repetitive teaching style: it restates the main point (“Mình nói lại nha,” “Đó”) and walks through the idea with a concrete example, much like the transcripts’ repeated explanations and examples.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 12192,
+  "input_tokens_details": {
+   "cache_write_tokens": 12189,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 12189
+   }
+  },
+  "output_tokens": 583,
+  "output_tokens_details": {
+   "reasoning_tokens": 516
+  },
+  "total_tokens": 12775
+ }
+}

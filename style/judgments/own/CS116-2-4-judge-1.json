@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s step-by-step, repetitive style: it opens with “Rồi… cần lưu ý,” uses “Tức là” and a concrete count of combinations, and returns to the point that Grid Search does not account for parameter importance. A is more polished and adds a Random Search recommendation that the transcripts do not emphasize.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 9213,
+  "input_tokens_details": {
+   "cache_write_tokens": 9210,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 9210
+   }
+  },
+  "output_tokens": 296,
+  "output_tokens_details": {
+   "reasoning_tokens": 209
+  },
+  "total_tokens": 9509
+ }
+}

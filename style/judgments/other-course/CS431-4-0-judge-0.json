@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s habit of walking through a process step by step, contrasting the two approaches, and then adding a clarifying caveat. Its “each word has a place to store information” and “summary” explanations also echo the lecturer’s use of plain-language illustrations alongside technical terms.",
+ "winner": "B",
+ "first": "A",
+ "usage": {
+  "input_tokens": 6262,
+  "input_tokens_details": {
+   "cache_write_tokens": 6259,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 6259
+   }
+  },
+  "output_tokens": 524,
+  "output_tokens_details": {
+   "reasoning_tokens": 446
+  },
+  "total_tokens": 6786
+ }
+}

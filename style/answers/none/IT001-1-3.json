@@ -1,0 +1,23 @@
+{
+ "text": "Các em để ý nhé, không có ngôn ngữ lập trình nào là tốt nhất cho mọi dự án đâu; mình phải nhìn xem dự án cần gì. Ví dụ, nếu làm trí tuệ nhân tạo hoặc phân tích dữ liệu, người ta thường chọn Python, vì có nhiều thư viện hỗ trợ, viết thử ý tưởng cũng nhanh. Còn nếu dự án cần chạy thật nhanh, kiểm soát sát phần cứng, chẳng hạn làm trò chơi lớn hay phần mềm nhúng, thì C hoặc C++ có thể phù hợp hơn. À, nói “phù hợp hơn” chứ không phải lúc nào cũng bắt buộc dùng nhé. Với một trang web có phần giao diện tương tác, JavaScript thường là lựa chọn tự nhiên; còn ứng dụng Android thì nhóm có thể chọn Kotlin hoặc Java, tùy hệ thống sẵn có và kinh nghiệm của đội. Nếu xây dựng hệ thống quản lý dữ liệu, mình cũng sẽ cần SQL để truy vấn dữ liệu, bên cạnh ngôn ngữ dùng để viết ứng dụng. Thế nên khi chọn, ta xét mục tiêu, tốc độ, độ an toàn, thư viện, khả năng bảo trì, rồi cả kỹ năng của nhóm nữa. Cùng một bài toán, đôi khi có vài lựa chọn đều ổn; điều quan trọng là chọn công cụ đáp ứng yêu cầu dự án, chứ không chọn chỉ vì ngôn ngữ đó đang nổi.",
+ "words": 234,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 168,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 490,
+   "output_tokens_details": {
+    "reasoning_tokens": 194
+   },
+   "total_tokens": 658
+  }
+ ]
+}

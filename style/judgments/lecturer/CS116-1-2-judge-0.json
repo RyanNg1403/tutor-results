@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely follows the lecturer’s visual, step-by-step style: it traces how a face and its bright spot move and shrink, then connects those observations to detection and segmentation. B is more polished and introduces extra explanatory details, such as pixel-level segmentation, that are less characteristic of the transcripts.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 8257,
+  "input_tokens_details": {
+   "cache_write_tokens": 8254,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8254
+   }
+  },
+  "output_tokens": 308,
+  "output_tokens_details": {
+   "reasoning_tokens": 231
+  },
+  "total_tokens": 8565
+ }
+}

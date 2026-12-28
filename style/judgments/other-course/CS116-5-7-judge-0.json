@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer to the lecturer’s habit of walking through a concrete example, then expanding it with technical terms and a specific representation: it names one-hot encoding and spells out the class vectors, much like the lecturer’s discussion of class labels and output vectors. Its repeated “Rồi” and conversational prompts also echo the transcripts more than B’s tighter, more polished explanation.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 5519,
+  "input_tokens_details": {
+   "cache_write_tokens": 5516,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5516
+   }
+  },
+  "output_tokens": 367,
+  "output_tokens_details": {
+   "reasoning_tokens": 276
+  },
+  "total_tokens": 5886
+ }
+}

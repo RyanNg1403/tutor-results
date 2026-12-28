@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer to the lecturer’s habit of walking through points with explicit signposts (“đầu tiên,” “tiếp theo,” “cuối cùng”), giving a simple example, and then recapping the takeaway. B is more compressed and adds considerations without as much step-by-step explanation.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 5779,
+  "input_tokens_details": {
+   "cache_write_tokens": 5776,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5776
+   }
+  },
+  "output_tokens": 429,
+  "output_tokens_details": {
+   "reasoning_tokens": 354
+  },
+  "total_tokens": 6208
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "A echoes the lecturer’s repeated “thì,” “đó,” and “ở đây” phrasing, and continues the transcript’s area-list example by describing how the for loop’s results are packed into a list. B is more polished and introduces a new, compact x-times-two example and advice not seen in the transcripts.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 5163,
+  "input_tokens_details": {
+   "cache_write_tokens": 5160,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5160
+   }
+  },
+  "output_tokens": 223,
+  "output_tokens_details": {
+   "reasoning_tokens": 140
+  },
+  "total_tokens": 5386
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "text": "Rồi, khi dùng `#define` để đặt tên hằng, các em nhớ giúp thầy hai chuyện nhé: dấu chấm phẩy và kiểu dữ liệu. Với dấu chấm phẩy, sau phần giá trị trong dòng `#define` thì thường không viết dấu `;`. Ví dụ, viết `#define PI 3.14`, chứ đừng viết `#define PI 3.14;`. Vì `#define` chỉ thay thế văn bản thôi, nên nếu có dấu chấm phẩy ở đó, mỗi lần dùng `PI`, dấu ấy cũng bị thay vào, rồi có thể làm câu lệnh bị sai cú pháp. Còn dấu `;` ở câu lệnh sử dụng hằng thì vẫn viết bình thường nha. Chuyện thứ hai là `#define` không kiểm tra kiểu dữ liệu. Nó không biết giá trị đó là số thực hay số nguyên, nó chỉ thay chữ bằng chữ thôi. Nên nếu cần kiểm tra kiểu rõ ràng, mình thường cân nhắc dùng `const`, hoặc `constexpr` trong C++.",
+ "words": 151,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 170,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 312,
+   "output_tokens_details": {
+    "reasoning_tokens": 84
+   },
+   "total_tokens": 482
+  }
+ ]
+}

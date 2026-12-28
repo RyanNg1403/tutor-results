@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s conversational, step-by-step style: it uses repeated transitions like “Rồi” and “thì,” addresses the audience informally, and restates ideas in plain language. A is more polished and neatly organized into numbered benefits, unlike the lecturer’s more repetitive spoken explanations.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 12710,
+  "input_tokens_details": {
+   "cache_write_tokens": 12707,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 12707
+   }
+  },
+  "output_tokens": 270,
+  "output_tokens_details": {
+   "reasoning_tokens": 191
+  },
+  "total_tokens": 12980
+ }
+}

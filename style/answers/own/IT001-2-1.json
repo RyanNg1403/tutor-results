@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, mình lấy một ví dụ nha các bạn: mình có cái tệp `main.cpp`, trong đó viết chương trình C++, rồi muốn biến nó thành cái chương trình chạy được. Thì quá trình này không phải là bấm một cái rồi mã nguồn tự nhiên thành chương trình đâu, mà nó đi qua mấy bước liên tiếp. Đầu tiên là tiền xử lý, hay preprocessor. Ở bước này, nó xử lý những dòng bắt đầu bằng dấu thăng, chẳng hạn `#include <iostream>` thì nó đưa nội dung cần thiết vào, còn `#define` thì nó thay thế các macro tương ứng. Nói đơn giản là nó chuẩn bị lại mã nguồn trước khi biên dịch thật sự. Rồi tiếp theo, trình biên dịch kiểm tra cú pháp, kiểm tra ý nghĩa của chương trình, ví dụ biến đã khai báo chưa, kiểu dữ liệu có dùng phù hợp không. Nếu có lỗi ở đây thì nó báo lỗi, chưa tạo ra được chương trình đích nha. Nếu ổn thì nó dịch mã C++ thành mã hợp ngữ, assembly. Mã hợp ngữ này gần với cách máy tính thực thi hơn, nhưng vẫn còn ở dạng chữ để con người có thể đọc được phần nào. Rồi, bước kế tiếp là assembler, bộ dịch hợp ngữ, chuyển mã assembly thành mã máy. Kết quả thường là cái tệp đối tượng, ví dụ `.o` trên một số hệ thống hoặc `.obj` trên Windows. Lưu ý chỗ này nè: tệp đối tượng đã có mã máy, nhưng chưa chắc chạy độc lập được, tại vì có thể nó còn gọi tới hàm nằm ở tệp khác hoặc thư viện khác. Cho nên là mình cần bước cuối là liên kết, linker. Nó gom các tệp đối tượng lại, nối những lời gọi hàm với phần định nghĩa tương ứng, rồi kết hợp thư viện cần thiết để tạo ra tệp thực thi, chẳng hạn `.exe`. Vậy mình nhớ theo thứ tự: tiền xử lý, biên dịch ra assembly, dịch assembly thành tệp đối tượng, rồi liên kết thành chương trình thực thi. Có môi trường gọi chung cả chuỗi này là quá trình biên dịch, nhưng bên trong nó có nhiều công đoạn đó. Thấy chưa, nếu lỗi thì mình cũng biết nên kiểm tra nó ở đoạn nào trước.",
+ "words": 386,
+ "reads": [
+  {
+   "args": {
+    "class_code": "IT001",
+    "aspect": "way_of_explaining",
+    "limit": 3
+   },
+   "returned": 3
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1334,
+   "input_tokens_details": {
+    "cache_write_tokens": 124,
+    "cached_tokens": 1207,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 124
+    }
+   },
+   "output_tokens": 193,
+   "output_tokens_details": {
+    "reasoning_tokens": 156
+   },
+   "total_tokens": 1527
+  },
+  {
+   "input_tokens": 1996,
+   "input_tokens_details": {
+    "cache_write_tokens": 662,
+    "cached_tokens": 1331,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 662
+    }
+   },
+   "output_tokens": 656,
+   "output_tokens_details": {
+    "reasoning_tokens": 162
+   },
+   "total_tokens": 2652
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s conversational, reminder-heavy style: it uses direct address and spoken asides, then explains the point with concrete examples, much like the lecturer’s repeated “Rồi” transitions and practical examples. A is more polished and abstract in its wording.",
+ "winner": "B",
+ "first": "A",
+ "usage": {
+  "input_tokens": 12169,
+  "input_tokens_details": {
+   "cache_write_tokens": 12166,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 12166
+   }
+  },
+  "output_tokens": 869,
+  "output_tokens_details": {
+   "reasoning_tokens": 797
+  },
+  "total_tokens": 13038
+ }
+}

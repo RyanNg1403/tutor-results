@@ -1,0 +1,23 @@
+{
+ "text": "Ừm, các em hình dung dữ liệu ngày càng nhiều, thuật toán chưa tốt thì máy phải làm bước thừa, tốn thời gian và tài nguyên. Vì vậy, cải tiến thuật toán rất quan trọng: ta giải cùng bài toán nhanh hơn, gọn hơn, dùng bộ nhớ hợp lý hơn. Nói đơn giản, không phải cứ nâng cấp máy là đủ; đôi khi sửa cách xử lý mới tạo khác biệt lớn. Thuật toán tốt giúp hệ thống phản hồi nhanh, xử lý lượng dữ liệu lớn hơn, giảm chi phí và hạn chế quá tải. Rồi, còn giúp kết quả ổn định khi số người dùng tăng nữa. Tất nhiên, mình cần kiểm thử kỹ, vì cải tiến không có nghĩa là đánh đổi độ chính xác nhé.",
+ "words": 129,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 177,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 1325,
+   "output_tokens_details": {
+    "reasoning_tokens": 1160
+   },
+   "total_tokens": 1502
+  }
+ ]
+}

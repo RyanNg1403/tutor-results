@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, đầu tiên mình lấy một tình huống cụ thể nha: chúng ta đang huấn luyện một mô hình nhận diện ảnh trái cây, trong đó nhãn là “táo”, “chuối” với “cam”. Rồi, các bạn thử nghĩ xem, nếu mình đưa nguyên chữ “táo” vào mô hình thì mô hình lấy chữ đó để tính toán như thế nào? Nó cần các giá trị số để thực hiện phép tính, chứ không thể lấy chữ rồi trừ cho dự đoán của mình được. Rồi, trong lúc huấn luyện, nhãn chính là đáp án thực tế để mô hình so sánh với kết quả dự đoán, nên mình phải biểu diễn nhãn bằng số trước. Chẳng hạn, “táo” có thể là một cái vector một, không, không; “chuối” là không, một, không; “cam” là không, không, một. Đây gọi là one-hot encoding, tức là mã hóa một-nóng. Rồi, mỗi nhãn có một vị trí riêng, như vậy mô hình biết ảnh thuộc lớp nào và tính được lỗi giữa dự đoán với đáp án. Lưu ý là nếu mình tùy tiện gán táo bằng không, chuối bằng một, cam bằng hai, mô hình có thể hiểu nhầm là cam lớn hơn chuối, rồi chuối lớn hơn táo. Tóm lại, biểu diễn nhãn dạng chữ thành số giúp mô hình tính toán được, và cách mã hóa phải phù hợp với ý nghĩa của các lớp.",
+ "words": 234,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1478,
+   "input_tokens_details": {
+    "cache_write_tokens": 137,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 137
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1513
+  },
+  {
+   "input_tokens": 2107,
+   "input_tokens_details": {
+    "cache_write_tokens": 629,
+    "cached_tokens": 1475,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 629
+    }
+   },
+   "output_tokens": 638,
+   "output_tokens_details": {
+    "reasoning_tokens": 309
+   },
+   "total_tokens": 2745
+  }
+ ]
+}

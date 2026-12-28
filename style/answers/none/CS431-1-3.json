@@ -1,0 +1,23 @@
+{
+ "text": "Các em hình dung thế này nhé, mình có một mô hình đã được huấn luyện sẵn. Khi mình prompting, tức là mình viết câu lệnh, đưa thêm ngữ cảnh hay ví dụ vào cho mô hình, thì mình đang thay đổi cái đầu vào mà mô hình nhìn thấy, chứ không sửa các tham số bên trong nó. Nói cách khác, trọng số của mô hình vẫn giữ nguyên, vẫn nguyên như cũ; mô hình chỉ dựa vào prompt để tạo câu trả lời phù hợp hơn trong lượt đó.\n\nCòn fine-tuning thì khác. Mình lấy mô hình đã có, đưa cho nó một tập dữ liệu huấn luyện cụ thể, rồi tiếp tục huấn luyện. Trong quá trình đó, mô hình tính lỗi và cập nhật các tham số, thường là cập nhật một phần hoặc nhiều phần trọng số, để nó làm tốt hơn một nhiệm vụ hay theo một phong cách nhất định. À, nói cho chính xác, không phải lúc nào mình cũng phải cập nhật toàn bộ tham số, có những cách chỉ cập nhật một phần.\n\nVậy chốt lại nhé: prompting thay đổi hướng dẫn đưa vào mô hình, còn fine-tuning thay đổi cách bản thân mô hình đã học. Prompting thường nhanh, dễ thử, không cần huấn luyện lại; fine-tuning cần dữ liệu và quá trình huấn luyện, nhưng có thể giúp mô hình ổn định hơn với một nhiệm vụ cụ thể. Các em nhớ điểm cốt lõi là: prompt không cập nhật trọng số, fine-tuning thì có.",
+ "words": 257,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 161,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 433,
+   "output_tokens_details": {
+    "reasoning_tokens": 108
+   },
+   "total_tokens": 594
+  }
+ ]
+}

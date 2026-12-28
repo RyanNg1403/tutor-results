@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer: like the lecturer’s feature-map examples, it asks what viewers guess, then uses a concrete visual comparison—smoothing one sleeve while the other remains wrinkled—to infer what actually activates the map. The lecturer also repeats explanations and guides the audience through demonstrations; A instead gives a more general, neatly structured caution and list of tests.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 8600,
+  "input_tokens_details": {
+   "cache_write_tokens": 8597,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8597
+   }
+  },
+  "output_tokens": 192,
+  "output_tokens_details": {
+   "reasoning_tokens": 104
+  },
+  "total_tokens": 8792
+ }
+}

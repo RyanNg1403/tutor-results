@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s repeated “thì / cái / rồi” transitions and step-by-step explanations, including unpacking a technical term with “Nghĩa là sao?” and “underfit, tức là…”.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 5393,
+  "input_tokens_details": {
+   "cache_write_tokens": 5390,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5390
+   }
+  },
+  "output_tokens": 282,
+  "output_tokens_details": {
+   "reasoning_tokens": 217
+  },
+  "total_tokens": 5675
+ }
+}

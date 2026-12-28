@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s step-by-step, conversational walkthrough: it uses concrete array values and explains each overwrite by pointing out that the old value has already been moved. The lecturer repeatedly teaches this way with examples and checks like “đúng không?” A is more polished and general.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 10431,
+  "input_tokens_details": {
+   "cache_write_tokens": 10428,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 10428
+   }
+  },
+  "output_tokens": 226,
+  "output_tokens_details": {
+   "reasoning_tokens": 151
+  },
+  "total_tokens": 10657
+ }
+}

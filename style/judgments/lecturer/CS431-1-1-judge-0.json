@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer: it follows the lecturer’s step-by-step notation, repeats key labels like “C” and “context,” and explains concatenating the context with the decoder state. B is more polished and adds a conversational “asking” analogy that is less characteristic of the transcripts.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 7878,
+  "input_tokens_details": {
+   "cache_write_tokens": 7875,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 7875
+   }
+  },
+  "output_tokens": 248,
+  "output_tokens_details": {
+   "reasoning_tokens": 175
+  },
+  "total_tokens": 8126
+ }
+}

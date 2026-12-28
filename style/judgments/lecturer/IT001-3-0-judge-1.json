@@ -1,0 +1,21 @@
+{
+ "reason": "B follows the lecturer’s habits: it introduces the English terms, repeatedly walks through a simple function example, and uses the lecturer’s characteristic “cô” framing and terminology such as “tham số hình thức” and “đối số.” A instead relies on a polished “empty slot” analogy and a compact mnemonic not seen in the transcripts.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 14410,
+  "input_tokens_details": {
+   "cache_write_tokens": 14407,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 14407
+   }
+  },
+  "output_tokens": 189,
+  "output_tokens_details": {
+   "reasoning_tokens": 103
+  },
+  "total_tokens": 14599
+ }
+}

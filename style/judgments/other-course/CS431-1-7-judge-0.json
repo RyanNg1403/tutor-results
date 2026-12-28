@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer to the lecturer’s step-by-step, repetitive delivery: it repeatedly uses transitions such as “Rồi,” “Thì,” and “Như vậy,” then walks through a concrete comparison before summarizing. B is more compactly organized and polished.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 7930,
+  "input_tokens_details": {
+   "cache_write_tokens": 7927,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 7927
+   }
+  },
+  "output_tokens": 482,
+  "output_tokens_details": {
+   "reasoning_tokens": 412
+  },
+  "total_tokens": 8412
+ }
+}

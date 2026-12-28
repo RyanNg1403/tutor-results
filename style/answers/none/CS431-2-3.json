@@ -1,0 +1,23 @@
+{
+ "text": "Ừ, khi dùng positional embedding dạng sin, điểm mình cần lưu ý là nó có thể tạo biểu diễn cho những vị trí rất xa, kể cả vị trí chưa xuất hiện trong lúc huấn luyện, nhưng điều đó không có nghĩa là mô hình tự nhiên xử lý chuỗi dài thật tốt. Cái embedding này được tính theo công thức cố định, chứ không được học để thích nghi với dữ liệu hay nhiệm vụ cụ thể. Thành ra, mô hình phải tự học cách tận dụng những tín hiệu vị trí đó; nếu quan hệ vị trí nào đó quan trọng mà dữ liệu huấn luyện chưa dạy đủ, thì nó vẫn có thể xử lý kém. Với lại, cách mã hóa này chủ yếu cho biết vị trí tuyệt đối, kiểu token đang đứng ở vị trí bao nhiêu, chứ không trực tiếp nói hai token cách nhau bao xa. À, có thể dùng thông tin giữa các vị trí để suy ra khoảng cách, nhưng mô hình vẫn phải học điều đó. Một điểm nữa là khi kéo dài chuỗi vượt xa độ dài đã gặp lúc huấn luyện, dù vector sin vẫn tính được, khả năng tổng quát hóa chưa chắc ổn; các thành phần sin tuần hoàn, nên ở khoảng cách rất lớn, tín hiệu vị trí có thể trở nên khó phân biệt. Nói ngắn lại, hỗ trợ vị trí dài không đồng nghĩa với hiểu ngữ cảnh dài.",
+ "words": 246,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 166,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 856,
+   "output_tokens_details": {
+    "reasoning_tokens": 561
+   },
+   "total_tokens": 1022
+  }
+ ]
+}

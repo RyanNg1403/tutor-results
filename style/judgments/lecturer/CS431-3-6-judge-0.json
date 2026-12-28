@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer to the lecturer’s style: it walks through the positions step by step, refers to diagram edges, and repeats the point about seeing future answers with conversational checks like “đúng không?” B is more polished and adds a curtain analogy and terms like “target leakage,” which are not characteristic of the excerpts.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 9173,
+  "input_tokens_details": {
+   "cache_write_tokens": 9170,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 9170
+   }
+  },
+  "output_tokens": 198,
+  "output_tokens_details": {
+   "reasoning_tokens": 117
+  },
+  "total_tokens": 9371
+ }
+}

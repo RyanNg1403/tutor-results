@@ -1,0 +1,23 @@
+{
+ "text": "Rồi, mình hiểu `continue` đơn giản thế này nhé: khi chương trình gặp nó bên trong một vòng lặp, nó bỏ qua phần còn lại của lượt lặp hiện tại, rồi chuyển sang kiểm tra để bắt đầu lượt tiếp theo. Nó không thoát khỏi vòng lặp đâu, chỗ này dễ nhầm với `break` nhé. Với vòng `for`, `continue` sẽ bỏ qua những câu lệnh còn lại trong thân vòng lặp, sau đó vẫn thực hiện bước cập nhật, ví dụ tăng `i`, rồi mới kiểm tra điều kiện. Với `while`, nó bỏ phần còn lại rồi quay lên kiểm tra điều kiện ngay. Vì vậy, nếu mình đặt lệnh tăng biến ở phía sau `continue`, lệnh tăng đó bị bỏ qua, có thể làm vòng lặp chạy mãi. Còn `do while` thì sao? Nó cũng bỏ phần còn lại của thân vòng lặp, nhưng sau đó sẽ kiểm tra điều kiện ở cuối vòng, rồi mới quyết định có lặp tiếp không. Nhớ là `continue` chỉ tác động đến vòng lặp gần nhất đang chứa nó, nếu có nhiều vòng lặp lồng nhau. Nói gọn lại, nó không dừng vòng lặp, mà chỉ bảo: lượt này thôi, bỏ qua phần còn lại, rồi tiếp tục lượt sau.",
+ "words": 208,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 160,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 428,
+   "output_tokens_details": {
+    "reasoning_tokens": 146
+   },
+   "total_tokens": 588
+  }
+ ]
+}

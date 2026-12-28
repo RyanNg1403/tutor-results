@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s conversational, step-by-step style: it uses transitions like “tiếp theo,” walks through an enum example, and explains the default numbering in the same incremental way as Transcript 4. A is more polished and organized, with a broader illustrative analogy not characteristic of the supplied enum passage.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 10665,
+  "input_tokens_details": {
+   "cache_write_tokens": 10662,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 10662
+   }
+  },
+  "output_tokens": 271,
+  "output_tokens_details": {
+   "reasoning_tokens": 190
+  },
+  "total_tokens": 10936
+ }
+}

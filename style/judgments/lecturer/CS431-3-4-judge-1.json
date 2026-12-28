@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s repeated “thì… chúng ta” explanations, diagram-style walkthrough (“tại vị trí này”), and stepwise naming of random, window/local, and global attention. It also echoes the lecturer’s point that taking every pair would make BigBird no different from ordinary Transformer; A is more polished and adds details and an analogy absent from the transcripts.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 8828,
+  "input_tokens_details": {
+   "cache_write_tokens": 8825,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8825
+   }
+  },
+  "output_tokens": 257,
+  "output_tokens_details": {
+   "reasoning_tokens": 163
+  },
+  "total_tokens": 9085
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s conversational, step-by-step style: it uses spoken transitions and small repetitions (“à,” “thế là,” “nhớ thêm”), then explains the mechanism through coefficients and Lasso. The transcripts likewise build ideas incrementally and often restate key points; A is more compressed and summary-like.",
+ "winner": "B",
+ "first": "A",
+ "usage": {
+  "input_tokens": 10882,
+  "input_tokens_details": {
+   "cache_write_tokens": 10879,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 10879
+   }
+  },
+  "output_tokens": 403,
+  "output_tokens_details": {
+   "reasoning_tokens": 320
+  },
+  "total_tokens": 11285
+ }
+}

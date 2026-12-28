@@ -1,0 +1,21 @@
+{
+ "reason": "A matches the lecturer’s way of explaining fine-grained face recognition: it notes shared facial features, then points to small details that distinguish individuals, using the same kind of example and repetitive explanatory phrasing found in the transcripts. B instead introduces a classroom USB analogy and a general conclusion that are not characteristic of these passages.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 11155,
+  "input_tokens_details": {
+   "cache_write_tokens": 11152,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 11152
+   }
+  },
+  "output_tokens": 178,
+  "output_tokens_details": {
+   "reasoning_tokens": 97
+  },
+  "total_tokens": 11333
+ }
+}

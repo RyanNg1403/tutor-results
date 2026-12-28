@@ -1,0 +1,21 @@
+{
+ "reason": "A sounds more like the lecturer’s conversational, repetitive teaching: it uses check-ins like “đúng không?” and “nè,” walks through examples, and adds a clarifying caveat. B is more streamlined and list-like.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 7024,
+  "input_tokens_details": {
+   "cache_write_tokens": 7021,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 7021
+   }
+  },
+  "output_tokens": 1008,
+  "output_tokens_details": {
+   "reasoning_tokens": 944
+  },
+  "total_tokens": 8032
+ }
+}

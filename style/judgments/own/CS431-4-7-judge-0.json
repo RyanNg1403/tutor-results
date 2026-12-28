@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer to the lecturer’s repeated step-by-step framing: it defines “corpus,” uses a concrete example, asks “đúng không?”, and recaps with “Rồi, tóm lại.” Those transitions and repetitions echo the transcripts more than B’s concise checklist and added recommendation to test both models.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 5780,
+  "input_tokens_details": {
+   "cache_write_tokens": 5777,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5777
+   }
+  },
+  "output_tokens": 319,
+  "output_tokens_details": {
+   "reasoning_tokens": 239
+  },
+  "total_tokens": 6099
+ }
+}

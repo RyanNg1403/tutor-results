@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s repeated “thì/cái” phrasing, step-by-step structure, and restatement of key points. A is more polished and uses a conversational analogy and extended student example, which are less characteristic of the transcripts.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 8602,
+  "input_tokens_details": {
+   "cache_write_tokens": 8599,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8599
+   }
+  },
+  "output_tokens": 420,
+  "output_tokens_details": {
+   "reasoning_tokens": 352
+  },
+  "total_tokens": 9022
+ }
+}

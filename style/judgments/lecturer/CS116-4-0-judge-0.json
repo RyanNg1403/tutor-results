@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer to the lecturer’s style: it repeats the same 100,000-versus-10,000-user example from the transcript, uses conversational checks like “đúng không?”, and explains by restating the contrast between scaling the model servers and leaving the web server unchanged. B is more polished and adds details such as queues that do not appear in the lecturer’s explanation.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 10892,
+  "input_tokens_details": {
+   "cache_write_tokens": 10889,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 10889
+   }
+  },
+  "output_tokens": 211,
+  "output_tokens_details": {
+   "reasoning_tokens": 117
+  },
+  "total_tokens": 11103
+ }
+}

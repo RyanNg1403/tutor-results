@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer to the lecturer’s conversational, step-by-step style: it uses transitions like “Rồi,” addresses listeners directly, clarifies terms as it goes, and revisits the main point with concrete qualifications. B is more neatly compressed and uses a polished “one slice/many slices” summary that is less characteristic of the transcripts.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 11421,
+  "input_tokens_details": {
+   "cache_write_tokens": 11418,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 11418
+   }
+  },
+  "output_tokens": 390,
+  "output_tokens_details": {
+   "reasoning_tokens": 305
+  },
+  "total_tokens": 11811
+ }
+}

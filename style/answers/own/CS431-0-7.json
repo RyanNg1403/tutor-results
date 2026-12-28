@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, đầu tiên chúng ta nhìn một cái khối mạng bình thường: đầu vào là x, qua vài lớp biến đổi thì cho ra F(x). Rồi, residual connection, hay còn gọi là kết nối tắt, sẽ lấy chính đầu vào x cộng với đầu ra biến đổi đó, thành y = x + F(x). Tức là khối này không chỉ học một cái đầu ra hoàn toàn mới; nó học phần cần chỉnh sửa thêm vào cái đầu vào ban đầu. Nếu các bạn hình dung x là thông tin mình đã có, thì F(x) giống như phần hiệu chỉnh, phần bổ sung, rồi cộng lại để tạo ra y. Lưu ý là hai cái giá trị này cần có kích thước tương thích để cộng được; nếu không thì mình phải dùng một phép chiếu để điều chỉnh kích thước. Tại sao cách này hữu ích khi huấn luyện mạng sâu? Rồi, khi mạng có rất nhiều lớp, tín hiệu và gradient có thể yếu dần trên đường truyền ngược, khiến các lớp đầu khó học. Nhờ có đường tắt, gradient có thêm một đường đi trực tiếp qua khối, không cần phụ thuộc hoàn toàn vào các lớp biến đổi. Rồi, nếu phần F(x) chưa học được gì tốt, khối vẫn có thể giữ lại x thay vì làm mất thông tin. Như vậy, mạng thường dễ tối ưu hơn, và mình có thể huấn luyện các kiến trúc sâu hơn. Tóm lại, cộng đầu vào với phần biến đổi: giữ thông tin, đồng thời học phần chênh lệch cần thiết.",
+ "words": 263,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1476,
+   "input_tokens_details": {
+    "cache_write_tokens": 135,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 135
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1511
+  },
+  {
+   "input_tokens": 2105,
+   "input_tokens_details": {
+    "cache_write_tokens": 629,
+    "cached_tokens": 1473,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 629
+    }
+   },
+   "output_tokens": 508,
+   "output_tokens_details": {
+    "reasoning_tokens": 171
+   },
+   "total_tokens": 2613
+  }
+ ]
+}

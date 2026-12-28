@@ -1,0 +1,48 @@
+{
+ "text": "Xin chào các em, bây giờ mình lấy số 4827 nha. Mình cần cộng những chữ số chẵn thôi. Đệ quy thì mỗi lần mình tách chữ số hàng đơn vị ra bằng cách lấy phần dư khi chia cho 10. Với 4827, chữ số hàng đơn vị là 7; 7 lẻ nên mình không cộng, rồi gọi tiếp với 482. 482 tách ra được 2, chẵn, vậy cộng 2; rồi gọi tiếp với 48. 48 tách ra được 8, cộng 8, gọi tiếp với 4. 4 thì tách được 4, cộng 4, rồi gọi tiếp với 0. Đây là chỗ dừng nè: số bằng 0 thì tổng các chữ số còn lại bằng 0. Vậy kết quả là 2 cộng 8 cộng 4, bằng 14 đó. Lưu ý, đệ quy phải có điều kiện dừng, và mỗi lần chia nguyên cho 10 thì số nhỏ dần, cuối cùng tới 0 nha các bạn, đúng không?",
+ "words": 156,
+ "reads": [
+  {
+   "args": {
+    "class_code": "IT001",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1349,
+   "input_tokens_details": {
+    "cache_write_tokens": 139,
+    "cached_tokens": 1207,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 139
+    }
+   },
+   "output_tokens": 69,
+   "output_tokens_details": {
+    "reasoning_tokens": 32
+   },
+   "total_tokens": 1418
+  },
+  {
+   "input_tokens": 2140,
+   "input_tokens_details": {
+    "cache_write_tokens": 791,
+    "cached_tokens": 1346,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 791
+    }
+   },
+   "output_tokens": 951,
+   "output_tokens_details": {
+    "reasoning_tokens": 715
+   },
+   "total_tokens": 3091
+  }
+ ]
+}

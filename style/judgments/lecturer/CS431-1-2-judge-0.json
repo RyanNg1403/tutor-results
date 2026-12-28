@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer: like the lecturer, it repeatedly restates the key idea, introduces the term, then uses a simple example (Apple as fruit or company) to explain why context matters. B is more polished and adds a broader explanation and applications not characteristic of the transcript’s more repetitive, step-by-step delivery.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 7723,
+  "input_tokens_details": {
+   "cache_write_tokens": 7720,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 7720
+   }
+  },
+  "output_tokens": 180,
+  "output_tokens_details": {
+   "reasoning_tokens": 100
+  },
+  "total_tokens": 7903
+ }
+}

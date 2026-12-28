@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s habit of walking through a diagram step by step, using repeated phrasing and rhetorical checks like “đúng không?” A is more polished and adds a curtain analogy and terms such as “rò rỉ mục tiêu,” which are less characteristic of these excerpts.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 9173,
+  "input_tokens_details": {
+   "cache_write_tokens": 9170,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 9170
+   }
+  },
+  "output_tokens": 294,
+  "output_tokens_details": {
+   "reasoning_tokens": 218
+  },
+  "total_tokens": 9467
+ }
+}

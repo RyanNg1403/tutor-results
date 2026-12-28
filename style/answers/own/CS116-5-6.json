@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, khi dùng logistic regression, các bạn lưu ý cái giả định của mô hình trước ha: nó tạo ra một ranh giới phân loại tuyến tính trong không gian đặc trưng. Nghĩa là sao? Nếu cái dữ liệu của mình có quan hệ phi tuyến, ví dụ hai lớp nằm thành những vòng tròn lồng vào nhau, thì một đường thẳng khó mà chia đúng được. Khi đó mô hình có thể underfit, tức là học chưa đủ để bắt được cái quy luật; mình có thể tạo thêm đặc trưng, như bình phương một biến hoặc kết hợp hai biến, hoặc thử mô hình khác phù hợp hơn. Còn điểm nhiễu thì cũng cần chú ý. Một vài điểm ngoại lệ, hay điểm bị gán nhãn sai, có thể kéo cái ranh giới đi lệch, nhất là khi điểm đó có giá trị đặc trưng rất xa phần còn lại. Kết quả là dự đoán cho các điểm khác cũng kém đi. Nhưng không phải cứ thấy điểm lạ là xóa nha; trước tiên mình kiểm tra dữ liệu, rồi cân nhắc chuẩn hóa, regularization, và đánh giá trên tập kiểm tra. Như vậy thì mình mới biết vấn đề là do mô hình hay do dữ liệu.",
+ "words": 210,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "emphasis",
+    "limit": 3
+   },
+   "returned": 3
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1588,
+   "input_tokens_details": {
+    "cache_write_tokens": 130,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 130
+    }
+   },
+   "output_tokens": 32,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1620
+  },
+  {
+   "input_tokens": 1997,
+   "input_tokens_details": {
+    "cache_write_tokens": 409,
+    "cached_tokens": 1585,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 409
+    }
+   },
+   "output_tokens": 465,
+   "output_tokens_details": {
+    "reasoning_tokens": 198
+   },
+   "total_tokens": 2462
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, hôm nay mình cùng các bạn làm rõ hai ý: đầu tiên là vì sao sau convolution cần một tầng activation phi tuyến, sau đó là ReLU giúp gì khi huấn luyện mạng. Rồi, chúng ta nhìn vào một tầng convolution trước nhé. Nó lấy các giá trị đầu vào, nhân với kernel rồi cộng lại, tức là thực hiện một phép biến đổi tuyến tính, hoặc affine nếu có thêm bias. Vậy tại sao chỉ xếp nhiều tầng convolution nối tiếp nhau lại chưa đủ? Vì nếu giữa các tầng chỉ có những phép biến đổi tuyến tính, thì gộp nhiều tầng lại, chúng ta vẫn chỉ thu được một phép biến đổi tuyến tính. Nói cách khác, mạng có nhiều tầng nhưng khả năng biểu diễn vẫn bị giới hạn, chưa học được những quan hệ phức tạp trong ảnh. Rồi, đặt activation phi tuyến ở giữa thì câu chuyện khác đi. Ví dụ, convolution đầu tiên có thể phát hiện cạnh, rồi activation giữ hoặc biến đổi đáp ứng đó, để tầng sau kết hợp thành những đặc trưng cao hơn, như góc hay hình dạng. Như vậy, tính phi tuyến giúp CNN học được những mẫu phức tạp hơn, thay vì chỉ cộng dồn các phép lọc tuyến tính. Rồi, activation, tức là hàm kích hoạt, mình lấy một cái phổ biến nhất là ReLU, hay còn gọi là hàm lấy giá trị lớn hơn giữa đầu vào và không. Nếu z là đầu ra của convolution, ReLU cho ra max(0, z): z dương thì giữ nguyên, z âm thì đưa về không. Nghe đơn giản vậy thôi, nhưng có lợi cho huấn luyện. Tại sao? Khi z dương, đạo hàm của ReLU bằng một, nên gradient có thể truyền ngược qua tầng này mà không bị co nhỏ thêm bởi chính activation, như có thể gặp với sigmoid ở vùng bão hòa. Điều này thường giúp giảm vấn đề vanishing gradient, tức là gradient nhỏ dần khi lan ngược, nhờ vậy các tầng trước có cơ hội cập nhật tốt hơn. Rồi, ReLU cũng tính rất nhanh, vì chủ yếu chỉ cần so sánh với không; đồng thời nó tạo ra nhiều đầu ra bằng không, làm cho một số neuron không kích hoạt ở mẫu đó. Nhưng lưu ý là ReLU không phải lúc nào cũng hoàn hảo: nếu một neuron thường xuyên nhận đầu vào âm, nó có thể bị “chết”, gradient bằng không và khó học tiếp. Tóm lại, chúng ta dùng activation phi tuyến để mạng học được quan hệ phức tạp, còn ReLU thường được chọn vì đơn giản và giúp gradient truyền hiệu quả hơn trong nhiều trường hợp.",
+ "words": 451,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1472,
+   "input_tokens_details": {
+    "cache_write_tokens": 131,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 131
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1507
+  },
+  {
+   "input_tokens": 2101,
+   "input_tokens_details": {
+    "cache_write_tokens": 629,
+    "cached_tokens": 1469,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 629
+    }
+   },
+   "output_tokens": 800,
+   "output_tokens_details": {
+    "reasoning_tokens": 234
+   },
+   "total_tokens": 2901
+  }
+ ]
+}

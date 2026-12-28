@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, các bạn hình dung mình đang chỉnh learning rate cho mô hình ha. Lần đầu mình thử 0,001, 0,01, 0,1, 1, rồi 10; kết quả cho thấy 0,001 học chậm, còn 1 với 10 thì mô hình dao động, không ổn. Vậy vùng có triển vọng là quanh 0,1. Thêm nữa, nếu mình thấy độ sâu cây 2 với 8 đều cho kết quả kém, thì vòng sau mình tập trung thử độ sâu 4, chứ không cần lặp lại những cấu hình kém đó. Thay vì cứ thử cả dãy giá trị, chúng ta thu hẹp vùng hợp lý rồi thử mịn hơn, chẳng hạn 0,05, 0,1, 0,2. Lưu ý, Grid Search thông thường vẫn chạy hết cái lưới mình khai báo; việc dùng kết quả trước đó là mình điều chỉnh cái lưới cho vòng thử tiếp theo. Tức là, mình chọn lượt thử có căn cứ hơn, ha.",
+ "words": 152,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "examples_and_analogies",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1590,
+   "input_tokens_details": {
+    "cache_write_tokens": 132,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 132
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1625
+  },
+  {
+   "input_tokens": 2261,
+   "input_tokens_details": {
+    "cache_write_tokens": 671,
+    "cached_tokens": 1587,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 671
+    }
+   },
+   "output_tokens": 1309,
+   "output_tokens_details": {
+    "reasoning_tokens": 1074
+   },
+   "total_tokens": 3570
+  }
+ ]
+}

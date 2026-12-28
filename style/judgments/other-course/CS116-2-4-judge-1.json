@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s habit of explaining step by step with “Rồi,” “thì,” and “chúng ta,” then walking through a small numeric example and restating the takeaway. A is more compact and polished in its phrasing.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 9256,
+  "input_tokens_details": {
+   "cache_write_tokens": 9253,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 9253
+   }
+  },
+  "output_tokens": 315,
+  "output_tokens_details": {
+   "reasoning_tokens": 246
+  },
+  "total_tokens": 9571
+ }
+}

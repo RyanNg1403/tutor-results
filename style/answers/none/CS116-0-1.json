@@ -1,0 +1,23 @@
+{
+ "text": "Các em hình dung thế này nhé, khi mình dùng sigmoid, đầu ra bị ép vào khoảng từ 0 đến 1. Nghe thì có vẻ gọn, nhưng nếu đầu vào quá lớn hoặc quá âm, sigmoid gần như bão hòa, đường cong phẳng đi. Mà đường cong phẳng thì đạo hàm rất nhỏ, gradient truyền ngược về các lớp trước cũng nhỏ theo, thành ra mô hình cập nhật chậm, loss giảm chậm. ReLU thì khác: với đầu vào dương, đầu ra bằng chính đầu vào, đạo hàm bằng 1, nên gradient thường truyền qua dễ hơn. Nói cách khác, nó giúp hạn chế chuyện gradient bị teo lại qua nhiều lớp, nhất là mạng sâu. Với đầu vào âm thì ReLU cho đầu ra bằng 0, nên một số neuron tạm thời không hoạt động; điều này cũng làm tính toán đơn giản hơn, nhưng nhớ là không phải cứ thay ReLU vào là chắc chắn loss giảm nhanh nhé. Nếu neuron cứ nhận giá trị âm, nó có thể bị “chết”, không cập nhật được nữa. Vậy ý chính là sigmoid dễ bão hòa, gradient yếu; còn ReLU giữ gradient tốt hơn ở vùng dương, nên thường giúp học nhanh hơn. Thường thôi, không phải lúc nào cũng vậy.",
+ "words": 211,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 164,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 382,
+   "output_tokens_details": {
+    "reasoning_tokens": 105
+   },
+   "total_tokens": 546
+  }
+ ]
+}

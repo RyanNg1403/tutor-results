@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s repeated, step-by-step spoken style: it restates the key point, uses conversational cues such as “Rồi,” “đúng không,” and “ha,” and ends by emphasizing the takeaway and previewing LSTM/GRU, as the transcripts often do.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 8512,
+  "input_tokens_details": {
+   "cache_write_tokens": 8509,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8509
+   }
+  },
+  "output_tokens": 470,
+  "output_tokens_details": {
+   "reasoning_tokens": 392
+  },
+  "total_tokens": 8982
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "text": "Ừm, technical debt, hay nợ kỹ thuật, là cái giá mà đội ngũ sẽ phải trả về sau khi chọn cách làm nhanh, nhưng chưa đủ tốt, để triển khai một ứng dụng máy học. Ví dụ nhé, nhóm có thể lấy dữ liệu thủ công, viết phần xử lý dữ liệu ngay trong một notebook, rồi đưa mô hình lên chạy mà chưa có kiểm thử hay theo dõi hiệu năng. Lúc đầu thì chạy được, người dùng có tính năng sớm, mọi người thở phào. Nhưng khoan, vấn đề là sau đó dữ liệu thay đổi, mô hình dự đoán kém đi, mà chẳng ai phát hiện; hoặc muốn sửa một bước thì lại sợ làm hỏng những bước khác. Vì sao đội ngũ vẫn tạo ra món nợ này? Thường là do áp lực thời hạn, cần kiểm chứng ý tưởng với người dùng, cạnh tranh với sản phẩm khác, hoặc đơn giản là chưa biết cách nào sẽ hiệu quả. Thế nên họ chọn giải pháp tạm thời, chấp nhận lặp dữ liệu, thiếu tài liệu, thiếu giám sát. Những lựa chọn ấy không phải lúc nào cũng sai đâu; đôi khi cần để học nhanh. Nhưng phải ghi nhận chúng, theo dõi rủi ro và lên kế hoạch trả nợ, tức là cải thiện hệ thống, trước khi cái nhanh hôm nay thành cái chậm, tốn kém ngày mai.",
+ "words": 234,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 176,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 497,
+   "output_tokens_details": {
+    "reasoning_tokens": 194
+   },
+   "total_tokens": 673
+  }
+ ]
+}

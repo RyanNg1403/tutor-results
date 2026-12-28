@@ -1,0 +1,23 @@
+{
+ "text": "Ừm, chỗ này mình cần phân biệt nghĩa từ điển với cách Word2Vec học nhé. Word2Vec không đọc định nghĩa để biết Love là yêu, Hate là ghét; nó nhìn những từ thường xuất hiện xung quanh. Mà Love với Hate hay nằm trong những khung câu rất giống nhau: “I love…”, “I hate…”, hoặc cùng nói về người, phim, đồ ăn. Thế nên, xét theo ngữ cảnh, hai từ này có thể gần nhau. Còn Like tuy nghĩa gần Love hơn, nhưng cách dùng, mức độ cảm xúc, hay những từ đi kèm có thể khác, nên vector chưa chắc gần bằng. Nói lại cho rõ: mô hình học sự giống nhau trong cách dùng, không học hai từ trái nghĩa hay đồng nghĩa theo từ điển.",
+ "words": 128,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 171,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 253,
+   "output_tokens_details": {
+    "reasoning_tokens": 75
+   },
+   "total_tokens": 424
+  }
+ ]
+}

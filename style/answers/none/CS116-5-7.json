@@ -1,0 +1,23 @@
+{
+ "text": "Các em thử hình dung mình có một bộ dữ liệu email, mỗi email được gắn nhãn “thư rác” hoặc “không phải thư rác”. Chẳng hạn, email quảng cáo trúng thưởng thì ghi “thư rác”, còn email của giảng viên gửi bài tập thì ghi “không phải thư rác”. Bây giờ, mình đưa nguyên hai cụm chữ đó vào một mô hình học máy nhé. Mô hình cần thực hiện các phép tính trên dữ liệu, như nhân với trọng số, cộng các giá trị rồi điều chỉnh tham số. Nó không thể đem chữ “thư rác” ra nhân với một con số được; nói cách khác, chữ có ý nghĩa với chúng ta, nhưng không phải dạng dữ liệu mà phép tính của mô hình xử lý trực tiếp. Vì vậy, ta mã hóa nhãn, ví dụ “không phải thư rác” thành 0, “thư rác” thành 1. Khi đó, mô hình có thể học từ các ví dụ rồi dự đoán nhãn cho email mới. À, nhưng mình nói thêm cho rõ: nếu có nhiều lớp, việc gán 0, 1, 2 đôi khi khiến mô hình hiểu nhầm rằng lớp 2 lớn hơn lớp 1 theo một thứ tự nào đó. Nên mình chọn cách mã hóa phù hợp với mô hình, chứ không đổi chữ thành số một cách tùy tiện.",
+ "words": 223,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 175,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 435,
+   "output_tokens_details": {
+    "reasoning_tokens": 130
+   },
+   "total_tokens": 610
+  }
+ ]
+}

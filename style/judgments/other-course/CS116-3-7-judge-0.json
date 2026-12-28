@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer to the lecturer’s habit of walking through a process in sequence, naming technical terms and then explaining them in plain language (“tức là”), with signposts like “Rồi” and a concluding recap. B sounds more like a compact checklist of advice.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 12160,
+  "input_tokens_details": {
+   "cache_write_tokens": 12157,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 12157
+   }
+  },
+  "output_tokens": 512,
+  "output_tokens_details": {
+   "reasoning_tokens": 441
+  },
+  "total_tokens": 12672
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "text": "Khi chương trình chạy không giống như mình dự đoán, khoan kết luận là thuật toán sai nha. Có khi cách giải đúng rồi, nhưng mình hiểu nhầm đề, hoặc dữ liệu đầu vào không như mình tưởng. Đầu tiên, đọc lại yêu cầu, xác định rõ chương trình nhận gì và phải in ra gì. Rồi thử một bộ dữ liệu thật nhỏ, tự tính kết quả bằng tay để so sánh. Nếu kết quả lệch, mình lần theo từng bước: giá trị biến ban đầu là bao nhiêu, sau mỗi vòng lặp thay đổi thế nào, điều kiện dừng có đúng không. Đặc biệt để ý mấy chỗ hay sót như chỉ số mảng bắt đầu từ không hay một, điều kiện biên, phép chia nguyên, kiểu dữ liệu, rồi nhập thừa hoặc thiếu dữ liệu. À, có lúc lỗi không nằm ở thuật toán mà ở cách chạy chương trình, phiên bản thư viện, hay mình đang chạy nhầm tệp cũ nữa. Mình có thể in tạm giá trị trung gian ra để xem luồng chạy, nhưng in có mục đích thôi, đừng sửa lung tung cùng lúc nhiều chỗ. Sửa từng lỗi, chạy lại cùng một bộ kiểm tra. Nói chung, mình cần tìm xem sai lệch xuất hiện ở bước nào, chứ không đoán mò rồi đổi code liên tục. Kiên nhẫn kiểm tra từng giả định, thường sẽ thấy nguyên nhân.",
+ "words": 237,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 166,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 422,
+   "output_tokens_details": {
+    "reasoning_tokens": 111
+   },
+   "total_tokens": 588
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "text": "Ví dụ, trong phòng thực hành, cô đặt hai chiếc USB màu đen lên bàn. Cả hai đều cùng hãng, cùng dung lượng, cùng kiểu vỏ, thậm chí mới mua cùng ngày. Nếu nhìn lướt qua, mình sẽ nghĩ chúng giống hệt nhau, và thật ra rất khó biết chiếc nào là của ai. Ấy, nhưng khoan, mình nói “giống hệt” là về những đặc điểm mình quan sát được thôi; mỗi chiếc vẫn là một vật riêng biệt. Có thể một chiếc thuộc bạn An, chiếc kia thuộc bạn Bình, dù các thuộc tính chung gần như không khác nhau. Nếu không dán nhãn hoặc nhớ vị trí, ta dễ cầm nhầm. Vậy nên, cùng loại không có nghĩa là cùng một đối tượng; đặc điểm chung giúp xếp chúng vào một nhóm, còn muốn phân biệt từng cái thì đôi khi cần thêm dấu hiệu nhận dạng cụ thể.",
+ "words": 151,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 170,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 1169,
+   "output_tokens_details": {
+    "reasoning_tokens": 969
+   },
+   "total_tokens": 1339
+  }
+ ]
+}

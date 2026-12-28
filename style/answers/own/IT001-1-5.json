@@ -1,0 +1,48 @@
+{
+ "text": "Cô lấy cái ví dụ mình duyệt từ 1 tới 5, nhưng gặp số chẵn thì bỏ qua, nha các em. Lệnh continue không kết thúc luôn cái vòng lặp, mà nó bỏ phần lệnh còn lại của lượt hiện tại rồi chuyển sang lượt kế tiếp. Với vòng for, mình viết điều kiện số chẵn thì continue; ở đây, nó bỏ qua phần in số, rồi thực hiện bước cập nhật i++, sau đó mới kiểm tra điều kiện lặp. Nghĩa là số chẵn không in ra, nhưng i vẫn tăng, đúng không? Với while thì hơi khác một chút. continue sẽ đưa chương trình quay lên kiểm tra điều kiện while ngay. Nếu mình đặt i++ ở phía sau continue trong thân vòng lặp thì cái i không tăng, nó cứ gặp lại cùng một số hoài, rồi có thể lặp vô hạn đó. Cho nên là nhớ cập nhật biến trước continue, hoặc tổ chức vòng lặp cho phù hợp. Còn do while thì thân vòng lặp chạy trước, gặp continue sẽ bỏ phần còn lại rồi đi tới kiểm tra điều kiện ở cuối. Điều kiện còn đúng thì chạy lượt mới; sai thì dừng. Tóm lại, continue bỏ một lượt thôi, không giống break là thoát vòng lặp hẳn nha các bạn.",
+ "words": 217,
+ "reads": [
+  {
+   "args": {
+    "class_code": "IT001",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1332,
+   "input_tokens_details": {
+    "cache_write_tokens": 122,
+    "cached_tokens": 1207,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 122
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1367
+  },
+  {
+   "input_tokens": 2089,
+   "input_tokens_details": {
+    "cache_write_tokens": 757,
+    "cached_tokens": 1329,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 757
+    }
+   },
+   "output_tokens": 426,
+   "output_tokens_details": {
+    "reasoning_tokens": 149
+   },
+   "total_tokens": 2515
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely matches the lecturer’s repeated “Rồi,” “chúng ta,” and “một cái” phrasing, and its step-by-step explanation with a brief “đúng không?” and “Lưu ý” resembles the transcripts’ teaching rhythm.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 8045,
+  "input_tokens_details": {
+   "cache_write_tokens": 8042,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8042
+   }
+  },
+  "output_tokens": 424,
+  "output_tokens_details": {
+   "reasoning_tokens": 354
+  },
+  "total_tokens": 8469
+ }
+}

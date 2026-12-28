@@ -1,0 +1,23 @@
+{
+ "text": "Các em hình dung nhé, mình đang cần nói với khách hàng rằng mô hình dự đoán tốt đến đâu. Nếu mình đưa log loss ra, thì về mặt kỹ thuật nó rất hữu ích, vì nó đánh giá xác suất mà mô hình gán cho đáp án đúng. Mô hình càng tự tin mà đoán sai thì bị phạt càng nặng. Nhưng mà, khách hàng nhìn một con số như 0,37 thường sẽ hỏi: “Vậy là đúng 37 phần trăm hả?” Không phải đâu. Log loss không đọc như phần trăm dự đoán đúng, và muốn hiểu nó còn phải biết cách tính, mức nào là tốt, so với mô hình nào, rồi cả việc mô hình có ước lượng xác suất tốt hay không nữa. Nói cách khác, nó có nhiều thông tin, nhưng hơi khó diễn giải trực tiếp.\n\nJaccard Index thì thường dễ cảm nhận hơn, nhất là khi mình so sánh hai tập hợp, chẳng hạn tập nhãn mô hình dự đoán với tập nhãn thực tế. Nó lấy phần giao chia cho phần hợp. Nói nôm na là trong toàn bộ những thứ xuất hiện ở ít nhất một bên, có bao nhiêu phần trùng nhau. Nếu Jaccard là 0,8, mình có thể giải thích gần gũi rằng mức độ chồng khớp giữa dự đoán và thực tế là khá cao, dù nhớ nhé, không nên gọi thẳng là mô hình đúng 80 phần trăm mọi trường hợp. Cái hay là con số nằm từ 0 đến 1, càng gần 1 thì phần trùng càng nhiều, nên khách hàng dễ hình dung hơn log loss.\n\nNhưng, mình cũng đừng kết luận Jaccard lúc nào cũng tốt hơn. Nó thường cần mình biến xác suất thành nhãn trước, và nó không phản ánh mô hình tự tin hay lưỡng lự thế nào. Rồi nếu có nhiều mẫu âm, nó cũng không thể hiện hết mọi khía cạnh. Vậy nên chọn thước đo theo câu hỏi cần trả lời: log loss hữu ích để đánh giá chất lượng xác suất, còn Jaccard thường dễ kể chuyện hơn về mức độ khớp giữa hai tập.",
+ "words": 358,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 173,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 595,
+   "output_tokens_details": {
+    "reasoning_tokens": 128
+   },
+   "total_tokens": 768
+  }
+ ]
+}

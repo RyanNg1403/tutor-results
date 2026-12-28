@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, khi tinh chỉnh siêu tham số, cái đầu tiên chúng ta cần lưu ý là chia dữ liệu cho đúng, chứ không dùng lẫn lộn các phần dữ liệu với nhau. Thường thì mình chia thành tập huấn luyện, tập validation và tập kiểm tra; hoặc dùng cross-validation, tức là kiểm định chéo, trên tập huấn luyện để so sánh các cấu hình. Tại vì sao? Tại vì nếu mình cứ nhìn kết quả trên tập kiểm tra rồi chỉnh tiếp cấu hình, thì tập kiểm tra đã ảnh hưởng vào quyết định của mình, nó không còn là dữ liệu độc lập nữa. Đó là một dạng rò rỉ dữ liệu, và kết quả có thể trông tốt hơn thực tế. Lưu ý thêm, các bước tiền xử lý như chuẩn hóa cũng phải được fit bên trong từng lượt chia dữ liệu, không fit trước trên toàn bộ dữ liệu nha. Rồi, sau khi chọn xong cấu hình tốt nhất bằng validation hoặc cross-validation, mình mới đánh giá cấu hình đó trên tập kiểm tra chưa đụng tới. Nếu cần, mình huấn luyện lại mô hình với cấu hình đã chọn trên phần dữ liệu huấn luyện phù hợp, rồi báo cáo metric trên tập kiểm tra. Như vậy thì kết quả cuối cùng mới phản ánh tương đối khách quan khả năng tổng quát hóa của mô hình.",
+ "words": 232,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1590,
+   "input_tokens_details": {
+    "cache_write_tokens": 132,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 132
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1625
+  },
+  {
+   "input_tokens": 2227,
+   "input_tokens_details": {
+    "cache_write_tokens": 637,
+    "cached_tokens": 1587,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 637
+    }
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "reasoning_tokens": 149
+   },
+   "total_tokens": 2666
+  }
+ ]
+}

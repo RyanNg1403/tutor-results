@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, khi biểu diễn vị trí cho self-attention thì mình không chỉ quan tâm token này đang ở vị trí tuyệt đối số mấy, mà quan trọng hơn là nó nằm cách token kia bao xa, và ở trước hay ở sau token kia. Tại vì self-attention so sánh từng cặp token với nhau để quyết định token nào cần chú ý, đúng không? Ví dụ một từ đứng ngay trước từ khác thì quan hệ đó có thể vẫn quan trọng dù cả hai cùng bị dời sang chỗ khác trong câu. Nếu chỉ dựa vào số thứ tự tuyệt đối thì mô hình có thể khó tận dụng lại quan hệ ấy, và khó khái quát khi độ dài câu thay đổi. Nên vị trí tương đối giúp mô hình nắm quan hệ giữa các token trực tiếp hơn; chứ không phải vị trí tuyệt đối hoàn toàn vô dụng.",
+ "words": 152,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1588,
+   "input_tokens_details": {
+    "cache_write_tokens": 130,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 130
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1623
+  },
+  {
+   "input_tokens": 2225,
+   "input_tokens_details": {
+    "cache_write_tokens": 637,
+    "cached_tokens": 1585,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 637
+    }
+   },
+   "output_tokens": 362,
+   "output_tokens_details": {
+    "reasoning_tokens": 176
+   },
+   "total_tokens": 2587
+  }
+ ]
+}

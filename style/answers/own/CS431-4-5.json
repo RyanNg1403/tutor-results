@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, bây giờ chúng ta muốn minh họa độ tương đồng tương đối giữa các từ, thì đầu tiên mình lấy một cặp từ khá gần nhau về nghĩa, ví dụ “mèo” với “chó”. Giả sử cosine similarity, tức là điểm tương đồng cosine giữa hai vector từ, bằng 0,78. Sau đó chúng ta so sánh “mèo” với “xe”, điểm chỉ là 0,12. Như vậy, trong mô hình này, “mèo” gần “chó” hơn “xe”, chứ không phải mình nói hai từ đầu giống hệt nhau nha. Rồi, mình lấy thêm cặp “mèo” với “thú cưng”, giả sử được 0,68; điểm này cũng khá cao, nhưng thấp hơn cặp “mèo” với “chó” trong ví dụ của mình. Các bạn lưu ý là những con số đó chỉ để minh họa, điểm thực tế còn tùy vào bộ dữ liệu và mô hình mình dùng. Tại sao lại so sánh nhiều cặp? Vì một điểm riêng lẻ chưa nói được tương đối là cao hay thấp. Chúng ta cần đặt các cặp cạnh nhau: 0,78 cao hơn 0,12, thế là thấy rõ hơn. Tóm lại, dùng các cặp có liên quan và ít liên quan, rồi so điểm cosine của chúng để diễn giải độ gần nhau trong không gian vector, hiểu chưa?",
+ "words": 211,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "examples_and_analogies",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1477,
+   "input_tokens_details": {
+    "cache_write_tokens": 136,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 136
+    }
+   },
+   "output_tokens": 105,
+   "output_tokens_details": {
+    "reasoning_tokens": 68
+   },
+   "total_tokens": 1582
+  },
+  {
+   "input_tokens": 2254,
+   "input_tokens_details": {
+    "cache_write_tokens": 777,
+    "cached_tokens": 1474,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 777
+    }
+   },
+   "output_tokens": 589,
+   "output_tokens_details": {
+    "reasoning_tokens": 278
+   },
+   "total_tokens": 2843
+  }
+ ]
+}

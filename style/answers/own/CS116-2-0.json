@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, technical debt, tức là “nợ kỹ thuật”, trong triển khai một ứng dụng máy học là gì? Nghĩa là sao? Là mình chọn một cách làm nhanh để đưa cái tính năng đến người dùng sớm, nhưng cách làm đó thường khiến mình phải tốn thêm công sức về sau. Ví dụ như, đội ngũ có một cái mô hình dự đoán khá ổn rồi, thì để kịp ra mắt, mình có thể viết phần xử lý dữ liệu ngay trong ứng dụng, chưa tự động hóa việc kiểm thử, hoặc chưa làm kỹ chuyện theo dõi chất lượng mô hình sau khi triển khai. Tính năng chạy được, người dùng dùng được, đó là lợi ích trước mắt. Nhưng rồi dữ liệu đầu vào đổi khác, mô hình xuống chất lượng, và không ai biết ngay vì sao; sửa một chỗ lại có thể làm hỏng chỗ khác. Đó, cái phần việc mình để lại thì giống như khoản nợ, và càng để lâu, càng khó hiểu cái hệ thống của mình, càng tốn thời gian bảo trì. Tại sao đội ngũ vẫn tạo ra nó? Tại vì thời hạn, phản hồi người dùng, hay nhu cầu kinh doanh có thể buộc mình ưu tiên ra mắt trước. Điều này không có nghĩa là cứ làm nhanh là sai, ha. Mình cần biết cái gì đang tạm bỏ qua và có kế hoạch quay lại xử lý. Như vậy thì tốc độ ban đầu có ích, nhưng nếu mình không trả cái nợ kỹ thuật, cái giá về sau sẽ tăng lên.",
+ "words": 264,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1596,
+   "input_tokens_details": {
+    "cache_write_tokens": 138,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 138
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1631
+  },
+  {
+   "input_tokens": 2233,
+   "input_tokens_details": {
+    "cache_write_tokens": 637,
+    "cached_tokens": 1593,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 637
+    }
+   },
+   "output_tokens": 448,
+   "output_tokens_details": {
+    "reasoning_tokens": 115
+   },
+   "total_tokens": 2681
+  }
+ ]
+}

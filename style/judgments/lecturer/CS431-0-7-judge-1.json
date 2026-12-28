@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s repeated “Rồi… thì…” transitions, spoken-through equations, and step-by-step narration of the diagram (“đầu vào ở đây… lấy… cộng lại”). A is more polished and uses a compact analogy and neatly organized explanation unlike the transcript’s more repetitive lecture style.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 11343,
+  "input_tokens_details": {
+   "cache_write_tokens": 11340,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 11340
+   }
+  },
+  "output_tokens": 177,
+  "output_tokens_details": {
+   "reasoning_tokens": 98
+  },
+  "total_tokens": 11520
+ }
+}

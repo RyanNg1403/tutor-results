@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s spoken style, with repeated “cái” phrasing and a step-by-step “what is it / what is it for?” explanation. A is more polished and generalized.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 7832,
+  "input_tokens_details": {
+   "cache_write_tokens": 7829,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 7829
+   }
+  },
+  "output_tokens": 250,
+  "output_tokens_details": {
+   "reasoning_tokens": 191
+  },
+  "total_tokens": 8082
+ }
+}

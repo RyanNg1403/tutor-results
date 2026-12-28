@@ -1,0 +1,48 @@
+{
+ "text": "Xin chào các em, mình lấy cái ví dụ nè: chương trình tính tổng mà kết quả bị sai. Debug, hay là gỡ lỗi, nghĩa là mình tìm xem lỗi nằm ở đâu, rồi sửa nó; không phải cứ đoán đại rồi sửa nha. Vậy mình làm sao? Mình chạy chương trình, nhưng đặt một cái breakpoint ở dòng mình nghi ngờ. Breakpoint là điểm dừng đó, tới dòng này thì chương trình tạm ngưng, chứ chưa chạy tiếp. Rồi mình nhìn giá trị các biến ở đây, xem nó có đúng như mình mong đợi không. Sau đó mình cho chạy từng bước một: chạy qua dòng hiện tại, quan sát giá trị đổi ra sao, rồi tới dòng kế tiếp. Nếu giá trị sai từ bước nào thì mình lần ra được chỗ gây lỗi, đúng không? Các bạn nhớ, mình không chỉ nhìn kết quả cuối, mà theo dõi quá trình thực thi từng chút một. Tìm được chỗ sai rồi thì sửa, chạy lại để kiểm tra nha.",
+ "words": 172,
+ "reads": [
+  {
+   "args": {
+    "class_code": "IT001",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1332,
+   "input_tokens_details": {
+    "cache_write_tokens": 122,
+    "cached_tokens": 1207,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 122
+    }
+   },
+   "output_tokens": 77,
+   "output_tokens_details": {
+    "reasoning_tokens": 40
+   },
+   "total_tokens": 1409
+  },
+  {
+   "input_tokens": 2131,
+   "input_tokens_details": {
+    "cache_write_tokens": 799,
+    "cached_tokens": 1329,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 799
+    }
+   },
+   "output_tokens": 369,
+   "output_tokens_details": {
+    "reasoning_tokens": 146
+   },
+   "total_tokens": 2500
+  }
+ ]
+}

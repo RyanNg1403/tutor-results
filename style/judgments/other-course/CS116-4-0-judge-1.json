@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely follows the lecturer’s spoken teaching rhythm: it sequences points with “Rồi,” asks “Tại sao?”, gives an example, and then restates the takeaway with “Như vậy” and “Tóm lại.” The transcripts repeatedly use these signposts, rhetorical prompts, and recaps; A is more like a smooth, compact explanation.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 10956,
+  "input_tokens_details": {
+   "cache_write_tokens": 10953,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 10953
+   }
+  },
+  "output_tokens": 521,
+  "output_tokens_details": {
+   "reasoning_tokens": 432
+  },
+  "total_tokens": 11477
+ }
+}

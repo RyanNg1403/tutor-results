@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, với dữ liệu mới còn nhỏ thì mình không nên mở hết cái mô hình ra train ngay, tại vì nó rất dễ học thuộc mấy cái mẫu ít ỏi đó, tức là overfitting. Đầu tiên, chúng ta lấy một mô hình đã được train trước trên dữ liệu lớn, rồi thay cái lớp cuối, cái lớp dự đoán, cho phù hợp với số nhãn của bài toán mới. Giai đoạn đầu thì mình khóa, hay còn gọi là freeze, phần lớn các lớp cũ, chỉ train cái lớp cuối để mô hình học cách phân loại dữ liệu của mình. Ví dụ như ảnh chó mèo, thì cái mô hình đã biết đặc trưng chung của ảnh rồi, mình chỉ cần điều chỉnh phần dự đoán. Sau đó, nếu kết quả trên tập validation còn chưa tốt, chúng ta có thể mở khóa một vài lớp gần cuối để fine-tune tiếp, nhưng dùng learning rate nhỏ hơn nhiều, lưu ý nha, nhỏ hơn lúc train lớp cuối. Không mở hết tất cả các lớp cùng lúc. Và mình dùng tăng cường dữ liệu, theo dõi validation, dừng sớm nếu kết quả bắt đầu giảm. Như vậy thì mình tận dụng được kiến thức cũ, mà vẫn điều chỉnh vừa đủ cho dữ liệu mới.",
+ "words": 216,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1579,
+   "input_tokens_details": {
+    "cache_write_tokens": 121,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 121
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1614
+  },
+  {
+   "input_tokens": 2216,
+   "input_tokens_details": {
+    "cache_write_tokens": 637,
+    "cached_tokens": 1576,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 637
+    }
+   },
+   "output_tokens": 478,
+   "output_tokens_details": {
+    "reasoning_tokens": 207
+   },
+   "total_tokens": 2694
+  }
+ ]
+}

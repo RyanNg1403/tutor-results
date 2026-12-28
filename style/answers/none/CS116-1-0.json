@@ -1,0 +1,23 @@
+{
+ "text": "Ừm, mình hình dung thế này nhé: hồi quy tuyến tính vốn học một tổ hợp có trọng số của các đầu vào. Nếu mình chỉ đưa vào một biến \\(x\\), thì mô hình chỉ có thể tạo ra đường thẳng theo \\(x\\). Nhưng nếu mình nghi ngờ đầu ra thay đổi theo dạng bậc ba, thì trước khi huấn luyện, mình tạo thêm đặc trưng từ \\(x\\): \\(x^2\\) và \\(x^3\\). Lúc đó mô hình nhận các giá trị \\(x\\), \\(x^2\\), \\(x^3\\), rồi học hệ số cho từng cái, chẳng hạn dự đoán bằng beta không cộng beta một nhân \\(x\\), cộng beta hai nhân \\(x^2\\), cộng beta ba nhân \\(x^3\\). Nghe có vẻ hơi lạ, vì gọi là hồi quy tuyến tính mà lại mô tả đường cong, đúng không? Tuyến tính ở đây là tuyến tính theo các hệ số beta, chứ không phải bắt buộc phải là đường thẳng theo \\(x\\). À, nói cách khác, mình biến đổi đầu vào để mô hình có thêm những dạng biểu diễn, rồi nó tự học mức đóng góp của từng đặc trưng. Nhờ vậy, đường dự đoán có thể uốn cong theo quan hệ bậc ba, dù cách học hệ số vẫn là hồi quy tuyến tính.",
+ "words": 208,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 180,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 411,
+   "output_tokens_details": {
+    "reasoning_tokens": 109
+   },
+   "total_tokens": 591
+  }
+ ]
+}

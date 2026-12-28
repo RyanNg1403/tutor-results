@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer: like the lecturer, it uses conversational cues such as “ha” and “Tại sao?”, repeats the point in a restatement, and explains it with a concrete analogy. The transcripts also build explanations through examples and rhetorical questions; A is more compact and adds advice about repeatedly tuning against the test set that is not characteristic of these passages.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 10931,
+  "input_tokens_details": {
+   "cache_write_tokens": 10928,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 10928
+   }
+  },
+  "output_tokens": 259,
+  "output_tokens_details": {
+   "reasoning_tokens": 170
+  },
+  "total_tokens": 11190
+ }
+}

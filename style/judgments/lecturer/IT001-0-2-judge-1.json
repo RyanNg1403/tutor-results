@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer: like the lecturer, it walks through a concrete array case with repeated “Rồi” transitions, checks whether the value after the prime already matches what should be inserted, and adds the full-array condition. A gives a cleaner, more organized summary than the lecturer’s step-by-step, repetitive explanation.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 10548,
+  "input_tokens_details": {
+   "cache_write_tokens": 10545,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 10545
+   }
+  },
+  "output_tokens": 230,
+  "output_tokens_details": {
+   "reasoning_tokens": 150
+  },
+  "total_tokens": 10778
+ }
+}

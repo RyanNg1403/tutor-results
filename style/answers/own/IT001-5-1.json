@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, mình lấy ví dụ nè: mình sửa dòng tính tổng trong cái mã nguồn, nhưng cái chương trình đã biên dịch trước đó thì vẫn là bản cũ. Nó không tự biết mình vừa sửa gì đâu, đúng không? Cho nên là trước khi chạy, mình cần biên dịch lại để dịch cái mã nguồn mới thành chương trình thực thi mới. Nếu không biên dịch, mình bấm chạy thì có thể vẫn thấy kết quả cũ, rồi tưởng là mình sửa sai. Lưu ý chỗ này nha, sửa mã nguồn không đồng nghĩa với việc chương trình chạy đã được cập nhật. Còn gộp hai thao tác thì mình có thể dùng nút “Build and Run” trong môi trường lập trình; hoặc trên terminal, nối lệnh biên dịch với lệnh chạy bằng `&&`. Nghĩa là biên dịch thành công thì nó mới chạy tiếp, tiện hơn đó.",
+ "words": 149,
+ "reads": [
+  {
+   "args": {
+    "class_code": "IT001",
+    "aspect": "way_of_explaining",
+    "limit": 4
+   },
+   "returned": 4
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1347,
+   "input_tokens_details": {
+    "cache_write_tokens": 137,
+    "cached_tokens": 1207,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 137
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1382
+  },
+  {
+   "input_tokens": 1988,
+   "input_tokens_details": {
+    "cache_write_tokens": 641,
+    "cached_tokens": 1344,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 641
+    }
+   },
+   "output_tokens": 394,
+   "output_tokens_details": {
+    "reasoning_tokens": 198
+   },
+   "total_tokens": 2382
+  }
+ ]
+}

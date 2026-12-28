@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely echoes the lecturer’s spoken teaching habits: it opens with “Rồi, ở đây…” and “mình lưu ý,” explains through a concrete context example, then uses the lecturer-like check-in “Nghĩa là sao?” A is clear, but its more polished signposting (“mình cần phân biệt,” “Nói lại cho rõ”) feels less like the transcript’s cadence.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 5731,
+  "input_tokens_details": {
+   "cache_write_tokens": 5728,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5728
+   }
+  },
+  "output_tokens": 330,
+  "output_tokens_details": {
+   "reasoning_tokens": 231
+  },
+  "total_tokens": 6061
+ }
+}

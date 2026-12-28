@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s habit of flagging a point with “Lưu ý,” carefully walking through the steps, then restating what the result means and checking in with “đúng không?” A is clear, but its compact “competing for attention” analogy is less like the lecturer’s extended technical unpacking.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 8671,
+  "input_tokens_details": {
+   "cache_write_tokens": 8668,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8668
+   }
+  },
+  "output_tokens": 856,
+  "output_tokens_details": {
+   "reasoning_tokens": 773
+  },
+  "total_tokens": 9527
+ }
+}

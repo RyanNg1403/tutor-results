@@ -1,0 +1,23 @@
+{
+ "text": "Các em cứ hình dung Grid Search như mình thử từng tổ hợp cấu hình, chứ không phải đoán mò nhé. Ví dụ, mình cần chọn số cây là 50, 100 hay 200, rồi chọn độ sâu là 3, 5 hay 7. Grid Search sẽ ghép tất cả các lựa chọn ấy lại thành một cái lưới, rồi lần lượt huấn luyện mô hình với từng tổ hợp. Mỗi lần thử, mình thường dùng cross-validation, tức là chia dữ liệu thành nhiều phần để đánh giá mô hình công bằng hơn, không phụ thuộc vào một lần chia dữ liệu duy nhất. Sau đó, mình so sánh điểm số theo thước đo đã chọn, chẳng hạn accuracy, rồi lấy tổ hợp có điểm tốt nhất. À, tốt nhất ở đây là tốt nhất trong những lựa chọn mình đưa vào, chứ không chắc là tốt nhất tuyệt đối. Đổi lại, lưới càng lớn thì càng tốn thời gian tính toán.",
+ "words": 160,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 163,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 278,
+   "output_tokens_details": {
+    "reasoning_tokens": 69
+   },
+   "total_tokens": 441
+  }
+ ]
+}

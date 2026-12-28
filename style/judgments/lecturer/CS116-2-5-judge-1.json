@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s repeated “tại sao” framing, step-by-step spoken transitions, and emphasis that customers need a measure they can understand and feel. A is more compact and neatly qualified than the lecturer’s style in these transcripts.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 9375,
+  "input_tokens_details": {
+   "cache_write_tokens": 9372,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 9372
+   }
+  },
+  "output_tokens": 257,
+  "output_tokens_details": {
+   "reasoning_tokens": 190
+  },
+  "total_tokens": 9632
+ }
+}

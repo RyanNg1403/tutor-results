@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s teaching: the transcripts explain inheritance through Animal and its animal subclasses, emphasize reusing shared attributes and methods, and describe overriding a parent method. B follows that same example-and-explanation pattern, while A uses a vehicle example.",
+ "winner": "B",
+ "first": "A",
+ "usage": {
+  "input_tokens": 8244,
+  "input_tokens_details": {
+   "cache_write_tokens": 8241,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8241
+   }
+  },
+  "output_tokens": 349,
+  "output_tokens_details": {
+   "reasoning_tokens": 280
+  },
+  "total_tokens": 8593
+ }
+}

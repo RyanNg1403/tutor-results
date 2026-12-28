@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely echoes the lecturer’s spoken, step-by-step style: it opens with “Rồi,” addresses the audience directly, explains the visual example in sequence, and ends with a plain-language recap. A is more compact and neatly qualified.",
+ "winner": "B",
+ "first": "A",
+ "usage": {
+  "input_tokens": 8302,
+  "input_tokens_details": {
+   "cache_write_tokens": 8299,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8299
+   }
+  },
+  "output_tokens": 426,
+  "output_tokens_details": {
+   "reasoning_tokens": 360
+  },
+  "total_tokens": 8728
+ }
+}

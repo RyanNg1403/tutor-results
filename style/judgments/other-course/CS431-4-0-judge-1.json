@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely follows the lecturer’s step-by-step, spoken style: it uses “Rồi” and a rhetorical check-in, then explains query, representations, weights, and a weighted sum with a concrete example. Those terms and the sequence echo the Attention explanation in Transcript 3.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 6262,
+  "input_tokens_details": {
+   "cache_write_tokens": 6259,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 6259
+   }
+  },
+  "output_tokens": 327,
+  "output_tokens_details": {
+   "reasoning_tokens": 253
+  },
+  "total_tokens": 6589
+ }
+}

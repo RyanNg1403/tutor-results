@@ -1,0 +1,23 @@
+{
+ "text": "Ừ, khi muốn minh họa độ tương đồng tương đối giữa các từ, mình có thể lấy vài cặp dễ hình dung trước nhé. Chẳng hạn, trong cùng một mô hình, cặp “xe hơi” với “ô tô” có thể đạt điểm cosine 0,91, còn “xe hơi” với “xe đạp” là 0,67. Như vậy, ta diễn giải là hai từ đầu gần nhau hơn về nghĩa hoặc cách dùng trong dữ liệu, chứ không phải là chúng giống nhau chính xác 91 phần trăm. Rồi mình so thêm cặp “mèo” với “chó”, giả sử được 0,82, và “mèo” với “cái bàn”, chẳng hạn 0,14. Điểm cao hơn thì thường cho thấy hai từ có quan hệ gần hơn trong không gian biểu diễn của mô hình. Nhưng, à, cần nhớ các con số này chỉ để minh họa; kết quả thật còn tùy mô hình và dữ liệu. Vì vậy, mình so các cặp trên cùng một thang điểm, cùng mô hình, rồi nói “cặp này tương đồng hơn cặp kia”, không nên xem điểm số như xác suất hay một kết luận tuyệt đối nhé.",
+ "words": 185,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 174,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 542,
+   "output_tokens_details": {
+    "reasoning_tokens": 277
+   },
+   "total_tokens": 716
+  }
+ ]
+}

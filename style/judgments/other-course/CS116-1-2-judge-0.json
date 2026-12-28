@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s conversational, step-by-step style: it opens with “Rồi” and an imagined picture, then walks through what lights up and what that means for detection and segmentation, much like the lecturer’s visual examples and repeated transitions.",
+ "winner": "B",
+ "first": "A",
+ "usage": {
+  "input_tokens": 8309,
+  "input_tokens_details": {
+   "cache_write_tokens": 8306,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8306
+   }
+  },
+  "output_tokens": 409,
+  "output_tokens_details": {
+   "reasoning_tokens": 340
+  },
+  "total_tokens": 8718
+ }
+}

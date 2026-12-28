@@ -1,0 +1,23 @@
+{
+ "text": "Rồi, mình nói lại từ đầu nhé. Hàm nạp chồng là khi trong cùng một phạm vi, mình có nhiều hàm cùng tên nhưng danh sách tham số khác nhau. Ví dụ, cùng là hàm tính tổng, một hàm nhận hai số nguyên, còn một hàm nhận hai số thực. Khi mình gọi hàm, trình biên dịch nhìn vào các đối số được truyền để chọn phiên bản phù hợp. Vậy, cái gì trong danh sách tham số giúp phân biệt? Thứ nhất là số lượng tham số: một tham số khác hai tham số. Thứ hai là kiểu dữ liệu của từng tham số, chẳng hạn số nguyên với số thực. Thứ ba là thứ tự các kiểu: nhận số nguyên rồi số thực thì khác nhận số thực rồi số nguyên. Nhưng lưu ý chỗ này nhé, tên tham số không làm hai hàm thành khác nhau, vì tên đó chỉ để mình dễ đọc thôi. Kiểu trả về cũng không đủ để phân biệt; hai hàm cùng tên, cùng danh sách tham số mà chỉ khác kiểu trả về thì không được xem là nạp chồng hợp lệ. À, tham số mặc định cũng không tạo ra một kiểu hàm mới. Nói gọn lại, hãy nhìn số lượng, kiểu và thứ tự tham số, chứ đừng nhìn tên biến hay kiểu trả về.",
+ "words": 226,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 171,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 514,
+   "output_tokens_details": {
+    "reasoning_tokens": 227
+   },
+   "total_tokens": 685
+  }
+ ]
+}

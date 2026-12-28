@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, hôm nay chúng ta nói một cái lưu ý rất quan trọng khi đánh giá mô hình: nếu mình dùng chính dữ liệu huấn luyện để kiểm tra độ chính xác thì cần cảnh giác điều gì? Rồi, các bạn nghĩ thử xem, mô hình đã được học từ những dữ liệu đó rồi, đúng không? Tức là nó đã nhìn thấy các ví dụ, đã điều chỉnh tham số để làm tốt trên chúng. Cho nên khi mình kiểm tra lại trên đúng các ví dụ ấy, độ chính xác có thể cao, nhưng con số đó chưa chắc cho biết mô hình làm tốt với dữ liệu mới. Rồi, tại sao lại như vậy? Vì mô hình có thể học được quy luật chung, nhưng cũng có thể học thuộc, hoặc bị overfitting, tức là khớp quá sát với dữ liệu huấn luyện. Như vậy, kết quả trên tập huấn luyện thường lạc quan hơn khả năng tổng quát hóa thực tế của mô hình. Mình không nói là con số đó vô ích ha; nó vẫn giúp chúng ta xem mô hình có học được gì không. Nhưng không nên dùng nó làm bằng chứng duy nhất. Rồi, cách làm là tách dữ liệu thành tập huấn luyện và tập kiểm tra, hay test set, mà mô hình chưa từng dùng để huấn luyện. Chúng ta đánh giá trên tập đó để ước lượng tốt hơn hiệu quả với dữ liệu mới. Tóm lại, độ chính xác trên dữ liệu huấn luyện không đồng nghĩa với độ chính xác ngoài thực tế, nhớ phân biệt hai cái này.",
+ "words": 272,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1470,
+   "input_tokens_details": {
+    "cache_write_tokens": 129,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 129
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1505
+  },
+  {
+   "input_tokens": 2099,
+   "input_tokens_details": {
+    "cache_write_tokens": 629,
+    "cached_tokens": 1467,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 629
+    }
+   },
+   "output_tokens": 457,
+   "output_tokens_details": {
+    "reasoning_tokens": 125
+   },
+   "total_tokens": 2556
+  }
+ ]
+}

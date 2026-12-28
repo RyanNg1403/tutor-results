@@ -1,0 +1,23 @@
+{
+ "text": "Ừm, các em hình dung thế này nhé: mã nguồn là phần mình viết, còn máy tính khi chạy thì thực chất chạy tệp chương trình đã được biên dịch từ mã đó. Nên khi mình sửa mã, tệp đã biên dịch trước đó vẫn là bản cũ, nó không tự biết mình vừa thay đổi gì đâu. Vì vậy phải biên dịch lại để dịch phần mã mới thành chương trình có thể chạy, đồng thời phát hiện lỗi cú pháp, lỗi kiểu dữ liệu, đại loại vậy. Nếu không biên dịch lại mà cứ chạy, thì kết quả có thể vẫn y như cũ, hoặc không đúng với phần mình vừa sửa. À, thao tác này có thể gộp bằng cách dùng lệnh nối biên dịch với chạy, chẳng hạn `gcc main.c -o main && ./main`; lệnh chạy chỉ thực hiện khi biên dịch thành công. IDE thường tự làm bước đó khi bấm Run.",
+ "words": 157,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 175,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 305,
+   "output_tokens_details": {
+    "reasoning_tokens": 101
+   },
+   "total_tokens": 480
+  }
+ ]
+}

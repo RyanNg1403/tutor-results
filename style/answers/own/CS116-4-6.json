@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, khi mình đánh giá cái mô hình, các bạn lưu ý một điều rất quan trọng là mình không nên lấy chính cái dữ liệu huấn luyện ra để kiểm tra độ chính xác, ha. Tại sao? Tại vì mô hình đã nhìn thấy các cái dữ liệu đó trong lúc học rồi, nó có thể nhớ được những ví dụ cụ thể, thậm chí nhớ cả những chi tiết nhiễu trong dữ liệu. Cho nên, khi mình đo trên chính dữ liệu huấn luyện thì cái độ chính xác có thể cao lắm, nhìn rất đẹp, nhưng mà chưa chắc mô hình làm tốt với dữ liệu mới. Tức là mình đang đo khả năng làm lại bài cũ, chứ chưa đo được khả năng xử lý bài chưa từng gặp. Ví dụ như các bạn ôn đi ôn lại đúng một bộ câu hỏi, rồi làm lại bộ đó điểm cao, thì mình chưa thể kết luận là gặp câu hỏi khác các bạn cũng làm tốt, đúng không? À, ý mình là mô hình cũng tương tự vậy. Nếu nó học thuộc dữ liệu huấn luyện thì đây có thể là overfitting, tức là khớp quá sát với dữ liệu đã thấy. Vì vậy, chúng ta cần tách riêng một tập dữ liệu kiểm tra, test set, mà mô hình chưa dùng để train. Rồi cuối cùng, mình đánh giá trên tập đó thì kết quả sẽ phản ánh tốt hơn khả năng tổng quát hóa của mô hình, tức là khả năng làm việc trên dữ liệu mới.",
+ "words": 263,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "emphasis",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1587,
+   "input_tokens_details": {
+    "cache_write_tokens": 129,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 129
+    }
+   },
+   "output_tokens": 32,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1619
+  },
+  {
+   "input_tokens": 2250,
+   "input_tokens_details": {
+    "cache_write_tokens": 663,
+    "cached_tokens": 1584,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 663
+    }
+   },
+   "output_tokens": 480,
+   "output_tokens_details": {
+    "reasoning_tokens": 160
+   },
+   "total_tokens": 2730
+  }
+ ]
+}

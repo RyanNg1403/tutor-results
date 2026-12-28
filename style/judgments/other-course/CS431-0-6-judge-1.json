@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s repeated “Rồi/Đó” transitions, conversational restatements, and step-by-step explanations with examples; A is more compact and carefully organized.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 12192,
+  "input_tokens_details": {
+   "cache_write_tokens": 12189,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 12189
+   }
+  },
+  "output_tokens": 492,
+  "output_tokens_details": {
+   "reasoning_tokens": 437
+  },
+  "total_tokens": 12684
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "text": "Các bạn tưởng tượng mình đang có hai tấm bản đồ để tìm xem hai địa điểm có gần nhau không nhé. Tấm thứ nhất ghi vị trí bằng hai con số: trái–phải, trước–sau. Còn tấm thứ hai ghi ba con số: trái–phải, trước–sau, rồi thêm độ cao. Mình không thể cứ lấy hai bộ số đó đặt cạnh nhau rồi tính khoảng cách được, vì một bên có hai tọa độ, một bên có ba tọa độ; mà ngay cả các trục cũng phải cùng ý nghĩa thì phép so sánh mới có nghĩa. Vector cũng vậy. Một vector ở không gian hai chiều có hai thành phần, còn vector ở không gian ba chiều có ba thành phần, nên mình không thể tính trực tiếp tích vô hướng hay độ tương tự cosine giữa chúng. Tức là vấn đề không chỉ là thiếu một con số, mà là hai bên chưa dùng chung cái khung để diễn tả. Vậy thì mình làm sao? Mình chiếu, hay nói nôm na là chuyển, cả hai vector sang một không gian chung, giống như quy đổi hai tấm bản đồ về cùng hệ tọa độ, cùng số trục và cùng cách hiểu các trục. Khi đó, mỗi vector đều được biểu diễn bằng cùng số thành phần, nên chúng ta mới so sánh được khoảng cách hoặc độ gần nhau một cách hợp lý. Lưu ý, chiếu không có nghĩa là cứ thêm số không cho đủ chiều, ha; phép chiếu cần học hoặc thiết kế để giữ lại những thông tin hữu ích và đặt hai loại dữ liệu vào cùng một cách biểu diễn. Rồi, lúc đó mình mới hỏi được: hai vector này có gần nhau không?",
+ "words": 289,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "examples_and_analogies",
+    "limit": 10
+   },
+   "returned": 10
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1596,
+   "input_tokens_details": {
+    "cache_write_tokens": 138,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 138
+    }
+   },
+   "output_tokens": 68,
+   "output_tokens_details": {
+    "reasoning_tokens": 31
+   },
+   "total_tokens": 1664
+  },
+  {
+   "input_tokens": 2941,
+   "input_tokens_details": {
+    "cache_write_tokens": 1345,
+    "cached_tokens": 1593,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 1345
+    }
+   },
+   "output_tokens": 697,
+   "output_tokens_details": {
+    "reasoning_tokens": 331
+   },
+   "total_tokens": 3638
+  }
+ ]
+}

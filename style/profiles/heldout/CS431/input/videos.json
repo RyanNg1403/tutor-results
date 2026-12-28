@@ -1,0 +1,481 @@
+[
+ {
+  "video_id": "3ef0a6b0-e916-4041-80bb-9c6b8c8154ef",
+  "title": "[Chương 10] Part 3: Cơ chế Self-Attention",
+  "duration_seconds": 233,
+  "block_starts": [
+   0,
+   232
+  ]
+ },
+ {
+  "video_id": "890efb5e-72b5-4dc1-a749-67d1a98fb837",
+  "title": "[Chương 10] Part 4_1: Kiến trúc Transformer: Bộ Encoder",
+  "duration_seconds": 863,
+  "block_starts": [
+   0,
+   300,
+   600,
+   863
+  ]
+ },
+ {
+  "video_id": "a9d794f9-589e-4d8f-af2a-e1e65c4ef861",
+  "title": "[Chương 2] Part 1: Mô hình học tổng quát",
+  "duration_seconds": 1055,
+  "block_starts": [
+   0,
+   300,
+   600,
+   900,
+   1055
+  ]
+ },
+ {
+  "video_id": "f1783732-d1ab-4235-a483-fb598e770cac",
+  "title": "[Chương 2] Part 2a_1: Mô hình hồi quy tuyến tính (Linear Regression)",
+  "duration_seconds": 763,
+  "block_starts": [
+   0,
+   300,
+   600,
+   762
+  ]
+ },
+ {
+  "video_id": "a71ef581-89c0-4906-9fba-dd60ad6cb3c2",
+  "title": "[Chương 2] Part 2a_2: Mô hình hồi quy tuyến tính (Linear Regression)",
+  "duration_seconds": 786,
+  "block_starts": [
+   0,
+   300,
+   600,
+   785
+  ]
+ },
+ {
+  "video_id": "6b496b72-9199-419a-9618-8084cf01a19c",
+  "title": "[Chương 2] Part 2b_1: Cài đặt mô hình linear regression",
+  "duration_seconds": 1053,
+  "block_starts": [
+   0,
+   300,
+   600,
+   900,
+   1053
+  ]
+ },
+ {
+  "video_id": "780c1b7b-a949-45f1-8819-d021b9a6809b",
+  "title": "[Chương 2] Part 2b_2: Cài đặt mô hình linear regression",
+  "duration_seconds": 939,
+  "block_starts": [
+   0,
+   300,
+   600,
+   900,
+   938
+  ]
+ },
+ {
+  "video_id": "612c47ae-62da-4e42-8b05-675d13c54388",
+  "title": "[Chương 2] Part 2b_3: Cài đặt mô hình linear regression",
+  "duration_seconds": 555,
+  "block_starts": [
+   0,
+   300,
+   554
+  ]
+ },
+ {
+  "video_id": "86c3511a-0952-49b0-80db-5c5bfc1e0707",
+  "title": "[Chương 2] Part 3a: Mô hình hồi quy luận lý (Logistic Regression)",
+  "duration_seconds": 1127,
+  "block_starts": [
+   0,
+   300,
+   600,
+   900,
+   1126
+  ]
+ },
+ {
+  "video_id": "6e7d7e2b-345e-438d-9e29-29f7ad59bc4d",
+  "title": "[Chương 2] Part 3b_1: Cài đặt mô hình logistic regression",
+  "duration_seconds": 858,
+  "block_starts": [
+   0,
+   300,
+   600,
+   858
+  ]
+ },
+ {
+  "video_id": "979bdc85-a96d-40ec-a1b5-becb10acd450",
+  "title": "[Chương 2] Part 3b_2: Cài đặt mô hình logistic regression",
+  "duration_seconds": 647,
+  "block_starts": [
+   0,
+   300,
+   600,
+   647
+  ]
+ },
+ {
+  "video_id": "94d0888d-608c-45ac-8371-c6fa228881c0",
+  "title": "[Chương 2] Part 4a: Mô hình hồi quy Softmax (SoftmaxRegression)",
+  "duration_seconds": 938,
+  "block_starts": [
+   0,
+   300,
+   600,
+   900,
+   937
+  ]
+ },
+ {
+  "video_id": "ea2ba2f8-4ac0-454e-8e52-276b46dd5641",
+  "title": "[Chương 2] Part 4b: Cài đặt mô hình softmax regression",
+  "duration_seconds": 981,
+  "block_starts": [
+   0,
+   300,
+   600,
+   900,
+   980
+  ]
+ },
+ {
+  "video_id": "c0fb0688-6de2-4634-825d-296c9c2a415e",
+  "title": "[Chương 2] Part 5a: Mạng neural Network (Neural Network)",
+  "duration_seconds": 885,
+  "block_starts": [
+   0,
+   300,
+   600,
+   885
+  ]
+ },
+ {
+  "video_id": "a2c00768-59f7-4164-9932-62ba7a380b1f",
+  "title": "[Chương 2] Part 5b_1: Cài đặt mạng neural network",
+  "duration_seconds": 758,
+  "block_starts": [
+   0,
+   300,
+   600,
+   758
+  ]
+ },
+ {
+  "video_id": "49e15564-e1c4-4b28-bc16-608788c32e24",
+  "title": "[Chương 2] Part 5b_2: Cài đặt mạng neural network",
+  "duration_seconds": 621,
+  "block_starts": [
+   0,
+   300,
+   600,
+   620
+  ]
+ },
+ {
+  "video_id": "56cee629-e839-4c8a-87ab-72875a6a3d6d",
+  "title": "[Chương 3] Part 1: Giới thiệu mạng CNN",
+  "duration_seconds": 841,
+  "block_starts": [
+   0,
+   300,
+   600,
+   841
+  ]
+ },
+ {
+  "video_id": "80d7ea1e-9fbc-44d8-a8c8-ea67a534c114",
+  "title": "[Chương 3] Part 2_1: Một số thành phần của mạng CNN",
+  "duration_seconds": 1125,
+  "block_starts": [
+   0,
+   300,
+   600,
+   900,
+   1124
+  ]
+ },
+ {
+  "video_id": "a6232380-fe98-497b-8d04-eed8573717e4",
+  "title": "[Chương 3] Part 2_2: Một số thành phần của mạng CNN",
+  "duration_seconds": 980,
+  "block_starts": [
+   0,
+   300,
+   600,
+   900,
+   979
+  ]
+ },
+ {
+  "video_id": "7094a91e-871d-4460-b43e-8f619db15ac0",
+  "title": "[Chương 3] Part 3_1: Cài đặt mạng CNN",
+  "duration_seconds": 1004,
+  "block_starts": [
+   0,
+   300,
+   600,
+   900,
+   1003
+  ]
+ },
+ {
+  "video_id": "befb0ee2-375b-4835-bfe5-5577ba7fd4bf",
+  "title": "[Chương 3] Part 3_2: Cài đặt mạng CNN",
+  "duration_seconds": 765,
+  "block_starts": [
+   0,
+   300,
+   600,
+   765
+  ]
+ },
+ {
+  "video_id": "a9f9a114-bb21-43e2-a3cd-a29f104dc774",
+  "title": "[Chương 3] Part 3_3: Cài đặt mạng CNN",
+  "duration_seconds": 432,
+  "block_starts": [
+   0,
+   300,
+   431
+  ]
+ },
+ {
+  "video_id": "c3cad652-08e5-4e79-80e1-d0f201472e4f",
+  "title": "[Chương 3] Part 4_1: Trực quan hóa mạng CNN",
+  "duration_seconds": 801,
+  "block_starts": [
+   0,
+   300,
+   600,
+   801
+  ]
+ },
+ {
+  "video_id": "0e222835-29d8-4779-82f0-1509c996db7a",
+  "title": "[Chương 3] Part 4_2: Trực quan hóa mạng CNN",
+  "duration_seconds": 590,
+  "block_starts": [
+   0,
+   300,
+   590
+  ]
+ },
+ {
+  "video_id": "4da7486e-8d0f-4751-80d2-5b760d0cabea",
+  "title": "[Chương 4] Part 1_1: Ôn tập kiến trúc mạng CNN và một số biến thể phổ biến hiện nay",
+  "duration_seconds": 754,
+  "block_starts": [
+   0,
+   300,
+   600,
+   753
+  ]
+ },
+ {
+  "video_id": "d3aaf6b6-511c-4c61-8003-4f03825167b0",
+  "title": "[Chương 4] Part 1_2: Ôn tập kiến trúc mạng CNN và một số biến thể phổ biến hiện nay",
+  "duration_seconds": 818,
+  "block_starts": [
+   0,
+   300,
+   600,
+   817
+  ]
+ },
+ {
+  "video_id": "5b17f0d2-e8a7-4e0b-bead-4c138cad5576",
+  "title": "[Chương 4] Part 1_3: Ôn tập kiến trúc mạng CNN và một số biến thể phổ biến hiện nay",
+  "duration_seconds": 1023,
+  "block_starts": [
+   0,
+   300,
+   600,
+   900,
+   1023
+  ]
+ },
+ {
+  "video_id": "de79585a-4d85-48c8-a35d-239cd752bd1b",
+  "title": "[Chương 4] Part 1_4: Ôn tập kiến trúc mạng CNN và một số biến thể phổ biến hiện nay",
+  "duration_seconds": 743,
+  "block_starts": [
+   0,
+   300,
+   600,
+   743
+  ]
+ },
+ {
+  "video_id": "73c487c2-f4ef-4d5c-bf21-e5262f819de8",
+  "title": "[Chương 5] Part 3: Ứng dụng mạng CNN cho bài toán Phát hiện đối tượng",
+  "duration_seconds": 939,
+  "block_starts": [
+   0,
+   300,
+   600,
+   900,
+   938
+  ]
+ },
+ {
+  "video_id": "c07a7f82-7576-402b-9e51-603d162ee4e1",
+  "title": "[Chương 6] Part 2: Hướng tiếp cận Deep learning cho các bài toán NLP",
+  "duration_seconds": 457,
+  "block_starts": [
+   0,
+   300,
+   456
+  ]
+ },
+ {
+  "video_id": "c1ae9935-7390-4aa7-a26b-df672d987020",
+  "title": "[Chương 7] Part 1: Giới thiệu mạng RNN - Xử lý dữ liệu dạng chuỗi",
+  "duration_seconds": 930,
+  "block_starts": [
+   0,
+   300,
+   600,
+   900,
+   930
+  ]
+ },
+ {
+  "video_id": "2af60cf7-d37e-43e3-915d-61a1607d0530",
+  "title": "[Chương 7] Part 2_1: Kiến trúc mạng RNN",
+  "duration_seconds": 942,
+  "block_starts": [
+   0,
+   300,
+   600,
+   900,
+   942
+  ]
+ },
+ {
+  "video_id": "571074da-3ffa-47a6-a397-e48f858d78c1",
+  "title": "[Chương 7] Part 2_2: Kiến trúc mạng RNN",
+  "duration_seconds": 448,
+  "block_starts": [
+   0,
+   300,
+   447
+  ]
+ },
+ {
+  "video_id": "0528a77b-93c0-4f41-be44-bd4a12c8950d",
+  "title": "[Chương 7] Part 3_1: Một số vấn đề của mạng RNN",
+  "duration_seconds": 563,
+  "block_starts": [
+   0,
+   300,
+   562
+  ]
+ },
+ {
+  "video_id": "ddba38b3-5b48-479a-887b-064057e3f81b",
+  "title": "[Chương 7] Part 3_2: Một số vấn đề của mạng RNN",
+  "duration_seconds": 700,
+  "block_starts": [
+   0,
+   300,
+   600,
+   699
+  ]
+ },
+ {
+  "video_id": "1955d895-b9f9-48d9-a809-f251a0c8a062",
+  "title": "[Chương 8] Part 1_1: Một số biến thể của RNN: LSTM",
+  "duration_seconds": 525,
+  "block_starts": [
+   0,
+   300,
+   525
+  ]
+ },
+ {
+  "video_id": "25a1678d-c1a2-43f1-a807-796b0bc8231b",
+  "title": "[Chương 8] Part 1_2: Một số biến thể của RNN: LSTM",
+  "duration_seconds": 658,
+  "block_starts": [
+   0,
+   300,
+   600,
+   658
+  ]
+ },
+ {
+  "video_id": "080608e6-4a06-4117-a57f-20db84527c8b",
+  "title": "[Chương 8] Part 2: Một số biến thể của RNN: Bidirectional RNN",
+  "duration_seconds": 650,
+  "block_starts": [
+   0,
+   300,
+   600,
+   650
+  ]
+ },
+ {
+  "video_id": "5f245a81-16c8-49e6-a575-b39d81446d2c",
+  "title": "[Chương 8] Part 3: Một số biến thể của RNN: Deep Stacked RNN",
+  "duration_seconds": 1024,
+  "block_starts": [
+   0,
+   300,
+   600,
+   900,
+   1024
+  ]
+ },
+ {
+  "video_id": "6020c813-d5dd-46f3-9b45-2a95cbfada6e",
+  "title": "[Chương 8] Part 4_1: Hướng dẫn lập trình với kiến trúc mạng RNN và LSTM",
+  "duration_seconds": 800,
+  "block_starts": [
+   0,
+   300,
+   600,
+   799
+  ]
+ },
+ {
+  "video_id": "137ea904-af98-4c23-b9f1-b167d549fd2b",
+  "title": "[Chương 8] Part 4_2: Hướng dẫn lập trình với kiến trúc mạng RNN và LSTM",
+  "duration_seconds": 947,
+  "block_starts": [
+   0,
+   300,
+   600,
+   900,
+   947
+  ]
+ },
+ {
+  "video_id": "07fdbe6f-36b4-4feb-b00d-5a05e75cc12f",
+  "title": "[Chương 9] Part 1_1: Giới thiệu bài toán Dịch máy",
+  "duration_seconds": 784,
+  "block_starts": [
+   0,
+   300,
+   600,
+   784
+  ]
+ },
+ {
+  "video_id": "f895fd59-f3ee-4850-b568-7f024054c953",
+  "title": "[Chương 9] Part 1_2: Giới thiệu bài toán Dịch máy",
+  "duration_seconds": 709,
+  "block_starts": [
+   0,
+   300,
+   600,
+   708
+  ]
+ }
+]

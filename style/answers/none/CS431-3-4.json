@@ -1,0 +1,23 @@
+{
+ "text": "Rồi, mình hình dung thế này nhé: trong attention thông thường, mỗi token nhìn tất cả token còn lại. Tức là chuỗi dài lên thì số cặp phải tính tăng rất nhanh, gần như bình phương, nên tốn thời gian với bộ nhớ. BigBird không cho mọi token nhìn mọi token, mà phối hợp ba kiểu attention. Thứ nhất là attention cục bộ: token nhìn một cửa sổ các token ở gần nó, để nắm ngữ cảnh sát bên. Thứ hai là attention ngẫu nhiên: mỗi token được nối thêm với một số token chọn ngẫu nhiên, giúp thông tin đi xa hơn, chứ không chỉ quanh quẩn ở vùng lân cận. Và thứ ba là attention toàn cục: một số token đặc biệt có thể nhìn, hoặc được nhìn bởi, hầu hết các token khác; chẳng hạn token đầu vào nhiệm vụ có thể gom thông tin của cả chuỗi. Vậy vì sao không chọn mọi cặp? Vì cách đó quá đắt khi văn bản dài, mà nhiều kết nối trực tiếp không thật sự cần thiết. Nói nôm na, local giữ chi tiết gần, random tạo đường nối xa, global làm điểm tập hợp. Kết hợp ba kiểu này thì BigBird giảm số tương tác cần tính, nhưng vẫn truyền được thông tin trên toàn chuỗi.",
+ "words": 218,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 167,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 386,
+   "output_tokens_details": {
+    "reasoning_tokens": 103
+   },
+   "total_tokens": 553
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "text": "Các em để ý chỗ này nhé: khi mình tính tổng các chữ số của x, mỗi lần thường lấy chữ số cuối bằng x chia lấy dư cho 10, rồi gọi đệ quy với x chia nguyên cho 10. Vì sao làm vậy? À, vì chia nguyên cho 10 sẽ bỏ đi chữ số cuối. Chẳng hạn x là 248, thì 248 chia nguyên cho 10 còn 24; lần sau còn 2; rồi chia tiếp thì thành 0. Tức là số chữ số giảm dần, nên bài toán tiến gần đến điểm dừng, chứ không gọi mãi, gọi mãi. Nói chính xác hơn, với x không âm, x nhỏ dần qua mỗi lần gọi, cuối cùng chạm 0.\n\nVậy x bằng 0 thì xử lý thế nào? Mình đặt nó làm trường hợp cơ sở: nếu x bằng 0 thì trả về 0 ngay, không gọi tiếp nữa. Ví dụ hàm có thể hiểu là tổng chữ số chẵn của 0 bằng 0. Rồi ở bước khác, mình lấy chữ số cuối, kiểm tra chữ số đó có chẵn không; nếu chẵn thì cộng nó vào kết quả của lời gọi với x chia nguyên cho 10, còn nếu lẻ thì chỉ lấy kết quả của lời gọi sau thôi. Khoan, có một chỗ dễ nhầm: nếu đầu vào là 20, sau khi xử lý chữ số 0 thì lời gọi tiếp theo nhận 2, rồi lại nhận 0. Cách viết trường hợp cơ sở trả về 0 vẫn ổn, vì cộng thêm chữ số 0 cũng không làm thay đổi tổng. Nếu muốn xử lý số âm thì trước khi tách chữ số, mình nên đổi x thành trị tuyệt đối, để phép chia và phép lấy dư dễ hiểu, nhất quán hơn. Vậy nhớ nhé: chia nguyên cho 10 là để bỏ dần chữ số và tiến tới 0; còn x bằng 0 chính là điểm dừng, trả về 0.",
+ "words": 323,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 183,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 598,
+   "output_tokens_details": {
+    "reasoning_tokens": 169
+   },
+   "total_tokens": 781
+  }
+ ]
+}

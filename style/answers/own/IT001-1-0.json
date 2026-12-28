@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, cô lấy cái ví dụ nhỏ nè: mình có một cái mảng hai chiều, kiểu như một bảng có 3 hàng và 4 cột. Vậy tổng số phần tử là bao nhiêu? Mình lấy số hàng nhân số cột, tức là 3 nhân 4 bằng 12 phần tử đó. Hay nói cách khác, với mảng có kích thước lần lượt là d1, d2, rồi d3, nếu có ba chiều, thì tổng số phần tử bằng d1 nhân d2 nhân d3. Mỗi chiều cho mình biết có bao nhiêu vị trí theo hướng đó, mình nhân các kích thước lại với nhau nha. Rồi bây giờ truy xuất một phần tử cụ thể thì sao? Với cái mảng tên a có 3 hàng, 4 cột trong C++, mình viết a[i][j]. Cái i là chỉ số hàng, j là chỉ số cột, đúng không? Lưu ý, chỉ số thường bắt đầu từ 0, cho nên hàng thứ nhất là 0, cột thứ nhất cũng là 0; muốn lấy hàng thứ hai, cột thứ ba thì viết a[1][2]. Các bạn nhớ là chỉ số phải nằm trong giới hạn của mảng, nếu không thì mình truy cập sai vị trí đó. Tóm lại, tính tổng thì nhân kích thước từng chiều, còn lấy phần tử thì ghi chỉ số theo từng chiều, theo đúng thứ tự nha.",
+ "words": 225,
+ "reads": [
+  {
+   "args": {
+    "class_code": "IT001",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1338,
+   "input_tokens_details": {
+    "cache_write_tokens": 128,
+    "cached_tokens": 1207,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 128
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1373
+  },
+  {
+   "input_tokens": 2095,
+   "input_tokens_details": {
+    "cache_write_tokens": 757,
+    "cached_tokens": 1335,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 757
+    }
+   },
+   "output_tokens": 404,
+   "output_tokens_details": {
+    "reasoning_tokens": 91
+   },
+   "total_tokens": 2499
+  }
+ ]
+}

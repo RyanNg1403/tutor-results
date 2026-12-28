@@ -1,0 +1,47 @@
+{
+ "text": "Rồi, các bạn nhìn cái nhóm từ này nha: “con chó đuổi con mèo”. Nghe thì mình hiểu con chó đang đuổi con mèo, đúng không? Bây giờ giữ nguyên các từ, mình chỉ đổi vị trí thôi: “con mèo đuổi con chó”. Thì ý nghĩa đổi rồi, bây giờ con mèo mới là con đuổi, còn con chó là con bị đuổi. Ví dụ, “An gọi Bình” nghĩa là An gọi; “Bình gọi An” thì Bình gọi. À, mình nói “Bình gọi” hơi cụt—ý là Bình là người gọi, không phải An. Cho nên chỉ sắp xếp lại cùng nhóm từ thôi mà cái cảnh cũng đổi theo. Như vậy, khi đọc câu, để ý từ nào đứng trước, từ nào đứng sau, vì vị trí của từ có thể làm thay đổi ý nghĩa cả câu.",
+ "words": 138,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "examples_and_analogies"
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1592,
+   "input_tokens_details": {
+    "cache_write_tokens": 1589,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 1589
+    }
+   },
+   "output_tokens": 31,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1623
+  },
+  {
+   "input_tokens": 2259,
+   "input_tokens_details": {
+    "cache_write_tokens": 667,
+    "cached_tokens": 1589,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 667
+    }
+   },
+   "output_tokens": 2649,
+   "output_tokens_details": {
+    "reasoning_tokens": 2447
+   },
+   "total_tokens": 4908
+  }
+ ]
+}

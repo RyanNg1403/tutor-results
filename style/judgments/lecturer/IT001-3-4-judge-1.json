@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s habit of introducing a specific algorithm, first identifying input and output (and constraints), then walking through the flowchart symbols step by step. A is clear, but its added analogy-like emphasis on not jumping around and the specific 3-and-5 result are less characteristic of the transcripts.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 14080,
+  "input_tokens_details": {
+   "cache_write_tokens": 14077,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 14077
+   }
+  },
+  "output_tokens": 261,
+  "output_tokens_details": {
+   "reasoning_tokens": 180
+  },
+  "total_tokens": 14341
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s informal, step-by-step style: it walks through filter values, uses repeated conversational cues like “thì” and “đúng không,” and invites the audience to fill in results, much like the transcript’s worked examples. A is more polished and formula-focused.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 12419,
+  "input_tokens_details": {
+   "cache_write_tokens": 12416,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 12416
+   }
+  },
+  "output_tokens": 277,
+  "output_tokens_details": {
+   "reasoning_tokens": 200
+  },
+  "total_tokens": 12696
+ }
+}

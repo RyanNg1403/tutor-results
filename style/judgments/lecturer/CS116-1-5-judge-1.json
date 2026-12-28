@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s habit of posing a question, explaining with dataset and beta notation, and restating the point in repeated summary phrases. A is more conversational and carefully caveated than the transcripts.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 8322,
+  "input_tokens_details": {
+   "cache_write_tokens": 8319,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8319
+   }
+  },
+  "output_tokens": 251,
+  "output_tokens_details": {
+   "reasoning_tokens": 192
+  },
+  "total_tokens": 8573
+ }
+}

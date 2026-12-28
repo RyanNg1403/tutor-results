@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, hôm nay mình nói về hàm nạp chồng nha các em. Hàm nạp chồng là khi mình có nhiều hàm cùng tên, cùng phạm vi sử dụng, nhưng danh sách tham số của chúng khác nhau. Ví dụ mình có hàm tính tổng nhận hai số nguyên, rồi cũng có hàm tính tổng nhận hai số thực. Tên đều là tính tổng, nhưng kiểu tham số khác, cho nên khi gọi hàm, chương trình nhìn vào các đối số mình truyền để chọn hàm phù hợp. Vậy danh sách tham số khác nhau ở những điểm nào? Có thể khác số lượng tham số, khác kiểu dữ liệu của tham số, hoặc khác thứ tự kiểu tham số. Chẳng hạn, một hàm nhận số nguyên rồi đến số thực, còn hàm kia nhận số thực rồi đến số nguyên, thì danh sách kiểu đã khác rồi đó. Lưu ý nè, chỉ đổi tên biến tham số thì không tạo được hàm nạp chồng; đổi kiểu trả về thôi cũng không được. Hai hàm cùng tên, cùng danh sách tham số mà một hàm trả về số nguyên, một hàm trả về số thực, thì chương trình vẫn không biết chọn hàm nào dựa vào lời gọi. Nghĩa là mình phải làm cho danh sách tham số phân biệt được, đúng không? Rồi, tóm lại: tên giống nhau được, tham số phải khác.",
+ "words": 233,
+ "reads": [
+  {
+   "args": {
+    "class_code": "IT001",
+    "aspect": "terminology",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1343,
+   "input_tokens_details": {
+    "cache_write_tokens": 133,
+    "cached_tokens": 1207,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 133
+    }
+   },
+   "output_tokens": 74,
+   "output_tokens_details": {
+    "reasoning_tokens": 40
+   },
+   "total_tokens": 1417
+  },
+  {
+   "input_tokens": 2107,
+   "input_tokens_details": {
+    "cache_write_tokens": 764,
+    "cached_tokens": 1340,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 764
+    }
+   },
+   "output_tokens": 561,
+   "output_tokens_details": {
+    "reasoning_tokens": 259
+   },
+   "total_tokens": 2668
+  }
+ ]
+}

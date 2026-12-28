@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, các bạn tưởng tượng chúng ta có một cái mô hình phân loại email, tức là mô hình sẽ dự đoán email này là “rác” hay “bình thường”. Mình có sẵn một nghìn email đã được con người gắn nhãn bằng chữ rồi, “rác”, “bình thường”, và đưa vào để train. Nhưng cái mô hình thì không hiểu chữ “rác” theo nghĩa tiếng Việt đâu ha; lúc train, nó cần biểu diễn dữ liệu bằng số để thực hiện các phép tính, rồi so sánh dự đoán với đáp án đúng qua hàm loss. Vậy nên chúng ta sẽ ánh xạ nhãn, ví dụ “bình thường” thành 0, “rác” thành 1. Đó, khi email dự đoán ra xác suất thuộc lớp 1 cao thì mình có thể kết luận nó có khả năng là email rác. Lưu ý một chút, cái số 0 với số 1 ở đây chỉ là mã đại diện cho hai cái nhãn thôi, chứ không có nghĩa là “rác” lớn hơn “bình thường”, hay lớp 1 quan trọng hơn lớp 0. Nếu các bạn đổi cách gán số thì ý nghĩa phân lớp vẫn vậy, miễn là mình dùng nhất quán khi train và khi đọc kết quả. Tức là mình đổi chữ thành số để mô hình xử lý được, chứ không đổi bản chất của cái nhãn.",
+ "words": 225,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "examples_and_analogies",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1595,
+   "input_tokens_details": {
+    "cache_write_tokens": 137,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 137
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1630
+  },
+  {
+   "input_tokens": 2266,
+   "input_tokens_details": {
+    "cache_write_tokens": 671,
+    "cached_tokens": 1592,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 671
+    }
+   },
+   "output_tokens": 491,
+   "output_tokens_details": {
+    "reasoning_tokens": 182
+   },
+   "total_tokens": 2757
+  }
+ ]
+}

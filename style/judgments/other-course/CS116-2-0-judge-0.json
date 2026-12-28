@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely matches the lecturer’s repetitive, step-by-step delivery: it uses “Nghĩa là sao? Nghĩa là…,” then introduces an example and checks understanding with “đúng không?”, much like the transcripts’ repeated explanations and rhetorical questions. B is more compressed and punchy, with turns like “Nhưng khoan” and “mọi người thở phào.”",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 9184,
+  "input_tokens_details": {
+   "cache_write_tokens": 9181,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 9181
+   }
+  },
+  "output_tokens": 590,
+  "output_tokens_details": {
+   "reasoning_tokens": 491
+  },
+  "total_tokens": 9774
+ }
+}

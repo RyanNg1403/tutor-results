@@ -1,0 +1,21 @@
+{
+ "reason": "B echoes the lecturer’s repeated “nghĩa là sao?” explanation, diagram-pointing language (“ở đây,” “hướng này”), and naming of the technical term “outlier.”",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 7997,
+  "input_tokens_details": {
+   "cache_write_tokens": 7994,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 7994
+   }
+  },
+  "output_tokens": 228,
+  "output_tokens_details": {
+   "reasoning_tokens": 171
+  },
+  "total_tokens": 8225
+ }
+}

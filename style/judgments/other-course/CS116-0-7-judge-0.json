@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer to the lecturer’s conversational, repetitive style: it uses transitions like “Rồi” and spells out the condition in plain language (“no column is created from the others”), then restates the takeaway. B is more compressed and moves quickly into QR and SVD terminology.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 8055,
+  "input_tokens_details": {
+   "cache_write_tokens": 8052,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8052
+   }
+  },
+  "output_tokens": 304,
+  "output_tokens_details": {
+   "reasoning_tokens": 230
+  },
+  "total_tokens": 8359
+ }
+}

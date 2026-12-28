@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, khi chúng ta nói attention, tức là cơ chế chú ý, tổng hợp thông tin từ câu nguồn, thì có một cái nhầm lẫn rất quan trọng mình muốn các bạn tránh. Đó là đừng nghĩ rằng mỗi từ trong câu nguồn có một mức độ quan trọng cố định, rồi attention cứ giữ nguyên mức đó cho cả câu. Không phải vậy. Rồi, tại sao? Khi mô hình tạo một từ ở câu đích, nó sẽ tính xem ở bước này nên chú ý đến các từ nguồn nào, dựa trên trạng thái hiện tại của mô hình. Sang bước tiếp theo, khi tạo từ khác, phân bố chú ý có thể thay đổi. Có thể tập trung nhiều vào một từ, nhưng cũng có thể chia trọng số ra nhiều từ cùng lúc, đúng không? Rồi, các trọng số này thường được chuẩn hóa để tổng lại bằng một, rồi dùng để tạo một cái tổng có trọng số từ các biểu diễn của câu nguồn. Lưu ý là trọng số lớn không có nghĩa attention chỉ chọn đúng một từ, hay từ đó luôn quan trọng nhất trong mọi ngữ cảnh. Nó chỉ cho biết từ đó đóng góp tương đối nhiều hơn vào thông tin được dùng ở bước tạo từ này. Như vậy, attention không phải một cái đèn chiếu cố định lên cả câu nguồn; nó thay đổi theo từng bước và theo điều mô hình đang cần. Tóm lại, đừng nhầm trọng số attention theo ngữ cảnh với độ quan trọng cố định của từng từ, ha.",
+ "words": 265,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "way_of_explaining",
+    "limit": 4
+   },
+   "returned": 4
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1474,
+   "input_tokens_details": {
+    "cache_write_tokens": 133,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 133
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1509
+  },
+  {
+   "input_tokens": 1998,
+   "input_tokens_details": {
+    "cache_write_tokens": 524,
+    "cached_tokens": 1471,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 524
+    }
+   },
+   "output_tokens": 496,
+   "output_tokens_details": {
+    "reasoning_tokens": 176
+   },
+   "total_tokens": 2494
+  }
+ ]
+}

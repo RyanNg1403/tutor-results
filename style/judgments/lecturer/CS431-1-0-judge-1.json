@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s repeated “thì” explanations, rephrasing of technical terms, and step-by-step example linking sequence length to vanishing gradient. A is more polished and adds an extended analogy and caveats that are less characteristic of the transcripts.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 8385,
+  "input_tokens_details": {
+   "cache_write_tokens": 8382,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8382
+   }
+  },
+  "output_tokens": 235,
+  "output_tokens_details": {
+   "reasoning_tokens": 164
+  },
+  "total_tokens": 8620
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s spoken, step-by-step style: it uses transitions like “Rồi” and “thì,” explains points through brief examples, and ends by restating the main emphasis. A reads more like a compact checklist of recommendations.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 8180,
+  "input_tokens_details": {
+   "cache_write_tokens": 8177,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8177
+   }
+  },
+  "output_tokens": 292,
+  "output_tokens_details": {
+   "reasoning_tokens": 223
+  },
+  "total_tokens": 8472
+ }
+}

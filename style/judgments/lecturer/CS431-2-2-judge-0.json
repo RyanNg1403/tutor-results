@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer to the lecturer’s repetitive, conversational way of explaining: it restates the key point and uses a concrete sentence example to show one word having two relationships, much like the lecturer’s examples and repeated clarifications in the transcripts. B is more polished and adds a carefully qualified explanation of how heads learn.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 9912,
+  "input_tokens_details": {
+   "cache_write_tokens": 9909,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 9909
+   }
+  },
+  "output_tokens": 239,
+  "output_tokens_details": {
+   "reasoning_tokens": 159
+  },
+  "total_tokens": 10151
+ }
+}

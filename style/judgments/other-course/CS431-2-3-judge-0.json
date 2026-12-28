@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely matches the lecturer’s repeated signposting and conversational checks, such as “Rồi,” “Như vậy thì,” and “đúng không?”, and it lays out the caveats as successive points, like the lecturer’s “Ý thứ nhất / Ý thứ hai” explanation in Transcript 2.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 9917,
+  "input_tokens_details": {
+   "cache_write_tokens": 9914,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 9914
+   }
+  },
+  "output_tokens": 448,
+  "output_tokens_details": {
+   "reasoning_tokens": 369
+  },
+  "total_tokens": 10365
+ }
+}

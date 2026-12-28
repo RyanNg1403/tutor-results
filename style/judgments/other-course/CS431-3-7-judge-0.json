@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s habit of rephrasing key distinctions and using an analogy: the lecturer compares attention to a search engine, while B explains query, key, and value with “query asks,” “key measures relevance,” and “value carries information.”",
+ "winner": "B",
+ "first": "A",
+ "usage": {
+  "input_tokens": 9131,
+  "input_tokens_details": {
+   "cache_write_tokens": 9128,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 9128
+   }
+  },
+  "output_tokens": 389,
+  "output_tokens_details": {
+   "reasoning_tokens": 318
+  },
+  "total_tokens": 9520
+ }
+}

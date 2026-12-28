@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s step-by-step loop tracing, colloquial “Thì… nè” framing, and rhetorical question about whether break exits both loops; A instead uses a search scenario and adds alternative techniques not shown in the transcripts.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 6887,
+  "input_tokens_details": {
+   "cache_write_tokens": 6884,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 6884
+   }
+  },
+  "output_tokens": 264,
+  "output_tokens_details": {
+   "reasoning_tokens": 197
+  },
+  "total_tokens": 7151
+ }
+}

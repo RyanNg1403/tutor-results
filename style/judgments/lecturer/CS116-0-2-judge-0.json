@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely matches the lecturer’s repeated “Rồi… sau đó…” sequencing and step-by-step explanations, including spelling out what happens before training, after training, and in the wrapper’s repeated loop. B is more compressed and uses a neat slogan-style summary that is less typical of the transcripts.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 8073,
+  "input_tokens_details": {
+   "cache_write_tokens": 8070,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8070
+   }
+  },
+  "output_tokens": 318,
+  "output_tokens_details": {
+   "reasoning_tokens": 241
+  },
+  "total_tokens": 8391
+ }
+}

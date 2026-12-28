@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s repeated, step-by-step style: it uses recurring “thì,” “cái,” and “ví dụ” phrasing, names the concept (“đơn vị ngữ nghĩa”), and revisits the example to spell out why splitting changes meaning. A is more polished and conversational by comparison.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 10020,
+  "input_tokens_details": {
+   "cache_write_tokens": 10017,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 10017
+   }
+  },
+  "output_tokens": 277,
+  "output_tokens_details": {
+   "reasoning_tokens": 194
+  },
+  "total_tokens": 10297
+ }
+}

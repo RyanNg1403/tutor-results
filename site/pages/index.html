@@ -1,0 +1,28 @@
+<header class="hero">
+  <h1>[[Kết quả thực nghiệm của Tutor||Tutor experiment results]]</h1>
+  <p>[[Số liệu, dữ liệu và log đầy đủ của hai thực nghiệm trong mục 5.1 và 5.3 của khóa luận.||Results, data and full logs of the two experiments in sections 5.1 and 5.3 of the thesis.]]</p>
+</header>
+<div class="duo">
+  <section data-tour="citations">
+    <h2>[[Dẫn chứng học liệu||Citing course materials]]</h2>
+    <p class="say">[[Năm cấu hình trả lời cùng 500 mẫu. Tutor đạt F1 trích dẫn cao nhất.||Five configurations answer the same 500 samples. Tutor has the highest citation F1.]]</p>
+    <figure class="chart"><figcaption>[[F1 trích dẫn trung bình (%)||Average citation F1 (%)]]</figcaption>{{FRONT_SCORES}}</figure>
+    <p class="go"><a class="btn main" href="citations.html">[[Xem kết quả||See the results]]</a><a class="btn" href="samples.html">[[Xem 500 mẫu và log||Browse samples and logs]]</a></p>
+  </section>
+  <section data-tour="style">
+    <h2>[[Cách diễn đạt theo giảng viên||Matching the lecturer’s style]]</h2>
+    <p class="say">[[LLM so từng câu trả lời với Tutor không có hồ sơ giảng viên và chọn câu gần cách giảng hơn.||An LLM compares each answer with Tutor without a lecturer profile and picks the one closer to the lectures.]]</p>
+    <figure class="chart"><figcaption>[[Điểm khi so với Tutor không có hồ sơ (%)||Score against Tutor without a profile (%)]]</figcaption>{{FRONT_STYLE}}</figure>
+    <p class="go"><a class="btn main" href="style.html">[[Xem kết quả||See the results]]</a><a class="btn" href="questions.html">[[Xem 136 câu hỏi||Browse 136 questions]]</a></p>
+  </section>
+</div>
+<section class="redo" data-tour="redo">
+  <div>
+    <h2>[[Tính lại mọi số liệu||Recompute every figure]]</h2>
+    <p>[[Ba lệnh dưới đây chấm lại 4.000 câu trả lời đã lưu và đối chiếu với các bảng. Chỉ cần Python 3.10 trở lên, không cần API key.||These three commands score the 4,000 saved answers again and compare them with the tables. They need only Python 3.10 or newer, no API key.]]</p>
+    <p class="links"><a href="{{REPO}}/tree/main/data">[[Dữ liệu||Data]]</a><a href="{{REPO}}/tree/main/runs">[[Log||Logs]]</a><a href="{{REPO}}/tree/main/code">[[Mã nguồn||Code]]</a><a href="{{REPO}}/blob/main/[[README.md||README.en.md]]">[[Hướng dẫn chạy||How to run]]</a></p>
+  </div>
+  <pre class="cmd" tabindex="0">git clone --depth 1 {{REPO}}
+cd tutor-results
+python3 reproduce.py</pre>
+</section>

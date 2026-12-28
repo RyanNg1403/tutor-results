@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, mình lấy một cái ví dụ nhỏ để chúng ta thấy cái nhãn cảm xúc được suy ra từ ngữ cảnh prompting như thế nào nha. Giả sử mình đưa cho mô hình cái hướng dẫn: đọc câu nhận xét rồi gán nhãn Tích cực hoặc Tiêu cực. Sau đó mình đưa vài cặp ví dụ: “Món ăn ngon, nhân viên thân thiện” thì Tích cực; “Đợi rất lâu, món ăn lại nguội” thì Tiêu cực. Rồi thêm một ví dụ nữa, “Không gian đẹp, nhưng phục vụ chậm” thì mình có thể gán Tiêu cực, vì cái điểm phàn nàn đang được nhấn mạnh. Đó, mấy cặp ví dụ này nằm ngay trong cái prompt, tức là ngữ cảnh mà mô hình nhìn thấy trước khi trả lời. Bây giờ mình đưa trường hợp mới: “Phở nóng, nước dùng đậm đà, chắc chắn tôi sẽ quay lại.” Thì mô hình đối chiếu câu mới với các cái mẫu vừa rồi: những từ như “đậm đà”, “sẽ quay lại” gần với cách diễn đạt tích cực, chứ không gần với ví dụ món nguội, phải không? Vậy mô hình có thể trả lời nhãn Tích cực. Lưu ý, ở đây mình chưa cần huấn luyện lại toàn bộ mô hình; mình đang cung cấp ví dụ trong prompt để nó bắt chước cái quy luật gán nhãn trong ngữ cảnh đó. Tức là kết quả còn phụ thuộc vào ví dụ và hướng dẫn mình đưa vào, nên nếu ví dụ mơ hồ hoặc không nhất quán thì nhãn dự đoán cũng có thể không ổn định.",
+ "words": 268,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "examples_and_analogies",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1592,
+   "input_tokens_details": {
+    "cache_write_tokens": 134,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 134
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1627
+  },
+  {
+   "input_tokens": 2263,
+   "input_tokens_details": {
+    "cache_write_tokens": 671,
+    "cached_tokens": 1589,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 671
+    }
+   },
+   "output_tokens": 617,
+   "output_tokens_details": {
+    "reasoning_tokens": 251
+   },
+   "total_tokens": 2880
+  }
+ ]
+}

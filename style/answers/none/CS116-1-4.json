@@ -1,0 +1,23 @@
+{
+ "text": "Rồi, các em hình dung thế này nhé: mình có một mô hình học máy, và mình muốn tìm bộ siêu tham số tốt, chẳng hạn learning rate, số lớp, hay độ sâu của cây. Mỗi lần chọn một bộ siêu tham số, mình phải chạy mô hình, đo kết quả, ví dụ như độ chính xác trên tập validation. Việc đó có thể tốn thời gian, nên mình không muốn thử bừa quá nhiều lần. Bayesian Optimization giúp mình dùng những lần thử trước để quyết định lần tiếp theo nên thử ở đâu.\n\nCụ thể, ban đầu thuật toán có một số điểm đã thử, gồm bộ siêu tham số nào và kết quả tương ứng ra sao. Từ dữ liệu đó, nó xây dựng một mô hình thay thế, thường gặp là Gaussian Process. Mô hình này không chỉ dự đoán rằng một bộ siêu tham số có thể cho kết quả tốt đến mức nào, mà còn ước lượng mức độ không chắc chắn của dự đoán. Chỗ này quan trọng nha: nó biết cả mình đang đoán gì, lẫn mình chưa chắc ở đâu.\n\nSau đó, một hàm gọi là hàm thu nhận, hay acquisition function, dùng hai thông tin đó để chọn điểm tiếp theo. Nếu chỉ nhìn vào dự đoán tốt nhất, mình sẽ cứ thử quanh vùng đang có vẻ tốt, gọi là khai thác. Nhưng nếu chỉ làm vậy thì có thể bỏ lỡ một vùng khác còn tốt hơn. Vì thế, hàm thu nhận cũng cân nhắc những nơi chưa biết rõ, tức là thăm dò. Ví dụ, Expected Improvement ước lượng xem thử một điểm mới có thể cải thiện kết quả tốt nhất hiện tại bao nhiêu. Upper Confidence Bound thì có thể cộng thêm phần thưởng cho vùng còn nhiều bất định. Nói đơn giản, nó cân bằng giữa “đi theo cái đang có vẻ ngon” và “thử chỗ chưa biết”.\n\nMình chạy bộ siêu tham số được chọn, nhận kết quả mới, rồi cập nhật mô hình thay thế. Cập nhật xong, thuật toán lại tính hàm thu nhận và chọn lần kế tiếp. Cứ lặp như vậy: thử, quan sát, cập nhật, rồi thử tiếp. Nếu kết quả có nhiễu, chẳng hạn mỗi lần chạy hơi khác nhau, mô hình cũng có thể tính đến độ nhiễu đó. Cuối cùng, mình thường chọn bộ tốt nhất đã quan sát được, chứ không nhất thiết chọn điểm dự đoán đẹp nhất mà chưa chạy. Vậy ý chính là Bayesian Optimization học dần từ lịch sử thử nghiệm, để mỗi lần thử sau có cơ sở hơn lần trước.",
+ "words": 442,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 162,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 679,
+   "output_tokens_details": {
+    "reasoning_tokens": 121
+   },
+   "total_tokens": 841
+  }
+ ]
+}

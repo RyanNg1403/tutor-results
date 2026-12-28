@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s guided, conversational style: it addresses the audience, walks through a visual example, and uses transitions like “Đó” and “Như vậy” to restate the takeaway, much like the transcripts. A is more compactly organized.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 8302,
+  "input_tokens_details": {
+   "cache_write_tokens": 8299,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8299
+   }
+  },
+  "output_tokens": 508,
+  "output_tokens_details": {
+   "reasoning_tokens": 436
+  },
+  "total_tokens": 8810
+ }
+}

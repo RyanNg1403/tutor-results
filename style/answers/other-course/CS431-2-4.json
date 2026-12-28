@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, hôm nay chúng ta phân biệt hai cái phần trong xử lý ngôn ngữ tự nhiên ha: Natural Language Understanding, tức là NLU, và Natural Language Generation, NLG. Đầu tiên, NLU là phần giúp cái hệ thống hiểu đầu vào của mình. “Hiểu” ở đây không phải là hệ thống hiểu như con người, mà là nó phân tích câu chữ để nhận ra ý định, thông tin quan trọng, với ngữ cảnh. Ví dụ như mình nói: “Đặt cho tôi vé đi Đà Nẵng ngày mai”, thì NLU xác định là mình muốn đặt vé, điểm đến là Đà Nẵng, thời gian là ngày mai. Rồi, NLG thì đi theo hướng ngược lại, tức là lấy thông tin mà hệ thống đã có rồi tạo thành câu trả lời tự nhiên. Ví dụ hệ thống kiểm tra thấy còn vé, thì NLG có thể diễn đạt thành: “Ngày mai còn vé đi Đà Nẵng, bạn muốn chọn chuyến nào?” Lưu ý là NLU nhận và diễn giải ngôn ngữ, còn NLG tạo ra ngôn ngữ; hai cái này liên quan với nhau nhưng không giống nhau. Chúng ta có thể hình dung NLU là hiểu người dùng đang cần gì, còn NLG là nói lại kết quả cho người dùng hiểu. Như vậy thì một bên đi từ câu nói tới ý nghĩa, và một bên đi từ ý nghĩa tới câu nói.",
+ "words": 235,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1583,
+   "input_tokens_details": {
+    "cache_write_tokens": 125,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 125
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1618
+  },
+  {
+   "input_tokens": 2220,
+   "input_tokens_details": {
+    "cache_write_tokens": 637,
+    "cached_tokens": 1580,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 637
+    }
+   },
+   "output_tokens": 514,
+   "output_tokens_details": {
+    "reasoning_tokens": 202
+   },
+   "total_tokens": 2734
+  }
+ ]
+}

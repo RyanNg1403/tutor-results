@@ -1,0 +1,21 @@
+{
+ "reason": "A echoes the lecturer’s repeated “Rồi,” “tức là,” and “chúng ta” framing, and closely mirrors Transcript 2’s explanation of a color image as three matrices stacked together. B is more compact and conversational.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 5201,
+  "input_tokens_details": {
+   "cache_write_tokens": 5198,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5198
+   }
+  },
+  "output_tokens": 259,
+  "output_tokens_details": {
+   "reasoning_tokens": 194
+  },
+  "total_tokens": 5460
+ }
+}

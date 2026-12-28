@@ -1,0 +1,48 @@
+{
+ "text": "Cô lấy cái ví dụ nhỏ nha các em, mình có hai vòng for lồng nhau: vòng ngoài cho i chạy từ 1 đến 3, vòng trong cho j chạy từ 1 đến 5. Mỗi lượt thì mình in ra cặp i, j, nhưng khi j bằng 3 thì gặp break. Rồi chuyện gì xảy ra nè? Ở i bằng 1, nó in (1,1), (1,2), tới (1,3) thì break chạy, vòng trong dừng liền. Nhưng mà, lưu ý, break này chỉ thoát cái vòng for gần nhất đang chứa nó thôi, nghĩa là vòng j, chứ nó không thoát luôn vòng i. Cho nên là i tăng lên 2, vòng trong chạy lại từ j bằng 1, rồi lại tới 3 thì dừng. Tương tự như vậy, i bằng 3 cũng chạy. Các bạn thấy chưa, mình sẽ có ba nhóm, mỗi nhóm in tới j bằng 3. Nếu tưởng break làm dừng cả hai vòng thì kết quả mình đoán sẽ khác đó. Còn muốn dừng cả hai thì cần thêm cách xử lý bên ngoài nha.",
+ "words": 178,
+ "reads": [
+  {
+   "args": {
+    "class_code": "IT001",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1337,
+   "input_tokens_details": {
+    "cache_write_tokens": 127,
+    "cached_tokens": 1207,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 127
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1372
+  },
+  {
+   "input_tokens": 2094,
+   "input_tokens_details": {
+    "cache_write_tokens": 757,
+    "cached_tokens": 1334,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 757
+    }
+   },
+   "output_tokens": 358,
+   "output_tokens_details": {
+    "reasoning_tokens": 107
+   },
+   "total_tokens": 2452
+  }
+ ]
+}

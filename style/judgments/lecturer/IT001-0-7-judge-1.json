@@ -1,0 +1,21 @@
+{
+ "reason": "B mirrors the lecturer’s repeated “nha” reminders and walks through the same concrete `3.14;` substitution example, then repeats the point that `#define` only replaces text and does not check types. A is more neatly structured and adds `constexpr`, which does not appear in the transcripts.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 10407,
+  "input_tokens_details": {
+   "cache_write_tokens": 10404,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 10404
+   }
+  },
+  "output_tokens": 217,
+  "output_tokens_details": {
+   "reasoning_tokens": 138
+  },
+  "total_tokens": 10624
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s repeated, step-by-step “chúng ta” explanations, recurring “cái” phrasing, and recap of how feature engineering adds terms before returning to linear regression. A is smoother and more conversational, with an extra aside explaining linearity in the coefficients that is less like the transcripts.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 8265,
+  "input_tokens_details": {
+   "cache_write_tokens": 8262,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8262
+   }
+  },
+  "output_tokens": 205,
+  "output_tokens_details": {
+   "reasoning_tokens": 123
+  },
+  "total_tokens": 8470
+ }
+}

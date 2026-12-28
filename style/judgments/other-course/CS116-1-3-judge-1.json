@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely echoes the lecturer’s repeated “Rồi… chúng ta…” explanations, defining what a feature map’s bright response means, then walking through concrete examples and closing with a recap. A is more like a compact list of cautions and tests.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 8702,
+  "input_tokens_details": {
+   "cache_write_tokens": 8699,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8699
+   }
+  },
+  "output_tokens": 375,
+  "output_tokens_details": {
+   "reasoning_tokens": 307
+  },
+  "total_tokens": 9077
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "text": "Ừm, để hình dung cách mô hình suy ra nhãn cảm xúc từ ngữ cảnh prompting, ta thử đặt mình vào tình huống này nhé. Trong lời nhắc, trước hết ta đưa cho mô hình vài ví dụ đã có nhãn: “Món ăn ngon, phục vụ tận tình” — tích cực; “Đợi rất lâu, nhân viên còn cáu gắt” — tiêu cực. Rồi ta đưa trường hợp mới: “Phòng hơi nhỏ, nhưng nhân viên rất thân thiện.” Và yêu cầu mô hình phân loại cảm xúc. Lúc này, mô hình không nhìn riêng câu mới một cách hoàn toàn tách biệt; nó đọc các ví dụ phía trước để nhận ra, à, trong ngữ cảnh này, những lời khen như “thân thiện” thường gắn với nhãn tích cực, còn phàn nàn như “hơi nhỏ” gợi ý tiêu cực. Nhưng câu có cả hai ý, đúng không? Mô hình phải cân nhắc phần nào có vẻ quan trọng hơn. Từ “nhưng” thường báo hiệu vế sau được nhấn mạnh, nên nó có thể dự đoán nhãn là tích cực. Nói cách khác, các ví dụ trong prompt đang làm mẫu cho cả nhiệm vụ lẫn cách gán nhãn. Mô hình dựa vào những mẫu đó để trả lời trường hợp mới, chứ không nhất thiết tra cứu một đáp án có sẵn. Tuy nhiên, nếu ví dụ ít, hoặc cách gán nhãn không nhất quán, dự đoán cũng có thể lệch. Vậy nên, khi thiết kế prompt, mình chọn ví dụ rõ ràng, gần với trường hợp cần phân loại nhé.",
+ "words": 260,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 172,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 604,
+   "output_tokens_details": {
+    "reasoning_tokens": 243
+   },
+   "total_tokens": 776
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely matches the lecturer’s repeated “thì” transitions, restatements, and step-by-step explanation of adding features; B is more polished and adds a neatly framed aside about linearity in the coefficients.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 8265,
+  "input_tokens_details": {
+   "cache_write_tokens": 8262,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8262
+   }
+  },
+  "output_tokens": 203,
+  "output_tokens_details": {
+   "reasoning_tokens": 142
+  },
+  "total_tokens": 8468
+ }
+}

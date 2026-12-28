@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, câu hỏi là BigBird giảm cái số tương tác cần tính bằng cách nào, đúng không? Thì ở đây mình có ba kiểu attention, tức là ba cách để mỗi token nhìn sang những token khác. Đầu tiên là local attention, hay attention cục bộ: mỗi token nhìn các token ở gần nó, giống như mình đọc một đoạn văn và trước hết chú ý mấy từ xung quanh. Tiếp theo là random attention, tức là thêm một số kết nối ngẫu nhiên tới những vị trí xa hơn, để thông tin không chỉ luẩn quẩn trong cái vùng lân cận. Cuối cùng là global attention: một số token đặc biệt có thể nhìn toàn bộ chuỗi, và các token khác cũng có thể nhìn tới chúng. Đó, ba kiểu này phối hợp với nhau để vừa giữ thông tin gần, vừa tạo đường truyền xa, và vẫn có chỗ gom thông tin toàn cục. Tại sao không cho mọi token nhìn mọi token? Tại vì nếu chuỗi dài có n token thì full attention phải tính gần n bình phương cặp tương tác; n tăng lên thì chi phí tính toán và bộ nhớ tăng rất nhanh. Mình không cần tính hết mọi cặp, vì nhiều kết nối có thể không cần thiết. Như vậy thì BigBird dùng một tập kết nối thưa hơn, giảm chi phí mà vẫn giữ được nhiều loại thông tin, ha.",
+ "words": 238,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1587,
+   "input_tokens_details": {
+    "cache_write_tokens": 129,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 129
+    }
+   },
+   "output_tokens": 105,
+   "output_tokens_details": {
+    "reasoning_tokens": 68
+   },
+   "total_tokens": 1692
+  },
+  {
+   "input_tokens": 2294,
+   "input_tokens_details": {
+    "cache_write_tokens": 707,
+    "cached_tokens": 1584,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 707
+    }
+   },
+   "output_tokens": 595,
+   "output_tokens_details": {
+    "reasoning_tokens": 297
+   },
+   "total_tokens": 2889
+  }
+ ]
+}

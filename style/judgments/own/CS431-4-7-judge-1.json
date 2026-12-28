@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s step-by-step style: it uses transitions like “Rồi,” explains a term with “tức là,” repeats a point for emphasis, and ends with a recap. Those habits recur throughout the transcripts; A sounds more like concise conversational advice.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 5780,
+  "input_tokens_details": {
+   "cache_write_tokens": 5777,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5777
+   }
+  },
+  "output_tokens": 310,
+  "output_tokens_details": {
+   "reasoning_tokens": 237
+  },
+  "total_tokens": 6090
+ }
+}

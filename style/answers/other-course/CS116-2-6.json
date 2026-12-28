@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, khi chúng ta xây dựng một cái mô hình, có hai câu hỏi hơi khác nhau nha: mình huấn luyện mô hình bằng cách nào, và mình đánh giá mô hình thành công tới đâu. Hai cái này liên quan, nhưng không bắt buộc phải giống nhau. Loss, tức là hàm mất mát, thường được dùng trong lúc train để cho mô hình biết nó sai bao nhiêu và cần cập nhật tham số theo hướng nào. Còn metric, hay độ đo đánh giá, là cái mình dùng để xem mô hình có đáp ứng mục tiêu thực tế hay không. Rồi, nói đơn giản là loss để học, metric để mình kiểm tra kết quả. Nếu mặc định hai cái phải trùng nhau thì mình có thể chọn một cái loss khó tối ưu, hoặc chọn một cái không phản ánh điều mình thật sự quan tâm.\n\nVí dụ, bài toán phân loại thì mình có thể dùng cross-entropy loss để huấn luyện. Nhưng lúc triển khai, người ta có thể quan tâm accuracy, tức là tỉ lệ dự đoán đúng, hoặc precision, recall, F1. Tại sao lại không chỉ dùng accuracy? Rồi, giả sử dữ liệu của mình có chín mươi chín phần trăm là người bình thường, chỉ một phần trăm là trường hợp cần phát hiện. Mô hình cứ đoán tất cả là bình thường thì accuracy vẫn cao, nhưng gần như bỏ sót hết trường hợp quan trọng. Như vậy, accuracy tốt không có nghĩa là mô hình đã làm tốt việc mình cần, đúng không?\n\nLưu ý là mình không chọn metric theo kiểu thấy cái nào quen thì lấy cái đó. Chúng ta phải nhìn vào cái mục tiêu và cái giá phải trả cho từng loại sai lầm. Trong sàng lọc bệnh chẳng hạn, bỏ sót người bệnh có thể nghiêm trọng hơn gọi nhầm một người khỏe mạnh, nên recall có thể rất quan trọng. Còn trong một hệ thống gắn cờ nội dung, nếu báo động nhầm quá nhiều thì precision cũng cần được chú ý. Rồi, ngưỡng phân loại nữa: metric có thể đổi khi mình đổi threshold, dù mô hình và loss không đổi.\n\nMột cái loss tốt thường cần cho tín hiệu đủ ổn định để tối ưu; một cái metric tốt cần diễn tả đúng điều mình muốn đo. Đôi khi loss là một cái đại diện gần đúng cho metric, chứ không phải bản sao của metric. Chú ý là hai cái vẫn cần liên hệ với nhau: nếu train loss giảm mà metric mình quan tâm cứ đứng yên, thì phải kiểm tra dữ liệu, cách tính metric, ngưỡng, hoặc xem loss có đang đẩy mô hình theo hướng hữu ích không. Tóm lại, chọn loss để mô hình học được, chọn metric để đo đúng mục tiêu, và luôn kiểm tra xem chúng có đang kéo mô hình về cùng một hướng hay không.",
+ "words": 492,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "emphasis",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1480,
+   "input_tokens_details": {
+    "cache_write_tokens": 139,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 139
+    }
+   },
+   "output_tokens": 32,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1512
+  },
+  {
+   "input_tokens": 2104,
+   "input_tokens_details": {
+    "cache_write_tokens": 624,
+    "cached_tokens": 1477,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 624
+    }
+   },
+   "output_tokens": 774,
+   "output_tokens_details": {
+    "reasoning_tokens": 165
+   },
+   "total_tokens": 2878
+  }
+ ]
+}

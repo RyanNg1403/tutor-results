@@ -1,0 +1,21 @@
+{
+ "reason": "A closely matches the lecturer’s habit of walking through a concrete feature example, repeating key terms, and ending with a brief restatement of the method; the transcripts even use a similar feature-space example with class labels. B adds polished advice and analogies not seen in the lecturer’s explanations.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 9893,
+  "input_tokens_details": {
+   "cache_write_tokens": 9890,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 9890
+   }
+  },
+  "output_tokens": 151,
+  "output_tokens_details": {
+   "reasoning_tokens": 76
+  },
+  "total_tokens": 10044
+ }
+}

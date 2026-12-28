@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s step-by-step, conversational delivery, with cues like “Rồi,” “đúng không?” and “Đó,” plus a concrete example and a recap. A is more polished and explanatory, with fewer of those repeated teaching cues.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 8363,
+  "input_tokens_details": {
+   "cache_write_tokens": 8360,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8360
+   }
+  },
+  "output_tokens": 272,
+  "output_tokens_details": {
+   "reasoning_tokens": 201
+  },
+  "total_tokens": 8635
+ }
+}

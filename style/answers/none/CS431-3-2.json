@@ -1,0 +1,23 @@
+{
+ "text": "Ví dụ nhé, giả sử mình đã biết quan hệ ngữ nghĩa giữa “đàn ông” và “đàn bà”, rồi muốn chuyển quan hệ đó sang “vua” để tìm từ tương ứng. Ta lấy vector của “vua”, trừ vector của “đàn ông”, rồi cộng vector của “đàn bà”. Nói gọn lại là: vua trừ đàn ông cộng đàn bà. Kết quả thường nằm gần vector của “nữ hoàng”. Nhưng khoan, làm sao biết nó gần từ nào? Mình đem vector kết quả so với các vector từ trong từ điển, thường dùng độ tương đồng cosine, rồi chọn từ có điểm cao nhất. Nếu từ gần nhất là “nữ hoàng”, thì đó là đáp án hệ thống đề xuất. Ý chính ở đây là phép tính không thay từ theo kiểu máy móc đâu; nó tận dụng hướng biểu diễn quan hệ trong không gian vector. Tất nhiên, kết quả còn phụ thuộc dữ liệu huấn luyện, nên có khi từ gần nhất chưa đúng hoàn toàn với ngữ cảnh. Mình cần kiểm tra lại, chứ không nên tin tuyệt đối.",
+ "words": 180,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 180,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 358,
+   "output_tokens_details": {
+    "reasoning_tokens": 114
+   },
+   "total_tokens": 538
+  }
+ ]
+}

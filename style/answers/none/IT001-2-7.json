@@ -1,0 +1,23 @@
+{
+ "text": "Rồi, các em chú ý chỗ này nhé: khi mình gọi một hàm mà hàm đó không trả về giá trị, thì mình không lấy kết quả của nó để gán cho một biến được. Nói cách khác, mình không viết kiểu như “x bằng kết quả gọi hàm” nếu hàm ấy được khai báo là không trả về gì cả. Vì sao? Vì sau khi chạy xong, hàm không đưa lại một giá trị để chương trình bên ngoài nhận và lưu vào x. Ví dụ, một hàm chỉ in lời chào ra màn hình, hoặc chỉ cập nhật thông tin nào đó, thì nó đã thực hiện công việc của nó rồi; việc in ra hay cập nhật đó không tự động trở thành giá trị trả về đâu nhé. À, chỗ này đôi khi dễ nhầm: hàm có thể làm được việc, nhưng làm được việc không có nghĩa là nó trả về kết quả. Hai chuyện khác nhau. Nếu mình gọi hàm ấy riêng một dòng, chẳng hạn gọi tên hàm rồi truyền tham số nếu cần, thì hoàn toàn bình thường. Nhưng nếu mình gán lời gọi đó cho một biến, trình biên dịch có thể báo lỗi, tùy ngôn ngữ và cách khai báo hàm. Có ngôn ngữ cho phép biểu thức đó nhận một giá trị đặc biệt như “không có giá trị”, nhưng mình cũng không nên hiểu nhầm rằng hàm đã trả về dữ liệu hữu ích. Muốn lấy kết quả để dùng tiếp thì mình phải thiết kế hàm trả về một kiểu dữ liệu phù hợp, rồi mới gán kết quả gọi hàm cho biến. Còn nếu mục đích của hàm chỉ là thực hiện hành động, thì cứ gọi nó thôi, không cần gán. Nhớ ngắn gọn thế này: không trả về giá trị thì không có kết quả để mình lưu vào biến.",
+ "words": 316,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 169,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 474,
+   "output_tokens_details": {
+    "reasoning_tokens": 76
+   },
+   "total_tokens": 643
+  }
+ ]
+}

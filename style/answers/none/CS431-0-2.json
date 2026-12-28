@@ -1,0 +1,23 @@
+{
+ "text": "Ừm, mình hình dung thế này nhé: object detection, tức là phát hiện đối tượng, sẽ cho mình biết trong ảnh có những vật nào và chúng nằm ở đâu, thường bằng một cái khung chữ nhật bao quanh từng vật. Ví dụ có hai con mèo thì mô hình có thể vẽ hai khung riêng, rồi ghi nhãn “mèo”. Còn semantic segmentation thì xác định vị trí chi tiết hơn, đến từng pixel luôn: pixel nào thuộc mèo, pixel nào thuộc nền, pixel nào thuộc cái bàn. Tức là thay vì nói “con mèo nằm trong cái khung này”, nó tô đúng theo đường viền của con mèo. À, nhưng có một điểm dễ nhầm: semantic segmentation thường chỉ phân loại pixel theo lớp, nên hai con mèo có thể đều được tô cùng một màu, mình chưa chắc biết pixel nào thuộc con mèo thứ nhất, pixel nào thuộc con thứ hai. Nói gọn lại, detection định vị bằng khung; segmentation định vị bằng mặt nạ pixel, chi tiết hơn về hình dạng.",
+ "words": 175,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 159,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 298,
+   "output_tokens_details": {
+    "reasoning_tokens": 68
+   },
+   "total_tokens": 457
+  }
+ ]
+}

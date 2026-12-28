@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, câu hỏi là một từ có nhiều mối quan hệ trong câu thì multi-head self-attention xử lý bằng cách nào, đúng không? Đầu tiên, chúng ta nhớ là self-attention cho phép mỗi từ nhìn sang các từ khác trong cùng câu, rồi tính xem từ nào liên quan đến nó nhiều hơn. Nhưng một từ thì có thể liên quan theo nhiều kiểu: liên quan về ngữ pháp, liên quan về ý nghĩa, hoặc liên quan tới một từ ở khá xa. Nếu chỉ có một cách nhìn thì có khi mình nắm được quan hệ này mà bỏ sót quan hệ kia. Đó, multi-head tức là nhiều cái attention head cùng nhìn một câu, nhưng mỗi head có cách biểu diễn riêng. Mỗi head tạo query, key, value của nó, rồi tính trọng số chú ý riêng. Ví dụ như câu “Con mèo đuổi con chuột vì nó chạy nhanh”, một head có thể chú ý quan hệ giữa “đuổi” với “con chuột”, còn một head khác có thể tập trung vào đại từ “nó” và những từ giúp làm rõ nó đang chỉ con nào. Mình nói “có thể” thôi nha, chứ không phải mình gán sẵn cho từng head. Các head được học từ dữ liệu. Tiếp theo, đầu ra của các head được ghép lại, rồi chiếu thành một biểu diễn chung. Như vậy thì một từ nhận được nhiều góc nhìn cùng lúc, tức là giữ được nhiều mối quan hệ hơn, chứ không phải chỉ chọn đúng một từ để chú ý.",
+ "words": 259,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "way_of_explaining",
+    "limit": 3
+   },
+   "returned": 3
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1583,
+   "input_tokens_details": {
+    "cache_write_tokens": 125,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 125
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1618
+  },
+  {
+   "input_tokens": 1974,
+   "input_tokens_details": {
+    "cache_write_tokens": 391,
+    "cached_tokens": 1580,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 391
+    }
+   },
+   "output_tokens": 526,
+   "output_tokens_details": {
+    "reasoning_tokens": 190
+   },
+   "total_tokens": 2500
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, đầu tiên chúng ta lấy một câu, ví dụ “con mèo nằm trên ghế”, ha. Skip-gram sẽ chọn một từ làm từ trung tâm, chẳng hạn “mèo”, rồi nhìn các từ xung quanh nó trong một cửa sổ ngữ cảnh. Nếu cửa sổ là hai từ, thì ở đây ngữ cảnh của “mèo” có thể là “con” và “nằm”. Rồi, mục tiêu của mô hình là lấy từ “mèo” làm đầu vào để đoán những từ ngữ cảnh đó. Nghĩa là sao? Nghĩa là mình đưa từ trung tâm qua một lớp embedding, tức là lấy vector của từ đó, rồi dùng vector ấy tính xác suất cho các từ trong vốn từ vựng. Sau đó so xác suất dự đoán với từ ngữ cảnh thực tế, và tính lỗi. Rồi mô hình cập nhật các vector để lần sau “mèo” đoán “con”, “nằm” tốt hơn. Tốt hơn, tức là xác suất của các từ đúng tăng lên. Với mỗi từ trung tâm, chúng ta tạo ra các cặp huấn luyện với từng từ ngữ cảnh, nên một câu sẽ cho nhiều cặp như vậy. Tại sao cách này học được quan hệ? Vì những từ xuất hiện trong ngữ cảnh tương tự thường giúp dự đoán những từ xung quanh tương tự. Qua nhiều câu, các vector dần biểu diễn những quan hệ đó. Lưu ý là Skip-gram không học bằng cách ghi nhớ nguyên câu; nó học từ các cặp từ trung tâm và ngữ cảnh. Như vậy, từ nay về sau, nhớ là đầu vào một từ, đầu ra là các từ lân cận.",
+ "words": 268,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "way_of_explaining",
+    "limit": 4
+   },
+   "returned": 4
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1461,
+   "input_tokens_details": {
+    "cache_write_tokens": 120,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 120
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1496
+  },
+  {
+   "input_tokens": 1985,
+   "input_tokens_details": {
+    "cache_write_tokens": 524,
+    "cached_tokens": 1458,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 524
+    }
+   },
+   "output_tokens": 674,
+   "output_tokens_details": {
+    "reasoning_tokens": 305
+   },
+   "total_tokens": 2659
+  }
+ ]
+}

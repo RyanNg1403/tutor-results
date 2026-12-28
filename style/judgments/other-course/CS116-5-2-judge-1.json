@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s spoken, step-by-step style: it uses cues like “Rồi” and “ha,” restates terms, and explains the matrix idea before moving to grayscale and color. A is more compact and polished.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 5201,
+  "input_tokens_details": {
+   "cache_write_tokens": 5198,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5198
+   }
+  },
+  "output_tokens": 167,
+  "output_tokens_details": {
+   "reasoning_tokens": 101
+  },
+  "total_tokens": 5368
+ }
+}

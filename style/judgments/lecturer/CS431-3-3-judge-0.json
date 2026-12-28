@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely matches the lecturer’s habit of explaining a concept through explicit terminology and indexed examples: the transcript contrasts absolute and relative position, and A spells out T−1, T−2, T+1, and T+2. B is smoother and adds a broader sentence example and caveat that are less like this passage.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 8632,
+  "input_tokens_details": {
+   "cache_write_tokens": 8629,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8629
+   }
+  },
+  "output_tokens": 373,
+  "output_tokens_details": {
+   "reasoning_tokens": 289
+  },
+  "total_tokens": 9005
+ }
+}

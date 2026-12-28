@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely echoes the lecturer’s conversational, step-by-step style: it opens with “Rồi, mình lấy ví dụ,” explains the process in sequence, rephrases a point with “tức là,” and ends with a checking question. A is more like a polished list of system components.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 9215,
+  "input_tokens_details": {
+   "cache_write_tokens": 9212,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 9212
+   }
+  },
+  "output_tokens": 497,
+  "output_tokens_details": {
+   "reasoning_tokens": 419
+  },
+  "total_tokens": 9712
+ }
+}

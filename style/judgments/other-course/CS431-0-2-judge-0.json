@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer to the lecturer’s repeated, step-by-step contrast: it restates the box-versus-pixel distinction and uses the lecturer-like “Rồi,” “ha,” and “Đó thì” transitions. Its pixel-labeling explanation also matches the transcripts’ emphasis on localization at bounding-box versus pixel level.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 11229,
+  "input_tokens_details": {
+   "cache_write_tokens": 11226,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 11226
+   }
+  },
+  "output_tokens": 575,
+  "output_tokens_details": {
+   "reasoning_tokens": 494
+  },
+  "total_tokens": 11804
+ }
+}

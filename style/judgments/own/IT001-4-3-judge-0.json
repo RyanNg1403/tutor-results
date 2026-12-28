@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer to the lecturer’s conversational, example-led style: it opens with “Rồi, các em” and “mình lấy ví dụ nha,” then walks through a practical problem and what a function does, much like the transcripts’ step-by-step demonstrations. B is also approachable, but its explanation feels more neatly summarized and less like the lecturer’s repeated, informal walkthroughs.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 8027,
+  "input_tokens_details": {
+   "cache_write_tokens": 8024,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8024
+   }
+  },
+  "output_tokens": 759,
+  "output_tokens_details": {
+   "reasoning_tokens": 664
+  },
+  "total_tokens": 8786
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely follows the lecturer’s pattern of opening with “Rồi,” defining the terms, then restating the contrast with rhetorical prompts such as “Nghĩa là sao?” and a concluding recap. Both use examples and repeated summaries, but B’s “mình hình dung thế này nhé” sounds more conversational.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 11251,
+  "input_tokens_details": {
+   "cache_write_tokens": 11248,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 11248
+   }
+  },
+  "output_tokens": 440,
+  "output_tokens_details": {
+   "reasoning_tokens": 358
+  },
+  "total_tokens": 11691
+ }
+}

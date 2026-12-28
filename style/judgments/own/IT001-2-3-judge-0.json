@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer to the lecturer’s conversational, example-led style: it walks through a small C++ program and what happens when an error occurs, then ends with a simple summary. B spends more time on technical qualifications and hybrid implementations, which is less like the lecturer’s straightforward worked explanations.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 5934,
+  "input_tokens_details": {
+   "cache_write_tokens": 5931,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5931
+   }
+  },
+  "output_tokens": 387,
+  "output_tokens_details": {
+   "reasoning_tokens": 312
+  },
+  "total_tokens": 6321
+ }
+}

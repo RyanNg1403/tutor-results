@@ -1,0 +1,182 @@
+{
+ "course": "IT001",
+ "videos": [
+  "2b8eb285-3d14-41ee-8223-eb3f86b06411",
+  "52f51070-228f-4dbb-877f-e8f65fc1ec91",
+  "c1c3447c-a146-4f70-80d2-41a6750a753c",
+  "89b5db73-d1fc-4eb3-90fa-56c85d83d3af"
+ ],
+ "transcripts": [
+  "Xin chào các em. Ở video trước, các em đã tìm hiểu về mảng hai chiều, và ở video này các em sẽ tìm hiểu về mảng nhiều chiều. Mảng nhiều chiều thì nó sẽ có cú pháp như sau: kiểu dữ liệu tên biến và cái số chiều. Thì ở đây là kiểu dữ liệu và tên biến thì nó giống như mảng một chiều và hai chiều. Còn cái số chiều ở đây thì mình sẽ có cái kích cỡ tương ứng là số lượng phần tử tối đa của mỗi chiều. Và ta cần phải xác định là ngay tại thời điểm khai báo cũng giống như là mảng một chiều và hai chiều, và nó cũng phải là một cái hằng số nguyên. Ví dụ ta có mảng 3 chiều A, mảng 3 chiều B, với chiều thứ nhất là 20, chiều thứ ba là số lượng là 30, và chiều thứ tư là số lượng là 5. Ở đây là một số những minh họa khai báo, khởi tạo giá trị cho mảng 3 chiều. Mình có thể là khai báo một dãy các giá trị tương ứng cho mảng 3 chiều, hoặc là mình cắt ra theo số chiều, theo số dòng, số cột tương ứng. Và ở bên dưới thì là cái số chiều thứ ba nó nhiều hơn một đơn vị, thì mình thấy sự khác nhau giữa hai cái ví dụ mảng B và mảng D ở đây nhìn cho nó dễ hiểu. Thì cái số chiều ở một dòng này là 4, tương ứng với cái chiều 3 này, mà một dòng nó có 4 giá trị, còn ở đây là một dòng nó có 2 giá trị, 2 giá trị tương ứng. \n[...]\n. Thì bạn thấy cái địa chỉ đây khi bạn lấy nè, cô giả sử như đây là cô có cái địa chỉ của chạy trên máy, cô thì nó sẽ ra địa chỉ thế này. Và địa chỉ này nè, các bạn sẽ thấy cái đặc điểm là gì? Nó sẽ nằm liền kề nhau trong bộ nhớ nha, nằm liền kề nhau. Mặc dù nó chia thành nhiều chiều như vậy nhưng mà những cái phần tử này nó sẽ nằm liền kề nhau. Thì chỗ đây là bạn thấy, cái phần tử ở cái vị trí là 5, 6 ha, 5, 6. Đó, là chỉ số là 0, 2, 0 thì chỉ số trước của nó là 0, 1, 0, 0, 1, 1 nha. Không một một, không hai không. Tại vì cái số chiều thứ ba là tới một nó kết thúc, nó sẽ quay lại nó tăng, nó tăng chỉ số của chiều thứ hai lên, tăng chỉ số chiều thứ hai lên. Còn chiều số ba thì nó quay trở lại ban đầu. Thì cái phần tử kế tiếp của nó sẽ là không hai một. Các bạn nắm được cái quy luật tăng của cái chỉ số của cái chiều. Rồi, thì ở đây là cái mảng ba chiều 2, 3, 2 khởi tạo và cô lấy ra từng cái giá trị thì cô dùng ba cái vòng lặp theo tương ứng đi theo cái số chiều thì mình sẽ lấy ra được những cái giá trị tương ứng. Thì giờ một bài tập cho các bạn là bây giờ các bạn làm sao để hiển thị được cái mảng ba chiều này ở cái dạng mà có cách xuống dòng như thế này nè, để cho nhìn cho nó rõ ràng hơn không, hay dùng một cái dãy liên tiếp như thế này, thì các bạn thử xem như thế nào. Rồi, thì đây là cái cách để lấy các giá trị ra và thêm...\nVà nữa thì mình sẽ lấy được cái địa chỉ của nó. Thì cách này để bạn test được cái địa chỉ của cái mảng nhiều chiều này là những cái phần tử mà nó nằm liền kề nhau trong bộ nhớ. Và đây cũng là kết thúc cái nội dung của mảng nhiều chiều, mà chúng ta sẽ tiếp tục với video kế tiếp, nội dung về chuỗi. Xin chào các em.",
+  "Chào các em, chào mừng các em đến với môn học Nhập môn Lập trình mã môn học IT001. Hôm nay chúng ta sẽ qua chương 3, các kiểu dữ liệu cơ sở, các phép toán và nhập xuất trong C++. Ở chương này, chúng ta sẽ cùng tìm hiểu các kiểu dữ liệu được sử dụng trong C++ để lưu trữ các thông tin từ bên ngoài. Về các phép toán, chúng ta sẽ tìm hiểu một số những phép toán dùng để thao tác tính toán trên dữ liệu. Về nhập xuất, chúng ta sẽ tìm hiểu các hàm nhập xuất trong C++ để giúp đưa thông tin dữ liệu từ ngoài vào máy tính cũng như là hiển thị kết quả ra màn hình. Chúng ta sẽ bắt đầu bài học. Chúng ta sẽ đi vào chi tiết của chương 3: các kiểu dữ liệu cơ sở, các phép toán và nhập xuất trong C++. Nội dung của chương 3 bao gồm cấu trúc của chương trình C++ là gì, một từ vựng trong C++, các kiểu dữ liệu cơ sở, giới thiệu khái niệm về biến, về hằng, các phép toán trong C++, biểu thức và độ ưu tiên toán tử, và cuối cùng là nhập xuất dữ liệu. Và chúng ta sẽ đi vào nội dung đầu tiên: cấu trúc của chương trình C++. Chúng ta đi vào cấu trúc của chương trình C++. Chương trình C++ cấu trúc bao gồm bốn thành phần. Thành phần thứ nhất là tiền xử lý, phần thứ hai là khai báo biến, hàm, phần số ba là thân hàm main, thành phần thứ tư là định nghĩa hàm đã được khai báo ở trên. Và có thể là nhiều chương trình là cái phần định nghĩa hàm có thể đi phía trên hàm main luôn, thành ra là chương trình có thể là có ba thành phần thôi. Chúng ta sẽ xem xét kỹ từng cái thành phần trong cấu trúc của chương trình C++ thông qua cái ví dụ sau. Ở đây mình có ba dòng đầu tiên đó là cái tiền xử lý. Còn cái dòng ở trong cái hàm ghi chữ hàm main đó, đó là thân hàm chính. Đây là cái nguyên mẫu hàm và đây là cái định nghĩa hàm. Rồi, bây giờ ta xét cái tiền xử lý nó có ý nghĩa như thế nào thì các bạn qua đây. Ở đây mình thấy tiền xử lý mình có ba cái dòng. Dòng thứ nhất là dòng include iostream. iostream, i là input, o là output, stream là dòng nhập xuất, chuẩn ở trong C++. Còn cái dòng số ba, namespace using namespace std. std là standard. Đây là một cái namespace mà trong đó nó có định nghĩa sẵn một cái lượng lớn những cái class hay những cái object, những cái function. Còn cái dòng số năm là dòng trống, không có được thực thi. Dòng số một nữa đó là cái dòng ghi chú thôi, nó cũng không được thực thi. Còn dòng số sáu là cái khai báo nguyên mẫu hàm. Còn từ dòng số bảy tới dòng số mười hai đó là cái thân hàm main, cái khai báo hàm main và cái nội dung trong cái thân hàm main. Thì khi mà chương trình nó chạy thì những cái nội dung được viết trong hàm main sẽ được chạy, và nó sẽ chạy từ trên xuống tương tự từ trên xuống dưới. Còn cái dấu khối, cái dấu mà mở ngoặc nhọn, đóng ngoặc nhọn là nó bao lại nội dung bên trong của cái hàm main. Còn từ dòng số 13 tới dòng số 15 là định nghĩa cái hàm. Định nghĩa cái hàm này là cái hàm đã được khai báo nguyên mẫu hàm ở phía trên. Thì có nhiều chương trình thì C++ vẫn cho phép là cái định nghĩa hàm nó có thể viết ở bên trên hàm main và mình không có cần ở nguyên mẫu hàm. Tiếp theo là bộ từ vựng trong C++. Thì đây các bạn sẽ tìm hiểu một số những nội dung, ví dụ như là các ký tự được dùng để viết trong ngôn ngữ lập trình C++, rồi những cái từ khóa, rồi những cái dấu chấm phẩy có ý nghĩa gì, tên định danh được định nghĩa như thế nào, rồi câu chú thích. Ký tự thì trong lập trình C++ thì có nhiều cái ký tự khác nhau dùng để viết mã chương trình. Thì các ký tự này có thể là bao gồm chữ cái.\nKý số nè, ký tự đặc biệt nè, ký tự điều khiển nè, vân vân nè. Thì dưới đây là danh sách chi tiết về các loại ký tự này và cách sử dụng của những ký tự đó trong C++. Rồi ví dụ như đầu tiên có danh sách các chữ cái là a, viết hoa, chữ thường từ A tới Z, rồi chữ số thập phân từ 0 tới 9, rồi ghi chú. Và ghi chú một dòng thì cái dấu màu đỏ đỏ đó là nó kết hợp bởi hai cái ký hiệu, hai cái ký tự là shift phải. Rồi chứa rất nhiều dòng thì đây là cái màu đỏ đó nha các bạn ha, còn cái màu đen, dấu nháy trên nó chỉ là cái đánh dấu thôi. Rồi thì cái shift phải sao kết hợp bởi hai ký tự shift phải và sao. Rồi tương tự bên kia là kết hợp bởi hai ký tự là sao và shift phải, ký tự ghi như slide. Và mình có dấu nháy đơn nè, dấu nháy đơn. Rồi dấu nháy kép nè để đóng lại cái chuỗi nè. Rồi mình có những cái ký tự điều khiển, điều khiển shift trái là bắt đầu cái ký tự điều khiển. Rồi mình có những cái ký tự này nó có nghĩa là toán tử cộng trừ nhân chia rất là quen thuộc, đúng không? Rồi thì mình có cái dấu cộng cộng, thì đây là hai dấu cộng liền kề nhau ha, đây là một cái toán tử. Ví dụ như là trừ trừ nè, ví dụ như cộng cộng trừ nè, cộng bằng nè. Rồi cô lấy cái... Rồi dấu shift phải và dấu bằng này nói chung là một, cái này là toán tử hết thì mình sẽ học ở cái chương sau, cái ý nghĩa của từng cái toán tử này nó như thế nào. Rồi mình có những cái ký tự là chấm phẩy nè, rồi ký tự mở ngoặc, đóng ngoặc tròn, vuông, nhọn nè, ký tự và, ký tự thẳng đứng nè. Ý nghĩa như thế nào thì mình học toán, các phép toán mình sẽ hiểu ý nghĩa của những cái ký tự này. Rồi vân vân, đó là những cái ký tự kèm theo ý nghĩa của nó. \n[...]\n. \n[...]\n. Tiếp theo đây là một số ví dụ nè, những cái tên biến mà đặt sai. Ví dụ như là 1ABC, thì đây là số 1 là không được viết đầu, mà viết đầu là sai. Rồi a, mail hoặc là x và y hoặc là x trừ y, đó thì nó cũng sai luôn tại vì nó có ký tự đặc biệt. Còn ở đây là một cái hàm fx cũng sai luôn tại vì nó có ký tự đặc biệt, mở ngoặc, đóng ngoặc tròn. Rồi từ default và case là đây là từ khóa. Hello world thì nó có khoảng trắng chính giữa. Rồi qua bên cái nội dung này đó là hỏi là tên nào sau đây là đúng. Thì đầu tiên là xếp gạch nè, đúng không? Đúng, đúng không? Tại vì xếp gạch thứ nhất là nó được đặt trong cái tên, thứ hai là nó được đặt ở đầu cũng được luôn, cho nên là không có lý do gì không đúng hết. Rồi tiếp tục void 1, nếu mà void không là từ khóa đó nha, còn void 1 được. Name.\nTừ được luôn, nó từ khóa. Rồi const, đó cũng là từ khóa luôn. Rồi const nhưng mà chữ C viết hoa thì được, tại nó có phân biệt hoa thường ha. Chữ C viết hoa thì sẽ khác với lại là const, chữ khóa viết thường. Rồi sizeof cũng được luôn. sizeof được không? Đây là từ khóa không? Cái này bạn kiểm tra lại nha, sizeof được hay không nha. Include với Iostream thì đây là câu hỏi cho các bạn nè, ba cái này. Đây là cái liên quan tới việc là nhập xuất, nếu như mà mình sử dụng nó là liên quan tới việc nhập xuất và trang thư viện. Nhưng mà câu hỏi đặt ra cho các bạn hãy tìm hiểu coi là ba cái từ này có được đặt tên hay không. Rồi exit thì đây không phải là từ khóa gì hết, thì được đặt ha. Tiếp theo là câu chú thích. Câu chú thích là được dùng để mô tả hoặc là ghi chú trong source code, và nó giúp cho mình đọc code dễ dàng hơn. Những chỗ nào mà mình có hiểu mà mình cần giải thích để cho người khác đọc code mình hiểu là mình đang làm cái gì ở chỗ đó, hoặc là chính bản thân mình sau này đọc lại cũng biết là cái code chỗ đó mình làm cái gì, có cái gì đặc biệt mình ghi chú lại thì mình đặt trong cái dấu đó. Ở đây mình có hai cái dấu. Dấu thứ nhất là dấu xiên phải, rồi kết hợp dấu sao và nhớ là ghi liền kề nhau nha. Rồi đây là bắt đầu và kết thúc, cũng là dấu sao và dấu ngược lại dấu sao và dấu gạch xiên phải. Đó thì khi ghi thế này thì mình có thể ghi được nhiều dòng, nhiều một đoạn văn trên từng dòng khác nhau thì mình đóng lại thì nó thành một đoạn ghi chú. Còn cách viết số hai thì dành cho những cái ghi chú mà nó nhỏ nhỏ thôi, nó nằm trên cùng một dòng thôi thì mình đặt cái dấu xiên phải. Và tất nhiên thì trên một dòng, nhưng khi mà xuống dòng mà muốn lại ghi chú nữa thì mình cũng phải là xiên phải tiếp tục hai dấu liền kề nhau nha, đừng có để cách xa nhau là nó không phải là ký tự ghi chú ha. Và lưu ý là cái ghi chú thì trên máy dịch nó sẽ không có đọc, nó không thực thi. Chúng ta đã vừa tìm hiểu về cấu trúc của chương trình C++, các ký tự được sử dụng trong C++, những cái từ khóa cũng như là ý nghĩa của dấu chấm phẩy, cách đặt tên định danh và cách viết câu ghi chú trong chương trình C++. Thì nội dung tiếp theo chúng ta sẽ cùng tìm hiểu về các kiểu dữ liệu cơ sở trong C++.",
+  "Chúng ta sẽ đi đến nội dung tiếp theo giới thiệu sơ lược về ngôn ngữ lập trình. Trong nội dung này, các em sẽ được tìm hiểu vai trò của ngôn ngữ lập trình, ngôn ngữ lập trình cấp thấp, ngôn ngữ lập trình cấp cao và các ngôn ngữ lập trình thông dụng. Thì ngôn ngữ lập trình đóng vai trò cực kỳ quan trọng trong việc phát triển phần mềm và ứng dụng công nghệ. Đây là một số những vai trò chính của ngôn ngữ lập trình. \n[...]\n. Vai trò thứ tư đó là hỗ trợ cho cộng đồng phát triển. Thì ngôn ngữ lập trình nó không chỉ là cách biểu diễn ý tưởng mà nó còn là nền tảng cho cộng đồng phát triển phần mềm. Các ngôn ngữ lập trình thường có những cộng đồng phát triển, cộng đồng về ngôn ngữ đó rất là sôi động. Và nó cung cấp những cái thư viện, những cái framework và những cái công cụ hỗ trợ giúp tăng tốc quá trình phát triển và chia sẻ kiến thức trong cái cộng đồng. Và cái vai trò cuối cùng được trình bày ở đây đó là cái khả năng mở rộng và duy trì. Thì lựa chọn một cái ngôn ngữ lập trình phù hợp, nó có thể giúp cho chúng ta đảm bảo được cái tính mở rộng và dễ bảo trì của những cái dự án phần mềm. Thì tóm lại thì ngôn ngữ lập trình không chỉ là một cái công cụ để mình viết những cái đoạn mã trong một cái phần mềm mà nó là một phần rất là quan trọng, nó còn là đóng vai trò rất là quan trọng trong cái quá trình phát triển phần mềm, từ việc diễn giải những cái ý tưởng thành những cái mã cho đến việc tối ưu hóa hiệu suất cũng như là cái việc mà duy trì cái mã nguồn. Ba cấp độ của ngôn ngữ lập trình. Thứ nhất là ngôn ngữ máy, machine language. Thứ hai là ngôn ngữ hợp ngữ, đó là assembly language. Thứ ba là ngôn ngữ cấp cao, high-level language. Ngôn ngữ máy là một cái ngôn ngữ cấp thấp, nó bao gồm các chỉ thị dưới dạng nhị phân và nó can thiệp trực tiếp vào trong những cái mạch điện tử. Và vì thế mà ngôn ngữ máy nó có thể được thực hiện ngay mà không cần đi qua cái bước trung gian nào, nghĩa là máy tính nó có thể hiểu và nó thực thi ngay cái đoạn lệnh được viết bằng ngôn ngữ máy. Tuy nhiên thì chương trình viết bằng ngôn ngữ máy thì nó dễ sai sót, nó cồng kềnh, khó đọc. Một ngôn ngữ cấp thấp nữa đó là hợp ngữ, Assembly Language. Thì hợp ngữ được thiết kế để máy tính nó trở nên thân thiện hơn với người sử dụng. Các câu lệnh của hợp ngữ bao gồm đó là phần mã lệnh và phần tên biến. Trong đó mã lệnh là chỉ các toán còn được thực hiện, còn phần tên biến là chỉ địa chỉ chứa toán hạng của phép toán đó. Để máy tính thực hiện được một cái chương trình bằng hợp ngữ thì chương trình đó phải được dịch sang ngôn ngữ máy, và cái công cụ để thực hiện việc dịch đó có tên gọi là assembler. Ta đi đến nội dung tiếp theo là ngôn ngữ cấp cao. Ngôn ngữ cấp cao là ngôn ngữ được tạo ra và phát triển nhằm phản ánh được cách người lập trình nghĩ và làm, và nó rất gần gũi với con người, và cụ thể là nó sử dụng ngôn ngữ tiếng Anh để nó biểu diễn. Thì làm việc với ngôn ngữ cấp cao thì mình không cần quan tâm tới là cái máy tính nó sẽ phải đọc cái lệnh của ngôn ngữ đó như thế nào, mình chỉ cần viết đúng các cú pháp của...\nNgôn ngữ lập trình nó là được. Và ngôn ngữ lập trình cấp cao thì cấu trúc dữ liệu nó rất là phong phú. Các ngôn ngữ lập trình thông dụng thì hiện nay có rất nhiều ngôn ngữ lập trình, có thể kể đến như là Python, C, C++, Java, vân vân. Và các bảng trên slide đang liệt kê top 10 ngôn ngữ lập trình phổ biến từ tháng 5 năm 2023 đến tháng 5 năm 2024. Cô lấy từ trang web TIOBE, thì cái chỉ số cộng đồng lập trình TIOBE là một cái chỉ số về mức độ phổ biến của ngôn ngữ lập trình. Cái chỉ số này được cập nhật mỗi tháng một lần. Và cái xếp hạng này đó, họ dựa trên một số những tiêu chí, ví dụ như là về số lượng kỹ sư lành nghề trên toàn thế giới, rồi về những khóa học lập trình, vân vân. Và được lấy thông tin từ những trang web phổ biến, ví dụ như Google, Amazon, Wiki, Bing và hơn 20 trang web khác được sử dụng để họ tính cái xếp hạng này. \n[...]\n. Thì có thể nói sơ qua một chút về ngôn ngữ Python. Thì Python là một cái ngôn ngữ lập trình đa mẫu hình. Nó hỗ trợ hoàn toàn những cái mẫu lập trình hướng đối tượng và lập trình cấu trúc. Ngoài ra thì về mặt tính năng thì Python còn hỗ trợ lập trình hàm, lập trình hướng khí cạnh. Nhờ vậy mà Python có thể được sử dụng trong nhiều lĩnh vực khác nhau, ví dụ như là ứng dụng của Python trong cái lĩnh vực làm web, trong cái lĩnh vực tự động hóa, học dữ liệu, trí tuệ nhân tạo, máy học, phát triển game, vân vân. Về C, C++ thì có thể mình sẽ tìm hiểu sâu hơn nó ở cái nội dung sau các bạn nha. Còn về Java, Java là một trong những ngôn ngữ phổ biến, rất là phổ biến. Thì Java thường được sử dụng trong việc phát triển các ứng dụng di động, đặc biệt là Android, ứng dụng trên máy tính và các trang web. Nó cũng được sử dụng để phát triển các loại game từ cơ bản đến nâng cao. Điểm mạnh của Java là mã nguồn mở, miễn phí và có một cộng đồng hỗ trợ lớn. Về C cộng cộng. À, C, C cộng cộng mình sẽ nói sau mà, đúng không? Và C Sharp chứ. Và C Sharp là cái ngôn ngữ lập trình ứng dụng hướng đối tượng trên nền tảng Microsoft. C Sharp là cái ngôn ngữ lập trình hướng đối tượng có cấu trúc rất là đơn giản và dễ học đó các bạn. Nó thường được sử dụng trên nền tảng Microsoft và có thể biên dịch trên nhiều nền tảng máy tính khác nhau. Và khi mà bạn đã có kinh nghiệm về lập trình C, C cộng cộng, Java rồi thì mình học qua C Sharp khá là dễ dàng. Rồi, còn những ngôn ngữ còn lại các bạn có thể là tìm hiểu kỹ hơn trên internet nhé.",
+  "Xin chào các bạn. Ở video trước, các bạn đã được tìm hiểu về for, while và do while. Và tiếp theo mình sẽ tìm hiểu về các lệnh break, continue, goto và return. Lệnh break. Lệnh break thì cho phép ra khỏi câu lệnh for, while, do while và switch nếu thỏa điều kiện. Và chương trình sẽ tiếp tục thực hiện những câu lệnh tiếp theo sau khi mà mình thoát khỏi câu lệnh, thì ví dụ như sau. Đây là điều kiện của vòng lặp ha. Thì nếu điều kiện mà sai, điều kiện vòng lặp sai thì mình kết thúc, đúng không? Và nếu mà điều kiện đúng thì mình sẽ đi vào thực hiện những câu lệnh của vòng lặp. Thì trong cái câu lệnh của vòng lặp như này, nó sẽ có một câu lệnh điều kiện, thì đây, đây là câu lệnh điều kiện. Câu lệnh điều kiện này nếu mà đúng, nếu mà đúng thì nó sẽ break, câu lệnh break thì đúng nghĩa là nó ra ngoài vòng lặp luôn. Còn nếu mà câu lệnh điều kiện này nó sai thì nó lại đi vào tiếp thực hiện những lệnh tiếp theo của cái vòng lặp, và sau đó xét lại cái điều kiện vòng lặp ngay từ đầu và tiếp tục như vậy. Thì đây mình có một ví dụ nè: i từ 0 nhỏ cho tới là nhỏ hơn 10, có nghĩa là i sẽ đi từ 0 tới 9, và i++. Còn nếu như không có cái lệnh if này thì mình sẽ see out ra là 0 cho tới 9, không. Còn bây giờ có lệnh if này, nghĩa là khi mà i phần trăm cho 2 mà bằng 0. Là sao? Hành là không chia hết cho 2, i chia hết cho 2 thì sẽ ngừng, chỉ lúc mà i bằng 0, 0 vô chia hết cho 2 nghĩa là kết luôn, dừng luôn, không cần phải đi nữa. \n[...]\n. Thì đây là kết quả khi mình chạy cái chương trình này. Có nghĩa là gì? Mình xuất ra là nếu i bằng 2 nè, i bằng 2 là nó không... trong trường hợp i bằng 2, mình chạy để mình biết kết quả nha. \n[...]\n. Rồi thực hiện xong là mình làm gì? Lại tiếp tục đi về điều kiện vòng lặp mình kiểm tra tiếp. Rồi, vậy thì bạn nhìn vào cái vòng lặp for này thì bạn sẽ cho kết quả là nó in ra bao nhiêu. Đây mình thấy nè, khi mà hồi nãy là i phần trăm cho 2, i là số lẻ, số chẵn đó, thì mình print. Thì bây giờ ở đây là i là số chẵn thì mình...\nÀ, vậy thì số lẻ thì sao? Số lẻ thì không có continue thì có nghĩa là sẽ in ra. Ta sẽ xét một cái ví dụ của lệnh continue như sau. Với cái bài này đầu tiên thì nếu mà mình không có continue thì mình thấy rằng là khi mình xuất y ra xong rồi, y tăng một đơn vị, và sau đó mình làm gì? Mình thực hiện cái lệnh là print, xuất cái chuỗi in này ra. Thì sau đó mình tới vòng lặp while. Vòng while đây để false. False thì false, mà không thỏa điều kiện false thì nó sẽ ngừng. Còn bây giờ cái continue mà để ở đây thì mình sẽ chạy cái lệnh này như thế nào? Thì nó đầu tiên là nó sẽ cũng in ra là 1, xong y tăng lên một đơn vị thì nó sẽ là 2. 2 nhỏ hơn 15 thì continue, thì theo cái nghĩa continue nãy thì mình sẽ quay về đây mình chạy tiếp, đúng không? Không phải vậy đâu. Với cái lệnh do while thì mình lưu ý là mình sẽ phải thực hiện kiểm tra điều kiện while, thực hiện kiểm tra điều kiện while sau cái lệnh continue. Cho nên là ở đây thì nó sẽ cũng phải kết thúc luôn. Rồi \n[...]\n. Rồi, thì đây là một cái ví dụ của goto nè. int n bằng 10, label là cái mình đặt tên nha, label. Rồi, đó là CLN ra, n trừ trừ. Nếu n lớn bằng 0 thì câu goto mylabel, nó lặp lại cái lệnh này. Đó, thì đó là tạo một cái vòng lặp. Thì đây là một cái ví dụ của goto, các em cùng chuyển sang slide. Lệnh return. Khi gặp lệnh return thì máy sẽ kết thúc cái hàm mà chứa cái lệnh return đó. Thì cái lệnh return nó có thể là trả về giá trị hoặc là không trả về giá trị. Và ta sẽ học kỹ hơn về cái lệnh return ở cái bài về hàm số chương số 5. Ta xét một ví dụ. Đầu tiên các bạn hãy nhìn vào cái chỗ viết là while 1 nè. While 1 này có nghĩa là 1 đây là true nè, nghĩa là điều kiện luôn đúng, nghĩa là vòng lặp while này nó không có cái điều kiện dừng ở vị trí này. Cho nên là bạn phải xác định điều kiện dừng ở bên trong. Rồi, nếu như mà chương trình nó đi được tới cái lệnh if mà nó chạy được continue nè thì nó sẽ làm gì? Nó sẽ quay lại đầu của while nó làm tiếp đúng không? Còn nếu nó đi được tới break này thì nó sẽ thoát khỏi while và nó làm thực hiện cái lệnh CL ở bên kế tiếp. Rồi, còn nếu như mà nó gặp return, nó vô từ return thì nó sẽ thoát khỏi chương trình luôn. Nó thoát khỏi chương trình luôn, tại vì cái hàm main là hàm chứa nó, cho nên nó thoát khỏi hàm main là thoát khỏi chương trình luôn. Thì cô vừa trình bày giới thiệu đến các bạn là các lệnh như là break nè, continue nè, return nè, goto nè. Và những nội dung này nó cũng đã kết thúc cái chương số 4, đó là các câu lệnh điều khiển. Và chúng ta sẽ qua chương số 5, hàm số ở những cái video sau. Vậy là chúng ta đã vừa tìm hiểu xong những nội dung liên quan tới cấu trúc điều khiển, ví dụ như cấu trúc rẽ nhánh if, if else, switch case, cấu trúc lặp for, do while, while. Thì việc lựa chọn các cấu trúc điều khiển nó phù hợp thì nó tùy thuộc vào yêu cầu của đề bài và cách giải quyết cái bài toán của mình. Thì cái việc lựa chọn làm sao cho nó hợp lý thì nó sẽ tăng cái hiệu quả của chương trình, giúp chương trình nó dễ đọc cũng như dễ bảo trì. Và sau khi kết thúc chương số 4, chúng ta sẽ đi qua chương số 5, đó là nội dung về hàm số. Và cô xin chào các bạn."
+ ],
+ "items": [
+  {
+   "type": "way_of_explaining",
+   "video": "2b8eb285-3d14-41ee-8223-eb3f86b06411",
+   "question": "Mảng nhiều chiều được tính tổng số phần tử như thế nào, và làm sao truy xuất một phần tử cụ thể?",
+   "passage": "Và số lượng phần tử của mảng nhiều chiều đó là tổng với là cái phép nhân. Em lấy cái size của từng chiều em nhân lên. Ví dụ như là 20 nhân 3 nhân 5 thì được 300. 300 nhân cho 4 byte nữa là mảng một chiều nó có thể chứa được 1200 byte giá trị. Và làm thế nào để mình truy xuất tới từng cái phần tử của mảng nhiều chiều thì em chỉ cần đi biến kèm theo cái chỉ số của cái chiều đó. Thì giả sử như đây, mình muốn lấy được giá trị tương ứng 1, 2, 3, 4, vân của cái mảng 3 chiều đã được khai báo ở trên đây. Khai báo và khởi tạo phía trên thì em chỉ em vọng cái chỉ số tương ứng. Nếu cái chiều thứ nhất là nó có chỉ số đi từ 0 cho tới 1, chiều thứ hai nó có chỉ số đi từ 0 cho tới 2, chiều thứ ba nó có chỉ số đi từ 0 tới 2. Rồi lấy địa chỉ thì chỉ cần là mình ghi cái dấu và ở đằng trước là mình sẽ lấy được địa chỉ.",
+   "words": 201,
+   "edits": 0,
+   "edit_rate": 0.0,
+   "start": 293,
+   "end": 494
+  },
+  {
+   "type": "terminology",
+   "video": "52f51070-228f-4dbb-877f-e8f65fc1ec91",
+   "question": "Tên định danh trong C++ là gì, và cần tuân theo những quy tắc nào khi đặt tên?",
+   "passage": "Tiếp theo là tên định danh. Tên định danh là một dãy những ký tự chỉ tên biến, tên hằng, tên hàm và được tạo từ các chữ cái, từ chữ số và từ dấu gạch nối. Quy tắc đặt tên đó là không được trùng với từ khóa nè. Ký tự đầu tiên nó phải là chữ cái hoặc là dấu gạch nè. Tối đa là 255 ký tự thôi, không được dùng khoảng trắng giữa các ký tự nè. Và nhớ là nó có phân biệt chữ hoa, chữ thường. Chữ cái của mình là có là chữ cái từ A đến Z, có thể là viết hoa hoặc là viết thường, từ A đến Z thì những cái ký tự viết hoa, thường nó phân biệt nhau ha.",
+   "words": 131,
+   "edits": 0,
+   "edit_rate": 0.0,
+   "start": 1292,
+   "end": 1423
+  },
+  {
+   "type": "emphasis",
+   "video": "52f51070-228f-4dbb-877f-e8f65fc1ec91",
+   "question": "Điều gì cần lưu ý khi đặt tên biến, hàm hoặc chương trình con nếu tên đó có vẻ thông dụng?",
+   "passage": "Tiếp theo là từ khóa keyword. Keyword thì không thể dùng để đặt tên cho biến, cho hàm, tên chương trình con. Mình sẽ có quy tắc đặt tên ở cái mục sau. Rồi keyword thì chỉ chứa những cái từ là cái chữ cái thường và nó không có những cái ký hiệu hoặc là những cái dấu câu, dấu đặc biệt nào. Đây là một số những từ khóa thông dụng, thì đây cô có phân theo nhóm. Nhóm một là nhóm luồng điều khiển: if, else, switch, case. Nhóm hai khai báo định nghĩa. Nhóm ba truy cập quản lý bộ nhớ. Nhóm bốn là lập trình hướng đối tượng, vân vân. Thì những cái từ khóa này thì mình nhìn qua để mình biết được.",
+   "words": 129,
+   "edits": 0,
+   "edit_rate": 0.0,
+   "start": 1163,
+   "end": 1292
+  },
+  {
+   "type": "examples_and_analogies",
+   "video": "c1c3447c-a146-4f70-80d2-41a6750a753c",
+   "question": "Những ví dụ nào cho thấy ngôn ngữ lập trình có thể được chọn theo yêu cầu và mục đích của dự án?",
+   "passage": "Vai trò đầu tiên đó là vai trò về giao tiếp giữa người và máy. Thì ngôn ngữ lập trình nó là một cầu nối giữa con người và máy tính, và nó cho phép người lập trình viên biểu diễn được những ý tưởng, những thuật toán dưới dạng những mã mà máy nó có thể hiểu được. Vai trò thứ hai đó là xây dựng ứng dụng và phần mềm. Thì ngôn ngữ lập trình là công cụ chính để xây dựng các ứng dụng và phần mềm từ ý tưởng ban đầu. Vai trò về tối ưu hóa hiệu suất thì mỗi ngôn ngữ lập trình nó có một ưu điểm riêng và được tối ưu hóa cho một loại công việc cụ thể. Ví dụ như là C++ thì thường được sử dụng cho những ứng dụng đòi hỏi những hiệu suất cao như là thiết kế game, như là thiết kế hệ thống nhúng. Trong khi đó thì Python thì nó thích hợp với những hệ thống phát triển nhanh và dễ đọc hơn. Thì tùy thuộc vào mục đích và yêu cầu của dự án thì người lập trình có thể lựa chọn ngôn ngữ phù hợp.",
+   "words": 203,
+   "edits": 0,
+   "edit_rate": 0.0,
+   "start": 91,
+   "end": 294
+  },
+  {
+   "type": "emphasis",
+   "video": "c1c3447c-a146-4f70-80d2-41a6750a753c",
+   "question": "Khi tham khảo chỉ số TIOBE, điều gì không nên suy ra từ thứ hạng của một ngôn ngữ lập trình?",
+   "passage": "Cái điều quan trọng và cần lưu ý là cái chỉ số TIOBE không phải là ngôn ngữ lập trình tốt nhất đâu, hoặc là ngôn ngữ lập trình mà hầu hết các dòng mã được viết bởi cái ngôn ngữ đó đâu. Cái chỉ mục này nó có thể chỉ được sử dụng để kiểm tra xem cái kỹ năng lập trình của bạn có còn được cập nhật hay không, để mình đưa ra quyết định chiến lược về cái ngôn ngữ lập trình nào nên sử dụng, là nên xây dựng cho một hệ thống để nó có thể duy trì được lâu dài. Vâng vâng, nó có nhiều cái yếu tố để các bạn có thể lựa chọn một ngôn ngữ lập trình để học hay là để thực hiện một cái phần mềm nào đó. Thì nhìn vào trên cái bảng này thì mình thấy là Python là ngôn ngữ có vẻ là nó là phổ biến nhất tới thời điểm hiện nay.",
+   "words": 168,
+   "edits": 0,
+   "edit_rate": 0.0,
+   "start": 1074,
+   "end": 1242
+  },
+  {
+   "type": "way_of_explaining",
+   "video": "89b5db73-d1fc-4eb3-90fa-56c85d83d3af",
+   "question": "Lệnh continue hoạt động ra sao trong các vòng lặp for, while và do while?",
+   "passage": "Tiếp theo là lệnh continue. Lệnh continue là lệnh dùng để quay lại đầu vòng lặp mà không chờ thực hiện hết các lệnh trong khối lệnh. Ví dụ như for thì nó sẽ chuyển sang bước test, còn nếu mà while hay do while thì nó sẽ chuyển tới xác định cái điều kiện và kiểm tra cái điều kiện kết thúc chương trình, và mình sẽ coi cái lưu đồ. Đầu tiên là mình xét điều kiện của vòng lặp. Nếu điều kiện này sai, mình thoát ra ngoài luôn. Còn nếu điều kiện này đúng thì mình sẽ thực hiện các lệnh của vòng lặp. Trong các lệnh của vòng lặp nó sẽ có cái lệnh là thỏa điều kiện thì điều kiện ở đây. Nếu như thỏa điều kiện của continue thì mình sẽ tiếp tục quay lại vòng lặp mình làm tiếp. Còn nếu mà không thỏa điều kiện continue thì ở dưới đây cũng là những câu lệnh của vòng lặp nha. Thì nếu mà không thỏa điều kiện continue thì mình nó xuống, mình thực hiện những câu lệnh còn lại phía sau của continue.",
+   "words": 192,
+   "edits": 0,
+   "edit_rate": 0.0,
+   "start": 550,
+   "end": 742
+  },
+  {
+   "type": "examples_and_analogies",
+   "video": "89b5db73-d1fc-4eb3-90fa-56c85d83d3af",
+   "question": "Tình huống nào giúp làm rõ việc break tác động thế nào khi hai vòng lặp for lồng nhau?",
+   "passage": "Thì đây mình xét nè, ở đây mình có cái hai vòng lặp for lồng nhau. Vòng lặp for thứ nhất là i đi từ 1 cho tới 3, mà bước nhảy của nó là 1. Vòng lặp for thứ hai thì j đi từ 1 cho tới 3 và j bước nhảy cũng là 1 luôn. Thì ở trong vòng lặp for thứ hai nè, mình sẽ thấy là nếu i bằng 2 thì break, có lệnh break ở đây, thì break ở đây là break ra hết cả hai for luôn hay sao? Break ở đây là break ở trong dòng for nào thì sẽ ra vòng lặp dòng for đó, và cái vòng for phía bên ngoài nó vẫn sẽ tiếp tục là thực hiện gì? Tăng giá trị i lên và kiểm tra điều kiện, làm lại cái statement, cái câu lệnh for này nha. Nên lưu ý ở đây là break nó chỉ là thoát ra khỏi một vòng lặp for mà nó đang thuộc về thôi.",
+   "words": 172,
+   "edits": 0,
+   "edit_rate": 0.0,
+   "start": 333,
+   "end": 505
+  },
+  {
+   "type": "terminology",
+   "video": "89b5db73-d1fc-4eb3-90fa-56c85d83d3af",
+   "question": "Lệnh goto và label có nghĩa là gì, và chúng liên hệ với nhau ra sao?",
+   "passage": "Lệnh goto. Lệnh goto thì cho phép chương trình chuyển đến thực hiện một đoạn lệnh khác bắt đầu từ một điểm được đánh dấu bởi cái label. Label là tên gọi do người lập trình tự đặt theo quy tắc đặt tên định danh. Thì lệnh goto thường được sử dụng để tạo nên cái vòng lặp. Tuy nhiên là cái vòng lặp goto hiện nay thì hạn chế sử dụng. Tại vì nó có cái, code nó sẽ khó theo dõi cái trình tự thực hiện chương trình, cho nên thường nó sẽ có thể dễ dẫn đến cái việc là bị lỗi, cái dòng mình không có kiểm soát được.",
+   "words": 113,
+   "edits": 1,
+   "edit_rate": 0.0088,
+   "start": 1044,
+   "end": 1157
+  }
+ ],
+ "log": [
+  {
+   "attempt": 0,
+   "number": 1,
+   "type": "way_of_explaining",
+   "words": 201,
+   "problem": null
+  },
+  {
+   "attempt": 0,
+   "number": 2,
+   "type": "terminology",
+   "words": 131,
+   "problem": null
+  },
+  {
+   "attempt": 0,
+   "number": 3,
+   "type": "emphasis",
+   "words": 129,
+   "problem": null
+  },
+  {
+   "attempt": 0,
+   "number": 4,
+   "type": "examples_and_analogies",
+   "words": 203,
+   "problem": null
+  },
+  {
+   "attempt": 0,
+   "number": 5,
+   "type": "emphasis",
+   "words": 168,
+   "problem": null
+  },
+  {
+   "attempt": 0,
+   "number": 6,
+   "type": "way_of_explaining",
+   "words": 192,
+   "problem": null
+  },
+  {
+   "attempt": 0,
+   "number": 7,
+   "type": "examples_and_analogies",
+   "words": 172,
+   "problem": null
+  },
+  {
+   "attempt": 0,
+   "number": 8,
+   "type": "terminology",
+   "words": 113,
+   "problem": null
+  },
+  {
+   "attempt": 0,
+   "usage": {
+    "input_tokens": 8329,
+    "input_tokens_details": {
+     "cache_write_tokens": 8326,
+     "cached_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 8326
+     }
+    },
+    "output_tokens": 9186,
+    "output_tokens_details": {
+     "reasoning_tokens": 7250
+    },
+    "total_tokens": 17515
+   }
+  }
+ ]
+}

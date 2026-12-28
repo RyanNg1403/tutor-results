@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, ở đây mình cần phân biệt một cái điểm rất quan trọng: độ chính xác cao thì chưa chắc mô hình đã an toàn để dùng trong y khoa, đúng không? Ví dụ như chúng ta có một nghìn bệnh nhân, trong đó chỉ có mười người thật sự mắc bệnh. Nếu mô hình cứ dự đoán tất cả đều không mắc bệnh thì nó đúng tới chín trăm chín mươi người, tức là độ chính xác 99%. Nghe rất cao, nhưng mà nó bỏ sót cả mười người đang mắc bệnh. Mà trong y khoa, cái bỏ sót đó có thể làm chậm điều trị và gây hậu quả nghiêm trọng. Đó, nên mình không thể chỉ nhìn một con số tổng quát rồi kết luận là mô hình tốt. Chúng ta còn cần biết mô hình dựa vào đâu để đưa ra kết quả, tức là khả năng giải thích kết quả. Nếu mô hình gợi ý bệnh, bác sĩ cần hiểu những đặc trưng nào trong dữ liệu đã góp phần dẫn tới dự đoán đó, ví dụ như kết quả xét nghiệm hay hình ảnh nào. Nhờ vậy thì bác sĩ có thể kiểm tra xem mô hình có chú ý đúng thông tin y khoa không, hay nó đang dựa vào một dấu hiệu không liên quan, thậm chí một cái thiên lệch trong dữ liệu. Và khi giải thích được, bác sĩ cũng có cơ sở tốt hơn để trao đổi với bệnh nhân, cân nhắc thêm bệnh sử, rồi quyết định có cần xét nghiệm tiếp hay không. Lưu ý, giải thích được không có nghĩa là mô hình chắc chắn đúng, và cũng không thay thế bác sĩ. Nó giúp chúng ta đánh giá, kiểm tra và chịu trách nhiệm tốt hơn. Như vậy thì trong y khoa, độ chính xác rất cần, nhưng mình còn phải hỏi: mô hình sai ở đâu, vì sao nó dự đoán như vậy, và kết quả đó có đủ đáng tin để hỗ trợ quyết định hay không.",
+ "words": 344,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "emphasis",
+    "limit": 3
+   },
+   "returned": 3
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1597,
+   "input_tokens_details": {
+    "cache_write_tokens": 1594,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 1594
+    }
+   },
+   "output_tokens": 32,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1629
+  },
+  {
+   "input_tokens": 2006,
+   "input_tokens_details": {
+    "cache_write_tokens": 409,
+    "cached_tokens": 1594,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 409
+    }
+   },
+   "output_tokens": 623,
+   "output_tokens_details": {
+    "reasoning_tokens": 205
+   },
+   "total_tokens": 2629
+  }
+ ]
+}

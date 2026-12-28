@@ -1,0 +1,23 @@
+{
+ "text": "Rồi, mình nhìn cái biểu thức tuyến tính trước nha: mình lấy các cái đặc trưng, nhân với trọng số rồi cộng bias, gọi kết quả đó là z. Nhưng z thì có thể là số âm rất lớn, hoặc số dương rất lớn, tức là nó chưa phải xác suất, đúng không? Vậy nên chúng ta đưa z qua hàm sigmoid, là hàm một chia cho một cộng e mũ âm z. Hàm này thì ép đầu ra về khoảng từ 0 đến 1, để mình diễn giải thành xác suất thuộc lớp dương. Ví dụ z càng lớn thì sigmoid càng gần 1, z càng âm thì càng gần 0; z bằng 0 thì ra 0,5. Và sigmoid còn trơn, nên mô hình có thể học bằng tối ưu.",
+ "words": 131,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 1585,
+   "input_tokens_details": {
+    "cache_write_tokens": 127,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 127
+    }
+   },
+   "output_tokens": 413,
+   "output_tokens_details": {
+    "reasoning_tokens": 240
+   },
+   "total_tokens": 1998
+  }
+ ]
+}

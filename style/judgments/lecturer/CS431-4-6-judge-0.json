@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely matches the lecturer’s habit of walking through a concrete example and repeating the link between one-hot vectors and zero similarity; it also uses the Motel/Hotel example from the transcripts. B is more neatly packaged and adds examples and details not characteristic of the lecturer’s explanations here.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 5670,
+  "input_tokens_details": {
+   "cache_write_tokens": 5667,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5667
+   }
+  },
+  "output_tokens": 281,
+  "output_tokens_details": {
+   "reasoning_tokens": 207
+  },
+  "total_tokens": 5951
+ }
+}

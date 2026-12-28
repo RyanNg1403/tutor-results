@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s direct, repetitive walkthrough: it asks what the two maps do, refers to the left and right maps, and explains their different responses through a simple visual demonstration. A is more carefully structured and polished, with a step-by-step board analogy and a neat summary unlike the transcript’s more meandering explanation.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 10926,
+  "input_tokens_details": {
+   "cache_write_tokens": 10923,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 10923
+   }
+  },
+  "output_tokens": 232,
+  "output_tokens_details": {
+   "reasoning_tokens": 148
+  },
+  "total_tokens": 11158
+ }
+}

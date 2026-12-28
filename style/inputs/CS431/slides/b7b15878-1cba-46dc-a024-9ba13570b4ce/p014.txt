@@ -1,0 +1,19 @@
+Phát hiện đối tượng
+
+
+•  Khái niệm: phát hiện đối tượng trong ảnh là bài toán chỉra vịtrí của các
+   đối tượng đó trong vùng hình hộp (bounding box) nếu có sựxuất hiện
+  của một hoặc nhiều đối tượng trong ảnh cho trước
+
+
+
+
+
+                                                            Ảnh ví dụvềkết quả
+                                                                 của phát hiện đối tượng
+
+
+
+
+
+                                                                                                                                                                                                                                14

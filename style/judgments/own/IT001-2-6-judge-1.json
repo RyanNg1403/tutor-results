@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer: it uses the lecturer’s conversational “mình” and “các bạn” phrasing, walks through the function parts in sequence, and gives a small example, much like the transcripts’ step-by-step explanations. A sounds more like a polished list of naming rules.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 6023,
+  "input_tokens_details": {
+   "cache_write_tokens": 6020,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 6020
+   }
+  },
+  "output_tokens": 247,
+  "output_tokens_details": {
+   "reasoning_tokens": 172
+  },
+  "total_tokens": 6270
+ }
+}

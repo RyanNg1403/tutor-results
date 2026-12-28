@@ -1,0 +1,21 @@
+{
+ "reason": "B echoes the lecturer’s conversational, repetitive “mình… nè” explanation, compares the array-parameter forms, and defers pointer details to a later lesson, as the transcripts do. A is more polished and technically elaborated, including `sizeof` and a pointer-to-array distinction not used in the lecturer’s explanations.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 14907,
+  "input_tokens_details": {
+   "cache_write_tokens": 14904,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 14904
+   }
+  },
+  "output_tokens": 194,
+  "output_tokens_details": {
+   "reasoning_tokens": 111
+  },
+  "total_tokens": 15101
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "text": "Debug, nói đơn giản nhé, là quá trình mình tìm và sửa lỗi trong chương trình. Khi chương trình chạy không đúng, mình không cần đoán mò toàn bộ, mà có thể theo dõi xem nó đi qua những đoạn nào, dữ liệu thay đổi ra sao, rồi tìm chỗ bắt đầu có vấn đề. À, breakpoint thì giống như một cái điểm dừng mình đặt sẵn trong code. Đến dòng đó, chương trình tạm ngưng lại, chứ không chạy tuốt một mạch đến cuối. Lúc này mình xem được giá trị các biến, chương trình đang ở dòng nào, rồi cho chạy tiếp từng bước một. Ví dụ, mình bấm Step Over để thực hiện dòng hiện tại rồi dừng ở dòng kế tiếp; nếu cần đi vào bên trong một hàm thì dùng Step Into. Mình cũng có thể tiếp tục chạy đến breakpoint kế tiếp. Nói lại cho dễ nhớ: debug là quá trình điều tra lỗi, còn breakpoint giúp mình dừng và quan sát chương trình đúng chỗ, từng bước.",
+ "words": 174,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 160,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 274,
+   "output_tokens_details": {
+    "reasoning_tokens": 51
+   },
+   "total_tokens": 434
+  }
+ ]
+}

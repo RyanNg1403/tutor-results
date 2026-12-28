@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely matches the lecturer’s habit of introducing Vietnamese terms alongside English ones, then walking through a simple function example with “cô” and “các em.” B’s “empty slot” analogy and compact mnemonic are less like the transcripts’ example-led, repetitive explanations.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 14410,
+  "input_tokens_details": {
+   "cache_write_tokens": 14407,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 14407
+   }
+  },
+  "output_tokens": 291,
+  "output_tokens_details": {
+   "reasoning_tokens": 218
+  },
+  "total_tokens": 14701
+ }
+}

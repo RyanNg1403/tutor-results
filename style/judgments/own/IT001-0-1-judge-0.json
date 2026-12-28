@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer: like the lecturer’s insertion walkthrough, it uses a specific array and narrates each shift, with conversational checks such as “đúng không?” B explains the same idea more generally and compactly, while the transcripts repeatedly teach through concrete worked examples and step-by-step restatement.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 10452,
+  "input_tokens_details": {
+   "cache_write_tokens": 10449,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 10449
+   }
+  },
+  "output_tokens": 233,
+  "output_tokens_details": {
+   "reasoning_tokens": 157
+  },
+  "total_tokens": 10685
+ }
+}

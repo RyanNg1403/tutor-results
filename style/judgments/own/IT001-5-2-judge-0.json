@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely matches the lecturer’s conversational, step-by-step style: it uses a concrete program example, asks “đúng không?”, and emphasizes watching variable values as execution advances. The transcripts demonstrate that same breakpoint-and-next-line workflow; B is more compact and adds Step Into/Step Over terminology not used in them.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 14794,
+  "input_tokens_details": {
+   "cache_write_tokens": 14791,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 14791
+   }
+  },
+  "output_tokens": 360,
+  "output_tokens_details": {
+   "reasoning_tokens": 279
+  },
+  "total_tokens": 15154
+ }
+}

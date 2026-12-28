@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, khi dùng normal equation, tức là công thức tính các hệ số hồi quy, thì các bạn lưu ý đặc biệt cái phép nghịch đảo này nha. Mình có theta bằng X chuyển vị nhân X, nghịch đảo, rồi nhân X chuyển vị nhân y. Đó, cái mình cần nghịch đảo là ma trận X chuyển vị X, chứ không phải nghịch đảo riêng ma trận X. Mà ma trận đó thì có thể không khả nghịch, ví dụ như các cột đặc trưng bị phụ thuộc tuyến tính, tức là có cột này được tạo từ các cột kia. Khi đó phép nghịch đảo không tồn tại; còn nếu gần suy biến thì kết quả tính cũng dễ sai số, kém ổn định. Vậy nên lưu ý, mình thường không tính nghịch đảo tường minh một cách máy móc, mà giải hệ phương trình tương ứng; nếu cần thì dùng giả nghịch đảo hoặc regularization. Như vậy, kiểm tra tính khả nghịch và độ ổn định là rất quan trọng trước khi tin vào các hệ số mình nhận được.",
+ "words": 182,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1587,
+   "input_tokens_details": {
+    "cache_write_tokens": 1584,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 1584
+    }
+   },
+   "output_tokens": 86,
+   "output_tokens_details": {
+    "reasoning_tokens": 49
+   },
+   "total_tokens": 1673
+  },
+  {
+   "input_tokens": 2275,
+   "input_tokens_details": {
+    "cache_write_tokens": 688,
+    "cached_tokens": 1584,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 688
+    }
+   },
+   "output_tokens": 493,
+   "output_tokens_details": {
+    "reasoning_tokens": 257
+   },
+   "total_tokens": 2768
+  }
+ ]
+}

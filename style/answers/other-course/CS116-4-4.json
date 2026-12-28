@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, mình lấy một tình huống gần gũi nha: dịch vụ dự đoán nhu cầu hàng hóa cho các cửa hàng. Mình xây một dịch vụ trên đám mây; các tổ chức gọi vào đó thay vì tự dựng toàn bộ mô hình. Ví dụ, siêu thị A gửi lịch sử bán hàng, mặt hàng và thời điểm. Dịch vụ trả về dự đoán tuần tới cần bao nhiêu sản phẩm. Rồi siêu thị B cũng dùng đúng dịch vụ đó, nhưng gửi dữ liệu của họ, à, dữ liệu bán hàng của riêng họ, nên nhận dự đoán phù hợp. Chỗ này lưu ý là cùng một dịch vụ không có nghĩa dữ liệu của mọi nơi phải trộn chung nha. Mỗi tổ chức có thể giữ dữ liệu tách biệt. Như vậy, phần dự đoán và cách gọi dịch vụ được tái sử dụng; còn đầu vào khác nhau thì kết quả cũng khác nhau. Đây là lợi ích rất thực tế, đúng không?",
+ "words": 166,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "examples_and_analogies",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1472,
+   "input_tokens_details": {
+    "cache_write_tokens": 131,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 131
+    }
+   },
+   "output_tokens": 185,
+   "output_tokens_details": {
+    "reasoning_tokens": 148
+   },
+   "total_tokens": 1657
+  },
+  {
+   "input_tokens": 2329,
+   "input_tokens_details": {
+    "cache_write_tokens": 857,
+    "cached_tokens": 1469,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 857
+    }
+   },
+   "output_tokens": 1353,
+   "output_tokens_details": {
+    "reasoning_tokens": 1138
+   },
+   "total_tokens": 3682
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "text": "Rồi, hôm nay mình nói về contextual embedding nhé. Hiểu đơn giản, đây là cách máy tính biểu diễn một từ bằng một dãy số, nhưng dãy số đó không cố định hoàn toàn; nó thay đổi tùy vào câu và những từ đứng xung quanh. Ví dụ từ “đường” trong “con đường trước nhà” với từ “đường” trong “ly trà nhiều đường” viết giống nhau, nhưng nghĩa khác nhau. Nếu mình gán cho cả hai một biểu diễn y hệt, máy sẽ khó hiểu câu đang nói về con đường hay vị ngọt. Vì vậy, mô hình nhìn vào ngữ cảnh xung quanh để tạo ra biểu diễn phù hợp hơn. Nói cách khác, cùng một từ có thể có embedding khác nhau trong hai câu khác nhau. À, mình nhấn mạnh chỗ này: ngữ cảnh không chỉ là một từ ngay bên cạnh, mà có thể là cả câu, thậm chí phần văn bản dài hơn, tùy mô hình. Nhờ vậy, máy làm tốt hơn những việc như dịch, phân loại câu hay trả lời câu hỏi, vì nó hiểu từ theo cách từ ấy đang được dùng, chứ không chỉ nhìn mặt chữ. Tóm lại, contextual embedding giúp biểu diễn được nghĩa của từ trong tình huống cụ thể.",
+ "words": 212,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 164,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 330,
+   "output_tokens_details": {
+    "reasoning_tokens": 54
+   },
+   "total_tokens": 494
+  }
+ ]
+}

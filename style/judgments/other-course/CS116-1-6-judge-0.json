@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely echoes the lecturer’s spoken rhythm: it uses “Rồi,” “đúng không?” and “Tóm lại,” and walks through a simple green/red-point example with repeated explanations. B is more polished and adds a specific email-feature setup that is less like the lecturer’s examples here.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 8370,
+  "input_tokens_details": {
+   "cache_write_tokens": 8367,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8367
+   }
+  },
+  "output_tokens": 320,
+  "output_tokens_details": {
+   "reasoning_tokens": 242
+  },
+  "total_tokens": 8690
+ }
+}

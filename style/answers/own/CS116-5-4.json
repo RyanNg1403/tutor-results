@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, ở đây mình muốn các bạn lưu ý một cái điểm rất quan trọng: Random Search, tức là tìm kiếm ngẫu nhiên, không bảo đảm là mình sẽ tìm được điểm tối ưu toàn cục trong một cái không gian tham số lớn. Tối ưu toàn cục là gì? Là cái bộ siêu tham số cho kết quả tốt nhất trong toàn bộ phạm vi mình đang xét, chứ không chỉ là tốt trong mấy điểm mình đã thử. Mà nếu vùng chứa điểm tốt nhất rất nhỏ, thì mỗi lần lấy ngẫu nhiên, khả năng rơi đúng vào vùng đó cũng nhỏ. Ví dụ, nếu xác suất một lần thử chạm được vùng tốt là p, thì sau n lần thử, xác suất chạm ít nhất một lần là một trừ đi một trừ p mũ n. Nói nôm na là tăng số lần thử thì cơ hội tăng, nhưng không có nghĩa là chắc chắn tìm ra nha. Với không gian nhiều chiều, số tổ hợp có thể rất lớn, nên ngân sách tính toán có hạn thì mình có thể bỏ sót vùng tốt. Rồi, vậy dùng Random Search để làm gì? Nó thường hiệu quả hơn Grid Search khi chỉ một vài siêu tham số thực sự ảnh hưởng mạnh. Nhưng mình cần chọn phạm vi tìm kiếm hợp lý, phân phối lấy mẫu hợp lý, và tăng số lần thử khi có ngân sách. Như vậy thì kết quả tốt là có thể, còn bảo đảm tối ưu toàn cục thì không.",
+ "words": 258,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1590,
+   "input_tokens_details": {
+    "cache_write_tokens": 132,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 132
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1625
+  },
+  {
+   "input_tokens": 2227,
+   "input_tokens_details": {
+    "cache_write_tokens": 637,
+    "cached_tokens": 1587,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 637
+    }
+   },
+   "output_tokens": 549,
+   "output_tokens_details": {
+    "reasoning_tokens": 234
+   },
+   "total_tokens": 2776
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s step-by-step style: it names the stages, repeats key terms, and uses transitions like “Rồi,” much like the transcripts. A is more smoothly phrased and uses a compact analogy about competing for attention, which is less typical of the excerpts.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 8626,
+  "input_tokens_details": {
+   "cache_write_tokens": 8623,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8623
+   }
+  },
+  "output_tokens": 232,
+  "output_tokens_details": {
+   "reasoning_tokens": 157
+  },
+  "total_tokens": 8858
+ }
+}

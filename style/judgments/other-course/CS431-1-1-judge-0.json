@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer: it follows the lecturer’s repeated “Rồi” step-by-step explanation, uses a concrete example, and states the weighted-sum formula before restating what the context vector means. The lecturer also repeatedly walks through operations and reinforces the takeaway.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 7988,
+  "input_tokens_details": {
+   "cache_write_tokens": 7985,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 7985
+   }
+  },
+  "output_tokens": 767,
+  "output_tokens_details": {
+   "reasoning_tokens": 698
+  },
+  "total_tokens": 8755
+ }
+}

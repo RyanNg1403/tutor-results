@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer: the lecturer explicitly teaches the same capital–country relation using vector differences and step-by-step examples, with repeated prompts like “Rồi” and “đúng không?” A’s activity/place-to-worker analogy and extra caveats are not characteristic of the transcript examples.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 7835,
+  "input_tokens_details": {
+   "cache_write_tokens": 7832,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 7832
+   }
+  },
+  "output_tokens": 250,
+  "output_tokens_details": {
+   "reasoning_tokens": 177
+  },
+  "total_tokens": 8085
+ }
+}

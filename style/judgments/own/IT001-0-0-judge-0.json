@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s conversational, example-led style: it explains heuristic through a route-finding example, repeats the key caveat in plain language, and emphasizes trading certainty for speed, like the lecturer’s 16-versus-17-kilometer example. A adds more formal details such as proof and memory costs that are less characteristic of these passages.",
+ "winner": "B",
+ "first": "A",
+ "usage": {
+  "input_tokens": 10452,
+  "input_tokens_details": {
+   "cache_write_tokens": 10449,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 10449
+   }
+  },
+  "output_tokens": 340,
+  "output_tokens_details": {
+   "reasoning_tokens": 250
+  },
+  "total_tokens": 10792
+ }
+}

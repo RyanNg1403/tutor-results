@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s style: it uses informal step-by-step narration, repeats terms like “tham số,” and walks through a simple cout example, including clarifying that i prints its stored value rather than the letter. The transcripts likewise explain output by tracing strings and variable values; A instead gives a more abstract account of operator chaining and overloads.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 14324,
+  "input_tokens_details": {
+   "cache_write_tokens": 14321,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 14321
+   }
+  },
+  "output_tokens": 217,
+  "output_tokens_details": {
+   "reasoning_tokens": 128
+  },
+  "total_tokens": 14541
+ }
+}

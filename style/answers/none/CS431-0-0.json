@@ -1,0 +1,23 @@
+{
+ "text": "Các em hình dung thế này nhé: trong U-Net, encoder đi từ ảnh đầu vào xuống những tầng ngày càng nhỏ hơn. Mỗi lần giảm kích thước, ta giữ lại được thông tin khái quát hơn, chẳng hạn vùng nào có khả năng là vật thể, nhưng một phần thông tin vị trí và chi tiết bị mất đi. Đến bottleneck, tức là chỗ sâu nhất, feature map thường có độ phân giải thấp. Nó chứa ngữ cảnh và ý nghĩa khá tốt, nhưng không còn chỉ rõ từng đường biên nhỏ nằm chính xác ở đâu. Bây giờ decoder phóng feature map ấy lên lại. Nhưng phóng lên không có nghĩa là lấy lại được chi tiết đã mất, nha. Nếu chỉ nội suy một bản đồ nhỏ ra bản đồ lớn hơn thì kích thước tăng, chứ thông tin mới không tự nhiên xuất hiện. Thế nên nếu decoder chỉ dựa vào bottleneck, kết quả thường dễ bị mờ, ranh giới không chính xác, hoặc bỏ sót những cấu trúc nhỏ.\n\nSkip connection giải quyết chuyện đó bằng cách nối feature map ở encoder với feature map tương ứng về độ phân giải ở decoder. Nói cách khác, tầng encoder đã nhìn ảnh khi còn khá chi tiết sẽ gửi thông tin trực tiếp sang tầng decoder đang khôi phục ở cùng mức. Thường trong U-Net, hai feature map được ghép theo chiều kênh, rồi qua các lớp tích chập để mạng học cách kết hợp chúng. Vậy decoder nhận được hai loại thông tin cùng lúc: từ đường đi sâu, nó có ngữ cảnh, biết “đây có vẻ là vùng gì”; còn từ skip connection, nó có chi tiết không gian, biết “đường biên nằm chỗ nào, cấu trúc nhỏ ở đâu”. À, nói “chép nguyên chi tiết” thì cũng chưa đúng hẳn; mạng nhận feature map rồi tự học chọn và phối hợp phần hữu ích, chứ không phải bê nguyên xi mọi thứ sang.\n\nVí dụ phân đoạn một tế bào nhỏ: bottleneck có thể hiểu vùng đó thuộc tế bào, nhưng biên tế bào có thể đã nhòe vì nhiều lần giảm kích thước. Skip connection đưa dấu hiệu về biên từ encoder trở lại, giúp decoder vẽ bản đồ chính xác hơn. Nó còn tạo đường truyền ngắn hơn cho gradient khi huấn luyện nữa. Tóm lại, decoder không phải tự đoán lại chi tiết từ một bản đồ đã nén; nó được cung cấp lại thông tin độ phân giải cao, rồi kết hợp thông tin ấy với ngữ cảnh để khôi phục kết quả sắc nét hơn.",
+ "words": 436,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 176,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 694,
+   "output_tokens_details": {
+    "reasoning_tokens": 141
+   },
+   "total_tokens": 870
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "text": "Ừ, khi mình nói mô hình có variance thấp, thì hiểu đơn giản là kết quả của mô hình không thay đổi quá nhiều khi mình thay đổi tập dữ liệu huấn luyện, nha. Ví dụ, mình lấy một mẫu dữ liệu để huấn luyện, rồi đổi sang một mẫu khác tương tự, thì dự đoán hoặc hiệu năng của mô hình vẫn khá gần nhau. Nói cách khác, mô hình ít bị phụ thuộc vào những chi tiết riêng, những nhiễu tình cờ có trong một tập dữ liệu cụ thể. Vì vậy, về độ ổn định thì variance thấp thường là dấu hiệu tốt: mô hình có vẻ vững hơn trước sự thay đổi của dữ liệu. Còn về khả năng khái quát hóa, ừm, nó thường cho thấy mô hình có cơ hội hoạt động ổn định trên dữ liệu mới hơn, chứ không chỉ làm tốt trên đúng tập đã học. Nhưng mình nhấn mạnh chữ “thường” nhé, variance thấp không tự động bảo đảm mô hình khái quát hóa tốt. Nếu mô hình quá đơn giản, chẳng hạn, nó có thể có variance thấp nhưng lại không học đủ quy luật, thành ra sai ở cả tập huấn luyện lẫn tập kiểm tra. Đó là khi bias cao, mình bị underfitting. Nên khi đánh giá, mình không nhìn variance một mình; cần xem thêm bias, hiệu năng trên dữ liệu chưa thấy, hoặc kết quả qua nhiều lần chia tập. Tóm lại, variance thấp nghĩa là ít nhạy với việc đổi dữ liệu, ổn định hơn, nhưng chưa chắc đã chính xác hay tổng quát tốt.",
+ "words": 271,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 173,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 444,
+   "output_tokens_details": {
+    "reasoning_tokens": 99
+   },
+   "total_tokens": 617
+  }
+ ]
+}

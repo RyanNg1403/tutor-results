@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer to the lecturer’s conversational, example-led style: it addresses “các bạn,” walks through a concrete void function and assignment, then restates the key distinction. B is more formal and adds a broad caveat about language-specific behavior that is unlike the transcript’s direct explanations.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 6340,
+  "input_tokens_details": {
+   "cache_write_tokens": 6337,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 6337
+   }
+  },
+  "output_tokens": 230,
+  "output_tokens_details": {
+   "reasoning_tokens": 154
+  },
+  "total_tokens": 6570
+ }
+}

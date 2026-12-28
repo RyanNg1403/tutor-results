@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely matches the lecturer’s repeated “Rồi… thì…” setup, restating of points, and gradual explanation of the formula before a brief caution. B is more compact and polished, with a dense list of technical caveats and remedies unlike the lecturer’s spoken teaching style.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 7991,
+  "input_tokens_details": {
+   "cache_write_tokens": 7988,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 7988
+   }
+  },
+  "output_tokens": 179,
+  "output_tokens_details": {
+   "reasoning_tokens": 105
+  },
+  "total_tokens": 8170
+ }
+}

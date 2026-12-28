@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, các bạn tưởng tượng ở đây chúng ta có một cái bài toán phân lớp, ví dụ dự đoán điểm nào là lớp xanh, điểm nào là lớp đỏ. Phần lớn điểm xanh nằm bên trái, điểm đỏ bên phải, nhưng có vài điểm nhiễu, tức là nằm lạc sang phía bên kia, có thể do đo đạc sai hoặc dữ liệu vốn không hoàn hảo. Rồi, nếu mình dùng một cái mô hình quá phức tạp, nó có thể vẽ một đường biên ngoằn ngoèo, uốn quanh từng điểm một, kể cả mấy điểm nhiễu đó. Như vậy trên tập train, nó phân loại gần như đúng hết, kết quả nhìn rất đẹp, đúng không? Nhưng khoan, cái mô hình này học được quy luật chung hay là nhớ luôn vị trí của từng điểm? Rồi, khi đưa các bạn một cái điểm mới trong tập test, điểm đó không nằm đúng chỗ cũ để mô hình đã ghi nhớ, đường biên ngoằn ngoèo có thể xếp nó sang lớp sai. Thành ra kết quả train tốt nhưng test kém tin cậy. Nếu dữ liệu nhiễu thay đổi một chút, đường biên này cũng có thể đổi rất nhiều. Tóm lại, overfitting là mô hình bám quá sát dữ liệu train, kể cả nhiễu, nên không tổng quát tốt cho dữ liệu mới. Chúng ta muốn một cái đường biên vừa đủ đơn giản, nắm xu hướng chính, chứ không cố giải thích mọi điểm lạc chỗ.",
+ "words": 249,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "examples_and_analogies",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1488,
+   "input_tokens_details": {
+    "cache_write_tokens": 1485,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 1485
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1523
+  },
+  {
+   "input_tokens": 2195,
+   "input_tokens_details": {
+    "cache_write_tokens": 707,
+    "cached_tokens": 1485,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 707
+    }
+   },
+   "output_tokens": 497,
+   "output_tokens_details": {
+    "reasoning_tokens": 160
+   },
+   "total_tokens": 2692
+  }
+ ]
+}

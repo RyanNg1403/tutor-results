@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, chúng ta tưởng tượng một tấm hình có một con chó nằm ở góc trái phía dưới, nha. Khi đưa hình qua mạng CNN, ở đây mỗi feature map, tức là bản đồ đặc trưng, sẽ sáng lên ở những chỗ có đặc điểm mà nó nhận ra, ví dụ một cái tai, hay các cái đường viền của con chó. Rồi, lưu ý là feature map không chỉ cho mình biết có con chó, mà vị trí vùng sáng trên bản đồ vẫn tương ứng với một vùng ở đâu đó trong ảnh gốc. Nếu các điểm kích hoạt nằm về bên trái, thì con chó cũng ở phía trái; nếu chúng ta thấy vùng kích hoạt trải rộng ra nhiều ô, thì thường đối tượng chiếm một diện tích lớn hơn. Như vậy, với object detection, tức là phát hiện đối tượng, mô hình có thể dựa vào vùng đó để dự đoán một cái khung bao quanh con chó. Còn với segmentation, tức là phân vùng ảnh, chúng ta xem chi tiết hơn từng vị trí thuộc con chó hay thuộc nền. Rồi, có điều là feature map sau nhiều lớp có thể nhỏ và thô hơn ảnh ban đầu, nên vị trí, kích thước chưa thật chính xác. Mô hình sẽ kết hợp thêm thông tin và phóng bản đồ lên để xác định ranh giới tốt hơn.",
+ "words": 233,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "examples_and_analogies",
+    "limit": 8
+   },
+   "returned": 8
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1485,
+   "input_tokens_details": {
+    "cache_write_tokens": 1482,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 1482
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1520
+  },
+  {
+   "input_tokens": 2570,
+   "input_tokens_details": {
+    "cache_write_tokens": 1085,
+    "cached_tokens": 1482,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 1085
+    }
+   },
+   "output_tokens": 501,
+   "output_tokens_details": {
+    "reasoning_tokens": 214
+   },
+   "total_tokens": 3071
+  }
+ ]
+}

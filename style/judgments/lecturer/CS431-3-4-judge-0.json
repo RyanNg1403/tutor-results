@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer to the lecturer’s repeated spoken framing (“tức là,” “thì như vậy”) and habit of defining terms with a concrete positional example. B is more smoothly organized and ends with a polished summary analogy, unlike the transcripts’ more repetitive, step-by-step delivery.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 8828,
+  "input_tokens_details": {
+   "cache_write_tokens": 8825,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8825
+   }
+  },
+  "output_tokens": 293,
+  "output_tokens_details": {
+   "reasoning_tokens": 219
+  },
+  "total_tokens": 9121
+ }
+}

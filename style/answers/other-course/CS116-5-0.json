@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, đầu tiên chúng ta xét điểm từ cao xuống thấp ha. Nếu viết `if điểm >= 8` thì bạn nào được 8 trở lên sẽ vào nhánh này, chẳng hạn xếp loại giỏi. Rồi, sau đó mình viết `elif điểm >= 6`. Tại sao ở đây chỉ cần kiểm tra từ 6 trở lên thôi? Vì nếu chương trình đã chạy tới `elif`, nghĩa là điều kiện phía trên sai rồi, tức là điểm không đạt 8 trở lên. Không đạt 8 trở lên, nhưng lại đạt từ 6 trở lên, thì điểm nằm trong khoảng từ 6 đến dưới 8, vậy mình xếp loại tương ứng, ví dụ khá. Như vậy, chúng ta không cần viết thêm `điểm < 8` ở nhánh này, vì điều kiện đầu đã loại phần đó ra rồi. Rồi, còn các trường hợp còn lại thì sao? `else` sẽ nhận tất cả điểm chưa được xử lý, ở đây tức là điểm dưới 6, mình xếp loại trung bình hoặc chưa đạt tùy yêu cầu bài. Tóm lại, `if` kiểm tra trước, `elif` kiểm tra phần còn lại, còn `else` gom các trường hợp cuối cùng.",
+ "words": 193,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "way_of_explaining",
+    "limit": 3
+   },
+   "returned": 3
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1492,
+   "input_tokens_details": {
+    "cache_write_tokens": 151,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 151
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1527
+  },
+  {
+   "input_tokens": 1908,
+   "input_tokens_details": {
+    "cache_write_tokens": 416,
+    "cached_tokens": 1489,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 416
+    }
+   },
+   "output_tokens": 416,
+   "output_tokens_details": {
+    "reasoning_tokens": 150
+   },
+   "total_tokens": 2324
+  }
+ ]
+}

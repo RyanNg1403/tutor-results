@@ -1,0 +1,21 @@
+{
+ "reason": "A follows the lecturer’s own phrasing and emphasis: it asks “Vậy thì thuật toán là gì?” and lists the same criteria the transcript names—finite, clearly defined, executable, stopping, and producing the expected result. B is more polished and adds explanations and conditions not shown in the lecturer’s examples.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 7829,
+  "input_tokens_details": {
+   "cache_write_tokens": 7826,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 7826
+   }
+  },
+  "output_tokens": 355,
+  "output_tokens_details": {
+   "reasoning_tokens": 275
+  },
+  "total_tokens": 8184
+ }
+}

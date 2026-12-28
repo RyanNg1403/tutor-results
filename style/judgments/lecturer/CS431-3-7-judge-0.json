@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely matches the lecturer’s repeated restatements, “Rồi” transitions, and mid-explanation correction (“query… chứ không phải là key”). B is more polished and adds a neat question/key/value analogy and extra processing details, which are less characteristic here.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 9041,
+  "input_tokens_details": {
+   "cache_write_tokens": 9038,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 9038
+   }
+  },
+  "output_tokens": 269,
+  "output_tokens_details": {
+   "reasoning_tokens": 196
+  },
+  "total_tokens": 9310
+ }
+}

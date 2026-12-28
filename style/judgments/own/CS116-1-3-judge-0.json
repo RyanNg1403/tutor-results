@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely echoes the lecturer’s guided, example-driven style: it addresses the students directly, contrasts possible visual cues, and asks what repeats across examples before drawing a conclusion, much like the feature-map walkthrough in Transcript 2.",
+ "winner": "B",
+ "first": "A",
+ "usage": {
+  "input_tokens": 8716,
+  "input_tokens_details": {
+   "cache_write_tokens": 8713,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8713
+   }
+  },
+  "output_tokens": 954,
+  "output_tokens_details": {
+   "reasoning_tokens": 891
+  },
+  "total_tokens": 9670
+ }
+}

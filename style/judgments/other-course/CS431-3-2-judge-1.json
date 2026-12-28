@@ -1,0 +1,21 @@
+{
+ "reason": "B better matches the lecturer’s step-by-step, repetitive style: it uses cues like “Rồi,” “đúng không?” and “chúng ta,” then restates the vector relation and asks how to identify the result, much like the transcripts’ question-and-answer explanations.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 8829,
+  "input_tokens_details": {
+   "cache_write_tokens": 8826,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8826
+   }
+  },
+  "output_tokens": 542,
+  "output_tokens_details": {
+   "reasoning_tokens": 469
+  },
+  "total_tokens": 9371
+ }
+}

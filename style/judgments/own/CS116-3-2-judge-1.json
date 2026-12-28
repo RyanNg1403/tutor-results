@@ -1,0 +1,21 @@
+{
+ "reason": "B better matches the lecturer’s step-by-step, conversational style: it uses cues like “Rồi, thì” and “ha,” pairs Vietnamese explanations with English technical terms, and grounds tuning in decision-tree depth and evaluating model results, much like Transcript 2. A is more compact and less like the lecturer’s repeated elaboration.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 12204,
+  "input_tokens_details": {
+   "cache_write_tokens": 12201,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 12201
+   }
+  },
+  "output_tokens": 510,
+  "output_tokens_details": {
+   "reasoning_tokens": 426
+  },
+  "total_tokens": 12714
+ }
+}

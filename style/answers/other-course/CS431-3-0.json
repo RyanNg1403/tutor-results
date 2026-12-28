@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, ở đây mình có các điểm số tương đồng giữa query và key, tức là chúng cho biết mỗi vị trí liên quan tới query nhiều hay ít. Lưu ý, trước đó thường chia điểm số cho căn bậc hai của số chiều key để độ lớn ổn định. Tiếp theo, đưa chúng qua softmax thì điểm cao thành trọng số lớn hơn, còn các trọng số không âm và cộng lại bằng một. Nói lại chút, softmax biến điểm số thô thành phân phối trọng số, chứ không tự tạo thông tin mới. Rồi các trọng số này nhân với từng vector value tương ứng, sau đó cộng có trọng số lại. Kết quả là một vector tổng hợp: vị trí được chú ý nhiều thì đóng góp nhiều hơn, đúng không? Vậy softmax quyết định mức đóng góp tương đối, còn phép cộng gom thông tin vào vector đầu ra.",
+ "words": 153,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "way_of_explaining",
+    "limit": 3
+   },
+   "returned": 3
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1588,
+   "input_tokens_details": {
+    "cache_write_tokens": 130,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 130
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1623
+  },
+  {
+   "input_tokens": 1979,
+   "input_tokens_details": {
+    "cache_write_tokens": 391,
+    "cached_tokens": 1585,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 391
+    }
+   },
+   "output_tokens": 1618,
+   "output_tokens_details": {
+    "reasoning_tokens": 1426
+   },
+   "total_tokens": 3597
+  }
+ ]
+}

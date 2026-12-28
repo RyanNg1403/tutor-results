@@ -1,0 +1,23 @@
+{
+ "text": "Các em hiểu thế này nhé, Lazy Learning, hay học lười, trong KNN không có nghĩa là thuật toán… lười biếng theo kiểu không làm gì đâu. Ý là nó chưa vội học một mô hình tổng quát từ dữ liệu ngay lúc huấn luyện. Thay vào đó, nó giữ lại gần như toàn bộ dữ liệu huấn luyện, rồi đợi đến khi có một điểm mới cần dự đoán thì mới bắt đầu tính toán. Ví dụ, mình hỏi một điểm thuộc lớp nào, KNN sẽ đem điểm đó so với các điểm đã lưu, tính khoảng cách, tìm ra K láng giềng gần nhất rồi mới quyết định. Nên công việc chính bị dời sang lúc dự đoán, chứ không biến mất nhé, nói lại là không biến mất.\n\nVì thế, khi triển khai, thứ nhất là phải lưu nhiều dữ liệu trong bộ nhớ hoặc hệ thống lưu trữ. Dữ liệu càng lớn thì càng tốn chỗ. Thứ hai, mỗi lần có yêu cầu dự đoán, thuật toán thường phải tính khoảng cách với rất nhiều điểm, nên tốn thời gian xử lý và tài nguyên tính toán. Nếu có nhiều yêu cầu cùng lúc thì độ trễ có thể tăng nữa. Dữ liệu nhiều chiều cũng làm việc so sánh nặng hơn. Tất nhiên có cách tối ưu, như dùng cấu trúc tìm kiếm hay chỉ mục, nhưng với dữ liệu lớn thì vẫn phải cân nhắc. Tóm lại, KNN học nhanh lúc đầu, nhưng trả giá bằng bộ nhớ và thời gian khi cần dự đoán.",
+ "words": 261,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 168,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 440,
+   "output_tokens_details": {
+    "reasoning_tokens": 103
+   },
+   "total_tokens": 608
+  }
+ ]
+}

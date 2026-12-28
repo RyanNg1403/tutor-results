@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, mình lấy ví dụ quen thuộc nha các bạn: quan hệ giữa đàn ông và vua thì tương tự quan hệ giữa phụ nữ và nữ hoàng. Với vector từ, tức là mỗi từ được biểu diễn bằng một cái vector trong không gian, chúng ta lấy vector của “vua”, trừ đi vector của “đàn ông”, rồi cộng vector của “phụ nữ”. Cái kết quả mình thu được sẽ nằm gần vector của “nữ hoàng”. Nói lại một chút, phép trừ ở đây giữ lại cái phần quan hệ “đàn ông trở thành vua”, còn mình áp dụng cái quan hệ đó sang “phụ nữ” thì ra từ tương ứng là “nữ hoàng”. Nhưng làm sao xác định kết quả, đúng không? Mình không nhìn bằng mắt cái vector để đọc ra chữ đâu. Chúng ta so sánh vector kết quả với các vector từ trong từ vựng, thường dùng độ tương đồng cosine, tức là xem hướng của hai vector gần nhau tới mức nào. Từ có độ tương đồng cao nhất, sau khi loại các từ đầu vào nếu cần, sẽ là dự đoán. Như vậy, kết quả là gần đúng, không phải lúc nào cũng chính xác.",
+ "words": 201,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "examples_and_analogies",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1600,
+   "input_tokens_details": {
+    "cache_write_tokens": 142,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 142
+    }
+   },
+   "output_tokens": 85,
+   "output_tokens_details": {
+    "reasoning_tokens": 48
+   },
+   "total_tokens": 1685
+  },
+  {
+   "input_tokens": 2321,
+   "input_tokens_details": {
+    "cache_write_tokens": 721,
+    "cached_tokens": 1597,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 721
+    }
+   },
+   "output_tokens": 663,
+   "output_tokens_details": {
+    "reasoning_tokens": 401
+   },
+   "total_tokens": 2984
+  }
+ ]
+}

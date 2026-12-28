@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, khi dùng normal equation, tức là phương trình chuẩn, để ước lượng hệ số hồi quy, chúng ta có công thức beta bằng X chuyển vị nhân X nghịch đảo, rồi nhân X chuyển vị y. Nhưng lưu ý là phép nghịch đảo ở đây không phải lúc nào cũng thực hiện được nha. Ma trận X chuyển vị X cần khả nghịch; thường điều đó đòi hỏi các cột của X độc lập tuyến tính, tức là không có cột nào được tạo ra từ các cột còn lại. Nếu có đa cộng tuyến hoàn hảo, ma trận suy biến, mình không lấy nghịch đảo được. Rồi, còn một cái trường hợp khác: ma trận gần suy biến thì tính nghịch đảo có thể rất không ổn định, sai số nhỏ thôi mà hệ số ước lượng thay đổi nhiều. Cho nên trong thực hành, chúng ta thường dùng phép giải hệ phương trình trực tiếp thay vì tính nghịch đảo tường minh; nếu cần, có thể dùng pseudo-inverse hoặc regularization. Tóm lại, nhớ kiểm tra khả nghịch và độ ổn định, các bạn nhé.",
+ "words": 187,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "emphasis",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1470,
+   "input_tokens_details": {
+    "cache_write_tokens": 1467,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 1467
+    }
+   },
+   "output_tokens": 32,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1502
+  },
+  {
+   "input_tokens": 2094,
+   "input_tokens_details": {
+    "cache_write_tokens": 624,
+    "cached_tokens": 1467,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 624
+    }
+   },
+   "output_tokens": 368,
+   "output_tokens_details": {
+    "reasoning_tokens": 127
+   },
+   "total_tokens": 2462
+  }
+ ]
+}

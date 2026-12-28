@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, mình lấy một minh họa đơn giản nha: Paris với France, rồi Tokyo với Japan. Ở đây, chúng ta có hai quan hệ từ vựng song song. Paris là thủ đô của France, Tokyo là thủ đô của Japan. Bây giờ, mỗi từ mình biểu diễn bằng một vector, tức là một dãy số trong không gian. Nếu lấy vector của Paris trừ vector của France, chúng ta được một cái vector quan hệ; rồi lấy vector Tokyo trừ vector Japan, cũng được một cái vector quan hệ. Các bạn để ý, hai quan hệ này có cùng kiểu ý nghĩa: đi từ tên một thủ đô đến tên quốc gia chứa thủ đô đó. Vì vậy, trong không gian vector, hướng và độ dịch chuyển giữa Paris với France có thể gần giống hướng và độ dịch chuyển giữa Tokyo với Japan. Nói cách khác, hai vector quan hệ có thể gần nhau, chứ không phải vì Paris gần Tokyo trên bản đồ hay vì hai cặp từ viết giống nhau. Rồi, cái mô hình học từ ngữ cảnh xuất hiện cùng các từ đó, nên những quan hệ dùng trong ngữ cảnh tương tự có thể được mã hóa theo cách tương tự. Thì đây là một minh họa thôi, các bạn nhớ là không nhất thiết hai vector phải giống hệt nhau. Nhưng chúng gần nhau thì mình có thể thấy được cấu trúc quan hệ lặp lại trong từ vựng, đúng không?",
+ "words": 247,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "examples_and_analogies",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1476,
+   "input_tokens_details": {
+    "cache_write_tokens": 135,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 135
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1511
+  },
+  {
+   "input_tokens": 2183,
+   "input_tokens_details": {
+    "cache_write_tokens": 707,
+    "cached_tokens": 1473,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 707
+    }
+   },
+   "output_tokens": 567,
+   "output_tokens_details": {
+    "reasoning_tokens": 261
+   },
+   "total_tokens": 2750
+  }
+ ]
+}

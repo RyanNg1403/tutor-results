@@ -1,0 +1,23 @@
+{
+ "text": "Ừm, mình hình dung thế này nhé. Trong cách truyền trạng thái tuần tự, bộ mã hóa đọc câu từ trái sang phải, từng từ một. Mỗi bước, nó cập nhật trạng thái của mình rồi chuyển trạng thái ấy sang bước kế tiếp. Nếu có một từ quan trọng ở rất xa đầu câu, thông tin về từ đó phải được mang qua rất nhiều lần cập nhật mới tới được phần sau, hoặc tới bộ giải mã. Mỗi lần đi qua như vậy, thông tin có thể bị làm mờ, bị trộn với thông tin của những từ khác. Thành ra bộ giải mã giống như chỉ được nhận một bản tóm tắt khá chật của cả câu, chứ không thể tùy ý quay lại hỏi riêng từng từ.\n\nAttention thì khác. Bộ mã hóa vẫn tạo ra một biểu diễn cho từng vị trí trong câu, có thể hiểu nôm na là mỗi từ có một chỗ lưu thông tin riêng. Đến mỗi bước sinh từ, bộ giải mã tạo một câu hỏi: lúc này mình cần biết điều gì? Rồi nó so câu hỏi ấy với biểu diễn của các từ, chấm điểm từ nào liên quan hơn, và lấy một tổ hợp có trọng số của những biểu diễn đó. Nghĩa là, nếu đang dịch một từ mà cần nhìn lại một từ ở đầu câu, bộ giải mã có thể chú ý trực tiếp vào vị trí ấy, thay vì chờ thông tin đi qua từng trạng thái tuần tự.\n\nNói “ít bước biến đổi hơn” là ở đường truyền từ biểu diễn của từ nguồn tới ngữ cảnh mà bộ giải mã dùng: với attention, đường nối này gần như trực tiếp, còn cách tuần tự thì độ dài đường đi tăng theo khoảng cách giữa các từ. À, cũng cần nói cho chính xác: biểu diễn của mỗi từ vẫn có thể đã được xử lý trước đó, chứ attention không làm mất hết công đoạn ấy. Nhưng nó giúp bộ giải mã chọn lại thông tin ở xa linh hoạt hơn, ít bị phụ thuộc vào một trạng thái cuối cùng phải gói cả câu.",
+ "words": 364,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 171,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 672,
+   "output_tokens_details": {
+    "reasoning_tokens": 239
+   },
+   "total_tokens": 843
+  }
+ ]
+}

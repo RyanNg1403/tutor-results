@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, chúng ta lấy một cái ví dụ về diện tích nhà và giá bán nha. Bình thường, các căn nhà có diện tích từ 80 đến 150 mét vuông, diện tích càng lớn thì giá thường càng tăng, nên mô hình hồi quy tuyến tính sẽ cố gắng vẽ một đường thẳng đi gần các điểm dữ liệu đó. Rồi, bây giờ giả sử có một căn biệt thự rất lớn, diện tích 1.000 mét vuông, nhưng giá bán lại được ghi nhầm thành cực kỳ thấp. Đây là một điểm dữ liệu bất thường, một outlier. Vì nó nằm rất xa các điểm còn lại, mô hình không thể cứ bỏ qua nó; đường thẳng sẽ bị kéo nghiêng về phía điểm đó. Rồi, kéo nghiêng, tức là hệ số góc thay đổi, và dự đoán giá cho những căn nhà bình thường cũng có thể lệch đi. Như vậy, chỉ một điểm bất thường thôi cũng có thể ảnh hưởng đáng kể đến mô hình, đúng không? Lưu ý là mình nên kiểm tra dữ liệu đó trước khi quyết định xóa nó.",
+ "words": 186,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "examples_and_analogies",
+    "limit": 3
+   },
+   "returned": 3
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1472,
+   "input_tokens_details": {
+    "cache_write_tokens": 1469,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 1469
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1507
+  },
+  {
+   "input_tokens": 1906,
+   "input_tokens_details": {
+    "cache_write_tokens": 434,
+    "cached_tokens": 1469,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 434
+    }
+   },
+   "output_tokens": 328,
+   "output_tokens_details": {
+    "reasoning_tokens": 87
+   },
+   "total_tokens": 2234
+  }
+ ]
+}

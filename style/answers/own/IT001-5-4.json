@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, cô lấy một cái ví dụ nhỏ thôi nha các em. Mình có một mảng gồm ba phần tử là 4, 7, 2, và yêu cầu là duyệt tuần tự từ trái sang phải để in từng phần tử ra. Bình thường thì các bạn viết một vòng lặp, chẳng hạn cho i chạy từ 0 tới nhỏ hơn 3, mỗi lần in a[i] rồi tăng i lên một đơn vị. Bây giờ mình thử bỏ cái vòng lặp đi, nhưng vẫn phải giữ được cái việc quan trọng nhất của nó: đang đứng ở vị trí nào, xử lý phần tử tại vị trí đó, rồi tiến tới vị trí tiếp theo. Nghĩa là thay vì để vòng lặp tự quay lại, mình tạo một hàm gọi lại chính nó, và truyền cho nó cái vị trí mới. Ở đây cô đặt hàm là duyet, nhận mảng a, vị trí i, và số phần tử n. Ban đầu mình gọi duyet với i bằng 0, n bằng 3. Rồi trong hàm, trước tiên mình phải hỏi: i có bằng n chưa? Nếu bằng rồi thì dừng, không xử lý gì nữa. Cái điều kiện i bằng n đó là điều kiện cơ sở, hay là điều kiện dừng, các em nhớ chỗ này nha, vì nếu không có nó thì hàm cứ gọi tiếp, gọi tiếp hoài, cuối cùng có thể bị tràn bộ nhớ. Bây giờ mình đi từng bước nè. Lần gọi đầu tiên, i là 0, mà 0 chưa bằng 3, vậy mình in a[0], tức là in ra 4. Sau đó gọi lại duyet, nhưng lần này truyền i cộng 1, nghĩa là truyền 1. Rồi lời gọi thứ hai nhận i bằng 1, mình so với n là 3, vẫn chưa bằng, vậy in a[1], là 7, rồi gọi lại với i cộng 1 thành 2. Tới đây i là 2, vẫn nhỏ hơn 3, in a[2], tức là 2, rồi gọi tiếp với i bằng 3. À, tới đây mới dừng nè: i bằng n rồi, hàm trả về, không truy cập a[3], bởi vì a[3] nằm ngoài ba phần tử của mình. Cái biến i chính là biến chạy của vòng lặp, chỉ khác là nó không nằm trong phần lặp quen thuộc nữa; nó được truyền từ lời gọi này sang lời gọi sau. Hay nói cách khác, mỗi lần đệ quy phải làm cho i tiến gần hơn tới điều kiện dừng. Nếu mình lỡ gọi lại với i cũ, i vẫn là 0, thì nó cứ in 4 rồi gọi tiếp mãi, không có tiến triển gì hết, đúng không? Còn nếu mình tăng i quá xa, chẳng hạn tăng lên 2 mỗi lần, thì có thể bỏ qua phần tử ở giữa. Cho nên là bước tiến phải đúng với yêu cầu duyệt tuần tự: 0, rồi 1, rồi 2, rồi tới 3 để dừng. Rồi bây giờ mình đặt cạnh vòng lặp nhé: vòng lặp có phần khởi tạo i bằng 0, có điều kiện i nhỏ hơn n, có phần thân in a[i], và có bước tăng i. Trong cách đệ quy, lời gọi ban đầu tương ứng với khởi tạo; câu hỏi i bằng n chưa tương ứng với điều kiện tiếp tục; câu lệnh in là thân; còn lời gọi duyet với i cộng 1 chính là bước tăng. Tương tự như vậy, nếu muốn duyệt một mảng dài hơn thì mình vẫn bắt đầu ở 0, mỗi lần xử lý xong tăng i một đơn vị, đến n thì dừng. Các bạn thấy là bản chất công việc không đổi, chỉ đổi cách mình diễn tả sự lặp thôi đó. Lưu ý, khi đi vào lời gọi sau, lời gọi trước vẫn đang chờ để quay về, nên đệ quy có thêm chi phí so với vòng lặp. Bài này cô dùng nó để hiểu cách biến chạy tiến tới điểm dừng, chứ không có nghĩa là lúc nào thay vòng lặp bằng đệ quy cũng tốt hơn nha. Tổng kết lại, mình cần ba thứ: vị trí hiện tại, việc xử lý phần tử đó, và lời gọi tiếp theo với vị trí tăng lên; rồi điều kiện dừng phải chặn ở i bằng n. Mình kiểm tra được đủ ba thứ đó thì mình đã duyệt lần lượt từng phần tử, không sót và cũng không đi ra ngoài mảng rồi.",
+ "words": 741,
+ "reads": [
+  {
+   "args": {
+    "class_code": "IT001",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1353,
+   "input_tokens_details": {
+    "cache_write_tokens": 143,
+    "cached_tokens": 1207,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 143
+    }
+   },
+   "output_tokens": 66,
+   "output_tokens_details": {
+    "reasoning_tokens": 29
+   },
+   "total_tokens": 1419
+  },
+  {
+   "input_tokens": 2141,
+   "input_tokens_details": {
+    "cache_write_tokens": 788,
+    "cached_tokens": 1350,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 788
+    }
+   },
+   "output_tokens": 1275,
+   "output_tokens_details": {
+    "reasoning_tokens": 298
+   },
+   "total_tokens": 3416
+  }
+ ]
+}

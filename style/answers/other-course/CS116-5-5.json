@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, đầu tiên chúng ta có biểu thức tuyến tính, gọi đầu ra của nó là z, tức là z có thể nhận bất kỳ giá trị nào, âm lớn hay dương lớn đều được. Tại sao logistic regression lại cần sigmoid? Vì bài toán phân loại nhị phân cần một giá trị có thể hiểu như xác suất, nằm từ 0 đến 1, chứ không phải một con số chạy từ âm vô cực đến dương vô cực. Rồi, hàm sigmoid lấy z đưa qua một công thức, một chia cho một cộng e mũ âm z, để biến đầu ra đó thành số trong khoảng 0 với 1. z càng lớn thì giá trị càng gần 1; z càng nhỏ thì càng gần 0. Như vậy, ta có thể dùng giá trị này làm xác suất thuộc lớp 1, rồi chọn ngưỡng, thường là 0.5, để dự đoán lớp. Sigmoid còn trơn, nên mô hình có thể học bằng cách tối ưu.",
+ "words": 164,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1468,
+   "input_tokens_details": {
+    "cache_write_tokens": 127,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 127
+    }
+   },
+   "output_tokens": 70,
+   "output_tokens_details": {
+    "reasoning_tokens": 33
+   },
+   "total_tokens": 1538
+  },
+  {
+   "input_tokens": 2132,
+   "input_tokens_details": {
+    "cache_write_tokens": 664,
+    "cached_tokens": 1465,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 664
+    }
+   },
+   "output_tokens": 419,
+   "output_tokens_details": {
+    "reasoning_tokens": 202
+   },
+   "total_tokens": 2551
+  }
+ ]
+}

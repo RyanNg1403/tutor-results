@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, các bạn, mình lấy một tình huống phân lớp để thấy cái overfitting, tức là mô hình học quá sát dữ liệu train, nó có thể xảy ra như thế nào nha. Giả sử ở đây mình có các điểm dữ liệu của hai lớp, màu xanh với màu đỏ. Nhìn chung thì các điểm xanh nằm phía này, điểm đỏ nằm phía kia, nên cái ranh giới phân lớp có thể là một đường khá đơn giản. Nhưng mà trong tập train có vài điểm bị nhiễu, ví dụ đo đạc sai một chút, hoặc nhãn của một điểm bị gán nhầm. Nếu mình dùng mô hình quá phức tạp thì nó có thể uốn cái ranh giới ngoằn ngoèo, vòng qua từng điểm, kể cả mấy điểm lạc chỗ đó, để phân loại đúng gần hết dữ liệu train. Thấy điểm train nào cũng được xử lý, mình dễ nghĩ mô hình tốt lắm, nhưng khoan, kết quả đó mới nói rằng nó nhớ rất kỹ cái tập mình đưa vào thôi. Khi gặp tập test, tức là các điểm chưa từng thấy, nhiễu sẽ khác, các điểm cũng không nằm đúng chỗ cũ nữa. Cái ranh giới ngoằn ngoèo đó có thể phân lớp sai nhiều điểm mới. Lưu ý, train tốt chưa chắc tổng quát tốt. Đó, overfitting làm kết quả train đẹp, nhưng kết quả test kém tin cậy, vì mô hình học cả nhiễu thay vì chỉ học cái quy luật chung.",
+ "words": 249,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "emphasis",
+    "limit": 3
+   },
+   "returned": 3
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1605,
+   "input_tokens_details": {
+    "cache_write_tokens": 147,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 147
+    }
+   },
+   "output_tokens": 32,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1637
+  },
+  {
+   "input_tokens": 2014,
+   "input_tokens_details": {
+    "cache_write_tokens": 409,
+    "cached_tokens": 1602,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 409
+    }
+   },
+   "output_tokens": 574,
+   "output_tokens_details": {
+    "reasoning_tokens": 243
+   },
+   "total_tokens": 2588
+  }
+ ]
+}

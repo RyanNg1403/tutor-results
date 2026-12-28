@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, đầu tiên chúng ta nhìn U-Net như hai phần đi xuống và đi lên. Phần encoder đi xuống, qua các tầng convolution và pooling, thì mỗi lần như vậy kích thước không gian của feature map nhỏ lại. Rồi bây giờ tại sao mình lại làm vậy? Để mạng gom thông tin ở phạm vi rộng hơn, nhận ra trong ảnh có cái gì, cái vùng nào thuộc đối tượng nào. Nhưng có một cái giá phải trả: khi thu nhỏ nhiều lần, vị trí chính xác của đường biên, góc cạnh, mấy chi tiết nhỏ nhỏ, nó có thể bị mất hoặc bị nhòe đi. Rồi nếu decoder chỉ lấy feature map đã bị nén ở đáy mạng để phóng to ngược lại, thì phóng to kích thước thôi chứ không có nghĩa là mình lấy lại được hết thông tin ban đầu, đúng không? Rồi, đó chính là chỗ skip connection, tức là kết nối tắt, phát huy tác dụng. Ở đây chúng ta nối feature map từ một tầng encoder với tầng decoder tương ứng, thường là hai tầng có cùng độ phân giải. Nói nôm na, một nhánh đi qua chỗ nén để mang thông tin ngữ nghĩa, còn skip connection mang thêm thông tin chi tiết từ tầng trước khi bị nén quá nhiều. Rồi decoder nhận cả hai: một bên giúp nó biết “đây là vùng của đối tượng”, còn bên kia giúp biết “đường viền chính xác nằm ở đâu”. Tức là không phải decoder đoán lại mọi chi tiết từ một cái bản đồ đã thu nhỏ xíu; nó được đưa lại một bản đồ giàu chi tiết để đối chiếu. Rồi, trong U-Net phổ biến, các feature map này được ghép theo chiều kênh, hay còn gọi là concatenation, sau đó convolution học cách kết hợp chúng. Chú ý là skip connection không tự động khôi phục hoàn hảo ảnh gốc nha; nó cung cấp thêm bằng chứng hữu ích để decoder tạo ra dự đoán chính xác hơn. Ví dụ mình phân đoạn một cái vật thể nhỏ, feature map ở đáy có thể nhận ra vật thể đó, nhưng không còn rõ mép của nó. Feature map encoder được chuyển tắt sang sẽ bổ sung vị trí cạnh và cấu trúc cục bộ. Rồi decoder dùng ngữ nghĩa cộng với các chi tiết đó để vẽ bản đồ phân đoạn sắc nét hơn. Như vậy, phần nén giúp hiểu nội dung, còn skip connection giúp giữ thông tin không gian. Hai thứ này kết hợp lại, chứ không phải chỉ phóng to cái feature map đã nén, thì mới giúp U-Net vừa biết cái gì đang có trong ảnh vừa xác định được nó nằm chính xác ở đâu.",
+ "words": 461,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1479,
+   "input_tokens_details": {
+    "cache_write_tokens": 138,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 138
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1514
+  },
+  {
+   "input_tokens": 2108,
+   "input_tokens_details": {
+    "cache_write_tokens": 629,
+    "cached_tokens": 1476,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 629
+    }
+   },
+   "output_tokens": 793,
+   "output_tokens_details": {
+    "reasoning_tokens": 209
+   },
+   "total_tokens": 2901
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer to the lecturer’s pattern of defining terms and walking through a concrete example step by step (including the 3-to-2 vote), with signposts like “nghĩa là sao?” and “Lưu ý.” B adds a more extended conversational analogy about listening to neighbors and extra advice about trying different k values, which is less characteristic of the transcripts.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 9950,
+  "input_tokens_details": {
+   "cache_write_tokens": 9947,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 9947
+   }
+  },
+  "output_tokens": 414,
+  "output_tokens_details": {
+   "reasoning_tokens": 321
+  },
+  "total_tokens": 10364
+ }
+}

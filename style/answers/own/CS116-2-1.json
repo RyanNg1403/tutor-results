@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, mình lấy ví dụ một nền tảng bán hàng trực tuyến nha các bạn. Bình thường mỗi phút có vài nghìn người truy cập, cái hệ thống vẫn xử lý đơn hàng và ghi nhận lượt xem khá ổn. Nhưng tới đợt khuyến mãi lớn, tự nhiên lượng người dùng tăng lên gấp mười, gấp hai mươi lần, thì dữ liệu về lượt bấm, tìm kiếm, giỏ hàng đổ về liên tục. Nếu mình dồn hết vào một máy chủ, máy đó dễ bị nghẽn, dữ liệu xử lý chậm, và có khi người mua bấm đặt hàng rồi phải chờ hoài. Nền tảng dữ liệu lớn giúp mình chia dữ liệu ra nhiều máy, tức là nhiều máy cùng lưu trữ và xử lý từng phần, chứ không bắt một máy làm tất cả. Ví dụ, dữ liệu lượt xem được đưa vào hàng đợi, rồi các công cụ xử lý phân tán đọc từng phần để cập nhật số sản phẩm đang được quan tâm. Khi lượng truy cập tăng thì mình có thể bổ sung tài nguyên, hoặc tự động mở rộng cụm máy, và cân bằng tải để chia yêu cầu cho nhiều máy. Như vậy thì hệ thống vẫn theo kịp dữ liệu mới, cửa hàng có thể gợi ý sản phẩm phù hợp và phát hiện đơn hàng bất thường nhanh hơn. Lưu ý, nền tảng không làm lượng người dùng biến mất; nó giúp mình xử lý cái lượng dữ liệu tăng mạnh một cách có tổ chức, linh hoạt hơn, đúng không?",
+ "words": 261,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "examples_and_analogies",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1590,
+   "input_tokens_details": {
+    "cache_write_tokens": 132,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 132
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1625
+  },
+  {
+   "input_tokens": 2261,
+   "input_tokens_details": {
+    "cache_write_tokens": 671,
+    "cached_tokens": 1587,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 671
+    }
+   },
+   "output_tokens": 629,
+   "output_tokens_details": {
+    "reasoning_tokens": 297
+   },
+   "total_tokens": 2890
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s recurring “Rồi,” “đúng không?” and “Như vậy” transitions, inclusive “chúng ta” phrasing, and step-by-step explanation of how the weights are used. A is clear, but its flashlight analogy and conversational “mình nói lại nhé” feel less like the transcripts’ usual explanatory style.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 7871,
+  "input_tokens_details": {
+   "cache_write_tokens": 7868,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 7868
+   }
+  },
+  "output_tokens": 470,
+  "output_tokens_details": {
+   "reasoning_tokens": 380
+  },
+  "total_tokens": 8341
+ }
+}

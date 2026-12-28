@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, ở đây mình lấy hai cái quan hệ từ vựng song song để các bạn dễ hình dung nha: vua với nữ hoàng, và đàn ông với phụ nữ. Thì nếu mình biểu diễn mỗi cái từ bằng một vector, tức là một dãy số trong không gian, chúng ta có thể lấy vector của nữ hoàng trừ vector của vua, rồi lấy vector của phụ nữ trừ vector của đàn ông. Hai cái phép trừ này, nói cách khác là hai cái vector quan hệ, có thể gần nhau. Tại sao? Tại vì cả hai đều thể hiện một quan hệ kiểu chuyển từ dạng nam sang dạng nữ. Đó, mình không nói là hai vector phải bằng y chang nhau nha, mà là chúng có thể cùng hướng, hoặc gần nhau trong không gian vector. Ví dụ, từ vua đi tới nữ hoàng thì có cái phần thay đổi về giới tính, còn từ đàn ông đi tới phụ nữ cũng có cái phần thay đổi tương tự. Rồi, khi mô hình học từ rất nhiều ngữ cảnh, nó có thể đặt những cái từ xuất hiện trong ngữ cảnh liên quan ở các vị trí có cấu trúc giống nhau. Tức là cái quan hệ được giữ lại trong phép trừ. Lưu ý, đây là minh họa thôi, chứ vector thật còn phản ánh nhiều đặc trưng khác nữa. Như vậy thì hai quan hệ song song có thể cho ra các vector quan hệ gần nhau, vì chúng mã hóa một kiểu biến đổi từ vựng tương tự.",
+ "words": 263,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "examples_and_analogies",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1593,
+   "input_tokens_details": {
+    "cache_write_tokens": 135,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 135
+    }
+   },
+   "output_tokens": 107,
+   "output_tokens_details": {
+    "reasoning_tokens": 70
+   },
+   "total_tokens": 1700
+  },
+  {
+   "input_tokens": 2336,
+   "input_tokens_details": {
+    "cache_write_tokens": 743,
+    "cached_tokens": 1590,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 743
+    }
+   },
+   "output_tokens": 606,
+   "output_tokens_details": {
+    "reasoning_tokens": 281
+   },
+   "total_tokens": 2942
+  }
+ ]
+}

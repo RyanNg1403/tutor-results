@@ -1,0 +1,21 @@
+{
+ "reason": "B mirrors the lecturer’s emphasis on heuristic methods being experience-like, faster, and accepting an approximate answer. The transcripts also favor conversational repetition and listing points, while A gives a more polished, formal contrast with extra guarantees and examples not used by the lecturer.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 10387,
+  "input_tokens_details": {
+   "cache_write_tokens": 10384,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 10384
+   }
+  },
+  "output_tokens": 263,
+  "output_tokens_details": {
+   "reasoning_tokens": 195
+  },
+  "total_tokens": 10650
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely matches the lecturer’s repeated, conversational explanation and concrete walk-through of small input and filter sizes. B is more compact and systematic, adding a general rule and caveat in a style less evident in the transcripts.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 12498,
+  "input_tokens_details": {
+   "cache_write_tokens": 12495,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 12495
+   }
+  },
+  "output_tokens": 425,
+  "output_tokens_details": {
+   "reasoning_tokens": 363
+  },
+  "total_tokens": 12923
+ }
+}

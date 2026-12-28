@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer to the lecturer’s step-by-step style: it uses transitions like “Rồi,” defines feature engineering, and restates the idea in a summary, much like the lecturer’s repeated explanations with “tức là” and “như vậy.” B is more conversational, using “mình hình dung thế này,” which is less like the lecturer’s usual “chúng ta” framing.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 8349,
+  "input_tokens_details": {
+   "cache_write_tokens": 8346,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8346
+   }
+  },
+  "output_tokens": 502,
+  "output_tokens_details": {
+   "reasoning_tokens": 404
+  },
+  "total_tokens": 8851
+ }
+}

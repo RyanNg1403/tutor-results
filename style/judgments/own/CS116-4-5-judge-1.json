@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s step-by-step, conversational teaching: it cues listeners to imagine the images, uses terms such as “feature map,” and emphasizes the key contrast with phrases like “Đó” and “lưu ý.” A is more like a polished standalone explanation, including a careful aside about how activation values are displayed.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 10995,
+  "input_tokens_details": {
+   "cache_write_tokens": 10992,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 10992
+   }
+  },
+  "output_tokens": 254,
+  "output_tokens_details": {
+   "reasoning_tokens": 169
+  },
+  "total_tokens": 11249
+ }
+}

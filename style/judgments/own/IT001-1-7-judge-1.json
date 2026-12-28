@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer: it uses the lecturer’s conversational “Rồi,” “cô lấy ví dụ,” and “nha các bạn” style, then walks through what happens when the program reaches goto, much like her step-by-step explanations in the transcripts. A is more concise and polished.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 6774,
+  "input_tokens_details": {
+   "cache_write_tokens": 6771,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 6771
+   }
+  },
+  "output_tokens": 249,
+  "output_tokens_details": {
+   "reasoning_tokens": 173
+  },
+  "total_tokens": 7023
+ }
+}

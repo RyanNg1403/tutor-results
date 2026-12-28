@@ -1,0 +1,23 @@
+{
+ "text": "Các em hình dung thế này nhé, trong ứng dụng y khoa, một mô hình báo độ chính xác 98% nghe rất ấn tượng, đúng không? Nhưng mình khoan kết luận là dùng được ngay. Vì con số đó chỉ cho biết mô hình làm đúng bao nhiêu trên một tập dữ liệu nhất định, chứ chưa nói nó đúng với từng bệnh nhân cụ thể như thế nào. Ví dụ, mô hình có thể bỏ sót một nhóm bệnh nhân hiếm, hoặc nhận diện bệnh dựa vào những dấu hiệu không liên quan, như màu nền của ảnh chụp. Nhìn chung thì điểm số vẫn cao, nhưng gặp đúng người bệnh đó, kết quả lại nguy hiểm.\n\nVì vậy bác sĩ cần biết phần nào của dữ liệu khiến mô hình đưa ra dự đoán, và dự đoán ấy có hợp lý về mặt y khoa không. Nếu hệ thống nói nguy cơ ung thư cao, nhưng không giải thích được nó dựa vào dấu hiệu nào, bác sĩ khó kiểm tra, khó cân nhắc thêm xét nghiệm, rồi cũng khó trao đổi rõ ràng với bệnh nhân. Mà, các em nhớ nhé, kết quả của mô hình không thay thế trách nhiệm chuyên môn của bác sĩ.\n\nKhả năng giải thích còn giúp phát hiện thiên lệch trong dữ liệu, chẳng hạn mô hình hoạt động tốt với nhóm này nhưng kém với nhóm khác. Khi có sai sót, mình cũng dễ truy tìm nguyên nhân hơn để sửa hệ thống. Nói cách khác, độ chính xác rất quan trọng, nhưng chưa đủ. Trong y khoa, mình cần một mô hình vừa dự đoán tốt, vừa có thể được kiểm tra và hiểu ở mức phù hợp. Như vậy bác sĩ mới biết khi nào nên tin, khi nào cần dè dặt, và quan trọng nhất là quyết định cuối cùng vẫn đặt lợi ích, sự an toàn của người bệnh lên trước.",
+ "words": 325,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 177,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 489,
+   "output_tokens_details": {
+    "reasoning_tokens": 93
+   },
+   "total_tokens": 666
+  }
+ ]
+}

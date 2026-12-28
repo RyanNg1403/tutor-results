@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer: it uses the lecturer’s exact Queen/King and Woman/Man example, explains the subtraction as a vector relation, and repeats the lecturer’s step-by-step “Rồi” framing and emphasis on vectors being close rather than identical. B’s arrow analogy and word pairs do not appear in the transcripts.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 7854,
+  "input_tokens_details": {
+   "cache_write_tokens": 7851,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 7851
+   }
+  },
+  "output_tokens": 264,
+  "output_tokens_details": {
+   "reasoning_tokens": 183
+  },
+  "total_tokens": 8118
+ }
+}

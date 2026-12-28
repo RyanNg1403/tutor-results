@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, đầu tiên chúng ta nhìn một cái ma trận đầu vào bốn nhân bốn, rồi dùng một filter convolution hai nhân hai để tính giá trị ở từng vị trí. Filter của mình có hàng đầu là một, không; hàng dưới là không, một. Nghĩa là sao? Tức là ở mỗi vùng nhỏ, mình lấy hai góc chéo rồi cộng lại. Rồi, ở góc trên bên trái, vùng đầu vào là một, hai; không, một. Nhân từng ô với filter rồi cộng lại, chúng ta được một cộng một, bằng hai. Như vậy, đó là một giá trị đầu ra. Rồi bây giờ trượt filter sang phải một ô. Vùng mới là hai, không; một, ba. Mình tính hai nhân một, cộng ba nhân một, ra năm. Filter không đổi, chỉ có vị trí thay đổi thôi. Rồi trượt xuống hàng kế tiếp, ở cột đầu tiên, vùng là không, một; hai, một, nên giá trị là một. Tương tự như vậy, chúng ta cứ trượt qua các vị trí còn lại và tính tiếp; kết quả đầu ra là một ma trận ba nhân ba. Rồi, tại sao lại là ba nhân ba? Vì input rộng bốn, filter rộng hai, không padding, stride bằng một, nên mỗi chiều có bốn trừ hai cộng một, bằng ba vị trí. Stride nghĩa là bước trượt: mỗi lần mình dịch filter mấy ô. Nếu stride tăng lên hai, filter nhảy hai ô một lần, nên trên input bốn nhân bốn này mỗi chiều chỉ còn hai vị trí; đầu ra thành hai nhân hai. Lưu ý là filter vẫn hai nhân hai, nhưng stride lớn hơn thì số lần đặt filter ít hơn. Tóm lại, convolution vừa tính giá trị bằng phép nhân rồi cộng trong từng vùng, vừa tạo ra kích thước đầu ra phụ thuộc vào filter, padding và stride. Rồi, chúng ta nhớ: trượt xa hơn thì thường đầu ra nhỏ hơn.",
+ "words": 324,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1479,
+   "input_tokens_details": {
+    "cache_write_tokens": 138,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 138
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1514
+  },
+  {
+   "input_tokens": 2108,
+   "input_tokens_details": {
+    "cache_write_tokens": 629,
+    "cached_tokens": 1476,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 629
+    }
+   },
+   "output_tokens": 892,
+   "output_tokens_details": {
+    "reasoning_tokens": 461
+   },
+   "total_tokens": 3000
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "text": "Thì các em cứ hình dung thế này nhé, C++ không chỉ nằm trong sách đâu, nó chạy ở phía sau nhiều trò chơi và phần mềm mà mình dùng hằng ngày. Chẳng hạn, với game làm bằng Unreal Engine, C++ thường được dùng để xử lý nhân vật, luật chơi, chuyển động, va chạm và những cảnh có rất nhiều thứ diễn ra cùng lúc. Ví dụ như Fortnite, đội ngũ phát triển dùng công nghệ của Unreal Engine để xây dựng một thế giới rộng, nhiều người chơi tương tác gần như tức thời. À, nói chính xác hơn, C++ không tự làm game một mình; nó phối hợp với engine, đồ họa và các công cụ khác. Ngoài trò chơi, C++ còn xuất hiện trong phần mềm chỉnh sửa ảnh, trình duyệt web, cơ sở dữ liệu và các ứng dụng cần chạy nhanh, ổn định. Ví dụ, một trình duyệt phải xử lý trang web, hình ảnh, âm thanh liên tục. Vậy nên, khi cần hiệu năng cao và kiểm soát sâu phần cứng, người ta thường chọn C++.",
+ "words": 183,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 162,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 366,
+   "output_tokens_details": {
+    "reasoning_tokens": 131
+   },
+   "total_tokens": 528
+  }
+ ]
+}

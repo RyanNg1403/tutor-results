@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer to the lecturer’s habit of walking through an idea with verbal signposts like “Rồi” and “ha,” then restating the takeaway. Its small 2×2 example also resembles the lecturer’s use of concrete examples, while B is more compact.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 5210,
+  "input_tokens_details": {
+   "cache_write_tokens": 5207,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5207
+   }
+  },
+  "output_tokens": 383,
+  "output_tokens_details": {
+   "reasoning_tokens": 311
+  },
+  "total_tokens": 5593
+ }
+}

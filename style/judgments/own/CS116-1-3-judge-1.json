@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s habit of walking through a concrete example, using conversational cues like “Rồi” and “đúng không,” and restating the takeaway at the end. A is explanatory too, but feels more like a compact list of possibilities and tests.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 8717,
+  "input_tokens_details": {
+   "cache_write_tokens": 8714,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8714
+   }
+  },
+  "output_tokens": 243,
+  "output_tokens_details": {
+   "reasoning_tokens": 171
+  },
+  "total_tokens": 8960
+ }
+}

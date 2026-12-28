@@ -1,0 +1,23 @@
+{
+ "text": "Các em hình dung nhé, trong logistic regression, đầu tiên mình vẫn tính một biểu thức tuyến tính, kiểu như nhân các đặc trưng với trọng số rồi cộng lại. Nhưng kết quả đó có thể là bất kỳ số nào, âm lớn hay dương lớn, nên chưa thể xem ngay là xác suất được. Vì vậy mình đưa nó qua hàm sigmoid. Hàm này ép đầu ra về khoảng từ 0 đến 1; số càng lớn thì giá trị sigmoid càng gần 1, số càng âm thì càng gần 0. Thế là mình có thể hiểu nó như xác suất thuộc lớp 1. Nói lại cho rõ, sigmoid không thay biểu thức tuyến tính, mà biến điểm số của biểu thức ấy thành giá trị dễ diễn giải hơn. Rồi mình chọn ngưỡng, thường là 0,5, để phân lớp.",
+ "words": 140,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 165,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 234,
+   "output_tokens_details": {
+    "reasoning_tokens": 53
+   },
+   "total_tokens": 399
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, đầu tiên chúng ta hiểu one-hot vector, tức là vector một-nóng, là một cách biểu diễn một cái từ hoặc một nhãn bằng các con số 0 và 1. Ví dụ mình có ba từ: “mèo”, “chó”, “chim”; từ “chó” có thể được biểu diễn là [0, 1, 0]. Rồi, con số 1 ở vị trí thứ hai nghĩa là gì? Nghĩa là vị trí đó, tức là từ “chó”, được chọn, được biểu diễn ở đây; các vị trí còn lại bằng 0. Chứ không phải số 1 nói rằng từ này quan trọng hơn, hay có độ tin cậy là một nhé. Như vậy, vị trí của số 1 mới cho chúng ta biết đó là từ hoặc nhãn nào.",
+ "words": 123,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "way_of_explaining",
+    "limit": 3
+   },
+   "returned": 3
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1462,
+   "input_tokens_details": {
+    "cache_write_tokens": 1459,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 1459
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1497
+  },
+  {
+   "input_tokens": 1878,
+   "input_tokens_details": {
+    "cache_write_tokens": 416,
+    "cached_tokens": 1459,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 416
+    }
+   },
+   "output_tokens": 338,
+   "output_tokens_details": {
+    "reasoning_tokens": 156
+   },
+   "total_tokens": 2216
+  }
+ ]
+}

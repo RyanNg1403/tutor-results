@@ -1,0 +1,23 @@
+{
+ "text": "Khi viết vòng lặp, các em nhớ để ý hai thứ: điều kiện lặp và cách mình cập nhật biến. Vì sao? Vì vòng lặp cứ kiểm tra điều kiện, nếu điều kiện còn đúng thì nó chạy tiếp. Mà nếu biến trong điều kiện không thay đổi, hoặc thay đổi không đúng hướng, thì điều kiện cứ đúng mãi, thế là chương trình chạy hoài, mình gọi là vòng lặp vô hạn. Ví dụ, mình muốn đếm từ 1 đến 5, nhưng trong vòng lặp lại quên tăng biến đếm lên, thì nó cứ đứng ở số 1 và in số 1 mãi. À, hoặc có tăng nhưng lại giảm, trong khi điều kiện là biến nhỏ hơn 5, thì cũng có thể không bao giờ tới được lúc dừng. Cho nên trước khi chạy, các em thử hỏi: ban đầu điều kiện có đúng không, mỗi lượt biến đổi ra sao, và sau vài lượt thì điều kiện có thể sai chưa? Nếu trả lời được mấy câu đó thì mình kiểm soát vòng lặp tốt hơn, tránh chương trình bị treo và cũng dễ phát hiện lỗi hơn.",
+ "words": 191,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 171,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 305,
+   "output_tokens_details": {
+    "reasoning_tokens": 59
+   },
+   "total_tokens": 476
+  }
+ ]
+}

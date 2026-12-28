@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, các bạn tưởng tượng chúng ta có một tấm hình con mèo đang nằm ở góc dưới bên phải, nha. Mình đưa hình qua mạng CNN, thì ở đây feature map, tức là bản đồ đặc trưng, không phải chỉ là một con số duy nhất; nó vẫn có các vị trí theo hàng, theo cột, và mỗi vị trí cho biết vùng tương ứng có dấu hiệu gì, ví dụ như tai nhọn hay bộ lông. Đó, nếu các ô có phản ứng mạnh nằm về phía dưới bên phải, thì mô hình còn giữ được dấu hiệu con mèo nằm ở đâu. Còn nếu các ô phản ứng mạnh trải rộng qua nhiều vị trí, so với chỉ vài ô thôi, thì đó cũng là dấu hiệu đối tượng lớn hay nhỏ trong hình. Lưu ý, feature map thường đã bị thu nhỏ qua các lớp tích chập, nên vị trí và kích thước là tương đối, không còn chính xác từng pixel. Vậy khi object detection dự đoán cái hộp bao quanh mèo, nó dùng các dấu hiệu vị trí đó; còn segmentation thì kết hợp feature map với bước phóng lớn để tô nhãn từng vùng pixel. Như vậy, bố cục không gian trong feature map giúp mình biết vừa có gì, vừa ở đâu, cỡ nào.",
+ "words": 222,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1602,
+   "input_tokens_details": {
+    "cache_write_tokens": 144,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 144
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1637
+  },
+  {
+   "input_tokens": 2239,
+   "input_tokens_details": {
+    "cache_write_tokens": 637,
+    "cached_tokens": 1599,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 637
+    }
+   },
+   "output_tokens": 554,
+   "output_tokens_details": {
+    "reasoning_tokens": 274
+   },
+   "total_tokens": 2793
+  }
+ ]
+}

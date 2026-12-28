@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s step-by-step transitions (“Rồi,” “Đầu tiên,” “Như vậy”), use of “ví dụ,” and explicit weighing of a method’s advantages and limitations. A’s punchy “nói gọn lại” contrast is less like the lecturer’s more repetitive explanatory style.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 8135,
+  "input_tokens_details": {
+   "cache_write_tokens": 8132,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8132
+   }
+  },
+  "output_tokens": 338,
+  "output_tokens_details": {
+   "reasoning_tokens": 256
+  },
+  "total_tokens": 8473
+ }
+}

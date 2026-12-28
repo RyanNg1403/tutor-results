@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, đầu tiên chúng ta tách hai loại công việc ra đã. Máy chủ web nhận yêu cầu, kiểm tra thông tin, xử lý đăng nhập, rồi trả kết quả cho người dùng; còn máy chủ mô hình làm phần dự đoán, thường cần CPU hoặc GPU mạnh, đặc biệt là khi mô hình lớn. Tại sao tách ra thì mở rộng dễ hơn? Vì số yêu cầu web và số lượt dự đoán không nhất thiết tăng cùng một mức. Ví dụ, người dùng mở trang rất nhiều nhưng chỉ một phần gửi yêu cầu dự đoán. Nếu để chung, mình phải tăng tài nguyên cho cả máy chủ web chỉ để đáp ứng phần tính toán mô hình, khá là lãng phí. Rồi, khi tách riêng, chúng ta có thể thêm các máy chủ mô hình, hoặc máy có GPU mạnh hơn, để xử lý nhiều lượt dự đoán hơn; máy chủ web thì giữ nguyên nếu nó vẫn đủ sức nhận và chuyển yêu cầu. Nói cách khác, mình mở rộng đúng chỗ đang nghẽn, chứ không nhân đôi tất cả tài nguyên. Mà, lưu ý là máy chủ web vẫn phải chuyển yêu cầu qua mạng, nên nếu đường truyền hay hàng đợi bị nghẽn thì thêm máy mô hình cũng chưa chắc nhanh hơn. Chúng ta cần theo dõi tải của từng bên. Như vậy, việc tách máy chủ giúp mở rộng độc lập, độc lập theo nhu cầu, và dùng tài nguyên hiệu quả hơn. Tóm lại, dự đoán tăng thì tăng năng lực máy chủ mô hình, không cần tăng máy chủ web tương ứng.",
+ "words": 272,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1474,
+   "input_tokens_details": {
+    "cache_write_tokens": 133,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 133
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1509
+  },
+  {
+   "input_tokens": 2103,
+   "input_tokens_details": {
+    "cache_write_tokens": 629,
+    "cached_tokens": 1471,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 629
+    }
+   },
+   "output_tokens": 507,
+   "output_tokens_details": {
+    "reasoning_tokens": 167
+   },
+   "total_tokens": 2610
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "text": "Các em hình dung thế này nhé, trong CNN, tầng convolution nhận ảnh, dùng các bộ lọc để phát hiện những đặc trưng như cạnh, góc, hay vùng sáng tối. Sau phép convolution, ta thường đặt một hàm activation phi tuyến, ví dụ ReLU. Vì sao cần đặt ở đây? Vì bản thân phép convolution, xét về bản chất, là một phép biến đổi tuyến tính; rồi nếu nối nhiều tầng convolution với nhau mà không có activation phi tuyến, thì dù ta có nhiều tầng đi nữa, cả chuỗi đó vẫn có thể rút gọn thành một phép biến đổi tuyến tính duy nhất. Nghĩa là mạng trông có vẻ sâu, nhưng khả năng biểu diễn của nó không tăng lên tương ứng. Nó sẽ khó học được những quan hệ phức tạp trong dữ liệu, chẳng hạn một mẫu hình chỉ xuất hiện khi nhiều đặc trưng kết hợp với nhau. Activation phi tuyến tạo ra khả năng uốn cong, nói nôm na vậy, cho phép mạng học những ranh giới và cấu trúc phức tạp hơn. Không có nó thì mạng bị giới hạn khá nhiều, các em nhé.\n\nCòn ReLU thì định nghĩa rất đơn giản: đầu vào âm thì cho ra không, đầu vào dương thì giữ nguyên. Nghe đơn giản vậy thôi, nhưng nó có vài lợi ích đáng kể khi huấn luyện. Thứ nhất, ở vùng đầu vào dương, độ dốc của ReLU bằng một, nên gradient có thể truyền ngược qua các tầng thuận lợi hơn so với một số hàm như sigmoid, vốn dễ làm gradient nhỏ dần khi đi qua nhiều tầng. Nhờ vậy, quá trình cập nhật trọng số thường hiệu quả hơn, đặc biệt khi mạng sâu. Thứ hai, tính toán ReLU rẻ, gần như chỉ cần kiểm tra số đó âm hay dương, nên xử lý nhanh. Rồi khi đầu ra bằng không với nhiều đầu vào âm, một phần neuron tạm thời không hoạt động; điều này tạo ra biểu diễn thưa, đôi khi giúp mạng học đặc trưng gọn hơn. Nhưng nhớ nhé, ReLU không phải hoàn hảo. Nếu neuron luôn nhận giá trị âm thì đầu ra cứ bằng không, gradient cũng bằng không, và neuron có thể bị “chết”, không học tiếp được. Vì thế người ta có thể dùng các biến thể như Leaky ReLU, hoặc chọn cách khởi tạo và tốc độ học phù hợp. Tóm lại, convolution trích đặc trưng, còn activation phi tuyến giúp mạng kết hợp đặc trưng theo cách phức tạp; ReLU thì thường giúp việc huấn luyện nhanh, thuận lợi hơn, nhưng mình vẫn cần để ý các trường hợp neuron bị chết.",
+ "words": 447,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 169,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 672,
+   "output_tokens_details": {
+    "reasoning_tokens": 102
+   },
+   "total_tokens": 841
+  }
+ ]
+}

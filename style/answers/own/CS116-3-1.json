@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, hôm nay chúng ta cùng nhìn cái vấn đề kích thước đầu ra của convolution, tức là phép tích chập, ha. Đầu tiên, mình lấy một cái ảnh kích thước 5 nhân 5, rồi dùng cái kernel 3 nhân 3, stride bằng 1. Nếu mình không thêm padding, thì cái kernel phải nằm hoàn toàn bên trong ảnh mới tính được một vị trí. Ở đây, theo mỗi chiều, nó chỉ có thể đặt ở ba vị trí, nên đầu ra là 3 nhân 3, nhỏ hơn cái ảnh đầu vào. Tức là mỗi lần convolution, cái kích thước không gian có thể bị co lại; làm nhiều lớp liên tiếp thì ảnh hưởng ở vùng biên cũng dễ bị mất dần. Đó là cái vấn đề mà padding giải quyết.\n\nPadding là gì? Nghĩa là sao? Là mình thêm một viền xung quanh dữ liệu đầu vào trước khi áp dụng convolution. Với zero-padding thì cái viền đó được điền bằng số 0. Ví dụ cái ảnh 5 nhân 5, kernel 3 nhân 3, mình thêm một lớp số 0 ở bốn phía, tức là padding bằng 1. Khi đó kích thước vùng đầu vào đã thành 7 nhân 7. Rồi kernel 3 nhân 3, stride 1, thì đầu ra theo mỗi chiều là 7 trừ 3 cộng 1, bằng 5. Như vậy đầu ra lại là 5 nhân 5, bằng kích thước không gian ban đầu. Lưu ý, mình đang nói chiều cao với chiều rộng, chứ không phải số kênh của ảnh nha.\n\nCái công thức để chúng ta kiểm tra là kích thước đầu ra bằng phần nguyên của (kích thước đầu vào cộng 2 lần padding trừ kích thước kernel) chia stride, rồi cộng 1. Với stride bằng 1 và kernel có kích thước lẻ, mình thường chọn padding bằng (kích thước kernel trừ 1) chia 2; kernel 3 thì padding 1, kernel 5 thì padding 2. Tại vì số 0 làm vùng biên có chỗ để kernel đặt vào, chứ không phải là mình thêm thông tin ảnh thật ở bên ngoài. Như vậy thì padding vừa giúp mình điều chỉnh kích thước đầu ra, vừa giữ được cấu trúc kích thước qua các lớp convolution khi chọn padding phù hợp, đúng không?",
+ "words": 380,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1590,
+   "input_tokens_details": {
+    "cache_write_tokens": 132,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 132
+    }
+   },
+   "output_tokens": 108,
+   "output_tokens_details": {
+    "reasoning_tokens": 71
+   },
+   "total_tokens": 1698
+  },
+  {
+   "input_tokens": 2300,
+   "input_tokens_details": {
+    "cache_write_tokens": 710,
+    "cached_tokens": 1587,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 710
+    }
+   },
+   "output_tokens": 878,
+   "output_tokens_details": {
+    "reasoning_tokens": 358
+   },
+   "total_tokens": 3178
+  }
+ ]
+}

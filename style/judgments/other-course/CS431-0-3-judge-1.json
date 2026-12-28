@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer: it uses the lecturer’s conversational “Rồi,” “đúng không,” and “thì” framing, then walks through a repeated contrast with a brief self-correction. A is more neatly structured and formal.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 11193,
+  "input_tokens_details": {
+   "cache_write_tokens": 11190,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 11190
+   }
+  },
+  "output_tokens": 189,
+  "output_tokens_details": {
+   "reasoning_tokens": 125
+  },
+  "total_tokens": 11382
+ }
+}

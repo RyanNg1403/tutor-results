@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer to the lecturer’s habit of walking through a definition with rhetorical prompts (“Nghĩa là sao?”, “đúng không?”), then using fine-grained examples such as car models and explaining why similar classes are harder to distinguish. B is also conversational, but its tidy recap and added point about variation among individuals are less characteristic of the excerpts.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 11277,
+  "input_tokens_details": {
+   "cache_write_tokens": 11274,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 11274
+   }
+  },
+  "output_tokens": 379,
+  "output_tokens_details": {
+   "reasoning_tokens": 289
+  },
+  "total_tokens": 11656
+ }
+}

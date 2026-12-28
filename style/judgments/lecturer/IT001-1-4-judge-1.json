@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s conversational, repetitive style: it uses turns like “thì,” “mình,” and “cái,” and refers directly to what is visible in the table, as the transcripts do. A is more polished and adds several detailed caveats and examples that are less characteristic of the lecturer’s explanations.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 6905,
+  "input_tokens_details": {
+   "cache_write_tokens": 6902,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 6902
+   }
+  },
+  "output_tokens": 227,
+  "output_tokens_details": {
+   "reasoning_tokens": 143
+  },
+  "total_tokens": 7132
+ }
+}

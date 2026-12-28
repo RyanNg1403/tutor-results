@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, đầu tiên chúng ta nhắc lại một cái cách làm quen thuộc: mình chia dữ liệu thành tập train và tập test một lần, dùng train để huấn luyện, rồi đo kết quả trên test. Vấn đề là, tại sao một lần chia đó có thể chưa cho mình cái nhìn đáng tin lắm? Bởi vì dữ liệu nào tình cờ rơi vào test cũng ảnh hưởng đến kết quả. Nếu tập test có nhiều ví dụ dễ, mô hình nhìn có vẻ tốt; còn nếu nó có nhiều ví dụ khó, điểm lại thấp. Mà có khi mô hình không đổi gì cả, chỉ đổi cách chia thôi, kết quả đã khác rồi.\n\nRồi, k-fold cross-validation, hay còn gọi là kiểm định chéo k phần, xử lý chuyện này bằng cách chia dữ liệu thành k phần tương đối bằng nhau. Đầu tiên, mình lấy một phần làm validation, tức là phần dùng để đánh giá trong lượt đó, còn k trừ 1 phần kia dùng để huấn luyện. Sau đó, chúng ta đổi phần validation, làm lại cho đến khi mỗi phần đều được giữ ra đúng một lần. Ví dụ k bằng năm thì mình có năm lượt đánh giá, rồi lấy điểm trung bình của năm lượt đó làm kết quả.\n\nCác bạn để ý nè, trong cách này mỗi ví dụ đều có lúc được dùng để huấn luyện, và có lúc được dùng để đánh giá. Rồi, không phải cả hai việc cùng một lượt nha, mà là qua các lượt khác nhau. Như vậy, kết quả ít phụ thuộc vào một cái lần chia may rủi duy nhất hơn. Mình còn nhìn được điểm giữa các lượt có dao động nhiều không. Nếu điểm trung bình khá nhưng dao động lớn, thì chúng ta biết hiệu năng của mô hình chưa ổn định lắm, chứ không chỉ nhìn một con số rồi kết luận vội.\n\nTuy nhiên, lưu ý là cross-validation không làm cho mọi vấn đề biến mất. Mình vẫn phải chọn k phù hợp, chú ý dữ liệu mất cân bằng thì có thể dùng stratified k-fold để giữ tỷ lệ lớp tương tự trong mỗi phần. Với dữ liệu theo thời gian thì không nên chia ngẫu nhiên tùy tiện, vì có thể vô tình dùng thông tin tương lai để dự đoán quá khứ. Và nếu mình thử thật nhiều mô hình, nhiều cấu hình rồi cứ chọn theo điểm cross-validation tốt nhất, kết quả đó cũng có thể lạc quan quá mức. Tóm lại, k-fold cho mình một đánh giá vững hơn vì nó thử nhiều cách giữ lại dữ liệu và tổng hợp kết quả, nhưng cuối cùng vẫn nên giữ một tập test độc lập để đánh giá sau khi đã chọn xong mô hình, ha.",
+ "words": 471,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1469,
+   "input_tokens_details": {
+    "cache_write_tokens": 128,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 128
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1504
+  },
+  {
+   "input_tokens": 2098,
+   "input_tokens_details": {
+    "cache_write_tokens": 629,
+    "cached_tokens": 1466,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 629
+    }
+   },
+   "output_tokens": 688,
+   "output_tokens_details": {
+    "reasoning_tokens": 115
+   },
+   "total_tokens": 2786
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer: like the lecturer, it walks through a small code example step by step, explains what the pointer notation means, and uses classroom cues such as “cô lấy ví dụ” and “lưu ý nha.” A relies more on a house-and-address analogy and a broad checklist, which are less characteristic of the transcripts.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 14728,
+  "input_tokens_details": {
+   "cache_write_tokens": 14725,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 14725
+   }
+  },
+  "output_tokens": 210,
+  "output_tokens_details": {
+   "reasoning_tokens": 125
+  },
+  "total_tokens": 14938
+ }
+}

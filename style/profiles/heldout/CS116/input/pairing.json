@@ -1,0 +1,1975 @@
+{
+ "96e09e8d-5ee3-4b56-9f71-26b91ccc4740": [
+  {
+   "start": 300,
+   "end": 600,
+   "topic": "Quan hệ giữa trí tuệ nhân tạo, học máy và học sâu",
+   "slide_pages": [
+    {
+     "slide_id": "57f712e1-25c8-4a66-8e1d-9fed6e6028c1",
+     "page": 7
+    },
+    {
+     "slide_id": "57f712e1-25c8-4a66-8e1d-9fed6e6028c1",
+     "page": 8
+    },
+    {
+     "slide_id": "57f712e1-25c8-4a66-8e1d-9fed6e6028c1",
+     "page": 9
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 846,
+   "topic": "Lập trình theo luật và học máy từ dữ liệu",
+   "slide_pages": [
+    {
+     "slide_id": "57f712e1-25c8-4a66-8e1d-9fed6e6028c1",
+     "page": 13
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 846,
+   "topic": "Đặc điểm và hệ sinh thái của Python",
+   "slide_pages": [
+    {
+     "slide_id": "57f712e1-25c8-4a66-8e1d-9fed6e6028c1",
+     "page": 15
+    },
+    {
+     "slide_id": "57f712e1-25c8-4a66-8e1d-9fed6e6028c1",
+     "page": 16
+    },
+    {
+     "slide_id": "57f712e1-25c8-4a66-8e1d-9fed6e6028c1",
+     "page": 17
+    }
+   ]
+  }
+ ],
+ "325ea717-99a5-4cd7-8c9c-5e26331ef954": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Đặc điểm và hệ sinh thái của Python",
+   "slide_pages": [
+    {
+     "slide_id": "57f712e1-25c8-4a66-8e1d-9fed6e6028c1",
+     "page": 15
+    },
+    {
+     "slide_id": "57f712e1-25c8-4a66-8e1d-9fed6e6028c1",
+     "page": 16
+    },
+    {
+     "slide_id": "57f712e1-25c8-4a66-8e1d-9fed6e6028c1",
+     "page": 17
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 406,
+   "topic": "Notebook tương tác để thực hành Python",
+   "slide_pages": [
+    {
+     "slide_id": "57f712e1-25c8-4a66-8e1d-9fed6e6028c1",
+     "page": 18
+    },
+    {
+     "slide_id": "57f712e1-25c8-4a66-8e1d-9fed6e6028c1",
+     "page": 19
+    },
+    {
+     "slide_id": "57f712e1-25c8-4a66-8e1d-9fed6e6028c1",
+     "page": 20
+    }
+   ]
+  }
+ ],
+ "86cc7292-b158-4ef6-ad01-3a847b0a92f3": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Kiểu dữ liệu, biến và ép kiểu",
+   "slide_pages": [
+    {
+     "slide_id": "57f712e1-25c8-4a66-8e1d-9fed6e6028c1",
+     "page": 22
+    },
+    {
+     "slide_id": "57f712e1-25c8-4a66-8e1d-9fed6e6028c1",
+     "page": 23
+    },
+    {
+     "slide_id": "57f712e1-25c8-4a66-8e1d-9fed6e6028c1",
+     "page": 24
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 600,
+   "topic": "List và truy xuất phần tử",
+   "slide_pages": [
+    {
+     "slide_id": "57f712e1-25c8-4a66-8e1d-9fed6e6028c1",
+     "page": 27
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 600,
+   "topic": "Toán tử trên các kiểu dữ liệu cơ bản",
+   "slide_pages": [
+    {
+     "slide_id": "57f712e1-25c8-4a66-8e1d-9fed6e6028c1",
+     "page": 25
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 718,
+   "topic": "List và truy xuất phần tử",
+   "slide_pages": [
+    {
+     "slide_id": "57f712e1-25c8-4a66-8e1d-9fed6e6028c1",
+     "page": 27
+    }
+   ]
+  }
+ ],
+ "5a80cf1f-fee5-4cb2-a46a-b43f23659ddf": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Cấu trúc Tuple",
+   "slide_pages": [
+    {
+     "slide_id": "57f712e1-25c8-4a66-8e1d-9fed6e6028c1",
+     "page": 28
+    }
+   ]
+  },
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Cấu trúc Set",
+   "slide_pages": [
+    {
+     "slide_id": "57f712e1-25c8-4a66-8e1d-9fed6e6028c1",
+     "page": 29
+    }
+   ]
+  },
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Cấu trúc Dictionary",
+   "slide_pages": [
+    {
+     "slide_id": "57f712e1-25c8-4a66-8e1d-9fed6e6028c1",
+     "page": 30
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 538,
+   "topic": "Cấu trúc Dictionary",
+   "slide_pages": [
+    {
+     "slide_id": "57f712e1-25c8-4a66-8e1d-9fed6e6028c1",
+     "page": 30
+    }
+   ]
+  }
+ ],
+ "26e8066b-8172-41d1-adeb-ce7bd2e9a134": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Lớp, đối tượng và thuộc tính",
+   "slide_pages": [
+    {
+     "slide_id": "57f712e1-25c8-4a66-8e1d-9fed6e6028c1",
+     "page": 43
+    },
+    {
+     "slide_id": "57f712e1-25c8-4a66-8e1d-9fed6e6028c1",
+     "page": 44
+    },
+    {
+     "slide_id": "57f712e1-25c8-4a66-8e1d-9fed6e6028c1",
+     "page": 45
+    }
+   ]
+  },
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Bốn tính chất của lập trình hướng đối tượng",
+   "slide_pages": [
+    {
+     "slide_id": "57f712e1-25c8-4a66-8e1d-9fed6e6028c1",
+     "page": 38
+    },
+    {
+     "slide_id": "57f712e1-25c8-4a66-8e1d-9fed6e6028c1",
+     "page": 39
+    },
+    {
+     "slide_id": "57f712e1-25c8-4a66-8e1d-9fed6e6028c1",
+     "page": 40
+    },
+    {
+     "slide_id": "57f712e1-25c8-4a66-8e1d-9fed6e6028c1",
+     "page": 41
+    },
+    {
+     "slide_id": "57f712e1-25c8-4a66-8e1d-9fed6e6028c1",
+     "page": 42
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 600,
+   "topic": "Khởi tạo instance và gọi phương thức",
+   "slide_pages": [
+    {
+     "slide_id": "57f712e1-25c8-4a66-8e1d-9fed6e6028c1",
+     "page": 46
+    },
+    {
+     "slide_id": "57f712e1-25c8-4a66-8e1d-9fed6e6028c1",
+     "page": 47
+    },
+    {
+     "slide_id": "57f712e1-25c8-4a66-8e1d-9fed6e6028c1",
+     "page": 48
+    },
+    {
+     "slide_id": "57f712e1-25c8-4a66-8e1d-9fed6e6028c1",
+     "page": 49
+    },
+    {
+     "slide_id": "57f712e1-25c8-4a66-8e1d-9fed6e6028c1",
+     "page": 50
+    },
+    {
+     "slide_id": "57f712e1-25c8-4a66-8e1d-9fed6e6028c1",
+     "page": 51
+    }
+   ]
+  }
+ ],
+ "9bee6984-a723-4290-a425-5593088fd732": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Mảng NumPy, kiểu dữ liệu và shape",
+   "slide_pages": [
+    {
+     "slide_id": "09fdccff-e151-4d7d-ba68-f42334eee418",
+     "page": 3
+    }
+   ]
+  },
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Chuyển vị, reshape và broadcasting",
+   "slide_pages": [
+    {
+     "slide_id": "09fdccff-e151-4d7d-ba68-f42334eee418",
+     "page": 3
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 600,
+   "topic": "Mảng NumPy, kiểu dữ liệu và shape",
+   "slide_pages": [
+    {
+     "slide_id": "09fdccff-e151-4d7d-ba68-f42334eee418",
+     "page": 3
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 900,
+   "topic": "Ghép và tách array",
+   "slide_pages": [
+    {
+     "slide_id": "09fdccff-e151-4d7d-ba68-f42334eee418",
+     "page": 3
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 1180,
+   "topic": "Đánh chỉ mục, slicing và lọc mảng",
+   "slide_pages": [
+    {
+     "slide_id": "09fdccff-e151-4d7d-ba68-f42334eee418",
+     "page": 3
+    }
+   ]
+  }
+ ],
+ "979ef12c-ace7-4f36-ba02-53903c08999a": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Mảng NumPy, kiểu dữ liệu và shape",
+   "slide_pages": [
+    {
+     "slide_id": "09fdccff-e151-4d7d-ba68-f42334eee418",
+     "page": 3
+    }
+   ]
+  },
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Phép toán và tính toán vector hóa",
+   "slide_pages": [
+    {
+     "slide_id": "09fdccff-e151-4d7d-ba68-f42334eee418",
+     "page": 3
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 530,
+   "topic": "Ghép và tách array",
+   "slide_pages": [
+    {
+     "slide_id": "09fdccff-e151-4d7d-ba68-f42334eee418",
+     "page": 3
+    }
+   ]
+  }
+ ],
+ "407fd8c8-26eb-456f-82b1-91410eb5920f": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Đánh chỉ mục, slicing và lọc mảng",
+   "slide_pages": [
+    {
+     "slide_id": "09fdccff-e151-4d7d-ba68-f42334eee418",
+     "page": 3
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 600,
+   "topic": "Phép toán và tính toán vector hóa",
+   "slide_pages": [
+    {
+     "slide_id": "09fdccff-e151-4d7d-ba68-f42334eee418",
+     "page": 3
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 600,
+   "topic": "Chuyển vị, reshape và broadcasting",
+   "slide_pages": [
+    {
+     "slide_id": "09fdccff-e151-4d7d-ba68-f42334eee418",
+     "page": 3
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 900,
+   "topic": "Chuyển vị, reshape và broadcasting",
+   "slide_pages": [
+    {
+     "slide_id": "09fdccff-e151-4d7d-ba68-f42334eee418",
+     "page": 3
+    }
+   ]
+  },
+  {
+   "start": 900,
+   "end": 1110,
+   "topic": "Chuyển vị, reshape và broadcasting",
+   "slide_pages": [
+    {
+     "slide_id": "09fdccff-e151-4d7d-ba68-f42334eee418",
+     "page": 3
+    }
+   ]
+  }
+ ],
+ "b5de6d9c-c2be-4d3a-ae04-fedc65befd20": [
+  {
+   "start": 0,
+   "end": 213,
+   "topic": "Vẽ biểu đồ đường, điểm và cột bằng Matplotlib",
+   "slide_pages": [
+    {
+     "slide_id": "09fdccff-e151-4d7d-ba68-f42334eee418",
+     "page": 5
+    }
+   ]
+  }
+ ],
+ "4ed20eeb-6496-4745-9013-8e873842ecf4": [
+  {
+   "start": 0,
+   "end": 457,
+   "topic": "Vẽ biểu đồ đường, điểm và cột bằng Matplotlib",
+   "slide_pages": [
+    {
+     "slide_id": "09fdccff-e151-4d7d-ba68-f42334eee418",
+     "page": 5
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 457,
+   "topic": "So sánh biểu đồ bằng subplot",
+   "slide_pages": [
+    {
+     "slide_id": "09fdccff-e151-4d7d-ba68-f42334eee418",
+     "page": 5
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 457,
+   "topic": "Đọc và hiển thị ảnh",
+   "slide_pages": [
+    {
+     "slide_id": "09fdccff-e151-4d7d-ba68-f42334eee418",
+     "page": 5
+    }
+   ]
+  }
+ ],
+ "b18634ae-4975-4478-a1e4-e1da070944d0": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "DataFrame và nạp dữ liệu CSV",
+   "slide_pages": [
+    {
+     "slide_id": "09fdccff-e151-4d7d-ba68-f42334eee418",
+     "page": 8
+    },
+    {
+     "slide_id": "09fdccff-e151-4d7d-ba68-f42334eee418",
+     "page": 9
+    },
+    {
+     "slide_id": "09fdccff-e151-4d7d-ba68-f42334eee418",
+     "page": 10
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 600,
+   "topic": "Gom nhóm và tổng hợp với pivot",
+   "slide_pages": [
+    {
+     "slide_id": "09fdccff-e151-4d7d-ba68-f42334eee418",
+     "page": 11
+    },
+    {
+     "slide_id": "09fdccff-e151-4d7d-ba68-f42334eee418",
+     "page": 12
+    },
+    {
+     "slide_id": "09fdccff-e151-4d7d-ba68-f42334eee418",
+     "page": 13
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 600,
+   "topic": "Nối bảng và xử lý giá trị thiếu",
+   "slide_pages": [
+    {
+     "slide_id": "09fdccff-e151-4d7d-ba68-f42334eee418",
+     "page": 14
+    },
+    {
+     "slide_id": "09fdccff-e151-4d7d-ba68-f42334eee418",
+     "page": 15
+    },
+    {
+     "slide_id": "09fdccff-e151-4d7d-ba68-f42334eee418",
+     "page": 16
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 600,
+   "topic": "Lọc hàng và chọn cột trong DataFrame",
+   "slide_pages": [
+    {
+     "slide_id": "09fdccff-e151-4d7d-ba68-f42334eee418",
+     "page": 17
+    },
+    {
+     "slide_id": "09fdccff-e151-4d7d-ba68-f42334eee418",
+     "page": 18
+    },
+    {
+     "slide_id": "09fdccff-e151-4d7d-ba68-f42334eee418",
+     "page": 19
+    },
+    {
+     "slide_id": "09fdccff-e151-4d7d-ba68-f42334eee418",
+     "page": 20
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 804,
+   "topic": "Tạo cột mới từ các trường dữ liệu",
+   "slide_pages": [
+    {
+     "slide_id": "09fdccff-e151-4d7d-ba68-f42334eee418",
+     "page": 21
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 804,
+   "topic": "Vẽ biểu đồ cơ bản từ DataFrame",
+   "slide_pages": [
+    {
+     "slide_id": "09fdccff-e151-4d7d-ba68-f42334eee418",
+     "page": 22
+    }
+   ]
+  }
+ ],
+ "25d01eef-343e-4e1a-9e37-1389d663ee84": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "DataFrame và nạp dữ liệu CSV",
+   "slide_pages": [
+    {
+     "slide_id": "09fdccff-e151-4d7d-ba68-f42334eee418",
+     "page": 8
+    },
+    {
+     "slide_id": "09fdccff-e151-4d7d-ba68-f42334eee418",
+     "page": 9
+    },
+    {
+     "slide_id": "09fdccff-e151-4d7d-ba68-f42334eee418",
+     "page": 10
+    }
+   ]
+  },
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Quản lý index và tên cột trong DataFrame",
+   "slide_pages": []
+  },
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Chuyển dữ liệu cột thành hàng với melt",
+   "slide_pages": []
+  },
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Nối bảng và xử lý giá trị thiếu",
+   "slide_pages": [
+    {
+     "slide_id": "09fdccff-e151-4d7d-ba68-f42334eee418",
+     "page": 14
+    },
+    {
+     "slide_id": "09fdccff-e151-4d7d-ba68-f42334eee418",
+     "page": 15
+    },
+    {
+     "slide_id": "09fdccff-e151-4d7d-ba68-f42334eee418",
+     "page": 16
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 549,
+   "topic": "Loại bỏ dòng trùng lặp và dòng thiếu",
+   "slide_pages": []
+  },
+  {
+   "start": 300,
+   "end": 549,
+   "topic": "Lọc hàng và chọn cột trong DataFrame",
+   "slide_pages": [
+    {
+     "slide_id": "09fdccff-e151-4d7d-ba68-f42334eee418",
+     "page": 17
+    },
+    {
+     "slide_id": "09fdccff-e151-4d7d-ba68-f42334eee418",
+     "page": 18
+    },
+    {
+     "slide_id": "09fdccff-e151-4d7d-ba68-f42334eee418",
+     "page": 19
+    },
+    {
+     "slide_id": "09fdccff-e151-4d7d-ba68-f42334eee418",
+     "page": 20
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 549,
+   "topic": "Tạo cột mới từ các trường dữ liệu",
+   "slide_pages": [
+    {
+     "slide_id": "09fdccff-e151-4d7d-ba68-f42334eee418",
+     "page": 21
+    }
+   ]
+  }
+ ],
+ "536a36f4-4710-48f8-bde4-a400b392f6b8": [
+  {
+   "start": 0,
+   "end": 382,
+   "topic": "Khái niệm và vai trò của Machine Learning Pipeline",
+   "slide_pages": [
+    {
+     "slide_id": "ab392882-dc9d-4113-90e5-486c0c28372c",
+     "page": 3
+    },
+    {
+     "slide_id": "ab392882-dc9d-4113-90e5-486c0c28372c",
+     "page": 4
+    }
+   ]
+  }
+ ],
+ "33d5a5a9-9465-4ce2-aedc-c25ef737d661": [
+  {
+   "start": 0,
+   "end": 600,
+   "topic": "Kiểm định dữ liệu và tiền xử lý trong Pipeline",
+   "slide_pages": [
+    {
+     "slide_id": "ab392882-dc9d-4113-90e5-486c0c28372c",
+     "page": 6
+    },
+    {
+     "slide_id": "ab392882-dc9d-4113-90e5-486c0c28372c",
+     "page": 7
+    },
+    {
+     "slide_id": "ab392882-dc9d-4113-90e5-486c0c28372c",
+     "page": 8
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 900,
+   "topic": "Huấn luyện, đánh giá và kiểm định mô hình",
+   "slide_pages": [
+    {
+     "slide_id": "ab392882-dc9d-4113-90e5-486c0c28372c",
+     "page": 9
+    },
+    {
+     "slide_id": "ab392882-dc9d-4113-90e5-486c0c28372c",
+     "page": 10
+    },
+    {
+     "slide_id": "ab392882-dc9d-4113-90e5-486c0c28372c",
+     "page": 11
+    }
+   ]
+  },
+  {
+   "start": 900,
+   "end": 936,
+   "topic": "Triển khai và phản hồi mô hình",
+   "slide_pages": [
+    {
+     "slide_id": "ab392882-dc9d-4113-90e5-486c0c28372c",
+     "page": 12
+    },
+    {
+     "slide_id": "ab392882-dc9d-4113-90e5-486c0c28372c",
+     "page": 13
+    }
+   ]
+  }
+ ],
+ "d452c415-d1e1-4c0b-886d-fa6ce083d090": [
+  {
+   "start": 0,
+   "end": 600,
+   "topic": "Mục tiêu và kết quả của EDA",
+   "slide_pages": [
+    {
+     "slide_id": "ab392882-dc9d-4113-90e5-486c0c28372c",
+     "page": 15
+    },
+    {
+     "slide_id": "ab392882-dc9d-4113-90e5-486c0c28372c",
+     "page": 16
+    },
+    {
+     "slide_id": "ab392882-dc9d-4113-90e5-486c0c28372c",
+     "page": 17
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 859,
+   "topic": "Phân tích đơn biến và phân bố dữ liệu",
+   "slide_pages": [
+    {
+     "slide_id": "ab392882-dc9d-4113-90e5-486c0c28372c",
+     "page": 19
+    },
+    {
+     "slide_id": "ab392882-dc9d-4113-90e5-486c0c28372c",
+     "page": 20
+    },
+    {
+     "slide_id": "ab392882-dc9d-4113-90e5-486c0c28372c",
+     "page": 21
+    },
+    {
+     "slide_id": "ab392882-dc9d-4113-90e5-486c0c28372c",
+     "page": 22
+    },
+    {
+     "slide_id": "ab392882-dc9d-4113-90e5-486c0c28372c",
+     "page": 23
+    }
+   ]
+  }
+ ],
+ "fc2c55b8-04b4-4e77-9b1f-d1b71374a3be": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Phân tích đơn biến và phân bố dữ liệu",
+   "slide_pages": [
+    {
+     "slide_id": "ab392882-dc9d-4113-90e5-486c0c28372c",
+     "page": 19
+    },
+    {
+     "slide_id": "ab392882-dc9d-4113-90e5-486c0c28372c",
+     "page": 20
+    },
+    {
+     "slide_id": "ab392882-dc9d-4113-90e5-486c0c28372c",
+     "page": 21
+    },
+    {
+     "slide_id": "ab392882-dc9d-4113-90e5-486c0c28372c",
+     "page": 22
+    },
+    {
+     "slide_id": "ab392882-dc9d-4113-90e5-486c0c28372c",
+     "page": 23
+    }
+   ]
+  },
+  {
+   "start": 0,
+   "end": 600,
+   "topic": "Phân tích hai biến và đa biến",
+   "slide_pages": [
+    {
+     "slide_id": "ab392882-dc9d-4113-90e5-486c0c28372c",
+     "page": 24
+    },
+    {
+     "slide_id": "ab392882-dc9d-4113-90e5-486c0c28372c",
+     "page": 25
+    },
+    {
+     "slide_id": "ab392882-dc9d-4113-90e5-486c0c28372c",
+     "page": 26
+    },
+    {
+     "slide_id": "ab392882-dc9d-4113-90e5-486c0c28372c",
+     "page": 27
+    },
+    {
+     "slide_id": "ab392882-dc9d-4113-90e5-486c0c28372c",
+     "page": 28
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 834,
+   "topic": "Nhận diện dữ liệu thiếu và ngoại lệ bằng EDA",
+   "slide_pages": [
+    {
+     "slide_id": "7878baa4-15d2-40ed-950d-4bc021f8c0d3",
+     "page": 4
+    },
+    {
+     "slide_id": "ab392882-dc9d-4113-90e5-486c0c28372c",
+     "page": 29
+    },
+    {
+     "slide_id": "ab392882-dc9d-4113-90e5-486c0c28372c",
+     "page": 30
+    }
+   ]
+  }
+ ],
+ "95557229-81e8-4514-8c67-90621e3e5906": [
+  {
+   "start": 0,
+   "end": 880,
+   "topic": "Phát hiện và xử lý dữ liệu bị thiếu",
+   "slide_pages": [
+    {
+     "slide_id": "7878baa4-15d2-40ed-950d-4bc021f8c0d3",
+     "page": 4
+    },
+    {
+     "slide_id": "7878baa4-15d2-40ed-950d-4bc021f8c0d3",
+     "page": 5
+    },
+    {
+     "slide_id": "7878baa4-15d2-40ed-950d-4bc021f8c0d3",
+     "page": 6
+    }
+   ]
+  }
+ ],
+ "b5433989-e79a-4e56-8eda-9c5fb03a2629": [
+  {
+   "start": 0,
+   "end": 492,
+   "topic": "Phát hiện và xử lý giá trị ngoại lệ",
+   "slide_pages": [
+    {
+     "slide_id": "7878baa4-15d2-40ed-950d-4bc021f8c0d3",
+     "page": 8
+    },
+    {
+     "slide_id": "7878baa4-15d2-40ed-950d-4bc021f8c0d3",
+     "page": 9
+    },
+    {
+     "slide_id": "7878baa4-15d2-40ed-950d-4bc021f8c0d3",
+     "page": 10
+    },
+    {
+     "slide_id": "ab392882-dc9d-4113-90e5-486c0c28372c",
+     "page": 30
+    }
+   ]
+  }
+ ],
+ "85d45ba7-3d7f-4384-afe0-493770f5fe0c": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Tạo đặc trưng bằng phép toán",
+   "slide_pages": [
+    {
+     "slide_id": "7878baa4-15d2-40ed-950d-4bc021f8c0d3",
+     "page": 14
+    }
+   ]
+  },
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Tạo đặc trưng từ tần suất xuất hiện",
+   "slide_pages": [
+    {
+     "slide_id": "7878baa4-15d2-40ed-950d-4bc021f8c0d3",
+     "page": 15
+    }
+   ]
+  },
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Tổng hợp đặc trưng từ nhiều cột",
+   "slide_pages": [
+    {
+     "slide_id": "7878baa4-15d2-40ed-950d-4bc021f8c0d3",
+     "page": 16
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 600,
+   "topic": "Phân rã và kết hợp đặc trưng",
+   "slide_pages": [
+    {
+     "slide_id": "7878baa4-15d2-40ed-950d-4bc021f8c0d3",
+     "page": 17
+    },
+    {
+     "slide_id": "7878baa4-15d2-40ed-950d-4bc021f8c0d3",
+     "page": 18
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 600,
+   "topic": "Tổng hợp đặc trưng theo nhóm",
+   "slide_pages": [
+    {
+     "slide_id": "7878baa4-15d2-40ed-950d-4bc021f8c0d3",
+     "page": 19
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 773,
+   "topic": "Tạo đặc trưng từ nhãn cụm",
+   "slide_pages": [
+    {
+     "slide_id": "7878baa4-15d2-40ed-950d-4bc021f8c0d3",
+     "page": 20
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 773,
+   "topic": "Tạo đặc trưng bằng PCA",
+   "slide_pages": [
+    {
+     "slide_id": "7878baa4-15d2-40ed-950d-4bc021f8c0d3",
+     "page": 21
+    }
+   ]
+  }
+ ],
+ "78fb8656-b134-4e0d-b1f0-c4727434b86d": [
+  {
+   "start": 300,
+   "end": 657,
+   "topic": "Phân rã và kết hợp đặc trưng",
+   "slide_pages": [
+    {
+     "slide_id": "7878baa4-15d2-40ed-950d-4bc021f8c0d3",
+     "page": 17
+    },
+    {
+     "slide_id": "7878baa4-15d2-40ed-950d-4bc021f8c0d3",
+     "page": 18
+    }
+   ]
+  }
+ ],
+ "9bc8ab98-6b87-4b2b-a74a-ba0625d6f6ab": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Tổng hợp đặc trưng theo nhóm",
+   "slide_pages": [
+    {
+     "slide_id": "7878baa4-15d2-40ed-950d-4bc021f8c0d3",
+     "page": 19
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 661,
+   "topic": "Tạo đặc trưng từ nhãn cụm",
+   "slide_pages": [
+    {
+     "slide_id": "7878baa4-15d2-40ed-950d-4bc021f8c0d3",
+     "page": 20
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 661,
+   "topic": "Tạo đặc trưng bằng PCA",
+   "slide_pages": [
+    {
+     "slide_id": "7878baa4-15d2-40ed-950d-4bc021f8c0d3",
+     "page": 21
+    }
+   ]
+  }
+ ],
+ "e5d281ff-0775-4881-aed6-7cc0cd9fdc33": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Mục tiêu đánh giá mô hình máy học",
+   "slide_pages": [
+    {
+     "slide_id": "98c6f6e1-167e-4be4-bfc2-49da6b24d17f",
+     "page": 3
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 741,
+   "topic": "Phân biệt bài toán hồi quy và phân lớp",
+   "slide_pages": [
+    {
+     "slide_id": "98c6f6e1-167e-4be4-bfc2-49da6b24d17f",
+     "page": 4
+    },
+    {
+     "slide_id": "98c6f6e1-167e-4be4-bfc2-49da6b24d17f",
+     "page": 5
+    },
+    {
+     "slide_id": "98c6f6e1-167e-4be4-bfc2-49da6b24d17f",
+     "page": 6
+    }
+   ]
+  }
+ ],
+ "c721132e-df7a-4c4e-a941-d4e55155661f": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Hàm lỗi và độ đo đánh giá trong hồi quy",
+   "slide_pages": [
+    {
+     "slide_id": "98c6f6e1-167e-4be4-bfc2-49da6b24d17f",
+     "page": 8
+    },
+    {
+     "slide_id": "98c6f6e1-167e-4be4-bfc2-49da6b24d17f",
+     "page": 9
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 487,
+   "topic": "MAE, MSE, RMSE, RAE và RSE",
+   "slide_pages": [
+    {
+     "slide_id": "98c6f6e1-167e-4be4-bfc2-49da6b24d17f",
+     "page": 9
+    },
+    {
+     "slide_id": "98c6f6e1-167e-4be4-bfc2-49da6b24d17f",
+     "page": 10
+    }
+   ]
+  }
+ ],
+ "97655d0a-a66f-4e37-affa-a35b4ca2d048": [
+  {
+   "start": 0,
+   "end": 539,
+   "topic": "Log loss cho bài toán phân lớp",
+   "slide_pages": [
+    {
+     "slide_id": "98c6f6e1-167e-4be4-bfc2-49da6b24d17f",
+     "page": 12
+    },
+    {
+     "slide_id": "98c6f6e1-167e-4be4-bfc2-49da6b24d17f",
+     "page": 13
+    }
+   ]
+  }
+ ],
+ "c22b6a9a-8c90-42f9-8ef3-3fc82e88a11c": [
+  {
+   "start": 0,
+   "end": 600,
+   "topic": "Học không giám sát và phân bố dữ liệu",
+   "slide_pages": [
+    {
+     "slide_id": "34a8b74a-8006-4f3d-a40a-b6299be8b445",
+     "page": 3
+    },
+    {
+     "slide_id": "34a8b74a-8006-4f3d-a40a-b6299be8b445",
+     "page": 4
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 759,
+   "topic": "Gom cụm và biểu diễn đặc trưng theo nhóm",
+   "slide_pages": [
+    {
+     "slide_id": "34a8b74a-8006-4f3d-a40a-b6299be8b445",
+     "page": 5
+    },
+    {
+     "slide_id": "34a8b74a-8006-4f3d-a40a-b6299be8b445",
+     "page": 6
+    },
+    {
+     "slide_id": "34a8b74a-8006-4f3d-a40a-b6299be8b445",
+     "page": 7
+    },
+    {
+     "slide_id": "34a8b74a-8006-4f3d-a40a-b6299be8b445",
+     "page": 8
+    }
+   ]
+  }
+ ],
+ "ef1dc424-1415-4e13-9b4a-4076244cbb3b": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Gom cụm và biểu diễn đặc trưng theo nhóm",
+   "slide_pages": [
+    {
+     "slide_id": "34a8b74a-8006-4f3d-a40a-b6299be8b445",
+     "page": 5
+    },
+    {
+     "slide_id": "34a8b74a-8006-4f3d-a40a-b6299be8b445",
+     "page": 6
+    },
+    {
+     "slide_id": "34a8b74a-8006-4f3d-a40a-b6299be8b445",
+     "page": 7
+    },
+    {
+     "slide_id": "34a8b74a-8006-4f3d-a40a-b6299be8b445",
+     "page": 8
+    }
+   ]
+  },
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Chọn K-Means hay DBSCAN theo cấu trúc dữ liệu",
+   "slide_pages": [
+    {
+     "slide_id": "34a8b74a-8006-4f3d-a40a-b6299be8b445",
+     "page": 10
+    },
+    {
+     "slide_id": "34a8b74a-8006-4f3d-a40a-b6299be8b445",
+     "page": 11
+    },
+    {
+     "slide_id": "34a8b74a-8006-4f3d-a40a-b6299be8b445",
+     "page": 12
+    },
+    {
+     "slide_id": "34a8b74a-8006-4f3d-a40a-b6299be8b445",
+     "page": 13
+    }
+   ]
+  },
+  {
+   "start": 0,
+   "end": 723,
+   "topic": "K-Means: gán điểm theo tâm cụm",
+   "slide_pages": [
+    {
+     "slide_id": "34a8b74a-8006-4f3d-a40a-b6299be8b445",
+     "page": 9
+    },
+    {
+     "slide_id": "34a8b74a-8006-4f3d-a40a-b6299be8b445",
+     "page": 10
+    }
+   ]
+  }
+ ],
+ "ccebeb7c-04d4-4ee6-a291-b32d274af4d3": [
+  {
+   "start": 0,
+   "end": 711,
+   "topic": "DBSCAN: phân cụm theo mật độ",
+   "slide_pages": [
+    {
+     "slide_id": "34a8b74a-8006-4f3d-a40a-b6299be8b445",
+     "page": 11
+    },
+    {
+     "slide_id": "34a8b74a-8006-4f3d-a40a-b6299be8b445",
+     "page": 12
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 711,
+   "topic": "Chọn K-Means hay DBSCAN theo cấu trúc dữ liệu",
+   "slide_pages": [
+    {
+     "slide_id": "34a8b74a-8006-4f3d-a40a-b6299be8b445",
+     "page": 10
+    },
+    {
+     "slide_id": "34a8b74a-8006-4f3d-a40a-b6299be8b445",
+     "page": 11
+    },
+    {
+     "slide_id": "34a8b74a-8006-4f3d-a40a-b6299be8b445",
+     "page": 12
+    },
+    {
+     "slide_id": "34a8b74a-8006-4f3d-a40a-b6299be8b445",
+     "page": 13
+    }
+   ]
+  }
+ ],
+ "d48dbb26-0736-46ac-be7e-18971edc4327": [
+  {
+   "start": 0,
+   "end": 600,
+   "topic": "Mục tiêu giảm chiều và đánh đổi thông tin",
+   "slide_pages": [
+    {
+     "slide_id": "34a8b74a-8006-4f3d-a40a-b6299be8b445",
+     "page": 15
+    },
+    {
+     "slide_id": "34a8b74a-8006-4f3d-a40a-b6299be8b445",
+     "page": 16
+    },
+    {
+     "slide_id": "34a8b74a-8006-4f3d-a40a-b6299be8b445",
+     "page": 17
+    },
+    {
+     "slide_id": "34a8b74a-8006-4f3d-a40a-b6299be8b445",
+     "page": 18
+    },
+    {
+     "slide_id": "34a8b74a-8006-4f3d-a40a-b6299be8b445",
+     "page": 19
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 996,
+   "topic": "PCA: chọn thành phần theo phương sai và chiếu dữ liệu",
+   "slide_pages": [
+    {
+     "slide_id": "34a8b74a-8006-4f3d-a40a-b6299be8b445",
+     "page": 17
+    },
+    {
+     "slide_id": "34a8b74a-8006-4f3d-a40a-b6299be8b445",
+     "page": 18
+    },
+    {
+     "slide_id": "34a8b74a-8006-4f3d-a40a-b6299be8b445",
+     "page": 19
+    },
+    {
+     "slide_id": "34a8b74a-8006-4f3d-a40a-b6299be8b445",
+     "page": 20
+    }
+   ]
+  }
+ ],
+ "bf55fc81-062a-4e51-98d0-ce4997d05e6e": [
+  {
+   "start": 0,
+   "end": 429,
+   "topic": "PCA: chọn thành phần theo phương sai và chiếu dữ liệu",
+   "slide_pages": [
+    {
+     "slide_id": "34a8b74a-8006-4f3d-a40a-b6299be8b445",
+     "page": 17
+    },
+    {
+     "slide_id": "34a8b74a-8006-4f3d-a40a-b6299be8b445",
+     "page": 18
+    },
+    {
+     "slide_id": "34a8b74a-8006-4f3d-a40a-b6299be8b445",
+     "page": 19
+    },
+    {
+     "slide_id": "34a8b74a-8006-4f3d-a40a-b6299be8b445",
+     "page": 20
+    }
+   ]
+  },
+  {
+   "start": 0,
+   "end": 429,
+   "topic": "t-SNE và so sánh với PCA",
+   "slide_pages": [
+    {
+     "slide_id": "34a8b74a-8006-4f3d-a40a-b6299be8b445",
+     "page": 21
+    },
+    {
+     "slide_id": "34a8b74a-8006-4f3d-a40a-b6299be8b445",
+     "page": 22
+    }
+   ]
+  }
+ ],
+ "ef76630a-d279-4080-8178-c6a0b0e6b905": [
+  {
+   "start": 0,
+   "end": 259,
+   "topic": "Dữ liệu gán nhãn và phân biệt hồi quy với phân lớp",
+   "slide_pages": [
+    {
+     "slide_id": "62fb8a2a-0239-4caa-adc0-7f0aec108d0e",
+     "page": 3
+    }
+   ]
+  }
+ ],
+ "6114fe47-ddaf-401c-9251-badfe1226920": [
+  {
+   "start": 0,
+   "end": 725,
+   "topic": "Lasso, Ridge và Elastic Net",
+   "slide_pages": [
+    {
+     "slide_id": "62fb8a2a-0239-4caa-adc0-7f0aec108d0e",
+     "page": 15
+    },
+    {
+     "slide_id": "62fb8a2a-0239-4caa-adc0-7f0aec108d0e",
+     "page": 16
+    },
+    {
+     "slide_id": "62fb8a2a-0239-4caa-adc0-7f0aec108d0e",
+     "page": 17
+    }
+   ]
+  }
+ ],
+ "f50a47db-8d5d-48c9-9b4a-a38d41127ada": [
+  {
+   "start": 0,
+   "end": 742,
+   "topic": "Huấn luyện và đánh giá LinearRegression bằng scikit-learn",
+   "slide_pages": [
+    {
+     "slide_id": "62fb8a2a-0239-4caa-adc0-7f0aec108d0e",
+     "page": 6
+    }
+   ]
+  }
+ ],
+ "05ae4b24-3663-4621-86c3-719ce438d7b3": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Huấn luyện và đánh giá LinearRegression bằng scikit-learn",
+   "slide_pages": [
+    {
+     "slide_id": "62fb8a2a-0239-4caa-adc0-7f0aec108d0e",
+     "page": 6
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 607,
+   "topic": "Cài đặt hồi quy phi tuyến bằng đặc trưng bậc hai",
+   "slide_pages": [
+    {
+     "slide_id": "62fb8a2a-0239-4caa-adc0-7f0aec108d0e",
+     "page": 19
+    }
+   ]
+  }
+ ],
+ "c5046f3b-ce1d-49fb-8c0c-113d1971e31a": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "KNN Classifier",
+   "slide_pages": [
+    {
+     "slide_id": "75765458-39fe-4933-b118-0de43ab879f4",
+     "page": 7
+    }
+   ]
+  },
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "MLP Classifier và đặc trưng trung gian",
+   "slide_pages": [
+    {
+     "slide_id": "75765458-39fe-4933-b118-0de43ab879f4",
+     "page": 8
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 905,
+   "topic": "Cây quyết định và Information Gain",
+   "slide_pages": [
+    {
+     "slide_id": "75765458-39fe-4933-b118-0de43ab879f4",
+     "page": 9
+    },
+    {
+     "slide_id": "75765458-39fe-4933-b118-0de43ab879f4",
+     "page": 10
+    },
+    {
+     "slide_id": "75765458-39fe-4933-b118-0de43ab879f4",
+     "page": 11
+    },
+    {
+     "slide_id": "75765458-39fe-4933-b118-0de43ab879f4",
+     "page": 12
+    }
+   ]
+  }
+ ],
+ "8233745b-ac8c-4995-8407-adf2642a09b8": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Tạo đặc trưng bậc hai cho Logistic Regression phi tuyến",
+   "slide_pages": [
+    {
+     "slide_id": "75765458-39fe-4933-b118-0de43ab879f4",
+     "page": 5
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 677,
+   "topic": "MLP Classifier và đặc trưng trung gian",
+   "slide_pages": [
+    {
+     "slide_id": "75765458-39fe-4933-b118-0de43ab879f4",
+     "page": 8
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 677,
+   "topic": "Huấn luyện MLPClassifier trên dữ liệu phi tuyến",
+   "slide_pages": [
+    {
+     "slide_id": "75765458-39fe-4933-b118-0de43ab879f4",
+     "page": 8
+    }
+   ]
+  }
+ ],
+ "7c60d334-f812-4071-87f8-ea2d280b054a": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Ưu điểm, giới hạn và overfitting của Decision Tree",
+   "slide_pages": [
+    {
+     "slide_id": "75765458-39fe-4933-b118-0de43ab879f4",
+     "page": 13
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 691,
+   "topic": "Random Forest và các mô hình phân lớp khác",
+   "slide_pages": [
+    {
+     "slide_id": "75765458-39fe-4933-b118-0de43ab879f4",
+     "page": 15
+    }
+   ]
+  }
+ ],
+ "dcd740aa-5059-4946-a369-03d6b7cc2dc6": [
+  {
+   "start": 0,
+   "end": 823,
+   "topic": "Cài đặt Logistic Regression cho dữ liệu phân tách tuyến tính",
+   "slide_pages": [
+    {
+     "slide_id": "75765458-39fe-4933-b118-0de43ab879f4",
+     "page": 4
+    },
+    {
+     "slide_id": "75765458-39fe-4933-b118-0de43ab879f4",
+     "page": 5
+    }
+   ]
+  }
+ ],
+ "fdc92c84-ba89-4f52-a12c-e7f307981e3d": [
+  {
+   "start": 0,
+   "end": 781,
+   "topic": "Cài đặt và đánh giá DecisionTreeClassifier",
+   "slide_pages": [
+    {
+     "slide_id": "75765458-39fe-4933-b118-0de43ab879f4",
+     "page": 9
+    },
+    {
+     "slide_id": "75765458-39fe-4933-b118-0de43ab879f4",
+     "page": 10
+    },
+    {
+     "slide_id": "75765458-39fe-4933-b118-0de43ab879f4",
+     "page": 11
+    },
+    {
+     "slide_id": "75765458-39fe-4933-b118-0de43ab879f4",
+     "page": 12
+    },
+    {
+     "slide_id": "75765458-39fe-4933-b118-0de43ab879f4",
+     "page": 13
+    },
+    {
+     "slide_id": "75765458-39fe-4933-b118-0de43ab879f4",
+     "page": 14
+    }
+   ]
+  }
+ ],
+ "6b0bb83b-5c32-4f59-90f3-63efc04c8cab": [
+  {
+   "start": 0,
+   "end": 600,
+   "topic": "Tham số mô hình và siêu tham số",
+   "slide_pages": [
+    {
+     "slide_id": "72f27ffe-2912-4361-9725-2450a53f3774",
+     "page": 4
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 664,
+   "topic": "Mục tiêu tinh chỉnh siêu tham số",
+   "slide_pages": [
+    {
+     "slide_id": "72f27ffe-2912-4361-9725-2450a53f3774",
+     "page": 5
+    }
+   ]
+  }
+ ],
+ "5fda5124-4d7b-4d8a-a119-fbcf03c2048b": [
+  {
+   "start": 0,
+   "end": 600,
+   "topic": "Ensemble Learning và tính tổng quát hóa",
+   "slide_pages": [
+    {
+     "slide_id": "bf8ccc37-1c39-42af-bf8b-f26877876d28",
+     "page": 4
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 600,
+   "topic": "Giảm variance và hạn chế overfitting",
+   "slide_pages": [
+    {
+     "slide_id": "bf8ccc37-1c39-42af-bf8b-f26877876d28",
+     "page": 5
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 762,
+   "topic": "Kết hợp mô hình yếu để giảm bias",
+   "slide_pages": [
+    {
+     "slide_id": "bf8ccc37-1c39-42af-bf8b-f26877876d28",
+     "page": 6
+    }
+   ]
+  }
+ ],
+ "99be0b3c-8ecc-45c1-bac0-d30ffa119323": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Voting cho bài toán phân lớp",
+   "slide_pages": [
+    {
+     "slide_id": "bf8ccc37-1c39-42af-bf8b-f26877876d28",
+     "page": 8
+    }
+   ]
+  },
+  {
+   "start": 0,
+   "end": 534,
+   "topic": "Averaging và Weighted Averaging",
+   "slide_pages": [
+    {
+     "slide_id": "bf8ccc37-1c39-42af-bf8b-f26877876d28",
+     "page": 9
+    },
+    {
+     "slide_id": "bf8ccc37-1c39-42af-bf8b-f26877876d28",
+     "page": 10
+    }
+   ]
+  }
+ ],
+ "e96d8a4a-2fa7-44d2-8de4-9215ff21e7ec": [
+  {
+   "start": 0,
+   "end": 300,
+   "topic": "Stacking bằng meta learner",
+   "slide_pages": [
+    {
+     "slide_id": "bf8ccc37-1c39-42af-bf8b-f26877876d28",
+     "page": 12
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 454,
+   "topic": "Blending với dữ liệu validation",
+   "slide_pages": [
+    {
+     "slide_id": "bf8ccc37-1c39-42af-bf8b-f26877876d28",
+     "page": 13
+    }
+   ]
+  }
+ ],
+ "a73f250d-dd94-4584-9aa1-97ddaa61afb7": [
+  {
+   "start": 0,
+   "end": 792,
+   "topic": "Bagging và Random Forest",
+   "slide_pages": [
+    {
+     "slide_id": "bf8ccc37-1c39-42af-bf8b-f26877876d28",
+     "page": 14
+    },
+    {
+     "slide_id": "bf8ccc37-1c39-42af-bf8b-f26877876d28",
+     "page": 15
+    },
+    {
+     "slide_id": "bf8ccc37-1c39-42af-bf8b-f26877876d28",
+     "page": 16
+    }
+   ]
+  }
+ ],
+ "fa758576-9b2d-48e9-8075-807679891ddb": [
+  {
+   "start": 0,
+   "end": 953,
+   "topic": "Boosting, Gradient Boosting và XGBoost",
+   "slide_pages": [
+    {
+     "slide_id": "bf8ccc37-1c39-42af-bf8b-f26877876d28",
+     "page": 17
+    },
+    {
+     "slide_id": "bf8ccc37-1c39-42af-bf8b-f26877876d28",
+     "page": 18
+    },
+    {
+     "slide_id": "bf8ccc37-1c39-42af-bf8b-f26877876d28",
+     "page": 19
+    }
+   ]
+  }
+ ],
+ "11485087-906d-4ef9-a9ba-aad850329ef4": [
+  {
+   "start": 0,
+   "end": 728,
+   "topic": "Triển khai mô hình và vòng phản hồi",
+   "slide_pages": [
+    {
+     "slide_id": "e3444903-8950-4645-93e3-b86891c6cf33",
+     "page": 3
+    },
+    {
+     "slide_id": "e3444903-8950-4645-93e3-b86891c6cf33",
+     "page": 4
+    }
+   ]
+  }
+ ],
+ "a35cfbd2-0d66-4284-ad25-f967a6553366": [
+  {
+   "start": 0,
+   "end": 492,
+   "topic": "Batch prediction và bộ đệm dự đoán",
+   "slide_pages": [
+    {
+     "slide_id": "e3444903-8950-4645-93e3-b86891c6cf33",
+     "page": 9
+    },
+    {
+     "slide_id": "e3444903-8950-4645-93e3-b86891c6cf33",
+     "page": 10
+    },
+    {
+     "slide_id": "e3444903-8950-4645-93e3-b86891c6cf33",
+     "page": 11
+    }
+   ]
+  }
+ ],
+ "f7f8475d-7579-4784-90de-692227153461": [
+  {
+   "start": 0,
+   "end": 441,
+   "topic": "Edge prediction trên thiết bị người dùng",
+   "slide_pages": [
+    {
+     "slide_id": "e3444903-8950-4645-93e3-b86891c6cf33",
+     "page": 19
+    },
+    {
+     "slide_id": "e3444903-8950-4645-93e3-b86891c6cf33",
+     "page": 20
+    },
+    {
+     "slide_id": "e3444903-8950-4645-93e3-b86891c6cf33",
+     "page": 21
+    }
+   ]
+  }
+ ],
+ "e154fcfb-f120-46d5-96a3-730e437e7a94": [
+  {
+   "start": 0,
+   "end": 610,
+   "topic": "Tạo giao diện dự đoán với Streamlit",
+   "slide_pages": [
+    {
+     "slide_id": "e3444903-8950-4645-93e3-b86891c6cf33",
+     "page": 24
+    },
+    {
+     "slide_id": "e3444903-8950-4645-93e3-b86891c6cf33",
+     "page": 25
+    },
+    {
+     "slide_id": "e3444903-8950-4645-93e3-b86891c6cf33",
+     "page": 26
+    },
+    {
+     "slide_id": "e3444903-8950-4645-93e3-b86891c6cf33",
+     "page": 27
+    }
+   ]
+  }
+ ],
+ "26b2460b-5241-469b-be2f-d7f37d3796e8": [
+  {
+   "start": 0,
+   "end": 600,
+   "topic": "Tạo giao diện dự đoán với Streamlit",
+   "slide_pages": [
+    {
+     "slide_id": "e3444903-8950-4645-93e3-b86891c6cf33",
+     "page": 24
+    },
+    {
+     "slide_id": "e3444903-8950-4645-93e3-b86891c6cf33",
+     "page": 25
+    },
+    {
+     "slide_id": "e3444903-8950-4645-93e3-b86891c6cf33",
+     "page": 26
+    },
+    {
+     "slide_id": "e3444903-8950-4645-93e3-b86891c6cf33",
+     "page": 27
+    }
+   ]
+  },
+  {
+   "start": 600,
+   "end": 727,
+   "topic": "Chạy ứng dụng web Streamlit",
+   "slide_pages": [
+    {
+     "slide_id": "e3444903-8950-4645-93e3-b86891c6cf33",
+     "page": 28
+    }
+   ]
+  }
+ ],
+ "3e72a2b4-4875-459c-8118-40b82ad04cb1": [
+  {
+   "start": 0,
+   "end": 260,
+   "topic": "Chạy ứng dụng web Streamlit",
+   "slide_pages": [
+    {
+     "slide_id": "e3444903-8950-4645-93e3-b86891c6cf33",
+     "page": 28
+    }
+   ]
+  }
+ ],
+ "2099cee4-4fac-476e-94ce-49e559c0dca9": [
+  {
+   "start": 0,
+   "end": 642,
+   "topic": "Cung cấp mô hình qua REST API",
+   "slide_pages": [
+    {
+     "slide_id": "e3444903-8950-4645-93e3-b86891c6cf33",
+     "page": 18
+    },
+    {
+     "slide_id": "e3444903-8950-4645-93e3-b86891c6cf33",
+     "page": 30
+    },
+    {
+     "slide_id": "e3444903-8950-4645-93e3-b86891c6cf33",
+     "page": 31
+    },
+    {
+     "slide_id": "e3444903-8950-4645-93e3-b86891c6cf33",
+     "page": 32
+    }
+   ]
+  }
+ ],
+ "a7ed0cdd-98fa-45f7-b5a0-5fe53676b152": [
+  {
+   "start": 0,
+   "end": 788,
+   "topic": "Các dạng dịch chuyển dữ liệu",
+   "slide_pages": [
+    {
+     "slide_id": "e3444903-8950-4645-93e3-b86891c6cf33",
+     "page": 34
+    },
+    {
+     "slide_id": "e3444903-8950-4645-93e3-b86891c6cf33",
+     "page": 35
+    },
+    {
+     "slide_id": "e3444903-8950-4645-93e3-b86891c6cf33",
+     "page": 36
+    },
+    {
+     "slide_id": "e3444903-8950-4645-93e3-b86891c6cf33",
+     "page": 37
+    },
+    {
+     "slide_id": "e3444903-8950-4645-93e3-b86891c6cf33",
+     "page": 38
+    },
+    {
+     "slide_id": "e3444903-8950-4645-93e3-b86891c6cf33",
+     "page": 39
+    }
+   ]
+  }
+ ],
+ "4c964d5a-fcd3-4254-b448-217704dccd3d": [
+  {
+   "start": 0,
+   "end": 882,
+   "topic": "Tín hiệu và quy trình giám sát mô hình",
+   "slide_pages": [
+    {
+     "slide_id": "e3444903-8950-4645-93e3-b86891c6cf33",
+     "page": 40
+    },
+    {
+     "slide_id": "e3444903-8950-4645-93e3-b86891c6cf33",
+     "page": 41
+    }
+   ]
+  }
+ ],
+ "cced8a68-3151-4824-8876-7f9c3d30d574": [
+  {
+   "start": 0,
+   "end": 261,
+   "topic": "Tín hiệu và quy trình giám sát mô hình",
+   "slide_pages": [
+    {
+     "slide_id": "e3444903-8950-4645-93e3-b86891c6cf33",
+     "page": 40
+    },
+    {
+     "slide_id": "e3444903-8950-4645-93e3-b86891c6cf33",
+     "page": 41
+    }
+   ]
+  }
+ ],
+ "913c2063-a263-4029-b967-9f88d6ed3629": [
+  {
+   "start": 0,
+   "end": 359,
+   "topic": "Hàm, tham số và giá trị trả về",
+   "slide_pages": [
+    {
+     "slide_id": "57f712e1-25c8-4a66-8e1d-9fed6e6028c1",
+     "page": 34
+    }
+   ]
+  }
+ ]
+}

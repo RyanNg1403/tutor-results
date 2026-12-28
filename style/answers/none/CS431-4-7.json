@@ -1,0 +1,23 @@
+{
+ "text": "Ừm, khi quyết định tự huấn luyện Word2Vec hay dùng mô hình có sẵn, trước hết mình nhìn vào dữ liệu nhé. Nếu bài toán thuộc một lĩnh vực rất đặc thù, như y khoa hay tài chính, mà mô hình có sẵn không hiểu đúng cách dùng từ trong lĩnh vực đó, thì tự huấn luyện có thể hợp lý hơn. Nhưng phải có đủ văn bản, dữ liệu sạch, và dữ liệu phải gần với bài toán của mình. Không thì vector học được sẽ, ờ, không đáng tin lắm. Mình cũng cân nhắc thời gian, tài nguyên máy tính và công sức; huấn luyện từ đầu không phải lúc nào cũng cần thiết. Mô hình có sẵn thường nhanh, tiện, nhất là khi dữ liệu mình ít. Cuối cùng, thử cả hai trên tác vụ thật, rồi so sánh chất lượng, nhớ để ý từ mới và yêu cầu bảo mật dữ liệu nữa.",
+ "words": 157,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 169,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 281,
+   "output_tokens_details": {
+    "reasoning_tokens": 77
+   },
+   "total_tokens": 450
+  }
+ ]
+}

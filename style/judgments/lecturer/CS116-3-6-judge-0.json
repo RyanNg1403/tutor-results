@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer: like the lecturer, it uses repeated conversational transitions and links the ReLU-versus-sigmoid comparison to a later exercise about training speed. B is more tightly structured and adds technical terms such as Batch Normalization and saturation that are not part of the lecturer’s teaching style in these transcripts.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 12038,
+  "input_tokens_details": {
+   "cache_write_tokens": 12035,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 12035
+   }
+  },
+  "output_tokens": 363,
+  "output_tokens_details": {
+   "reasoning_tokens": 284
+  },
+  "total_tokens": 12401
+ }
+}

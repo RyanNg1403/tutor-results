@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s conversational, step-by-step style: it uses cues like “Rồi,” “Cho nên,” and “Nói lại nha,” addresses the audience, and reinforces the point with a concrete scale-up example. Its emphasis on processing more data with the same resources also echoes the transcripts’ focus on algorithm efficiency alongside hardware limits.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 7858,
+  "input_tokens_details": {
+   "cache_write_tokens": 7855,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 7855
+   }
+  },
+  "output_tokens": 266,
+  "output_tokens_details": {
+   "reasoning_tokens": 178
+  },
+  "total_tokens": 8124
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer to the lecturer’s spoken, repetitive style: it uses turns like “thì” and “nè,” walks through a concrete array example, and mentions indices and the address operator, as the transcripts do. B is more neatly structured and adds a generalized indexing caution not characteristic of the examples here.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 6976,
+  "input_tokens_details": {
+   "cache_write_tokens": 6973,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 6973
+   }
+  },
+  "output_tokens": 303,
+  "output_tokens_details": {
+   "reasoning_tokens": 223
+  },
+  "total_tokens": 7279
+ }
+}

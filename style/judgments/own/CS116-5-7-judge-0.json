@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer to the lecturer’s conversational, repetitive explanation style, using turns like “Rồi,” “Đó,” and “tức là” while walking through a concrete example and clarifying what the numbers mean. B is more tightly organized and polished.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 5499,
+  "input_tokens_details": {
+   "cache_write_tokens": 5496,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5496
+   }
+  },
+  "output_tokens": 465,
+  "output_tokens_details": {
+   "reasoning_tokens": 396
+  },
+  "total_tokens": 5964
+ }
+}

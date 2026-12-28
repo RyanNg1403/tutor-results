@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer: it repeats key terms such as “tổng trọng số,” walks through the idea with “ở đây” and “như vậy,” and uses a concrete example, matching the lecturer’s repetitive, step-by-step style. B is more polished and adds a flashlight analogy not found in the transcripts.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 7794,
+  "input_tokens_details": {
+   "cache_write_tokens": 7791,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 7791
+   }
+  },
+  "output_tokens": 300,
+  "output_tokens_details": {
+   "reasoning_tokens": 220
+  },
+  "total_tokens": 8094
+ }
+}

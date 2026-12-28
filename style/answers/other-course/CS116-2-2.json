@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, đầu tiên chúng ta hiểu Grid Search, tức là tìm kiếm theo lưới: mình chọn trước các giá trị siêu tham số muốn thử. Chẳng hạn, thử hai mức độ sâu và ba mức số cây thì có sáu tổ hợp, đúng không? Rồi hệ thống lần lượt huấn luyện mô hình với từng tổ hợp, thường dùng cross-validation để đánh giá công bằng hơn. Sau đó, mình so sánh kết quả theo chỉ số đã chọn, ví dụ accuracy; tổ hợp nào tốt nhất thì giữ lại. Rồi cuối cùng, huấn luyện lại mô hình với bộ siêu tham số ấy và đánh giá trên tập test riêng. Lưu ý, Grid Search chỉ thử những giá trị mình khai báo. Lưới càng rộng thì càng tốn thời gian. Như vậy, mình tìm được lựa chọn tốt nhất trong phạm vi đã thử, chứ không phải tối ưu tuyệt đối.",
+ "words": 151,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1466,
+   "input_tokens_details": {
+    "cache_write_tokens": 125,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 125
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1501
+  },
+  {
+   "input_tokens": 2095,
+   "input_tokens_details": {
+    "cache_write_tokens": 629,
+    "cached_tokens": 1463,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 629
+    }
+   },
+   "output_tokens": 2230,
+   "output_tokens_details": {
+    "reasoning_tokens": 2033
+   },
+   "total_tokens": 4325
+  }
+ ]
+}

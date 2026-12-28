@@ -1,0 +1,23 @@
+{
+ "text": "Các em để ý nhé, giả sử mình xếp loại điểm theo thứ tự từ cao xuống thấp. Đầu tiên, mình kiểm tra điểm có từ 8 trở lên không. Nếu đúng thì xếp loại giỏi, vậy là Python đã xử lý nhánh đó rồi, không cần xét bạn ấy nữa. Còn nếu chương trình chạy tới dòng tiếp theo, tức là điểm đó chắc chắn nhỏ hơn 8, đúng không? Vì thế, lúc này mình chỉ cần kiểm tra điểm có từ 6 trở lên hay không. Nếu có thì điểm nằm trong khoảng từ 6 đến dưới 8, mình xếp loại khá. Nói cách khác, điều kiện thứ hai không cần ghi thêm là nhỏ hơn 8, vì điều kiện đầu đã loại các điểm từ 8 trở lên rồi. Còn nếu điều kiện từ 6 trở lên cũng sai, thì điểm nhỏ hơn 6, và phần else sẽ xử lý trường hợp còn lại, chẳng hạn xếp loại chưa đạt. Nhớ nhé, if, elif kiểm tra lần lượt; nhánh đúng đầu tiên được chọn, rồi chương trình bỏ qua những nhánh sau.",
+ "words": 185,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 189,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 291,
+   "output_tokens_details": {
+    "reasoning_tokens": 52
+   },
+   "total_tokens": 480
+  }
+ ]
+}

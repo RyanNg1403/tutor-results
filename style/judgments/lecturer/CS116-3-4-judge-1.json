@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s repeated “Rồi… thì” transitions, repeated definitions, and step-by-step narration of a pooling example; A is more neatly structured and concise.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 12622,
+  "input_tokens_details": {
+   "cache_write_tokens": 12619,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 12619
+   }
+  },
+  "output_tokens": 166,
+  "output_tokens_details": {
+   "reasoning_tokens": 112
+  },
+  "total_tokens": 12788
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely matches the lecturer’s conversational “mình/các bạn” style, using cues like “nha” and “nè,” then walking through steps with an example and a recap. B is more polished and formal in its phrasing.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 6496,
+  "input_tokens_details": {
+   "cache_write_tokens": 6493,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 6493
+   }
+  },
+  "output_tokens": 326,
+  "output_tokens_details": {
+   "reasoning_tokens": 258
+  },
+  "total_tokens": 6822
+ }
+}

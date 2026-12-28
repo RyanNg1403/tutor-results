@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer: like the lecturer, it introduces a concrete function call, then walks through which argument is received by each parameter, with conversational cues such as “Rồi” and “đúng không?” B relies more on a “blank” analogy and a polished mnemonic, which are less characteristic of the transcript’s code-and-step-through explanations.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 14497,
+  "input_tokens_details": {
+   "cache_write_tokens": 14494,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 14494
+   }
+  },
+  "output_tokens": 424,
+  "output_tokens_details": {
+   "reasoning_tokens": 338
+  },
+  "total_tokens": 14921
+ }
+}

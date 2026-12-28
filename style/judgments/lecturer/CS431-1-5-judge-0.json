@@ -1,0 +1,21 @@
+{
+ "reason": "A follows the lecturer’s pattern of walking through a concrete prompting example, naming the input/output labels, and repeatedly explaining what the model does from the context. B is more polished and adds a new restaurant example and extra interpretation not found in the lecturer’s explanations.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 7855,
+  "input_tokens_details": {
+   "cache_write_tokens": 7852,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 7852
+   }
+  },
+  "output_tokens": 164,
+  "output_tokens_details": {
+   "reasoning_tokens": 95
+  },
+  "total_tokens": 8019
+ }
+}

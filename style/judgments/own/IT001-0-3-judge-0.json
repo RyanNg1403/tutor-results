@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer to the lecturer’s informal, example-led style: it starts with a small concrete array, uses conversational cues like “Rồi” and “nha,” and walks through cases with repeated reminders, much like the insertion lesson. B is more compact and formally organized around valid index ranges.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 10785,
+  "input_tokens_details": {
+   "cache_write_tokens": 10782,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 10782
+   }
+  },
+  "output_tokens": 547,
+  "output_tokens_details": {
+   "reasoning_tokens": 470
+  },
+  "total_tokens": 11332
+ }
+}

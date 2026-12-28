@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s habit of naming the symbols, repeating where each comes from, and talking through a correction aloud (“xin lỗi… nhầm ha”). A is more polished and uses a compact analogy, unlike the transcripts’ more repetitive, step-by-step delivery.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 9041,
+  "input_tokens_details": {
+   "cache_write_tokens": 9038,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 9038
+   }
+  },
+  "output_tokens": 298,
+  "output_tokens_details": {
+   "reasoning_tokens": 226
+  },
+  "total_tokens": 9339
+ }
+}

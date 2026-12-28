@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer: it uses the lecturer’s repeated “ví dụ như” explanations, circles back over the same point, and gives the example in the same step-by-step, terminology-heavy style seen in the transcripts. B is more smoothly structured and conversational.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 10020,
+  "input_tokens_details": {
+   "cache_write_tokens": 10017,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 10017
+   }
+  },
+  "output_tokens": 176,
+  "output_tokens_details": {
+   "reasoning_tokens": 108
+  },
+  "total_tokens": 10196
+ }
+}

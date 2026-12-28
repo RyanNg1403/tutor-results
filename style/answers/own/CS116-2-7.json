@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, câu hỏi là vì sao mình phải biến đổi đặc trưng, tức là thay đổi cách biểu diễn các cái dữ liệu đầu vào, đúng không? Tại vì mỗi cái mô hình thường có cách nhìn dữ liệu và những giả định riêng. Ví dụ như K-Nearest Neighbor hay mô hình dùng khoảng cách, nếu một đặc trưng có giá trị tính bằng hàng nghìn, còn một đặc trưng khác chỉ từ không đến một, thì cái đặc trưng lớn kia dễ lấn át kết quả. Mô hình tưởng nó quan trọng hơn, dù chưa chắc là vậy. Khi đó mình chuẩn hóa, đưa các cái đặc trưng về thang đo phù hợp hơn. Rồi, với dữ liệu bị lệch, có vài giá trị rất lớn, phép biến đổi như log có thể làm phân bố bớt lệch, giúp một số mô hình hoạt động phù hợp hơn với giả định của nó. Lưu ý, biến đổi không phải cứ làm là mô hình sẽ tốt lên; mình cần chọn theo dữ liệu và mô hình. Ví dụ, cây quyết định thường ít nhạy với tỷ lệ hơn. Như vậy thì mình biến đổi để mô hình học ổn định, công bằng hơn giữa các đặc trưng, chứ không phải để thay đổi ý nghĩa của dữ liệu.",
+ "words": 219,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1590,
+   "input_tokens_details": {
+    "cache_write_tokens": 132,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 132
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1625
+  },
+  {
+   "input_tokens": 2227,
+   "input_tokens_details": {
+    "cache_write_tokens": 637,
+    "cached_tokens": 1587,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 637
+    }
+   },
+   "output_tokens": 465,
+   "output_tokens_details": {
+    "reasoning_tokens": 190
+   },
+   "total_tokens": 2692
+  }
+ ]
+}

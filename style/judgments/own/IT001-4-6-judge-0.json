@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer to the lecturer’s step-by-step, conversational style: it uses “Rồi,” “mình,” and “đúng không?”, then stresses updating the condition and the risk of an infinite loop, as the transcripts do. B is also similar, but its tidy recap feels less like the lecturer’s more incremental walkthroughs.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 7976,
+  "input_tokens_details": {
+   "cache_write_tokens": 7973,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 7973
+   }
+  },
+  "output_tokens": 599,
+  "output_tokens_details": {
+   "reasoning_tokens": 514
+  },
+  "total_tokens": 8575
+ }
+}

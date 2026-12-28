@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer: it walks through the loop condition and branches in a conversational, flowchart-style sequence, much like the lecturer’s repeated “if this is true… if it’s false…” explanations. B is more neatly organized and uses a compact mnemonic-style summary that is less characteristic of the transcripts.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 6940,
+  "input_tokens_details": {
+   "cache_write_tokens": 6937,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 6937
+   }
+  },
+  "output_tokens": 352,
+  "output_tokens_details": {
+   "reasoning_tokens": 275
+  },
+  "total_tokens": 7292
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, các bạn, khi mình nói attention tổng hợp thông tin từ câu nguồn thì có một cái nhầm lẫn rất quan trọng mình cần tránh, đó là nghĩ mô hình chia sự chú ý một lần cho cả câu rồi giữ nguyên cái cách chia đó. Không phải vậy nha. Ở mỗi bước tạo ra một từ ở câu đích, mô hình lại nhìn cái trạng thái hiện tại của nó, rồi tính mức độ liên quan với từng vị trí trong câu nguồn. Từ các mức độ đó, nó tạo ra các trọng số attention, thường được chuẩn hóa để cộng lại bằng một. Tức là cái trọng số này cho mình biết, trong lần tạo từ này, vị trí nào được chú ý nhiều hơn so với các vị trí khác, chứ không phải là một cái tỷ lệ cố định áp dụng cho mọi từ. Ví dụ, khi dịch một từ chỉ người thì mô hình có thể chú ý nhiều vào tên riêng ở nguồn; đến lúc dịch động từ thì trọng số lại chuyển sang vị trí khác. Chuyển, tức là nó tính lại theo từng bước. Với lại, lưu ý nha, trọng số thấp không nhất thiết có nghĩa là thông tin ở đó hoàn toàn bị bỏ đi, và bản thân trọng số cũng không phải lúc nào giải thích đầy đủ được mô hình đã hiểu gì. Như vậy thì attention là phân bổ tương đối, thay đổi theo ngữ cảnh và theo từng bước sinh từ, chứ không phải cái đèn rọi cố định lên câu nguồn.",
+ "words": 267,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "way_of_explaining",
+    "limit": 3
+   },
+   "returned": 3
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1591,
+   "input_tokens_details": {
+    "cache_write_tokens": 133,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 133
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1626
+  },
+  {
+   "input_tokens": 1982,
+   "input_tokens_details": {
+    "cache_write_tokens": 391,
+    "cached_tokens": 1588,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 391
+    }
+   },
+   "output_tokens": 550,
+   "output_tokens_details": {
+    "reasoning_tokens": 235
+   },
+   "total_tokens": 2532
+  }
+ ]
+}

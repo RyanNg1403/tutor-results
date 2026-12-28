@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely matches the lecturer’s repeated, step-by-step spoken explanations: it poses rhetorical questions like “Nghĩa là sao?” and “Tại sao…?”, then restates the point with “Tức là,” “Như vậy,” and “Đó là lý do,” much like the transcripts’ repeated “Rồi” and “thì” transitions.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 7787,
+  "input_tokens_details": {
+   "cache_write_tokens": 7784,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 7784
+   }
+  },
+  "output_tokens": 713,
+  "output_tokens_details": {
+   "reasoning_tokens": 620
+  },
+  "total_tokens": 8500
+ }
+}

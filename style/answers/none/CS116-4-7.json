@@ -1,0 +1,23 @@
+{
+ "text": "Khi dùng Wrapper để chọn đặc trưng, các em nhớ giúp thầy mấy điểm hạn chế này nhé. Trước hết là tốn thời gian tính toán. Vì mỗi lần mình thử một tập đặc trưng thì lại phải huấn luyện, rồi đánh giá mô hình; mà số tổ hợp có thể rất lớn, nhất là khi số đặc trưng nhiều. Thành ra dữ liệu càng lớn, mô hình càng nặng thì chạy càng lâu, có khi rất lâu. Điểm thứ hai, kết quả chọn được phụ thuộc vào mô hình mình dùng. Ví dụ dùng cây quyết định có thể ra một tập đặc trưng, còn dùng SVM thì lại chọn tập khác, nên không có nghĩa đó là bộ đặc trưng tốt nhất cho mọi bài toán. Rồi còn chuyện dễ bị quá khớp nữa. Nếu mình cứ thử đi thử lại trên cùng một tập kiểm định để chọn đặc trưng, thì vô tình mình đang tối ưu theo chính tập đó, điểm nhìn có vẻ tốt nhưng đưa sang dữ liệu mới lại giảm. À, với lại kết quả còn phụ thuộc thuật toán tìm kiếm, như tiến lùi hay tìm kiếm tuần tự; thường nó chỉ tìm được một nghiệm tương đối tốt, chứ không đảm bảo là tối ưu toàn cục. Nên cần chia dữ liệu cẩn thận, và tốt nhất đánh giá cuối cùng bằng tập kiểm tra chưa đụng tới.",
+ "words": 237,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 161,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 402,
+   "output_tokens_details": {
+    "reasoning_tokens": 107
+   },
+   "total_tokens": 563
+  }
+ ]
+}

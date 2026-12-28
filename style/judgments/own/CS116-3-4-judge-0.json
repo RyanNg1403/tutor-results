@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer to the lecturer’s repeated spoken transitions and explanatory cues—“Rồi,” “đó,” “ha,” and “lưu ý”—while walking through a numerical example region by region, much like the transcripts’ step-by-step demonstrations.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 12708,
+  "input_tokens_details": {
+   "cache_write_tokens": 12705,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 12705
+   }
+  },
+  "output_tokens": 501,
+  "output_tokens_details": {
+   "reasoning_tokens": 433
+  },
+  "total_tokens": 13209
+ }
+}

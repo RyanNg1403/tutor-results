@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer: it uses the lecturer’s repeated “thì ở đây”/“Rồi” step-by-step framing and the same King–Queen, Man–Woman vector example, including checking whether the vectors are close. A is more conversational and builds its own analogy.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 7785,
+  "input_tokens_details": {
+   "cache_write_tokens": 7782,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 7782
+   }
+  },
+  "output_tokens": 247,
+  "output_tokens_details": {
+   "reasoning_tokens": 174
+  },
+  "total_tokens": 8032
+ }
+}

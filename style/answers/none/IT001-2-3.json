@@ -1,0 +1,23 @@
+{
+ "text": "Rồi, mình hình dung thế này nhé: trình biên dịch thì trước hết nó đọc chương trình nguồn, dịch cả chương trình, hoặc một phần lớn của chương trình, sang mã máy hay dạng mã trung gian. Sau đó mình mới chạy phần đã dịch ấy. Vì vậy, nếu có lỗi cú pháp, thường trình biên dịch báo trước khi chương trình chạy. Còn trình thông dịch thì nó đọc chương trình rồi dịch và thực hiện từng câu lệnh, hoặc từng phần, ngay lúc chạy. Tức là nó vừa dịch vừa chạy, chứ không tạo sẵn toàn bộ chương trình thành mã máy trước. À, nói “từng dòng” thì cũng chưa hẳn lúc nào cũng chính xác, nhưng hiểu nôm na là vậy. Điểm khác nhau chính là cách chuyển đổi và thời điểm thực thi. Thực tế có ngôn ngữ kết hợp cả hai cách, chẳng hạn biên dịch sang mã trung gian rồi mới thông dịch hoặc biên dịch ngay khi chạy.",
+ "words": 165,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 163,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 327,
+   "output_tokens_details": {
+    "reasoning_tokens": 115
+   },
+   "total_tokens": 490
+  }
+ ]
+}

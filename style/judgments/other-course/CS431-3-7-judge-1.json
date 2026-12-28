@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s conversational, repetitive style: it restates where Q, K, and V come from, uses “đúng không?” and “lưu ý,” and adds a concrete example, much like the lecturer’s repeated clarifications and examples. A is clear, but more compact and polished.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 9131,
+  "input_tokens_details": {
+   "cache_write_tokens": 9128,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 9128
+   }
+  },
+  "output_tokens": 391,
+  "output_tokens_details": {
+   "reasoning_tokens": 310
+  },
+  "total_tokens": 9522
+ }
+}

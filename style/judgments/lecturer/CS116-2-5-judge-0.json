@@ -1,0 +1,21 @@
+{
+ "reason": "A mirrors the lecturer’s repeated questions, conversational “thì chúng ta sẽ” explanations, and emphasis on making metrics understandable to customers. B is more polished and compact, with a neatly organized comparison and punchy analogies unlike the lecturer’s more repetitive, step-by-step delivery.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 9375,
+  "input_tokens_details": {
+   "cache_write_tokens": 9372,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 9372
+   }
+  },
+  "output_tokens": 409,
+  "output_tokens_details": {
+   "reasoning_tokens": 336
+  },
+  "total_tokens": 9784
+ }
+}

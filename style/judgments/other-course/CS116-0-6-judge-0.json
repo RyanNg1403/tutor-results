@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer to the lecturer’s step-by-step, elaborative style: it defines the input as a tensor, walks through shape and preprocessing, explains why consistency matters, then separately clarifies how to map output indices to labels. The transcripts often use this kind of extended explanation and recap.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 8221,
+  "input_tokens_details": {
+   "cache_write_tokens": 8218,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8218
+   }
+  },
+  "output_tokens": 1109,
+  "output_tokens_details": {
+   "reasoning_tokens": 1034
+  },
+  "total_tokens": 9330
+ }
+}

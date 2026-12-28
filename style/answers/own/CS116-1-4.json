@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, các bạn hình dung là chúng ta cần chọn learning rate, số tầng, hay độ sâu của cây, nhưng mỗi lần thử một bộ siêu tham số thì phải train mô hình và đo kết quả, mà bước đó có thể rất tốn thời gian. Bayesian Optimization, tức là tối ưu hóa Bayesian, thì tận dụng lại toàn bộ những lần thử trước, chứ không chọn ngẫu nhiên lại từ đầu. Ở mỗi lần thử, mình lưu một cặp: bộ siêu tham số đã dùng và điểm validation, hoặc hàm loss tương ứng. Ví dụ mình thử learning rate bằng 0,01 thì mô hình được điểm 0,82; thử 0,1 thì được 0,75. Đó là những quan sát mà mình sẽ dùng để đoán xem vùng nào có vẻ tốt.\n\nĐầu tiên, từ các quan sát đó, thuật toán xây dựng một mô hình thay thế, tiếng Anh là surrogate model, để ước lượng kết quả ở những bộ siêu tham số chưa thử. Thường thì mình có thể dùng Gaussian Process, nhưng ý chính ở đây không phải là phải thuộc tên mô hình, mà là mô hình này đưa ra cả cái dự đoán lẫn mức độ chưa chắc chắn. Tức là ở chỗ nào mình đã thử nhiều, mình thường biết tương đối rõ; còn ở chỗ nào chưa thử thì cái độ bất định có thể cao.\n\nRồi, tiếp theo thuật toán dùng một hàm chọn điểm, gọi là acquisition function, để quyết định lần thử kế tiếp. Hàm này cân bằng hai chuyện, mà lưu ý đây là chỗ quan trọng: thử quanh vùng đang có vẻ tốt để cải thiện thêm, tức là khai thác, và thử ở vùng còn chưa biết rõ để có thể phát hiện kết quả tốt hơn, tức là khám phá. Ví dụ như Expected Improvement thì ước lượng một bộ siêu tham số có thể cải thiện kết quả tốt nhất hiện tại bao nhiêu; Upper Confidence Bound thì có thể ưu tiên điểm vừa có dự đoán tốt vừa còn nhiều bất định. Sau đó, thuật toán chọn điểm có giá trị acquisition cao, đem bộ siêu tham số đó đi train thật, đo validation, rồi thêm kết quả mới vào những lần thử đã lưu.\n\nCứ vậy, mô hình thay thế được cập nhật sau mỗi lần thử, và lần chọn tiếp theo lại dựa trên cả lịch sử mới nhất. Nghĩa là Bayesian Optimization không biết chắc trước đâu là đáp án tối ưu, mà nó dùng dữ liệu cũ để chọn thử nghiệm kế tiếp có ích hơn. Cuối cùng, mình lấy bộ siêu tham số tốt nhất đã thật sự đánh giá, chứ không lấy mỗi dự đoán của surrogate. Như vậy thì cái lợi là giảm số lần thử mò mẫm, nhất là khi mỗi lần train đều tốn kém.",
+ "words": 478,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1582,
+   "input_tokens_details": {
+    "cache_write_tokens": 124,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 124
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1617
+  },
+  {
+   "input_tokens": 2219,
+   "input_tokens_details": {
+    "cache_write_tokens": 637,
+    "cached_tokens": 1579,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 637
+    }
+   },
+   "output_tokens": 965,
+   "output_tokens_details": {
+    "reasoning_tokens": 370
+   },
+   "total_tokens": 3184
+  }
+ ]
+}

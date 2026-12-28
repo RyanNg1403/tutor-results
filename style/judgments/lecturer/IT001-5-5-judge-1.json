@@ -1,0 +1,21 @@
+{
+ "reason": "B better matches the lecturer’s live, conversational walkthrough: it points to addresses, asks students to calculate the next one, and explains by stepping through the array example with repeated “nè” and “đúng không?” prompts. A is more polished and textbook-like than the transcript style.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 15286,
+  "input_tokens_details": {
+   "cache_write_tokens": 15283,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 15283
+   }
+  },
+  "output_tokens": 212,
+  "output_tokens_details": {
+   "reasoning_tokens": 137
+  },
+  "total_tokens": 15498
+ }
+}

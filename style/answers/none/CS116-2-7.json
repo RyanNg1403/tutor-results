@@ -1,0 +1,23 @@
+{
+ "text": "Ừm, mình hiểu đơn giản thế này nhé: mỗi mô hình có những giả định nhất định về dữ liệu, hoặc ít nhất là cách mô hình phản ứng với dữ liệu. Nếu một đặc trưng lệch phải rất mạnh, chẳng hạn thu nhập, thì vài giá trị cực lớn có thể kéo kết quả đi, làm mô hình học không ổn định. Ta có thể lấy log để phân bố bớt lệch, nói nôm na là nén các giá trị lớn lại. Còn với những mô hình dùng khoảng cách, như KNN, hay dùng gradient để học, đặc trưng có thang đo lớn dễ lấn át đặc trưng khác. Chuẩn hóa giúp chúng về thang đo tương đương, để mô hình không thiên vị chỉ vì đơn vị đo. Với dữ liệu là tỷ lệ, ví dụ phần trăm, mình cũng cần để ý giới hạn từ không đến một; đôi khi biến đổi phù hợp sẽ giúp mô hình xử lý mối quan hệ tốt hơn. Nhưng không phải cứ biến đổi là hay nhé. Mình phải xem giả định nào đang quan trọng, rồi chọn cách biến đổi để dữ liệu phù hợp hơn mà vẫn giữ ý nghĩa của nó.",
+ "words": 204,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 170,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 468,
+   "output_tokens_details": {
+    "reasoning_tokens": 213
+   },
+   "total_tokens": 638
+  }
+ ]
+}

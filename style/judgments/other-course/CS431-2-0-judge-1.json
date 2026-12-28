@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely echoes the lecturer’s spoken, step-by-step style: it repeatedly uses turns like “thì,” “như vậy,” and “ở đây,” and walks through a concrete window example and the prediction/loss process. A is more compact and polished by comparison.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 10022,
+  "input_tokens_details": {
+   "cache_write_tokens": 10019,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 10019
+   }
+  },
+  "output_tokens": 337,
+  "output_tokens_details": {
+   "reasoning_tokens": 264
+  },
+  "total_tokens": 10359
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s repeated “Rồi… ở đây” explanations, technical terms, and step-by-step linking of an attention distribution to weighted information from encoder positions. A is more polished and uses a flashlight analogy that is not characteristic of the transcript examples.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 7794,
+  "input_tokens_details": {
+   "cache_write_tokens": 7791,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 7791
+   }
+  },
+  "output_tokens": 276,
+  "output_tokens_details": {
+   "reasoning_tokens": 205
+  },
+  "total_tokens": 8070
+ }
+}

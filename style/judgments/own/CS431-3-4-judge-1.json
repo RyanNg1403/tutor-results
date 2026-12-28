@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s habit of guiding the explanation with “Rồi,” rhetorical questions, repeated clarifications, and a short recap. A is more neatly numbered and uses a “nói nôm na” analogy, which is less characteristic of these excerpts.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 8902,
+  "input_tokens_details": {
+   "cache_write_tokens": 8899,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8899
+   }
+  },
+  "output_tokens": 290,
+  "output_tokens_details": {
+   "reasoning_tokens": 219
+  },
+  "total_tokens": 9192
+ }
+}

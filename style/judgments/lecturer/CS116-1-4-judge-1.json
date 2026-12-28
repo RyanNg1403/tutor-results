@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s repeated terminology, spoken restatements, and step-by-step narration of points and curves in a diagram; A is more polished and adds examples and explanations not typical of the transcripts.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 8731,
+  "input_tokens_details": {
+   "cache_write_tokens": 8728,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8728
+   }
+  },
+  "output_tokens": 191,
+  "output_tokens_details": {
+   "reasoning_tokens": 131
+  },
+  "total_tokens": 8922
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "text": "Rồi, mình hình dung thế này nhé: trong không gian vector của từ, mỗi từ được đặt ở một vị trí, và quan hệ giữa hai từ có thể xem như một mũi tên, tức là lấy vector từ thứ hai trừ vector từ thứ nhất. Ví dụ quan hệ “dạy” sang “giáo viên”, mình lấy vector “giáo viên” trừ vector “dạy”. Bây giờ xét một quan hệ song song nữa: “nông trại” sang “nông dân”, lấy vector “nông dân” trừ vector “nông trại”. Hai mũi tên này có thể gần nhau, vì cả hai đều diễn tả kiểu chuyển từ một hoạt động hoặc nơi chốn sang người thực hiện công việc liên quan. Nói cách khác, mô hình học được một nét nghĩa chung, chứ không chỉ ghi nhớ từng cặp từ riêng lẻ. Mình nhấn mạnh là gần nhau thôi nhé, không nhất thiết trùng khít, vì “dạy” và “nông trại” khác loại từ, khác ngữ cảnh, nên vector vẫn có thể lệch. Nhưng nếu trong dữ liệu, các cặp kiểu này thường xuất hiện với cấu trúc tương tự, thì các hiệu vector của chúng có xu hướng chỉ về hướng gần giống nhau. Đó là ý chính: quan hệ song song giữa các cặp từ có thể tạo ra những vector quan hệ gần nhau.",
+ "words": 220,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 173,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 565,
+   "output_tokens_details": {
+    "reasoning_tokens": 257
+   },
+   "total_tokens": 738
+  }
+ ]
+}

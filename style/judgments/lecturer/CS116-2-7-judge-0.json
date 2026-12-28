@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer to the lecturer’s repeated, formal step-by-step pattern: it states what models require, then explains that features must be transformed to meet those requirements. The transcripts often use that same “thì… như vậy…” explanatory structure; B is more conversational and analogy-driven.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 9006,
+  "input_tokens_details": {
+   "cache_write_tokens": 9003,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 9003
+   }
+  },
+  "output_tokens": 417,
+  "output_tokens_details": {
+   "reasoning_tokens": 343
+  },
+  "total_tokens": 9423
+ }
+}

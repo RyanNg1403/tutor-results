@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer: like the lecturer, it uses conversational prompts such as “Nghĩa là sao?” and “đúng không?”, then repeats the key idea while walking through a concrete example. A is more neatly packaged, with a polished emphasis and summary.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 7787,
+  "input_tokens_details": {
+   "cache_write_tokens": 7784,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 7784
+   }
+  },
+  "output_tokens": 390,
+  "output_tokens_details": {
+   "reasoning_tokens": 320
+  },
+  "total_tokens": 8177
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s spoken scaffolding: it opens with “Rồi,” proceeds through “Thì đầu tiên” and “Tiếp theo,” and repeatedly restates the contrast between semantic context and spatial detail, much like the transcripts’ step-by-step, repetitive explanations. It also uses the lecturer’s Vietnamese-English technical terms and a concrete example.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 11929,
+  "input_tokens_details": {
+   "cache_write_tokens": 11926,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 11926
+   }
+  },
+  "output_tokens": 488,
+  "output_tokens_details": {
+   "reasoning_tokens": 399
+  },
+  "total_tokens": 12417
+ }
+}

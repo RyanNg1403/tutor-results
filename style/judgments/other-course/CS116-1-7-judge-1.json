@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s repeated “Rồi” transitions, inclusive “chúng ta” phrasing, and step-by-step explanations that define a term and restate its purpose; A is more checklist-like and conversationally qualified.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 8147,
+  "input_tokens_details": {
+   "cache_write_tokens": 8144,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8144
+   }
+  },
+  "output_tokens": 193,
+  "output_tokens_details": {
+   "reasoning_tokens": 128
+  },
+  "total_tokens": 8340
+ }
+}

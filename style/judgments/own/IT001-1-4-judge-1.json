@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer: like the lecturer, it addresses “các em,” uses “cô,” conversational markers such as “nè,” “đúng không?” and “rồi,” and explains through a concrete example before summarizing. The lecturer’s TIOBE passage likewise describes it as an indicator of popularity, not a direct measure of language quality.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 6975,
+  "input_tokens_details": {
+   "cache_write_tokens": 6972,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 6972
+   }
+  },
+  "output_tokens": 247,
+  "output_tokens_details": {
+   "reasoning_tokens": 158
+  },
+  "total_tokens": 7222
+ }
+}

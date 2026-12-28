@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer: like the lecturer, it organizes the explanation into numbered points, uses repeated “thì” transitions, and explains through a brief C++/Python example before summarizing the choice. A is more polished and adds a broader checklist of project considerations.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 6960,
+  "input_tokens_details": {
+   "cache_write_tokens": 6957,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 6957
+   }
+  },
+  "output_tokens": 242,
+  "output_tokens_details": {
+   "reasoning_tokens": 172
+  },
+  "total_tokens": 7202
+ }
+}

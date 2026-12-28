@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer: it uses the lecturer’s “Rồi,” “ở đây,” and “thì” transitions, rhetorical checks like “Nghĩa là sao?” and “đúng không?”, and repeats the idea step by step with an example, much like the transcripts.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 8908,
+  "input_tokens_details": {
+   "cache_write_tokens": 8905,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8905
+   }
+  },
+  "output_tokens": 474,
+  "output_tokens_details": {
+   "reasoning_tokens": 400
+  },
+  "total_tokens": 9382
+ }
+}

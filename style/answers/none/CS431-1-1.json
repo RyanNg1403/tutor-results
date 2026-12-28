@@ -1,0 +1,23 @@
+{
+ "text": "Rồi, mình nhìn từng bước nhé. Ở thời điểm t, decoder đã có trạng thái hiện tại s_t. Attention dùng trạng thái này để hỏi rằng: trong các trạng thái encoder, phần nào liên quan nhất đến từ đang được tạo? Trước hết, ta tính điểm số cho từng vị trí i, thường bằng cách so sánh s_t với h_i, trong đó h_i là đầu ra encoder ở vị trí i. Điểm này cho biết mức độ phù hợp giữa trạng thái decoder hiện tại và từng vị trí trong câu nguồn. Sau đó mình đưa tất cả điểm qua softmax để biến chúng thành các trọng số alpha: số nào lớn thì vị trí ấy được chú ý nhiều hơn. Rồi đây là bước quan trọng, ta lấy từng h_i nhân với trọng số tương ứng, rồi cộng lại. Tổng có trọng số ấy chính là vector ngữ cảnh c_t. Nó tóm tắt thông tin encoder cần cho lần dự đoán hiện tại, tức là giúp decoder tập trung vào phần câu nguồn phù hợp, thay vì coi mọi từ quan trọng ngang nhau. Tiếp theo, mình ghép vector ngữ cảnh c_t với trạng thái decoder s_t, thường là nối hai vector lại, rồi đưa qua một lớp biến đổi để tạo biểu diễn kết hợp. Từ biểu diễn này, lớp đầu ra tính điểm cho từng từ trong từ điển. Cuối cùng, softmax biến các điểm ấy thành xác suất, rồi mô hình chọn từ tiếp theo. À, nói gọn lại: attention tạo c_t bằng cách cộng các trạng thái encoder đã được cân theo mức độ liên quan; còn đầu ra dựa trên cả c_t lẫn s_t. Như vậy, decoder vừa biết mình đang ở đâu, vừa biết nên nhìn vào phần nào của câu nguồn.",
+ "words": 299,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 162,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 1597,
+   "output_tokens_details": {
+    "reasoning_tokens": 1222
+   },
+   "total_tokens": 1759
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely echoes the lecturer’s spoken habits: it repeatedly uses “Rồi,” “thì,” and “ha,” introduces English technical terms alongside Vietnamese explanations, and walks through a concrete example before recapping. A is clear, but its phrasing is more compact and polished than the transcripts’ step-by-step, repetitive style.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 7780,
+  "input_tokens_details": {
+   "cache_write_tokens": 7777,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 7777
+   }
+  },
+  "output_tokens": 265,
+  "output_tokens_details": {
+   "reasoning_tokens": 181
+  },
+  "total_tokens": 8045
+ }
+}

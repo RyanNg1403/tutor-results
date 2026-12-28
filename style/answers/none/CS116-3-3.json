@@ -1,0 +1,23 @@
+{
+ "text": "Rồi, mình phân biệt chỗ này nhé, vì hai từ này nhiều khi được dùng hơi lẫn nhau. Trong convolution, “feature” có thể hiểu là đặc điểm mà mạng muốn nhận ra, chẳng hạn một cạnh dọc, một góc, hay một vùng có màu sắc nhất định. Còn “feature map” là bản đồ thể hiện vị trí và mức độ mà đặc điểm đó xuất hiện trên ảnh đầu vào. Nói đơn giản hơn, feature là cái cần phát hiện, còn feature map là kết quả cho biết nó được phát hiện ở đâu và mạnh yếu ra sao. Ví dụ mình lấy một ảnh rồi dùng một filter. Filter này trượt qua ảnh, tính tích chập ở từng vị trí, và tạo ra một ma trận kết quả. Ma trận đó là một feature map. Nếu filter phản ứng mạnh với cạnh dọc, thì các vị trí có cạnh dọc sẽ có giá trị cao trên feature map. Nhưng nhớ nhé, filter không phải là feature map. Filter là bộ trọng số dùng để quét ảnh; feature map là đầu ra sau khi quét. Bây giờ nếu mình dùng nhiều filter thì sao? Mỗi filter có thể học cách nhận ra một kiểu đặc điểm khác nhau. Chẳng hạn filter thứ nhất nhạy với cạnh dọc, filter thứ hai nhạy với cạnh ngang, filter thứ ba nhận ra một kiểu họa tiết nào đó. Mỗi filter tạo ra một feature map riêng. Sau đó các feature map này được xếp chồng theo chiều sâu thành đầu ra của lớp convolution. Vậy dùng một filter thì thường có một feature map; dùng nhiều filter thì có nhiều feature map, mỗi cái ứng với phản hồi của một filter. Còn từ “feature” đôi khi người ta dùng để gọi luôn thông tin đã được học trong các map, nên phải nhìn ngữ cảnh. Nếu đề hỏi phân biệt cho rõ, mình cứ nói: feature là đặc điểm được phát hiện, feature map là ma trận kích hoạt cho biết đặc điểm ấy xuất hiện ở đâu trên ảnh. Nghe vậy là chắc nhất.",
+ "words": 352,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 165,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 561,
+   "output_tokens_details": {
+    "reasoning_tokens": 130
+   },
+   "total_tokens": 726
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, mình lấy ví dụ cái diện tích căn hộ và cái giá thuê ha. Trong dữ liệu của mình, các căn khoảng 40, 60, 80 mét vuông thì giá thuê lần lượt tầm 8, 12, 16 triệu, tức là diện tích tăng thì giá tăng khá đều. Nhưng có một căn 100 mét vuông mà giá thuê tới 50 triệu, vì nó ở vị trí cực kỳ đắt đỏ chẳng hạn. Đây là một điểm dữ liệu bất thường, các bạn thấy không? Nếu mình dùng hồi quy tuyến tính để khớp đường thẳng qua tất cả các điểm, thì cái điểm 50 triệu nằm xa những điểm còn lại sẽ kéo đường hồi quy hướng lên phía nó. À, nói chính xác hơn, mô hình cố giảm sai số bình phương, nên sai lệch lớn ở điểm này được tính rất nặng. Thành ra đường thẳng có thể không còn mô tả tốt nhóm căn hộ bình thường nữa, và dự đoán giá cho các căn khác cũng bị lệch theo.",
+ "words": 173,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "examples_and_analogies",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1589,
+   "input_tokens_details": {
+    "cache_write_tokens": 131,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 131
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1624
+  },
+  {
+   "input_tokens": 2260,
+   "input_tokens_details": {
+    "cache_write_tokens": 671,
+    "cached_tokens": 1586,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 671
+    }
+   },
+   "output_tokens": 494,
+   "output_tokens_details": {
+    "reasoning_tokens": 271
+   },
+   "total_tokens": 2754
+  }
+ ]
+}

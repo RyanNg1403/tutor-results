@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer: it repeatedly restates points, uses technical terms such as “gradient descent” and “readout head,” and moves through the explanation in the lecturer’s incremental, spoken style. B is more polished and neatly summarized than the transcripts’ typically repetitive delivery.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 7792,
+  "input_tokens_details": {
+   "cache_write_tokens": 7789,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 7789
+   }
+  },
+  "output_tokens": 392,
+  "output_tokens_details": {
+   "reasoning_tokens": 321
+  },
+  "total_tokens": 8184
+ }
+}

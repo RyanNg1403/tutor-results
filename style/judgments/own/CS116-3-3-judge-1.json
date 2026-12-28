@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely follows the lecturer’s step-by-step style: it defines the terms, walks through what a filter produces, then explains how multiple maps stack along the depth, using the lecturer’s recurring “ở đây,” “rồi,” and “thì” transitions and concrete examples.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 12483,
+  "input_tokens_details": {
+   "cache_write_tokens": 12480,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 12480
+   }
+  },
+  "output_tokens": 395,
+  "output_tokens_details": {
+   "reasoning_tokens": 321
+  },
+  "total_tokens": 12878
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer: it uses the lecturer’s “Rồi” transitions, introduces the technical term, then walks through a word example and asks what the 1 means before restating the point. A’s fruit analogy and casual “mình” framing are less like the lecturer’s examples and repeated “chúng ta” explanations.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 5708,
+  "input_tokens_details": {
+   "cache_write_tokens": 5705,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5705
+   }
+  },
+  "output_tokens": 272,
+  "output_tokens_details": {
+   "reasoning_tokens": 189
+  },
+  "total_tokens": 5980
+ }
+}

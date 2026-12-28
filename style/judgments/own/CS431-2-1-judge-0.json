@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer in its spoken, step-by-step teaching style: it repeatedly signals transitions with “Rồi,” pauses to emphasize key cautions, and spells out why each step is taken. The transcripts likewise use repeated transitions and explicit reminders such as “lưu ý” while unpacking the reasoning.",
+ "winner": "B",
+ "first": "A",
+ "usage": {
+  "input_tokens": 10217,
+  "input_tokens_details": {
+   "cache_write_tokens": 10214,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 10214
+   }
+  },
+  "output_tokens": 1669,
+  "output_tokens_details": {
+   "reasoning_tokens": 1592
+  },
+  "total_tokens": 11886
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely matches the lecturer’s repeated “Rồi,” “tức là,” and “chúng ta” explanations, and it ends with a recap. B leans more on casual asides like “mình nhớ” and “nha,” which are less like the transcript’s teaching voice.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 8147,
+  "input_tokens_details": {
+   "cache_write_tokens": 8144,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8144
+   }
+  },
+  "output_tokens": 417,
+  "output_tokens_details": {
+   "reasoning_tokens": 339
+  },
+  "total_tokens": 8564
+ }
+}

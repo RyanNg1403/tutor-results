@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely follows the lecturer’s habit of walking through an example, unpacking what its parts mean, then restating the practical takeaway with a rhetorical check-in. Its explanation of “sinh viên” echoes the lecturer’s detailed example-by-example treatment of how meaning changes with context.",
+ "winner": "A",
+ "first": "B",
+ "usage": {
+  "input_tokens": 10133,
+  "input_tokens_details": {
+   "cache_write_tokens": 10130,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 10130
+   }
+  },
+  "output_tokens": 1108,
+  "output_tokens_details": {
+   "reasoning_tokens": 1034
+  },
+  "total_tokens": 11241
+ }
+}

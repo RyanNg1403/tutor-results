@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s habit of walking through an idea in repeated steps, using cues like “Rồi” and “ha,” rhetorical questions, and a concrete index example before restating the takeaway. A is more compact and polished, with a qualification about row-versus-column conventions that is less characteristic of the transcripts.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 8934,
+  "input_tokens_details": {
+   "cache_write_tokens": 8931,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8931
+   }
+  },
+  "output_tokens": 308,
+  "output_tokens_details": {
+   "reasoning_tokens": 225
+  },
+  "total_tokens": 9242
+ }
+}

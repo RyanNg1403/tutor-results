@@ -1,0 +1,23 @@
+{
+ "text": "Rồi, mình nói lại phần này nhé. Với mảng nhiều chiều, tổng số phần tử được tính bằng cách nhân số phần tử ở từng chiều với nhau. Ví dụ, mảng có 3 hàng và 4 cột thì có 3 nhân 4, tức là 12 phần tử. Nếu là mảng ba chiều, chẳng hạn kích thước 2 nhân 3 nhân 4, thì mình nhân cả ba số lại: 24 phần tử. Nói cách khác, cứ lấy kích thước của mỗi chiều rồi nhân, nhân hết lại là ra tổng số phần tử. Còn muốn truy xuất một phần tử cụ thể thì mình dùng chỉ số của từng chiều, theo đúng thứ tự. Ví dụ mảng hai chiều tên là a, mình viết a[1][2] để lấy phần tử ở hàng có chỉ số 1, cột có chỉ số 2. Nhớ để ý nha, nhiều ngôn ngữ bắt đầu chỉ số từ 0, nên a[1][2] có thể là hàng thứ hai, cột thứ ba, chứ không phải hàng một cột hai theo cách đếm thông thường. À, và nếu đề bài quy định chỉ số bắt đầu từ 1 thì mình theo đề bài. Tóm lại, nhân kích thước để biết có bao nhiêu phần tử; dùng một chỉ số cho mỗi chiều để lấy đúng phần tử mình cần.",
+ "words": 219,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 166,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 363,
+   "output_tokens_details": {
+    "reasoning_tokens": 65
+   },
+   "total_tokens": 529
+  }
+ ]
+}

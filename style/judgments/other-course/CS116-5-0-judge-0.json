@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely echoes the lecturer’s repeated “Rồi” and “tức là” explanations, and it follows the same step-by-step point that once the first condition fails, there is no need to add an upper bound to the next check. B is clear, but its “Nhớ nhé” wrap-up and more polished summary feel less like the transcripts.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 5405,
+  "input_tokens_details": {
+   "cache_write_tokens": 5402,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5402
+   }
+  },
+  "output_tokens": 461,
+  "output_tokens_details": {
+   "reasoning_tokens": 371
+  },
+  "total_tokens": 5866
+ }
+}

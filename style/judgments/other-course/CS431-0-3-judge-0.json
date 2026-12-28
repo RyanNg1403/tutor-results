@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer: it keeps one word group fixed, explains step by step how the reordered words change who acts, checks the point with “Thấy không,” and adds a further example. That resembles the lecturer’s repeated explanatory checks and example-driven teaching more than A’s shift to a second, separate pair.",
+ "winner": "B",
+ "first": "A",
+ "usage": {
+  "input_tokens": 11193,
+  "input_tokens_details": {
+   "cache_write_tokens": 11190,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 11190
+   }
+  },
+  "output_tokens": 775,
+  "output_tokens_details": {
+   "reasoning_tokens": 696
+  },
+  "total_tokens": 11968
+ }
+}

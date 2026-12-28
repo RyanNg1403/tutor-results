@@ -1,0 +1,23 @@
+{
+ "text": "Ờ, khi nói về lựa chọn đặc trưng, mình có hai cách hay gặp là filter với wrapper. Filter thì hiểu nôm na là mình chấm điểm từng đặc trưng, hoặc từng nhóm đặc trưng, dựa trên các tiêu chí thống kê của dữ liệu, chẳng hạn như tương quan với nhãn, chi-square hay mutual information. Tức là mình lọc trước, thường chưa cần huấn luyện một mô hình cụ thể. Ví dụ, đặc trưng nào liên hệ yếu với nhãn thì mình cân nhắc bỏ. Còn wrapper thì khác nha: mình thử các tập đặc trưng khác nhau bằng cách huấn luyện mô hình, rồi xem mô hình dự đoán tốt cỡ nào. Chẳng hạn, thêm hoặc bỏ một đặc trưng, chạy lại mô hình, rồi so sánh điểm đánh giá. Vậy nên wrapper thường gắn với mô hình mình chọn hơn, nhưng cũng tốn thời gian tính toán hơn, vì phải huấn luyện đi huấn luyện lại. Với filter thì nhanh, ít phụ thuộc mô hình, nhưng đôi khi bỏ sót chuyện các đặc trưng kết hợp với nhau mới có ích. Nói gọn lại, filter hỏi “đặc trưng này có vẻ hữu ích không?”, còn wrapper hỏi “dùng tập đặc trưng này thì mô hình chạy ra sao?”.",
+ "words": 211,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 163,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 381,
+   "output_tokens_details": {
+    "reasoning_tokens": 99
+   },
+   "total_tokens": 544
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s step-by-step, repetitive style: it uses “Rồi,” “Như vậy,” and “Các bạn lưu ý,” then explains why scores need comparison across pairs. That resembles the transcripts’ paired examples and explicit contrast of higher and lower similarity; A instead adds a more polished set of cautions about scales and interpreting scores as percentages or probabilities.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 5951,
+  "input_tokens_details": {
+   "cache_write_tokens": 5948,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5948
+   }
+  },
+  "output_tokens": 400,
+  "output_tokens_details": {
+   "reasoning_tokens": 306
+  },
+  "total_tokens": 6351
+ }
+}

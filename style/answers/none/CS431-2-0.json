@@ -1,0 +1,23 @@
+{
+ "text": "Các em hình dung nhé, Skip-Gram bắt đầu bằng một câu, rồi mình trượt qua câu đó từng từ một. Giả sử từ đang xét là “mèo”, thì “mèo” gọi là từ trung tâm, còn những từ đứng gần nó trong một cửa sổ, chẳng hạn “con”, “ngủ”, “ghế”, là các từ ngữ cảnh. Skip-Gram làm việc hơi ngược với cách nhiều em đoán: nó lấy từ trung tâm để dự đoán các từ xung quanh, chứ không lấy các từ xung quanh để đoán từ trung tâm. À, nói lại cho rõ: đầu vào là “mèo”, mô hình học xem quanh “mèo” thường có thể xuất hiện những từ nào.\n\nBan đầu, mỗi từ có một vector được khởi tạo gần như ngẫu nhiên. Mô hình tính xác suất từ trung tâm dự đoán đúng từng từ ngữ cảnh, rồi so với các từ thật trong cửa sổ. Dự đoán sai thì nó điều chỉnh các vector một chút; lặp đi lặp lại trên rất nhiều câu, các vector dần mang thông tin về cách từ xuất hiện cùng nhau. Thường người ta dùng softmax, hoặc negative sampling để việc học nhanh hơn, nhất là khi từ vựng lớn.\n\nVì vậy, nếu hai từ hay xuất hiện trong những ngữ cảnh giống nhau, vector của chúng thường gần nhau hơn. Không phải mô hình hiểu từ như con người, nhé; nó học được quan hệ từ qua mẫu xuất hiện. Cửa sổ rộng hay hẹp cũng ảnh hưởng điều gì được xem là ngữ cảnh.",
+ "words": 256,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 158,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 462,
+   "output_tokens_details": {
+    "reasoning_tokens": 115
+   },
+   "total_tokens": 620
+  }
+ ]
+}

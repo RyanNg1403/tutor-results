@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s step-by-step coding narration: it checks the test array’s shape, reshapes it for CNN.predict, notices and corrects the batch dimension, then explains using argmax on the one-hot output. The transcripts use this same hands-on sequence with repeated “Rồi” transitions and checks of actual model inputs and outputs.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 8114,
+  "input_tokens_details": {
+   "cache_write_tokens": 8111,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8111
+   }
+  },
+  "output_tokens": 259,
+  "output_tokens_details": {
+   "reasoning_tokens": 171
+  },
+  "total_tokens": 8373
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely echoes the lecturer’s repetitive, step-by-step delivery, with repeated “Rồi” transitions, a “đúng không?” check, and a recap of how the context and decoder state lead to the output. B is also procedural, but its phrasing is more compact and polished.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 7956,
+  "input_tokens_details": {
+   "cache_write_tokens": 7953,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 7953
+   }
+  },
+  "output_tokens": 648,
+  "output_tokens_details": {
+   "reasoning_tokens": 571
+  },
+  "total_tokens": 8604
+ }
+}

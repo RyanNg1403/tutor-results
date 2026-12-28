@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer to the lecturer’s repeated “Rồi” and “ha” transitions, its “nói nôm na” restatement, and its step-by-step move from one filter to multiple filters, followed by a reminder of the distinction.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 12468,
+  "input_tokens_details": {
+   "cache_write_tokens": 12465,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 12465
+   }
+  },
+  "output_tokens": 865,
+  "output_tokens_details": {
+   "reasoning_tokens": 798
+  },
+  "total_tokens": 13333
+ }
+}

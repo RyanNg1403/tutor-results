@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s conversational, step-by-step style: it uses cues like “Rồi,” addresses “các em,” checks understanding with “đúng không?”, and repeats the stopping rule. Those habits recur throughout the transcripts; A is more polished and less teacher-directed.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 8051,
+  "input_tokens_details": {
+   "cache_write_tokens": 8048,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8048
+   }
+  },
+  "output_tokens": 255,
+  "output_tokens_details": {
+   "reasoning_tokens": 180
+  },
+  "total_tokens": 8306
+ }
+}

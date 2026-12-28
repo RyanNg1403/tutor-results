@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer: like the lecturer, it walks through a concrete loop step by step, checks how the variable changes and when the condition becomes false, and uses conversational cues such as “Rồi” and “nha các em.” A gives a more general checklist and less of that worked-through demonstration.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 8030,
+  "input_tokens_details": {
+   "cache_write_tokens": 8027,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8027
+   }
+  },
+  "output_tokens": 337,
+  "output_tokens_details": {
+   "reasoning_tokens": 259
+  },
+  "total_tokens": 8367
+ }
+}

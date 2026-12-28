@@ -1,0 +1,21 @@
+{
+ "reason": "A echoes the lecturer’s explicit point that one similarity score alone does not show whether it is high or low, then makes the comparison concrete with contrasting pairs and repeated, conversational signposting like “Rồi.”",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 5951,
+  "input_tokens_details": {
+   "cache_write_tokens": 5948,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5948
+   }
+  },
+  "output_tokens": 859,
+  "output_tokens_details": {
+   "reasoning_tokens": 800
+  },
+  "total_tokens": 6810
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s repeated “Rồi,” “thì,” and “Như vậy thì” transitions, and its step-by-step definition, “Nghĩa là sao?” clarification, and concrete example resemble the transcripts’ teaching rhythm. A is more conversationally polished and uses a more compact wrap-up.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 8271,
+  "input_tokens_details": {
+   "cache_write_tokens": 8268,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8268
+   }
+  },
+  "output_tokens": 293,
+  "output_tokens_details": {
+   "reasoning_tokens": 210
+  },
+  "total_tokens": 8564
+ }
+}

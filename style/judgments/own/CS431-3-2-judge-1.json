@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s step-by-step, conversational style: it uses transitions like “Rồi,” pauses to explain what the vector operation means, and then walks through how to identify the nearest word. That echoes the transcripts’ repeated explanations and rhetorical prompts; A is more compact and adds a practical caution not characteristic of the excerpts.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 8819,
+  "input_tokens_details": {
+   "cache_write_tokens": 8816,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8816
+   }
+  },
+  "output_tokens": 390,
+  "output_tokens_details": {
+   "reasoning_tokens": 305
+  },
+  "total_tokens": 9209
+ }
+}

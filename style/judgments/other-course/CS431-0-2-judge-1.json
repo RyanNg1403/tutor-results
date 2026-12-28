@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s habit of opening with “Rồi,” explaining a contrast step by step with technical terms and a concrete example, then restating the key distinction at the end. A’s “mình hình dung thế này nhé” framing sounds less like the transcript’s repeated “thì” explanations.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 11229,
+  "input_tokens_details": {
+   "cache_write_tokens": 11226,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 11226
+   }
+  },
+  "output_tokens": 242,
+  "output_tokens_details": {
+   "reasoning_tokens": 161
+  },
+  "total_tokens": 11471
+ }
+}

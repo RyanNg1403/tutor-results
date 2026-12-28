@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely matches the lecturer’s habit of prompting the audience, then restating the idea step by step with transitions like “Tức là” and “Cho nên,” before summing it up. B leans more on a compact metaphor (“the test the model has practiced”) and adds a polished sequence of extra cautions.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 10943,
+  "input_tokens_details": {
+   "cache_write_tokens": 10940,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 10940
+   }
+  },
+  "output_tokens": 952,
+  "output_tokens_details": {
+   "reasoning_tokens": 869
+  },
+  "total_tokens": 11895
+ }
+}

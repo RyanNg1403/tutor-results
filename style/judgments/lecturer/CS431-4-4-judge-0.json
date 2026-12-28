@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely follows the lecturer’s habit of introducing a term, then demonstrating it with replaceable words in an English sentence (like the transcript’s “I like pink / yellow / white / blue” example). Its repeated explanations and use of “ngữ cảnh” and “thay thế” also echo the lecturer’s style; B is more conversational and adds a carefully framed counterexample.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 5858,
+  "input_tokens_details": {
+   "cache_write_tokens": 5855,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5855
+   }
+  },
+  "output_tokens": 355,
+  "output_tokens_details": {
+   "reasoning_tokens": 260
+  },
+  "total_tokens": 6213
+ }
+}

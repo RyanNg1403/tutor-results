@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, khi nhìn vào một filter đã học trong lớp convolution, thì các bạn đừng vội nghĩ nó giống như một cái nhãn có sẵn, kiểu “đây là cái filter chuyên tìm con mèo” nha. Mình hiểu nó trước hết như một cái bộ nhận diện mẫu cục bộ. Tức là filter có các trọng số, nó trượt qua từng vùng nhỏ của ảnh, rồi tính xem những giá trị pixel ở vùng đó có khớp với mẫu mà nó nhạy với hay không. Rồi, ví dụ một filter có thể phản ứng mạnh với một cái biên dọc. Khi vùng ảnh có biên dọc đi qua, giá trị kích hoạt, activation, sẽ cao lên; ở vị trí khác thì thấp hơn. Rồi chúng ta nhìn các giá trị đó thành một feature map, tức là bản đồ cho biết chỗ nào mẫu ấy xuất hiện rõ. Như vậy, mình đang diễn giải cái filter theo kiểu: nó nhạy với một dạng cấu trúc nào đó, chứ không khẳng định nó hiểu ý nghĩa của hình ảnh như con người. Rồi, lưu ý là filter không nhất thiết chỉ nhận ra đúng một hình mẫu đơn giản, và mình cũng không thể lúc nào nhìn trọng số rồi gọi tên chính xác được. Các filter được học trong quá trình huấn luyện để giúp mô hình làm tốt nhiệm vụ. Ở các lớp sâu hơn, các đặc trưng thường kết hợp lại thành mẫu phức tạp hơn. Tóm lại, hãy xem filter như một cái bộ phát hiện mẫu đã học, còn feature map cho mình biết mẫu đó xuất hiện ở đâu và mạnh đến mức nào.",
+ "words": 278,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "examples_and_analogies",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1469,
+   "input_tokens_details": {
+    "cache_write_tokens": 1466,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 1466
+    }
+   },
+   "output_tokens": 66,
+   "output_tokens_details": {
+    "reasoning_tokens": 29
+   },
+   "total_tokens": 1535
+  },
+  {
+   "input_tokens": 2207,
+   "input_tokens_details": {
+    "cache_write_tokens": 738,
+    "cached_tokens": 1466,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 738
+    }
+   },
+   "output_tokens": 599,
+   "output_tokens_details": {
+    "reasoning_tokens": 250
+   },
+   "total_tokens": 2806
+  }
+ ]
+}

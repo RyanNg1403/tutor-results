@@ -1,0 +1,23 @@
+{
+ "text": "Các em thử hình dung thế này nhé: mình đang hướng dẫn máy tính đếm từ trong một câu tiếng Việt. Mình gõ “Tôi đang học đại học”, rồi bảo máy cứ gặp khoảng trắng thì tách ra. Máy sẽ đếm được năm phần: “Tôi”, “đang”, “học”, “đại”, “học”. Nhưng khoan, nếu hỏi bạn ấy học ở đâu, thì “đại học” lại đi với nhau để chỉ một bậc học, một loại trường. Vậy khoảng trắng ở đây giúp mình nhìn ra các tiếng, chứ chưa chắc đã chỉ đúng ranh giới của những đơn vị mang nghĩa. À, nói chính xác hơn một chút: trong tiếng Việt, nhiều từ có từ hai tiếng trở lên, nhưng khi viết thì giữa các tiếng vẫn có khoảng trắng. Ví dụ “sinh viên”, “xe đạp”, “bưu điện”. Nếu máy cứ tách theo khoảng trắng, nó sẽ xử lý từng tiếng riêng rẽ, có khi làm mất nghĩa của cả từ. Chẳng hạn, “sinh” đứng riêng có thể gợi nghĩa sinh ra, còn “viên” có thể chỉ một thành viên; nhưng trong câu “Bạn ấy là sinh viên”, mình hiểu cả cụm “sinh viên” là một từ chỉ người đang học ở trường đại học hoặc cao đẳng. Thế nên, khi đọc văn bản hay lập trình để phân tích tiếng Việt, mình không thể chỉ dựa vào khoảng trắng rồi kết luận rằng mỗi phần được ngăn ra là một từ. Khoảng trắng là dấu hiệu hữu ích, dĩ nhiên, nhưng chưa đủ. Mình còn phải xét nghĩa và cách các tiếng kết hợp với nhau nữa, đúng không?",
+ "words": 267,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 168,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 637,
+   "output_tokens_details": {
+    "reasoning_tokens": 270
+   },
+   "total_tokens": 805
+  }
+ ]
+}

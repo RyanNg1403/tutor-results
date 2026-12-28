@@ -1,0 +1,23 @@
+{
+ "text": "Rồi, các em hình dung thế này nhé: trong Word2Vec, mình có một ma trận trọng số, thường ký hiệu là W, dùng để ánh xạ từ trong từ vựng sang không gian vector có số chiều nhỏ hơn. Mỗi từ có một mã one-hot, tức là một vector dài bằng số từ trong từ điển, chỉ có đúng một vị trí bằng 1, còn lại bằng 0. Khi lấy mã đó nhân với W, thực chất phép nhân chỉ chọn ra một hàng của W thôi, nếu ta quy ước mỗi từ nằm trên một hàng. Hàng được chọn đó chính là vector biểu diễn của từ, hay còn gọi là embedding. Nói cách khác, vector không phải mình tính lại phức tạp mỗi lần; nó đã được lưu như một hàng trong ma trận W. Ví dụ, từ “mèo” có chỉ số 5 trong từ điển thì mình tra hàng số 5 của W, và lấy nguyên vector ở hàng đó. À, nếu tài liệu quy ước từ nằm ở các cột thì mình lấy cột tương ứng, nhé; bản chất vẫn là tra theo chỉ số của từ. Trong mô hình Word2Vec còn có thể có ma trận trọng số khác, nhưng khi nói vector đầu vào của từ thì thường mình lấy từ ma trận W này.",
+ "words": 221,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 168,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 395,
+   "output_tokens_details": {
+    "reasoning_tokens": 114
+   },
+   "total_tokens": 563
+  }
+ ]
+}

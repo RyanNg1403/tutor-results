@@ -1,0 +1,21 @@
+{
+ "reason": "B mirrors the lecturer’s people/student example and repeats the explanation that a child class can reuse its parent’s attributes and methods. A is more polished and introduces a different dog/animal example and extra framing not found in the transcripts.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 8166,
+  "input_tokens_details": {
+   "cache_write_tokens": 8163,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8163
+   }
+  },
+  "output_tokens": 210,
+  "output_tokens_details": {
+   "reasoning_tokens": 147
+  },
+  "total_tokens": 8376
+ }
+}

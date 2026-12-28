@@ -1,0 +1,23 @@
+{
+ "text": "Các em hình dung thế này nhé, mình có một lớp tổng quát tên là ĐộngVật. Trong lớp đó, mình viết những đặc điểm mà nhiều con vật đều có, chẳng hạn như tên, tuổi, rồi một hàm ăn. À, nói chính xác hơn, hàm ăn có thể được viết chung nếu cách ăn của chúng ta muốn mô tả ở mức khái quát. Sau đó, mình tạo lớp Chó kế thừa từ lớp ĐộngVật. Nghĩa là Chó là một loại ĐộngVật, nên nó nhận lại tên, tuổi và hàm ăn đã có sẵn, không cần chép nguyên đoạn mã ấy sang lớp Chó nữa. Như vậy là tái sử dụng mã đấy. Nhưng chó còn có đặc điểm riêng, ví dụ giống chó, và hành vi riêng như sủa, thì mình bổ sung vào lớp Chó. Nếu có lớp Mèo, Mèo cũng kế thừa từ ĐộngVật, nhưng có thể thêm hành vi kêu meo meo. Các em để ý nhé, phần chung đặt ở lớp tổng quát, phần riêng đặt ở lớp chuyên biệt. Nếu hành vi ăn của chó khác với cách ăn mà lớp cha mô tả, thì lớp Chó có thể định nghĩa lại hàm ăn cho phù hợp. Tóm lại, kế thừa giúp mình tổ chức lớp theo quan hệ “là một”, đồng thời dùng lại phần chung và chỉ viết thêm, hoặc sửa, những gì thật sự khác biệt. Vậy code đỡ lặp, mà cũng dễ bảo trì hơn.",
+ "words": 245,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 176,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 412,
+   "output_tokens_details": {
+    "reasoning_tokens": 75
+   },
+   "total_tokens": 588
+  }
+ ]
+}

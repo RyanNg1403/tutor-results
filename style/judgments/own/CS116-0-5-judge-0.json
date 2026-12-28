@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer: it uses the lecturer’s conversational cues (“Rồi,” “ha”) and, like Transcript 4, walks through a concrete regression example before clarifying that squared error makes a large deviation count heavily.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 8027,
+  "input_tokens_details": {
+   "cache_write_tokens": 8024,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8024
+   }
+  },
+  "output_tokens": 614,
+  "output_tokens_details": {
+   "reasoning_tokens": 553
+  },
+  "total_tokens": 8641
+ }
+}

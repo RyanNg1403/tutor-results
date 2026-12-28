@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer: like the lecturer, it uses repeated “Rồi” and “thì” transitions, explains a concept by listing forms (audio or text), narrows to the course’s text focus, and then spells out what the terms mean. A instead gives a polished chatbot example and a compact summary.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 9861,
+  "input_tokens_details": {
+   "cache_write_tokens": 9858,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 9858
+   }
+  },
+  "output_tokens": 195,
+  "output_tokens_details": {
+   "reasoning_tokens": 115
+  },
+  "total_tokens": 10056
+ }
+}

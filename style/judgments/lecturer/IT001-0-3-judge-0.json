@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer to the lecturer’s conversational, step-by-step style: it uses a concrete example, asks and answers questions aloud, and repeats the key distinction. B is more polished and compact, while the transcripts often circle back through a live example and check understanding.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 10700,
+  "input_tokens_details": {
+   "cache_write_tokens": 10697,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 10697
+   }
+  },
+  "output_tokens": 325,
+  "output_tokens_details": {
+   "reasoning_tokens": 255
+  },
+  "total_tokens": 11025
+ }
+}

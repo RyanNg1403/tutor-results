@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s step-by-step style: it uses repeated “Rồi,” asks and answers a “why” question, explains the mask with token positions, and names the technical mechanism in English and Vietnamese. A relies more on a polished curtain analogy, which is less characteristic of the transcripts.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 9286,
+  "input_tokens_details": {
+   "cache_write_tokens": 9283,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 9283
+   }
+  },
+  "output_tokens": 422,
+  "output_tokens_details": {
+   "reasoning_tokens": 343
+  },
+  "total_tokens": 9708
+ }
+}

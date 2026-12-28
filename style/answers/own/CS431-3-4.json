@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, BigBird này, đầu tiên chúng ta nhìn xem một cái attention đầy đủ đang làm gì. Mỗi token nhìn mọi token khác, đúng không? Rồi, số cặp phải tính tăng theo bình phương độ dài chuỗi, thành ra chuỗi dài thì bộ nhớ với thời gian tính toán đều rất tốn. Tại sao mình không chọn mọi cặp? Vì làm vậy thì mình quay lại đúng cái nút thắt của self-attention thường, tức là attention đầy đủ đó các bạn.\n\nBigBird kết hợp ba kiểu, ha: local attention, tức là mỗi token nhìn các token gần nó; random attention, tức là nối thêm một số vị trí ngẫu nhiên để thông tin đi xa hơn; và global attention, tức là chọn vài token đặc biệt cho phép nhìn toàn chuỗi, và toàn chuỗi cũng nhìn được chúng. Rồi, nhớ là không phải bỏ hết kết nối xa, không phải, mà mình giữ những kết nối cần thiết theo cách thưa hơn.\n\nLocal giữ thông tin lân cận, random giúp các vùng xa trao đổi thông tin, còn global làm một cái cầu nối chung. Như vậy, ta giảm số cặp phải tính rất nhiều so với mọi token nhìn mọi token, nhưng vẫn giữ được khả năng gom thông tin toàn cục. Tóm lại, BigBird dùng ba kiểu attention để tiết kiệm tính toán mà không làm chuỗi bị chia thành những vùng rời rạc.",
+ "words": 236,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "way_of_explaining",
+    "limit": 3
+   },
+   "returned": 3
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1470,
+   "input_tokens_details": {
+    "cache_write_tokens": 129,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 129
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1505
+  },
+  {
+   "input_tokens": 1886,
+   "input_tokens_details": {
+    "cache_write_tokens": 416,
+    "cached_tokens": 1467,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 416
+    }
+   },
+   "output_tokens": 487,
+   "output_tokens_details": {
+    "reasoning_tokens": 182
+   },
+   "total_tokens": 2373
+  }
+ ]
+}

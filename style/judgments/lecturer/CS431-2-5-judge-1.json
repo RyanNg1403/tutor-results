@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s style: it uses repeated spoken phrasing, explains “đóng băng” and “fine tune,” and frames the steps as “cách 3.1,” much like the lecturer’s numbered approach to transfer learning. A is more compact and adds a checklist of techniques not emphasized in the transcripts.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 9810,
+  "input_tokens_details": {
+   "cache_write_tokens": 9807,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 9807
+   }
+  },
+  "output_tokens": 193,
+  "output_tokens_details": {
+   "reasoning_tokens": 108
+  },
+  "total_tokens": 10003
+ }
+}

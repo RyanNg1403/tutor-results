@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer to the lecturer’s habit of walking through concrete examples one by one and then restating the main point. Its conversational “mình… nha” and “đúng không?” also echo the transcripts’ informal, audience-directed explanations.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 6002,
+  "input_tokens_details": {
+   "cache_write_tokens": 5999,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5999
+   }
+  },
+  "output_tokens": 501,
+  "output_tokens_details": {
+   "reasoning_tokens": 435
+  },
+  "total_tokens": 6503
+ }
+}

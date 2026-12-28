@@ -1,0 +1,23 @@
+{
+ "text": "Hôm nay mình nói về hàm trong C++ nhé. Hiểu đơn giản, hàm là một nhóm câu lệnh được gom lại để thực hiện một công việc cụ thể. Ví dụ, mình có thể viết hàm tính tổng hai số; khi cần tính, mình gọi hàm đó, truyền hai số vào, rồi nhận kết quả trả về. Ừm, hàm có thể nhận dữ liệu đầu vào, cũng có thể trả về kết quả, còn có hàm chỉ làm việc gì đó thôi, chẳng hạn in lời chào. Vậy tại sao mình không viết tất cả lệnh trong một chỗ cho nhanh? À, ban đầu thì có vẻ nhanh, nhưng chương trình lớn lên là khó đọc, khó tìm lỗi lắm. Chia chương trình thành các hàm giúp mình tách từng việc ra, mỗi hàm phụ trách một nhiệm vụ, nên nhìn vào dễ hiểu hơn. Rồi khi cần dùng lại một việc, mình gọi hàm thay vì chép nguyên đoạn lệnh nhiều lần. Như vậy, code gọn hơn, sửa cũng dễ hơn. Nếu kết quả tính sai, mình có thể kiểm tra riêng hàm tính toán, chứ không phải lục cả chương trình. Nhớ nhé, đặt tên hàm rõ ràng để người đọc đoán được nó làm gì.",
+ "words": 208,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 164,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 412,
+   "output_tokens_details": {
+    "reasoning_tokens": 131
+   },
+   "total_tokens": 576
+  }
+ ]
+}

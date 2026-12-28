@@ -1,0 +1,48 @@
+{
+ "text": "Các bạn lưu ý nè, khi đặt tên biến, hàm hay chương trình con mà cái tên đó có vẻ thông dụng, thì mình phải kiểm tra xem nó đã có ý nghĩa đặc biệt trong ngôn ngữ chưa, hoặc có trùng với tên hàm, tên biến mà thư viện cung cấp không. Ví dụ, mình đặt tên biến là `sum` thì có thể vẫn chạy, nhưng cái tên quá chung, người đọc nhìn vào chưa biết nó đang chứa tổng của cái gì, đúng không? Còn nếu dùng tên dành riêng của ngôn ngữ thì chương trình có thể báo lỗi, không hiểu mình muốn nói gì. Rồi, một điểm nữa là coi chừng trùng tên trong phạm vi đang dùng, làm che khuất cái tên bên ngoài. Cho nên là chọn tên cụ thể, dễ hiểu, và kiểm tra quy tắc đặt tên trước nha.",
+ "words": 147,
+ "reads": [
+  {
+   "args": {
+    "class_code": "IT001",
+    "aspect": "terminology",
+    "limit": 2
+   },
+   "returned": 2
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1337,
+   "input_tokens_details": {
+    "cache_write_tokens": 127,
+    "cached_tokens": 1207,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 127
+    }
+   },
+   "output_tokens": 32,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1369
+  },
+  {
+   "input_tokens": 1603,
+   "input_tokens_details": {
+    "cache_write_tokens": 266,
+    "cached_tokens": 1334,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 266
+    }
+   },
+   "output_tokens": 357,
+   "output_tokens_details": {
+    "reasoning_tokens": 169
+   },
+   "total_tokens": 1960
+  }
+ ]
+}

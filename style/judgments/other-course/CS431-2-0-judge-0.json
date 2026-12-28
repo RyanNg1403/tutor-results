@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely matches the lecturer’s repeated, step-by-step explanation: it moves from the center word and context window to predicting surrounding words, probabilities, and loss, using connective phrases like “Rồi” and “Như vậy” and an informal “các bạn thấy ha” close to the transcripts’ delivery. B shares some habits, but its crisp correction and extra aside feel less like the lecturer’s meandering, repetitive style.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 10022,
+  "input_tokens_details": {
+   "cache_write_tokens": 10019,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 10019
+   }
+  },
+  "output_tokens": 538,
+  "output_tokens_details": {
+   "reasoning_tokens": 433
+  },
+  "total_tokens": 10560
+ }
+}

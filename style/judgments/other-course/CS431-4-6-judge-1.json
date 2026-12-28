@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s habit of walking through an idea conversationally with “thì,” “đó,” and a concrete contrast between words, then linking the point to word embeddings and context. A is more compressed and adds a technical emphasis on cosine and vector sparsity that is not prominent in these transcripts.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 5713,
+  "input_tokens_details": {
+   "cache_write_tokens": 5710,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5710
+   }
+  },
+  "output_tokens": 344,
+  "output_tokens_details": {
+   "reasoning_tokens": 263
+  },
+  "total_tokens": 6057
+ }
+}

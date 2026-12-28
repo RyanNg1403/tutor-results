@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s step-by-step, “chúng ta” style, with technical terms such as “trạng thái ẩn,” rhetorical checks, and a concrete example followed by a recap. A is more conversational and relies on a “chỗ lưu thông tin riêng” analogy that is less like the lecturer’s examples.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 6282,
+  "input_tokens_details": {
+   "cache_write_tokens": 6279,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 6279
+   }
+  },
+  "output_tokens": 262,
+  "output_tokens_details": {
+   "reasoning_tokens": 177
+  },
+  "total_tokens": 6544
+ }
+}

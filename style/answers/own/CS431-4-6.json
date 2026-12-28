@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, khi dùng one-hot vector để tìm những từ gần nghĩa, cái mình cần đặc biệt lưu ý là bản thân one-hot không thể hiện nghĩa của từ, ha. Tại sao? Vì mỗi từ là một vector chỉ có một vị trí bằng một, còn lại bằng không; hai từ khác nhau thì các vector này đều vuông góc với nhau. Rồi, nghĩa là khoảng cách giữa các từ khác nhau gần như giống nhau hết, dù là “mèo” với “chó”, hay “mèo” với “bàn”, đúng không? Vậy nên mình không lấy trực tiếp one-hot để kết luận từ nào gần nghĩa hơn. Chúng ta cần chuyển chúng thành word embedding, tức là vector học được từ ngữ cảnh; sau đó mới so sánh độ tương đồng trong không gian đó.",
+ "words": 131,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "way_of_explaining",
+    "limit": 3
+   },
+   "returned": 3
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1464,
+   "input_tokens_details": {
+    "cache_write_tokens": 123,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 123
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1499
+  },
+  {
+   "input_tokens": 1880,
+   "input_tokens_details": {
+    "cache_write_tokens": 416,
+    "cached_tokens": 1461,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 416
+    }
+   },
+   "output_tokens": 310,
+   "output_tokens_details": {
+    "reasoning_tokens": 134
+   },
+   "total_tokens": 2190
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely mirrors the lecturer’s step-by-step style: it names the flowchart symbols for start/end, input/output, and processing, then walks through the arrows and recaps the sequence, as in Transcript 3. Its “Rồi,” “các em,” and “nha” also echo the lecturer’s classroom phrasing.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 14137,
+  "input_tokens_details": {
+   "cache_write_tokens": 14134,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 14134
+   }
+  },
+  "output_tokens": 280,
+  "output_tokens_details": {
+   "reasoning_tokens": 194
+  },
+  "total_tokens": 14417
+ }
+}

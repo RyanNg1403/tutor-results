@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, đầu tiên mình phân biệt hai cái khâu này trong xử lý ngôn ngữ tự nhiên, Natural Language Understanding, viết tắt là NLU, và Natural Language Generation, hay NLG. NLU là hiểu ngôn ngữ, tức là máy nhận câu người dùng nói rồi tìm xem câu đó có nghĩa gì, người ta muốn gì. Ví dụ các bạn nhập “Ngày mai ở Đà Nẵng có mưa không?”, thì NLU giúp hệ thống nhận ra ý định là hỏi thời tiết, địa điểm là Đà Nẵng, thời gian là ngày mai. Rồi, nó không chỉ nhìn từng chữ riêng lẻ đâu, mà còn xét ngữ cảnh để hiểu câu của mình. Sau đó, NLG là tạo ngôn ngữ, tức là từ cái thông tin hệ thống đã có, máy chọn nội dung và diễn đạt thành một câu trả lời tự nhiên. Ví dụ nó có dữ liệu dự báo rồi, thì tạo câu “Ngày mai Đà Nẵng có khả năng mưa”. Rồi, tại sao cần tách hai cái này? Vì hiểu đúng chưa có nghĩa là trả lời đúng cách, đúng không? Và ngược lại, câu trả lời nghe trôi chảy nhưng hiểu sai yêu cầu thì vẫn sai. Tóm lại, NLU đi từ câu chữ tới ý nghĩa; NLG đi từ ý nghĩa, thông tin tới câu chữ. Chúng ta nhớ chiều xử lý đó ha.",
+ "words": 228,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1466,
+   "input_tokens_details": {
+    "cache_write_tokens": 125,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 125
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1501
+  },
+  {
+   "input_tokens": 2095,
+   "input_tokens_details": {
+    "cache_write_tokens": 629,
+    "cached_tokens": 1463,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 629
+    }
+   },
+   "output_tokens": 479,
+   "output_tokens_details": {
+    "reasoning_tokens": 173
+   },
+   "total_tokens": 2574
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely matches the lecturer’s repeated “Rồi… chúng ta…” transitions and step-by-step explanation, including unpacking terms and connecting each step with “như vậy.”",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 5228,
+  "input_tokens_details": {
+   "cache_write_tokens": 5225,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5225
+   }
+  },
+  "output_tokens": 374,
+  "output_tokens_details": {
+   "reasoning_tokens": 320
+  },
+  "total_tokens": 5602
+ }
+}

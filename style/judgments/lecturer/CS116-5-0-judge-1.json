@@ -1,0 +1,21 @@
+{
+ "reason": "A walks through the branches in sequence and explains why reaching the next check already means the score is below 8—just as the lecturer does when explaining why the second condition needs only “at least 6.” B gives the grading ranges but doesn’t explain that reasoning as directly.",
+ "winner": "A",
+ "first": "B",
+ "usage": {
+  "input_tokens": 5324,
+  "input_tokens_details": {
+   "cache_write_tokens": 5321,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5321
+   }
+  },
+  "output_tokens": 1101,
+  "output_tokens_details": {
+   "reasoning_tokens": 1028
+  },
+  "total_tokens": 6425
+ }
+}

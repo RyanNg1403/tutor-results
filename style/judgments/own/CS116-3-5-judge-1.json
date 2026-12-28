@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s spoken style: it uses conversational markers such as “Rồi,” “thì,” and “ha,” walks through a small numerical example step by step, and briefly checks itself mid-explanation. The transcripts show similar incremental calculations and conversational asides; A is more polished and compact.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 12528,
+  "input_tokens_details": {
+   "cache_write_tokens": 12525,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 12525
+   }
+  },
+  "output_tokens": 314,
+  "output_tokens_details": {
+   "reasoning_tokens": 233
+  },
+  "total_tokens": 12842
+ }
+}

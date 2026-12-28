@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s step-by-step style: it introduces a term, explains it with “Nghĩa là sao?”, and uses a concrete example before stating the result. A’s extended conversational analogy and advice about tuning k are less characteristic of the transcripts.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 9950,
+  "input_tokens_details": {
+   "cache_write_tokens": 9947,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 9947
+   }
+  },
+  "output_tokens": 308,
+  "output_tokens_details": {
+   "reasoning_tokens": 236
+  },
+  "total_tokens": 10258
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "A uses the lecturer’s conversational, repetitive pattern—“Lấy ví dụ,” checking “đúng không?” and walking through nearby trials before explaining when to skip ahead. B is more neatly structured and introduces a more formal distinction between basic Grid Search and adaptive search, which is less like the lecturer’s spoken style here.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 8935,
+  "input_tokens_details": {
+   "cache_write_tokens": 8932,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8932
+   }
+  },
+  "output_tokens": 455,
+  "output_tokens_details": {
+   "reasoning_tokens": 374
+  },
+  "total_tokens": 9390
+ }
+}

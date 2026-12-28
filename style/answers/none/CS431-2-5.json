@@ -1,0 +1,23 @@
+{
+ "text": "Ờ, khi dữ liệu mới còn ít, mình không nên đem cả mô hình ra huấn luyện lại từ đầu, vì mô hình dễ học thuộc mấy ví dụ đó rồi dự đoán kém trên dữ liệu khác. Ta bắt đầu bằng một mô hình đã được huấn luyện trước, thay lớp đầu ra cho phù hợp với số nhãn của bài toán mới. Trước tiên, giữ cố định, tức là đóng băng, các lớp nền đã học đặc trưng chung, rồi chỉ huấn luyện phần phân loại mới. Khi phần này ổn rồi, nếu cần, ta mở một vài lớp gần cuối để tinh chỉnh thêm; không mở hết ngay nhé, nhất là khi dữ liệu rất nhỏ. Tốc độ học cũng phải thấp, thấp hơn lúc huấn luyện thông thường, để không làm mất những gì mô hình đã học. Đồng thời dùng tăng cường dữ liệu, có thể thêm dropout, và theo dõi tập kiểm định. Nếu kết quả kiểm định bắt đầu xấu đi thì dừng sớm, đừng cố huấn luyện thêm. Nói gọn lại, mình tận dụng kiến thức cũ, chỉ điều chỉnh vừa đủ cho nhiệm vụ mới, rồi kiểm tra cẩn thận để tránh quá khớp.",
+ "words": 203,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 159,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "reasoning_tokens": 114
+   },
+   "total_tokens": 537
+  }
+ ]
+}

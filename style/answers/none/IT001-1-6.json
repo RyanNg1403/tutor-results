@@ -1,0 +1,23 @@
+{
+ "text": "Ừm, ví dụ dễ thấy nhất là mình có một bảng số gồm nhiều hàng, rồi dùng vòng lặp for bên ngoài để đi qua từng hàng, vòng lặp for bên trong để xem từng ô. Giả sử hàng đầu tiên có các số 2, 5, 7, mình đang tìm số 7. Khi vòng lặp bên trong gặp số 7, mình gọi break. Thì nhớ nha, break chỉ kết thúc vòng lặp gần nó nhất, tức là vòng lặp đang duyệt các ô trong hàng đó, chứ không tự động thoát luôn vòng lặp bên ngoài. Sau đó chương trình vẫn tiếp tục, ờ, quay lại vòng ngoài và đi sang hàng kế tiếp. Nếu trong hàng tiếp theo có 7 nữa, nó lại gặp và break thêm lần nữa. Vậy nên tình huống này làm rõ là break không có nghĩa là dừng hết mọi vòng lặp. Nếu mình muốn tìm thấy một lần là dừng toàn bộ việc tìm kiếm, thì cần thêm cách khác, chẳng hạn dùng biến cờ để báo đã tìm thấy, hoặc đưa phần tìm kiếm vào hàm rồi dùng return.",
+ "words": 187,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 165,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 555,
+   "output_tokens_details": {
+    "reasoning_tokens": 311
+   },
+   "total_tokens": 720
+  }
+ ]
+}

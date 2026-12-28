@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, hôm nay mình phân biệt một cái khái niệm là model in service, tức là mô hình đã được đưa vào vận hành để phục vụ dự đoán. Đầu tiên, chúng ta có model đã huấn luyện xong; sau đó mình triển khai nó lên một cái máy chủ, thường thông qua API, để ứng dụng gửi dữ liệu vào và nhận kết quả dự đoán trả về. Rồi, nghĩa là sao? Ví dụ các bạn mở ứng dụng, nhập nội dung cần phân loại, hệ thống gọi mô hình ngay lúc đó để xem nội dung thuộc nhóm nào. Mô hình không phải đang học lại mỗi lần, nha; nó dùng các tham số đã huấn luyện để suy luận.\n\nRồi, vậy cách này khác với dự đoán trước như thế nào? Dự đoán trước, hay offline prediction, là mình lấy một tập dữ liệu đã biết, chạy mô hình trước, rồi lưu các kết quả lại. Khi người dùng cần, ứng dụng đọc kết quả có sẵn. Còn model in service thì chờ yêu cầu tới rồi mới dự đoán, dự đoán ngay lúc có yêu cầu.\n\nTại sao phải chọn cái này hay cái kia? Nếu dữ liệu thay đổi liên tục, hoặc kết quả cần theo yêu cầu cụ thể của người dùng, phục vụ trực tiếp sẽ hợp lý hơn. Nhưng mình phải giữ máy chủ hoạt động, quan tâm tốc độ phản hồi và số lượng yêu cầu. Dự đoán trước thì có thể xử lý hàng loạt, thường tiết kiệm tài nguyên lúc phục vụ, nhưng kết quả có thể cũ nếu dữ liệu đổi. Tóm lại, khác nhau chính là thời điểm dự đoán: làm trước rồi lưu, hay đợi yêu cầu rồi mới chạy mô hình.",
+ "words": 296,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1465,
+   "input_tokens_details": {
+    "cache_write_tokens": 124,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 124
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1500
+  },
+  {
+   "input_tokens": 2094,
+   "input_tokens_details": {
+    "cache_write_tokens": 629,
+    "cached_tokens": 1462,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 629
+    }
+   },
+   "output_tokens": 550,
+   "output_tokens_details": {
+    "reasoning_tokens": 179
+   },
+   "total_tokens": 2644
+  }
+ ]
+}

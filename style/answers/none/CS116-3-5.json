@@ -1,0 +1,23 @@
+{
+ "text": "Rồi, mình lấy ví dụ nhỏ thôi nhé, để nhìn được cả cách tính lẫn chuyện kích thước đầu ra. Giả sử ảnh đầu vào là ma trận bốn nhân bốn, các hàng lần lượt là một, hai, ba, bốn; năm, sáu, bảy, tám; chín, mười, mười một, mười hai; mười ba, mười bốn, mười lăm, mười sáu. Filter ba nhân ba, mình chọn toàn số một cho dễ tính. Đặt filter ở góc trên bên trái, nó phủ lên vùng một, hai, ba; năm, sáu, bảy; chín, mười, mười một. Mình nhân từng cặp phần tử rồi cộng lại. Vì filter toàn số một nên ở đây chỉ cần cộng các số: một cộng hai cộng ba, cộng năm, sáu, bảy, cộng chín, mười, mười một, ra năm mươi bốn. Đó là một giá trị đầu ra. Rồi filter trượt sang phải một ô, lấy vùng mới, tính y như vậy; sau đó nó xuống hàng kế tiếp và tiếp tục trượt. À, nói “trượt” không có nghĩa là ảnh bị thay đổi, mà là vị trí filter dịch chuyển trên ảnh. Kích thước đầu ra phụ thuộc vào filter còn đặt vừa được ở bao nhiêu vị trí. Với ảnh bốn nhân bốn, filter ba nhân ba, không thêm viền, stride bằng một, filter có thể đặt hai vị trí ngang và hai vị trí dọc, nên đầu ra là hai nhân hai. Công thức tổng quát là lấy kích thước đầu vào cộng padding hai phía, trừ kích thước filter, chia stride, rồi cộng một; lấy phần nguyên phù hợp. Nếu stride tăng, filter nhảy xa hơn, thường sẽ có ít vị trí hơn, nên đầu ra nhỏ đi. Còn padding thêm viền thì filter đặt được ở nhiều vị trí hơn, đầu ra có thể lớn hơn. Vậy nhé, mỗi ô đầu ra là phép tính tại một vị trí; số ô đầu ra chính là số lần filter đặt vừa khi trượt.",
+ "words": 327,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 176,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 622,
+   "output_tokens_details": {
+    "reasoning_tokens": 159
+   },
+   "total_tokens": 798
+  }
+ ]
+}

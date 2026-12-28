@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, mình lấy cái ví dụ nhỏ nha các em: mình muốn in các số từ một đến năm, thì có cái biến i bắt đầu bằng một, điều kiện là i nhỏ hơn hoặc bằng năm, rồi mỗi lượt mình tăng i lên một. Cái điều kiện này cho biết lúc nào mình còn lặp, còn cách cập nhật biến thì quyết định mình có tiến gần tới lúc điều kiện sai hay không, đúng không? Chẳng hạn, tới khi i thành sáu thì điều kiện sai, vòng lặp dừng. Nhưng nếu mình quên tăng i, thì i cứ bằng một hoài, điều kiện vẫn đúng, vòng lặp chạy mãi đó. Còn nếu mình lỡ giảm i xuống, thì i càng ngày càng nhỏ, càng xa năm, cũng không dừng được. Lưu ý, đôi khi điều kiện viết sai ngay từ đầu, như dùng i nhỏ hơn năm rồi lại bắt đầu i bằng năm, thì vòng lặp không chạy lần nào. Nghĩa là mình phải kiểm tra cả giá trị ban đầu, điều kiện, và bước cập nhật nha. Chạy thử vài lượt, xem biến đổi thế nào, rồi hỏi: nó có tới lúc điều kiện sai không? Vậy là mình tránh được vòng lặp vô tận.",
+ "words": 209,
+ "reads": [
+  {
+   "args": {
+    "class_code": "IT001",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1343,
+   "input_tokens_details": {
+    "cache_write_tokens": 133,
+    "cached_tokens": 1207,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 133
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1378
+  },
+  {
+   "input_tokens": 2100,
+   "input_tokens_details": {
+    "cache_write_tokens": 757,
+    "cached_tokens": 1340,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 757
+    }
+   },
+   "output_tokens": 379,
+   "output_tokens_details": {
+    "reasoning_tokens": 111
+   },
+   "total_tokens": 2479
+  }
+ ]
+}

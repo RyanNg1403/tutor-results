@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely echoes the lecturer’s spoken teaching rhythm: it steps through the three types with “Đầu tiên,” “Tiếp theo,” and “Cuối cùng,” then uses the lecturer-like question-and-answer framing (“Tại sao…? Tại vì…”) and markers such as “Rồi,” “thì,” “Đó,” and “ha.” A is more polished and compressed, especially in its neat closing summary.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 8891,
+  "input_tokens_details": {
+   "cache_write_tokens": 8888,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8888
+   }
+  },
+  "output_tokens": 447,
+  "output_tokens_details": {
+   "reasoning_tokens": 342
+  },
+  "total_tokens": 9338
+ }
+}

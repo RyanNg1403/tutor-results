@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s repeated “Rồi,” “ở đây,” and “đúng không?” style, and it walks through a concrete example before drawing a “Như vậy thì” conclusion, much like the transcripts. A is more polished and less repetitive by comparison.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 11604,
+  "input_tokens_details": {
+   "cache_write_tokens": 11601,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 11601
+   }
+  },
+  "output_tokens": 305,
+  "output_tokens_details": {
+   "reasoning_tokens": 231
+  },
+  "total_tokens": 11909
+ }
+}

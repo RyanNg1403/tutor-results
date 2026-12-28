@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s step-by-step, conversational explanations, with transitions like “Rồi,” causal reasoning (“Tại vì”), and a “đúng không?” check-in. It also explains relative position through token-pair interactions, similar to the lecturer’s habit of connecting a concept to how the mechanism works.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 8666,
+  "input_tokens_details": {
+   "cache_write_tokens": 8663,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8663
+   }
+  },
+  "output_tokens": 222,
+  "output_tokens_details": {
+   "reasoning_tokens": 140
+  },
+  "total_tokens": 8888
+ }
+}

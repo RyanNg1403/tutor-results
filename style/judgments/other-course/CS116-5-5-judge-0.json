@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s conversational, step-by-step style: it uses cues like “Rồi” and restates the relationship between the linear expression and sigmoid, much like the transcripts’ repeated explanations. A is more compressed and formula-focused.",
+ "winner": "B",
+ "first": "A",
+ "usage": {
+  "input_tokens": 5274,
+  "input_tokens_details": {
+   "cache_write_tokens": 5271,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5271
+   }
+  },
+  "output_tokens": 634,
+  "output_tokens_details": {
+   "reasoning_tokens": 567
+  },
+  "total_tokens": 5908
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely matches the lecturer’s step-by-step verbal derivation, repeated references to the word vectors, and ending by identifying the nearest vector as the answer. B is smoother and adds a cosine-similarity explanation and caveats not characteristic of the excerpts.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 8761,
+  "input_tokens_details": {
+   "cache_write_tokens": 8758,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8758
+   }
+  },
+  "output_tokens": 264,
+  "output_tokens_details": {
+   "reasoning_tokens": 195
+  },
+  "total_tokens": 9025
+ }
+}

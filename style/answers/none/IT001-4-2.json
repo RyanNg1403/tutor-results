@@ -1,0 +1,23 @@
+{
+ "text": "Ừ, để minh họa thuật toán Euclid, mình lấy hai số 252 và 105 nhé. Ta bắt đầu bằng cách chia số lớn cho số nhỏ: 252 chia 105 được 2, dư 42, tức là 252 bằng 2 nhân 105 cộng 42. Rồi mình lấy 105 chia cho số dư 42; được 2, dư 21. Vậy viết là 105 bằng 2 nhân 42 cộng 21. Tiếp theo, lấy 42 chia 21 thì được 2, dư 0. Đến đây dừng lại, vì số dư đã bằng 0 rồi. Và chú ý chỗ này nha: ước chung lớn nhất chính là số chia ở phép chia cuối cùng có số dư khác 0, tức là 21. Nói lại một chút cho chắc: các số dư lần lượt là 42, 21, rồi 0; số dư khác 0 cuối cùng là 21. Thế nên, ước chung lớn nhất của 252 và 105 là 21. Đó, mình cứ chia liên tiếp, mỗi lần lấy số chia trước chia cho số dư mới, đến khi dư bằng 0 là xong.",
+ "words": 174,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 172,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 503,
+   "output_tokens_details": {
+    "reasoning_tokens": 244
+   },
+   "total_tokens": 675
+  }
+ ]
+}

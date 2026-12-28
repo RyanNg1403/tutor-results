@@ -1,0 +1,12 @@
+Phát hiện đối tượng
+
+
+• Hướng tiếp cận 1 giai đoạn:
+    ▪ YOLO-v3 nhanh hơn Faster R-CNN (45 so với 7 FPS), đánh đổi độchính
+      xác (63.4% so với 73.2%) ➔thực thi theo thời gian thực
+
+
+
+
+
+                                                                                                                                                                                                                                17

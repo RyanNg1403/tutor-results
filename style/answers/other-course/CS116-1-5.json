@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, đầu tiên chúng ta hiểu variance, tức là độ biến thiên của kết quả mô hình khi mình thay đổi tập dữ liệu huấn luyện. Rồi, nếu variance thấp thì có nghĩa là sao? Nghĩa là khi các bạn lấy một cái tập dữ liệu khác, nhưng vẫn cùng loại bài toán, rồi huấn luyện hoặc đánh giá lại mô hình, kết quả của nó thường không thay đổi quá nhiều. Nó ổn định, ổn định hơn giữa các tập dữ liệu khác nhau. Ví dụ, hôm nay mô hình dự đoán khá tốt trên một tập dữ liệu, ngày mai mình đổi sang một tập tương tự thì kết quả vẫn gần như vậy, chứ không tụt lên tụt xuống thất thường.\n\nRồi, vậy điều đó nói gì về khả năng khái quát hóa? Thường thì variance thấp là một dấu hiệu tốt, vì mô hình không quá nhạy với từng mẫu cụ thể trong dữ liệu mình đưa vào. Tức là nó có thể học được những đặc điểm chung, rồi áp dụng tương đối nhất quán lên dữ liệu mới. Nhưng lưu ý là variance thấp không tự động đồng nghĩa với khái quát hóa tốt, ha. Nếu mô hình quá đơn giản, nó có thể dự đoán ổn định nhưng lại sai ở nhiều trường hợp; đây là tình huống bias cao, hay còn gọi là underfitting.\n\nNhư vậy, các bạn nhìn cả hai phía: variance thấp cho thấy kết quả ít dao động khi đổi tập dữ liệu, nhưng mình vẫn cần kiểm tra hiệu suất thực tế trên dữ liệu chưa thấy. Tóm lại, ổn định là tốt, nhưng ổn định mà sai thì chưa đủ.",
+ "words": 283,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1476,
+   "input_tokens_details": {
+    "cache_write_tokens": 1473,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 1473
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1511
+  },
+  {
+   "input_tokens": 2105,
+   "input_tokens_details": {
+    "cache_write_tokens": 629,
+    "cached_tokens": 1473,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 629
+    }
+   },
+   "output_tokens": 464,
+   "output_tokens_details": {
+    "reasoning_tokens": 111
+   },
+   "total_tokens": 2569
+  }
+ ]
+}

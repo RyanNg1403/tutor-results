@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely matches the lecturer’s conversational, repetitive walk-through: it narrates the filter moving step by step, uses “right?”-style prompts, and asks learners to fill in values, as the transcripts do. B is more compact and formally organized around a general formula.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 12419,
+  "input_tokens_details": {
+   "cache_write_tokens": 12416,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 12416
+   }
+  },
+  "output_tokens": 372,
+  "output_tokens_details": {
+   "reasoning_tokens": 299
+  },
+  "total_tokens": 12791
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, đầu tiên chúng ta nhìn vào giả định bậc ba: đầu ra y có thể được mô tả bằng a cộng b nhân x, cộng c nhân x bình phương, cộng d nhân x lập phương. Rồi, lưu ý là quan hệ giữa x và y ở đây là phi tuyến, tức là đường cong chứ không phải một đường thẳng. Nhưng tại sao vẫn gọi là hồi quy tuyến tính? Vì mô hình tuyến tính theo các hệ số a, b, c, d, chứ không nhất thiết phải tuyến tính theo đầu vào x. Rồi, feature engineering, tức là kỹ thuật tạo đặc trưng, giúp chúng ta biến một cái đầu vào x thành các cái đặc trưng mới: x, x bình phương và x lập phương. Khi đó, mình đưa các đặc trưng này vào hồi quy tuyến tính, mô hình sẽ học trọng số cho từng cái, rồi cộng chúng lại để dự đoán y. Nói cách khác, mình không đổi thuật toán hồi quy; mình đổi cách biểu diễn đầu vào. Rồi, nếu dữ liệu thật sự có dạng bậc ba, các đặc trưng này giúp mô hình nắm được độ cong của quan hệ. Như vậy, dù đầu vào được mở rộng, mô hình vẫn tuyến tính theo trọng số. Tóm lại, tạo đặc trưng phù hợp thì hồi quy tuyến tính mô tả được quan hệ phi tuyến, các bạn nhé.",
+ "words": 238,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "way_of_explaining",
+    "limit": 3
+   },
+   "returned": 3
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1483,
+   "input_tokens_details": {
+    "cache_write_tokens": 1480,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 1480
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1518
+  },
+  {
+   "input_tokens": 1899,
+   "input_tokens_details": {
+    "cache_write_tokens": 416,
+    "cached_tokens": 1480,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 416
+    }
+   },
+   "output_tokens": 425,
+   "output_tokens_details": {
+    "reasoning_tokens": 122
+   },
+   "total_tokens": 2324
+  }
+ ]
+}

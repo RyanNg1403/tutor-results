@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, các bạn, mình tách hai cái này ra cho rõ nha. Prompting thì mình đưa cái chỉ dẫn, câu hỏi, có khi kèm vài ví dụ vào cho mô hình, rồi mô hình dựa trên những gì nó đã học sẵn để trả lời. Tức là ở bước này, mình đổi cái đầu vào, chứ không cập nhật các cái tham số, các cái trọng số bên trong mô hình. Ví dụ mình bảo “hãy trả lời bằng tiếng Việt”, thì mô hình điều chỉnh câu trả lời theo chỉ dẫn đó, nhưng cái trọng số của nó vẫn vậy. Hết lượt hỏi, cái chỉ dẫn đó không tự biến thành kiến thức mới nằm lâu dài trong mô hình, lưu ý chỗ này.\n\nCòn fine-tuning thì sao? Fine-tuning là mình lấy mô hình đã được huấn luyện trước, đưa thêm một bộ dữ liệu vào, rồi tiếp tục train, tức là tiếp tục huấn luyện. Ở đây, thuật toán dùng hàm loss để tính sai lệch, rồi cập nhật các tham số nhằm giúp mô hình làm tốt hơn với dạng nhiệm vụ hoặc dữ liệu đó. Có trường hợp cập nhật nhiều trọng số, có trường hợp chỉ cập nhật một phần, chẳng hạn qua adapter, nhưng vẫn là có tham số được học lại. Và sau khi lưu mô hình đã fine-tune, cái thay đổi có thể dùng tiếp ở những lượt sau mà không cần gửi lại toàn bộ ví dụ huấn luyện. Như vậy thì khác biệt cốt lõi là prompting đổi cái mình đưa vào lúc dùng, còn fine-tuning thì đổi tham số của mô hình qua quá trình huấn luyện.",
+ "words": 278,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1581,
+   "input_tokens_details": {
+    "cache_write_tokens": 123,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 123
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1616
+  },
+  {
+   "input_tokens": 2218,
+   "input_tokens_details": {
+    "cache_write_tokens": 637,
+    "cached_tokens": 1578,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 637
+    }
+   },
+   "output_tokens": 594,
+   "output_tokens_details": {
+    "reasoning_tokens": 246
+   },
+   "total_tokens": 2812
+  }
+ ]
+}

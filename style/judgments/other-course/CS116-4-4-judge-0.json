@@ -1,0 +1,21 @@
+{
+ "reason": "The lecturer often walks through an example step by step, uses prompts like “đúng không?”, and then restates the takeaway. A does this with two stores’ inputs and predictions and explicitly summarizes what is reused; B is more compressed.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 10693,
+  "input_tokens_details": {
+   "cache_write_tokens": 10690,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 10690
+   }
+  },
+  "output_tokens": 783,
+  "output_tokens_details": {
+   "reasoning_tokens": 718
+  },
+  "total_tokens": 11476
+ }
+}

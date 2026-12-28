@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely matches the lecturer’s pattern of introducing a concept with “what is it?” and then listing its aims, using the same conversational fillers and emphasis on algorithm efficiency, processing time, and storage. B adds broader claims and examples not present in the transcripts.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 7832,
+  "input_tokens_details": {
+   "cache_write_tokens": 7829,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 7829
+   }
+  },
+  "output_tokens": 346,
+  "output_tokens_details": {
+   "reasoning_tokens": 276
+  },
+  "total_tokens": 8178
+ }
+}

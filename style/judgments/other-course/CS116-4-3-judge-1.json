@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely echoes the lecturer’s habit of guiding listeners with transitions like “Rồi,” defining a term, then restating the point through prompts such as “Nghĩa là sao?” and “Tại sao vậy?” The transcripts repeatedly build explanations this way, while A is more compact and mostly presents its points in a smooth sequence.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 10936,
+  "input_tokens_details": {
+   "cache_write_tokens": 10933,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 10933
+   }
+  },
+  "output_tokens": 285,
+  "output_tokens_details": {
+   "reasoning_tokens": 199
+  },
+  "total_tokens": 11221
+ }
+}

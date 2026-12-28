@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely follows the lecturer’s step-by-step style: it walks through sequential state updates, then explains vanishing gradients using the technical term and repeated causal steps. Its “Rồi” transitions and explicit qualification also resemble the transcripts’ teaching habits; A sounds more like a personal conversational explanation.",
+ "winner": "B",
+ "first": "A",
+ "usage": {
+  "input_tokens": 8512,
+  "input_tokens_details": {
+   "cache_write_tokens": 8509,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8509
+   }
+  },
+  "output_tokens": 378,
+  "output_tokens_details": {
+   "reasoning_tokens": 302
+  },
+  "total_tokens": 8890
+ }
+}

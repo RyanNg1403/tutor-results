@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, bây giờ chúng ta hình dung một tấm ảnh như một cái ma trận, tức là một bảng gồm các hàng và cột ha. Mỗi ô ở đây tương ứng với một điểm ảnh, hay pixel. Với ảnh xám thì mỗi ô chỉ cần một giá trị độ sáng, chẳng hạn từ 0 là đen, tới 255 là trắng; ở giữa thì là các mức xám. Như vậy ảnh xám là một ma trận hai chiều, hàng nhân cột. Rồi, ảnh màu thì cũng có các vị trí pixel y như vậy, nhưng mỗi vị trí có ba giá trị, ba giá trị màu đỏ, xanh lá và xanh dương, tức RGB. Chúng ta có thể hình dung là ba ma trận chồng lên nhau.",
+ "words": 126,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "examples_and_analogies",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1471,
+   "input_tokens_details": {
+    "cache_write_tokens": 130,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 130
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1506
+  },
+  {
+   "input_tokens": 2178,
+   "input_tokens_details": {
+    "cache_write_tokens": 707,
+    "cached_tokens": 1468,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 707
+    }
+   },
+   "output_tokens": 253,
+   "output_tokens_details": {
+    "reasoning_tokens": 86
+   },
+   "total_tokens": 2431
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, chúng ta cùng nhìn vào cái U-Net, và câu hỏi ở đây là: tại sao decoder không lấy mỗi cái feature map ở đáy mạng rồi phóng to lên thôi, mà còn cần cái skip connection? Thì đầu tiên, ở encoder, mình liên tục giảm kích thước không gian của feature map, ví dụ bằng pooling hay convolution có stride. Giảm như vậy thì mạng gom được thông tin rộng hơn, nhận ra được “đây là cái vật thể gì”, nhưng đổi lại là vị trí chính xác của từng đường biên, từng chi tiết nhỏ có thể bị mất hoặc mờ đi. Tức là feature map càng bị nén thì thông tin ngữ nghĩa thường càng mạnh, nhưng thông tin định vị chi tiết thì không còn đầy đủ như lúc đầu nữa.\n\nLưu ý chỗ này nha: decoder có thể upsample, tức là tăng kích thước feature map trở lại, nhưng tăng kích thước không có nghĩa là khôi phục được những chi tiết đã mất. Mình có thể phóng một cái hình nhỏ lên lớn hơn, nhưng nếu cái hình nhỏ đó không còn ghi lại đường viền ban đầu thì phóng lên cũng không tự nhiên biết đường viền nằm chính xác ở đâu. Đó là lý do nếu chỉ dựa vào cái feature map đã bị nén ở đáy mạng, kết quả phân đoạn có thể nhận ra đúng vùng đại khái, nhưng ranh giới thì chưa chắc đã sắc nét.\n\nTiếp theo, skip connection nối feature map ở encoder sang decoder tại những mức có độ phân giải tương ứng. Ở nhánh encoder nông hơn, feature map vẫn giữ được nhiều thông tin không gian: cạnh, góc, nét nhỏ, vị trí của cấu trúc trong ảnh. Khi ghép, thường là nối các kênh lại với nhau, decoder có cả hai thứ: thông tin ngữ nghĩa từ phần sâu, kiểu như “vùng này có khả năng là tế bào”, và thông tin chi tiết từ phần encoder, kiểu như “ranh giới của nó ở ngay chỗ này”. Rồi các convolution phía sau học cách kết hợp hai nguồn đó.\n\nLấy ví dụ cái ảnh y khoa có một cấu trúc nhỏ, đường biên mảnh ha. Phần đáy mạng có thể biết cấu trúc đó thuộc loại nào, nhưng không biết biên chính xác sau nhiều lần giảm kích thước. Skip connection đưa các chi tiết còn giữ ở độ phân giải cao sang decoder để decoder đặt lại đường biên tốt hơn. Như vậy thì skip connection không đơn giản chỉ là “làm ảnh to lên”; nó bổ sung thông tin định vị mà quá trình nén đã làm suy giảm, để cái bản đồ phân đoạn vừa đúng đối tượng, vừa bám sát chi tiết.",
+ "words": 462,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1596,
+   "input_tokens_details": {
+    "cache_write_tokens": 1593,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 1593
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1631
+  },
+  {
+   "input_tokens": 2233,
+   "input_tokens_details": {
+    "cache_write_tokens": 637,
+    "cached_tokens": 1593,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 637
+    }
+   },
+   "output_tokens": 782,
+   "output_tokens_details": {
+    "reasoning_tokens": 202
+   },
+   "total_tokens": 3015
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "text": "Rồi, mình phân biệt hai cái này nhé. Tham số chính của mô hình là những giá trị mà mô hình tự học từ dữ liệu trong lúc huấn luyện, ví dụ như trọng số và độ lệch trong mạng nơ-ron. Nói nôm na, mô hình nhìn vào dữ liệu rồi điều chỉnh mấy giá trị đó để dự đoán ngày càng sát hơn. Còn siêu tham số thì mình, người thiết kế mô hình, chọn trước hoặc chọn trong quá trình thử nghiệm; bản thân mô hình không tự học chúng theo cách học trọng số. Ví dụ như tốc độ học, số lớp của mạng, hay độ sâu tối đa của cây quyết định. Ừm, vì sao phải tinh chỉnh? Vì một lựa chọn không hợp có thể khiến mô hình học quá chậm, hoặc học quá sát dữ liệu huấn luyện, thành ra gặp dữ liệu mới lại dự đoán kém. Mà nếu chỉnh tốc độ học quá cao thì mô hình có thể cứ nhảy qua lại, không tìm được cách học ổn định. Ta thử các giá trị khác nhau, rồi so sánh kết quả trên dữ liệu kiểm định để tìm bộ siêu tham số phù hợp. Nhớ là mình không nhắm làm điểm trên dữ liệu huấn luyện thật cao bằng mọi giá; mình muốn mô hình tổng quát hóa tốt trên dữ liệu chưa thấy cơ.",
+ "words": 234,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 170,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 471,
+   "output_tokens_details": {
+    "reasoning_tokens": 178
+   },
+   "total_tokens": 641
+  }
+ ]
+}

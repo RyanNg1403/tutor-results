@@ -1,0 +1,23 @@
+{
+ "text": "Các em tưởng tượng mình có một tập dữ liệu phân loại email thành thư rác và thư bình thường nhé. Mỗi email được biểu diễn bằng vài đặc trưng, chẳng hạn số lần xuất hiện từ “khuyến mãi” và số liên kết. Nhưng dữ liệu có nhiễu: có email bình thường bị gắn nhầm là thư rác, hoặc một email rác lại lọt vào nhóm bình thường. Nếu ta dùng một mô hình quá phức tạp, đường ranh giữa hai lớp có thể uốn lượn đủ kiểu để ôm sát từng điểm, kể cả mấy điểm bị gắn nhãn sai. Thế là trên tập train, mô hình có thể phân loại gần như chính xác hết. Nghe rất tốt, đúng không? Nhưng khoan, nó không hẳn đã học được quy luật chung; có khi nó chỉ nhớ cả những trường hợp lạ, những lỗi trong dữ liệu. Khi gặp email mới trong tập test, các điểm đó thường không nằm đúng chỗ như mô hình đã “nhớ”, nên kết quả có thể giảm và khá thiếu tin cậy. Nói cách khác, train đẹp chưa chắc test đẹp. Mình cần mô hình học xu hướng chính của dữ liệu, chứ không chạy theo từng điểm nhiễu; nếu không, càng khớp tập train quá mức thì khả năng tổng quát hóa càng kém.",
+ "words": 222,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 185,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 432,
+   "output_tokens_details": {
+    "reasoning_tokens": 135
+   },
+   "total_tokens": 617
+  }
+ ]
+}

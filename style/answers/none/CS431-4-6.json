@@ -1,0 +1,23 @@
+{
+ "text": "Rồi, khi dùng one-hot để tìm những từ gần nghĩa, các em nhớ một điểm rất quan trọng nhé: bản thân one-hot không chứa thông tin về nghĩa của từ. Mỗi từ chỉ có một vị trí bằng 1, còn lại là 0, nên hai từ khác nhau thường vuông góc với nhau; nói cách khác, độ giống nhau của chúng theo cosine thường bằng 0 hết. Vậy từ “mèo” với “chó” cũng chẳng gần nhau hơn “mèo” với “bàn” đâu. À, còn một chuyện nữa, vector rất dài và thưa, vì mỗi chiều ứng với một từ trong cả bộ từ vựng. Nên one-hot tốt để biểu diễn danh tính từ, chứ không tốt để đo nghĩa. Muốn tìm từ gần nghĩa, ta thường dùng word embedding.",
+ "words": 128,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 161,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 242,
+   "output_tokens_details": {
+    "reasoning_tokens": 61
+   },
+   "total_tokens": 403
+  }
+ ]
+}

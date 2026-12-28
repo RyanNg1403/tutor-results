@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, các bạn chú ý chỗ này nha: có những hàm mình gọi để nó làm một việc gì đó, chứ không phải để nó tính ra rồi đưa lại cho mình một kết quả. Ví dụ mình có hàm void inThongBao, bên trong nó chỉ in dòng chữ “Xin chào” ra màn hình. Thì mình gọi hàm đó, nó chạy, nó in chữ ra, xong; nó không gửi lại một giá trị nào hết. Nghĩa là cái hàm có thể có tác dụng, có đầu ra trên màn hình, nhưng bản thân nó không có giá trị trả về để mình đem đi gán, ha.\n\nVậy nếu mình viết kiểu như int ketQua bằng inThongBao, thì sai ở đâu? Sai là mình đang đòi lấy kết quả của một cái hàm mà nó không trả kết quả. Cái biến ketQua cần nhận một giá trị, còn hàm void thì không có giá trị nào đưa về cả, cho nên trình biên dịch sẽ báo lỗi. Lưu ý, không phải cứ gọi hàm là phải gán vào biến nha. Nếu hàm chỉ làm việc như in thông báo, thì mình gọi riêng nó thôi, gọi tên hàm với cặp ngoặc, rồi dấu chấm phẩy, vậy là được.\n\nCòn nếu bài toán cần mình lưu kết quả để tính tiếp, thì lúc đó mình phải thiết kế hàm trả về một kiểu dữ liệu phù hợp, chẳng hạn int, rồi trong hàm có giá trị được trả về. À, nói lại cho rõ: void không có nghĩa là hàm không chạy, cũng không có nghĩa là nó không làm gì; nó chỉ nói rằng hàm không trả về giá trị cho nơi gọi. Cho nên trước khi gán kết quả của hàm cho biến, các bạn nhìn kiểu trả về của hàm trước đã, đúng không? Void thì gọi để nó thực hiện công việc, đừng gán kết quả của nó cho biến.",
+ "words": 322,
+ "reads": [
+  {
+   "args": {
+    "class_code": "IT001",
+    "aspect": "terminology",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1341,
+   "input_tokens_details": {
+    "cache_write_tokens": 131,
+    "cached_tokens": 1207,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 131
+    }
+   },
+   "output_tokens": 32,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1373
+  },
+  {
+   "input_tokens": 2063,
+   "input_tokens_details": {
+    "cache_write_tokens": 722,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 722
+    }
+   },
+   "output_tokens": 650,
+   "output_tokens_details": {
+    "reasoning_tokens": 233
+   },
+   "total_tokens": 2713
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely matches the lecturer’s numbered, step-by-step framing, repeated “Thì…” explanations, and use of a C++/Python contrast as an example. B is more polished and advice-oriented, with a broader string of examples than the lecturer typically uses in the excerpts.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 6960,
+  "input_tokens_details": {
+   "cache_write_tokens": 6957,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 6957
+   }
+  },
+  "output_tokens": 476,
+  "output_tokens_details": {
+   "reasoning_tokens": 402
+  },
+  "total_tokens": 7436
+ }
+}

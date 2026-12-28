@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely matches the lecturer’s conversational “thì… do đó…” explanations and emphasis on the scale and resource cost of training Word2Vec as a reason to use a pre-trained model. B gives a neat checklist—domain fit, data quality, benchmarking, and privacy—that isn’t characteristic of the supplied lectures.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 5725,
+  "input_tokens_details": {
+   "cache_write_tokens": 5722,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5722
+   }
+  },
+  "output_tokens": 234,
+  "output_tokens_details": {
+   "reasoning_tokens": 153
+  },
+  "total_tokens": 5959
+ }
+}

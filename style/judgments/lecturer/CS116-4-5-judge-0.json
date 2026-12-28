@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer to the lecturer’s hands-on, step-by-step style: it uses a paper demonstration, points viewers to the two feature maps, and repeats what each one does. The transcripts also frequently guide the audience through visual examples in this direct way.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 10926,
+  "input_tokens_details": {
+   "cache_write_tokens": 10923,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 10923
+   }
+  },
+  "output_tokens": 211,
+  "output_tokens_details": {
+   "reasoning_tokens": 143
+  },
+  "total_tokens": 11137
+ }
+}

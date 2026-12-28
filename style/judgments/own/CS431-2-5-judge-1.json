@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s step-by-step, conversational style: it uses “Rồi,” explains why freezing helps, and repeats key points for emphasis, as the transcripts often do. A is more compressed and summary-like.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 9889,
+  "input_tokens_details": {
+   "cache_write_tokens": 9886,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 9886
+   }
+  },
+  "output_tokens": 319,
+  "output_tokens_details": {
+   "reasoning_tokens": 256
+  },
+  "total_tokens": 10208
+ }
+}

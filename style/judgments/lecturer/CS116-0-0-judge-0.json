@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely matches the lecturer’s repeated phrasing and step-by-step structure, especially the way Transcript 2 explains feature selection through accuracy and overfitting. B uses a more polished student scenario and metaphor that are less characteristic of the transcripts.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 8602,
+  "input_tokens_details": {
+   "cache_write_tokens": 8599,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8599
+   }
+  },
+  "output_tokens": 270,
+  "output_tokens_details": {
+   "reasoning_tokens": 204
+  },
+  "total_tokens": 8872
+ }
+}

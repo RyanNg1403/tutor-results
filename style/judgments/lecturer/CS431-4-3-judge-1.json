@@ -1,0 +1,21 @@
+{
+ "reason": "B echoes the lecturer’s recurring “Thì… ở đây chúng ta thấy” phrasing and explains the figures through a matrix size, then connects that to the file being large. A is clearer and more conversational, but its “mình hình dung thế này nhé” framing and tidy recap are less like the lecturer’s repeated, step-by-step delivery.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 5649,
+  "input_tokens_details": {
+   "cache_write_tokens": 5646,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5646
+   }
+  },
+  "output_tokens": 366,
+  "output_tokens_details": {
+   "reasoning_tokens": 278
+  },
+  "total_tokens": 6015
+ }
+}

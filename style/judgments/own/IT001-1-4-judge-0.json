@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer to the lecturer’s informal, learner-directed style: it uses “cô,” “các em,” “nè,” and “đúng không,” and walks through a concrete example before summarizing, much like the transcripts. B is more polished and uses “thầy.”",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 6975,
+  "input_tokens_details": {
+   "cache_write_tokens": 6972,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 6972
+   }
+  },
+  "output_tokens": 377,
+  "output_tokens_details": {
+   "reasoning_tokens": 300
+  },
+  "total_tokens": 7352
+ }
+}

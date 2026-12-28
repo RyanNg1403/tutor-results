@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, đầu tiên chúng ta đặt cross-attention, tức là cơ chế chú ý giữa decoder và encoder, vào đúng chỗ đã: decoder đã xử lý các từ nó sinh ra trước đó bằng self-attention, rồi nó cần nhìn lại thông tin từ câu đầu vào. Rồi câu hỏi là query, key, value lấy từ đâu? Query, tức là cái câu hỏi mà decoder đem đi tìm thông tin, được tạo từ biểu diễn hiện tại của decoder. Nói cụ thể hơn, mỗi vị trí trong decoder có một query riêng, dựa trên trạng thái của vị trí đó. Rồi key với value thì lấy từ đầu ra của encoder, tức là các biểu diễn của những vị trí trong câu nguồn. Mình nói “lấy từ” cho dễ hình dung; thực tế các biểu diễn này còn được chiếu qua các ma trận học được để tạo thành query, key, value. Rồi query so khớp với các key như thế nào? Decoder tính mức độ liên quan giữa query của mình với từng key của encoder, sau đó chuẩn hóa các điểm đó thành trọng số. Key giúp quyết định nên chú ý vào vị trí nào; còn value chứa thông tin sẽ được lấy về. Chỗ này dễ lẫn nha: key không phải là phần thông tin được cộng trực tiếp vào kết quả, mà nó giúp tính trọng số. Rồi decoder dùng các trọng số ấy nhân với các value tương ứng, rồi cộng lại thành một vector ngữ cảnh. Nếu một vị trí nguồn quan trọng hơn thì value của vị trí đó đóng góp nhiều hơn, đúng không? Rồi vector ngữ cảnh này được kết hợp với biểu diễn decoder để bước sau tiếp tục xử lý, hoặc dự đoán token kế tiếp. Với multi-head attention thì các phép chú ý đó được làm ở nhiều head, mỗi head có thể tập trung vào những quan hệ khác nhau. Tóm lại, query đến từ decoder; key, value đến từ encoder; query tìm vị trí phù hợp qua key, rồi dùng trọng số để tổng hợp value thành thông tin nguồn cần thiết.",
+ "words": 355,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1474,
+   "input_tokens_details": {
+    "cache_write_tokens": 133,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 133
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1509
+  },
+  {
+   "input_tokens": 2103,
+   "input_tokens_details": {
+    "cache_write_tokens": 629,
+    "cached_tokens": 1471,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 629
+    }
+   },
+   "output_tokens": 716,
+   "output_tokens_details": {
+    "reasoning_tokens": 285
+   },
+   "total_tokens": 2819
+  }
+ ]
+}

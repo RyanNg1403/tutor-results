@@ -1,0 +1,16 @@
+Phân loại đối tượng
+
+
+•  Fine-grained object classification
+
+
+
+
+
+               Oxford Flower Dataset                                    Stanford Car Dataset
+
+
+
+
+
+                                                                                                                                                                                                                                4

@@ -1,0 +1,23 @@
+{
+ "text": "Ừm, các em hình dung nhé, mình lấy ví dụ tính tổng hai số. Đầu tiên, trên lưu đồ ta có hình bình hành để nhập số a và số b từ bàn phím. Sau đó, mũi tên dẫn sang bước xử lý: cộng a với b, có thể ghi kết quả vào biến tổng. Rồi tiếp theo là bước xuất dữ liệu, tức là in giá trị tổng ra màn hình. Cuối cùng, hình ô bầu dục ghi kết thúc. À, cứ hiểu là các bước đi lần lượt như vậy, không nhảy lung tung: nhập trước, tính sau, rồi mới xuất. Ví dụ, nếu a bằng 3, b bằng 5 thì lưu đồ dẫn ta đến kết quả 8. Vậy nên mũi tên rất quan trọng, vì nó cho biết bước nào xảy ra trước, bước nào xảy ra sau.",
+ "words": 142,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 172,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 660,
+   "output_tokens_details": {
+    "reasoning_tokens": 471
+   },
+   "total_tokens": 832
+  }
+ ]
+}

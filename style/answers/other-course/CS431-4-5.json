@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, ở đây mình muốn các bạn nhìn vào cái cặp từ gần nghĩa hoặc hay xuất hiện trong ngữ cảnh gần nhau, chẳng hạn như “mèo” với “chó”, rồi so với “mèo” với “cái bàn”. Nếu dùng điểm cosine similarity minh họa, mình có thể thấy cặp “mèo–chó” khoảng 0,78, còn “mèo–bàn” khoảng 0,16. Đó thì mình diễn giải là trong cái mô hình này, “mèo” tương đồng với “chó” hơn tương đồng với “bàn”, chứ không phải nói hai từ đó giống hệt nhau, ha. Mình cũng có thể lấy “vua–hoàng hậu”, giả sử được 0,66, rồi “vua–đàn ông” được 0,42, để các bạn thấy điểm số giúp so sánh tương đối giữa các cặp. Lưu ý, những con số này là ví dụ minh họa, vì đổi dữ liệu hay đổi mô hình thì điểm có thể khác. Tức là mình không nên nhìn một con số riêng lẻ rồi kết luận tuyệt đối; mình so các cặp trong cùng một mô hình, cùng cách tính, và xem cặp nào có điểm cao hơn. Như vậy thì điểm số cho ta một cách diễn giải mức độ gần nhau, chứ không phải thước đo chân lý về nghĩa của từ.",
+ "words": 203,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "examples_and_analogies",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1594,
+   "input_tokens_details": {
+    "cache_write_tokens": 136,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 136
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1629
+  },
+  {
+   "input_tokens": 2265,
+   "input_tokens_details": {
+    "cache_write_tokens": 671,
+    "cached_tokens": 1591,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 671
+    }
+   },
+   "output_tokens": 676,
+   "output_tokens_details": {
+    "reasoning_tokens": 370
+   },
+   "total_tokens": 2941
+  }
+ ]
+}

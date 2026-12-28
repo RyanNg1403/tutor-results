@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s conversational pattern: it restates the point, then walks through examples with transitions like “Rồi” and “ví dụ nữa nè,” along with direct prompts such as “các em” and “nha.” Its Python and Java examples also resemble the lecturer’s examples of those languages and their uses. A is more polished and uses several language examples and criteria not reflected in the transcripts.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 7024,
+  "input_tokens_details": {
+   "cache_write_tokens": 7021,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 7021
+   }
+  },
+  "output_tokens": 360,
+  "output_tokens_details": {
+   "reasoning_tokens": 257
+  },
+  "total_tokens": 7384
+ }
+}

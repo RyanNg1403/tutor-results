@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer to the lecturer’s conversational, step-by-step style: it uses repeated “Rồi” transitions and walks through which examples are correct or incorrect, much like the transcripts. B is more polished and compressed, and even refers to the teacher as “thầy” while the lecturer says “cô.”",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 14231,
+  "input_tokens_details": {
+   "cache_write_tokens": 14228,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 14228
+   }
+  },
+  "output_tokens": 382,
+  "output_tokens_details": {
+   "reasoning_tokens": 301
+  },
+  "total_tokens": 14613
+ }
+}

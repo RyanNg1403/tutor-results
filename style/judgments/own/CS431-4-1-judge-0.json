@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely echoes the lecturer’s spoken, step-by-step style: it uses cues like “Rồi” and “Nghĩa là sao?”, then works through a concrete Love/Hate example and contrasts it with Like. B is more compact and neatly summarized.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 5728,
+  "input_tokens_details": {
+   "cache_write_tokens": 5725,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5725
+   }
+  },
+  "output_tokens": 678,
+  "output_tokens_details": {
+   "reasoning_tokens": 607
+  },
+  "total_tokens": 6406
+ }
+}

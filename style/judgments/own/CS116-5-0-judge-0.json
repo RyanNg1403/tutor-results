@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely echoes the lecturer’s informal, step-by-step delivery, with repeated signposting like “Rồi,” “Đó,” and “tức là,” plus a restatement to clarify that each condition applies to the cases left over. B is similarly clear, but its tighter, more polished summary is less like the transcript’s more repetitive spoken explanations.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 5370,
+  "input_tokens_details": {
+   "cache_write_tokens": 5367,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5367
+   }
+  },
+  "output_tokens": 368,
+  "output_tokens_details": {
+   "reasoning_tokens": 279
+  },
+  "total_tokens": 5738
+ }
+}

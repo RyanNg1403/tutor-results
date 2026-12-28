@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely echoes the lecturer’s repeated “Rồi” transitions, conversational “chúng ta/mình” framing, and habit of unpacking an idea with examples before recapping it. Its repeated explanation of redundant features also resembles the lecturer’s frequent restatements.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 8802,
+  "input_tokens_details": {
+   "cache_write_tokens": 8799,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8799
+   }
+  },
+  "output_tokens": 536,
+  "output_tokens_details": {
+   "reasoning_tokens": 465
+  },
+  "total_tokens": 9338
+ }
+}

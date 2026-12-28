@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s habit of introducing a term with “hiểu đơn giản,” then expanding it and restating the key criteria; it also echoes the lecturer’s phrasing about instructions being clearly defined, executable, stopping, and producing the expected result. A is more compressed and slogan-like.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 7829,
+  "input_tokens_details": {
+   "cache_write_tokens": 7826,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 7826
+   }
+  },
+  "output_tokens": 299,
+  "output_tokens_details": {
+   "reasoning_tokens": 221
+  },
+  "total_tokens": 8128
+ }
+}

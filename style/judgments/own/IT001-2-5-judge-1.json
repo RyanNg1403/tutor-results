@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s conversational sequence of examples and recap, with phrases like “Rồi,” “mình,” “các em,” and “đúng không?”—habits that recur in the transcripts. A is more polished and less like that spoken, step-by-step style.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 6002,
+  "input_tokens_details": {
+   "cache_write_tokens": 5999,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5999
+   }
+  },
+  "output_tokens": 314,
+  "output_tokens_details": {
+   "reasoning_tokens": 237
+  },
+  "total_tokens": 6316
+ }
+}

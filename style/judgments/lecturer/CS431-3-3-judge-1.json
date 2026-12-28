@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s habit of naming the technical idea, listing concrete offsets like T−1 and T+1, and contrasting them with absolute indices such as 1, 2, 3. Its repetitive, step-by-step phrasing also resembles the transcripts more than A’s polished analogy and general example.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 8632,
+  "input_tokens_details": {
+   "cache_write_tokens": 8629,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8629
+   }
+  },
+  "output_tokens": 568,
+  "output_tokens_details": {
+   "reasoning_tokens": 486
+  },
+  "total_tokens": 9200
+ }
+}

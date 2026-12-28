@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, hôm nay mình nói về fine-grained classification, tức là phân loại ở mức rất chi tiết, ha. Rồi, nghĩa là sao? Thay vì chỉ nhìn một cái hình rồi nói “đây là chó”, chúng ta thử xác định cụ thể hơn: đây là giống chó nào, chẳng hạn chó corgi hay chó husky. Còn phân loại nhóm rộng thì mình chỉ cần nhận ra các cái nhóm lớn, như chó, mèo, chim, vậy là đủ. Rồi, điểm khác nhau nằm ở mức độ chi tiết của nhãn đầu ra. Ở nhóm rộng, các bạn phân biệt chó với mèo; ở fine-grained classification, chúng ta phân biệt các cái đối tượng rất giống nhau trong cùng một nhóm, ví dụ các dòng xe hoặc các giống chim. Rồi, vì chúng giống nhau, mô hình phải chú ý tới những khác biệt nhỏ, như hình dáng, màu sắc, hay một cái chi tiết trên thân. Tóm lại, fine-grained là vẫn phân loại đối tượng, nhưng đi sâu xuống các nhóm con. Chú ý là bài toán này khó hơn, vì dữ liệu cần nhãn chi tiết và mô hình cần học được các khác biệt tinh tế.",
+ "words": 196,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "examples_and_analogies",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1474,
+   "input_tokens_details": {
+    "cache_write_tokens": 133,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 133
+    }
+   },
+   "output_tokens": 94,
+   "output_tokens_details": {
+    "reasoning_tokens": 57
+   },
+   "total_tokens": 1568
+  },
+  {
+   "input_tokens": 2240,
+   "input_tokens_details": {
+    "cache_write_tokens": 766,
+    "cached_tokens": 1471,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 766
+    }
+   },
+   "output_tokens": 445,
+   "output_tokens_details": {
+    "reasoning_tokens": 186
+   },
+   "total_tokens": 2685
+  }
+ ]
+}

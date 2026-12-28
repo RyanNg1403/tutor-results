@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely matches the lecturer’s repeated, direct explanation: it defines one-hot and says the 1 marks the word’s position in the dictionary, just as Transcript 2 does. B adds a fruit analogy and extra clarifications that are less characteristic of the supplied explanation.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 5652,
+  "input_tokens_details": {
+   "cache_write_tokens": 5649,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5649
+   }
+  },
+  "output_tokens": 306,
+  "output_tokens_details": {
+   "reasoning_tokens": 234
+  },
+  "total_tokens": 5958
+ }
+}

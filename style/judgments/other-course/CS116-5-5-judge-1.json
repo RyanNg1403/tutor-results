@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s repeated “Rồi” and “chúng ta” scaffolding and step-by-step explanation, including naming a quantity, giving its range, and explaining how to interpret it. A is more conversational and compact.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 5274,
+  "input_tokens_details": {
+   "cache_write_tokens": 5271,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5271
+   }
+  },
+  "output_tokens": 267,
+  "output_tokens_details": {
+   "reasoning_tokens": 201
+  },
+  "total_tokens": 5541
+ }
+}

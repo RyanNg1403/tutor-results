@@ -1,0 +1,21 @@
+{
+ "reason": "A follows the lecturer’s step-by-step, diagram-like walkthrough: it introduces a hypothetical char memory cell, then explains the int’s four cells and stored value, much like the transcript’s simple RAM example. B adds more technical detail and a system-dependent caveat that are less characteristic of that example’s teaching style.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 5875,
+  "input_tokens_details": {
+   "cache_write_tokens": 5872,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5872
+   }
+  },
+  "output_tokens": 399,
+  "output_tokens_details": {
+   "reasoning_tokens": 319
+  },
+  "total_tokens": 6274
+ }
+}

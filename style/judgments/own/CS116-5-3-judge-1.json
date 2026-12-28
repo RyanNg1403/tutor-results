@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s step-by-step, spoken explanations, with recurring framing like “ở đây,” “đầu tiên,” “tiếp theo,” and “tức là,” plus the lecturer’s use of “cái” and paired Vietnamese/English terminology such as “feature map.”",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 5203,
+  "input_tokens_details": {
+   "cache_write_tokens": 5200,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5200
+   }
+  },
+  "output_tokens": 438,
+  "output_tokens_details": {
+   "reasoning_tokens": 360
+  },
+  "total_tokens": 5641
+ }
+}

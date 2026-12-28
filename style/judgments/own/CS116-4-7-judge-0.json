@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely echoes the lecturer’s repeated “Rồi” and “đúng không?” prompts, then unpacks the point with a concrete example and a “Tức là” restatement. B is more neatly packaged and addresses students as “thầy,” a form of address not apparent in the transcripts.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 10853,
+  "input_tokens_details": {
+   "cache_write_tokens": 10850,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 10850
+   }
+  },
+  "output_tokens": 705,
+  "output_tokens_details": {
+   "reasoning_tokens": 626
+  },
+  "total_tokens": 11558
+ }
+}

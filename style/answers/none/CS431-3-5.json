@@ -1,0 +1,23 @@
+{
+ "text": "Ờ, các em hình dung thế này nhé: mình có hai tấm bản đồ, một tấm là bản đồ phẳng chỉ có đông-tây, bắc-nam; tấm kia lại có thêm cả độ cao, kiểu bản đồ địa hình ba chiều. Bây giờ thầy hỏi: hai mũi tên trên hai bản đồ có cùng hướng không? Nếu mình cứ lấy từng con số ra so, thì không ổn đâu, vì ở bản đồ thứ nhất chỉ có hai tọa độ, còn bản đồ kia có ba; cái trục độ cao bên này chẳng có trục tương ứng bên kia để đối chiếu. Nói cách khác, mình đang so hai thứ được mô tả bằng những hệ trục khác nhau.\n\nMuốn so cho có ý nghĩa, mình phải đưa chúng về một mặt phẳng chung trước. Chẳng hạn, chiếu bản đồ địa hình xuống mặt đất, bỏ qua độ cao, rồi so phần đông-tây, bắc-nam của hai mũi tên. Lúc này ta mới hỏi được: chúng lệch nhau bao nhiêu, hướng có gần nhau không. Nhưng nhớ nhé, phép chiếu làm mất thông tin: độ cao đã bị bỏ đi rồi. Cho nên phải chọn cách chiếu phù hợp với câu hỏi mình muốn trả lời.\n\nVới vector cũng vậy. Vector ở hai không gian khác chiều giống như hai mũi tên trên hai bản đồ không cùng hệ trục. Ta cần ánh xạ, hay chiếu, chúng vào một không gian chung có ý nghĩa tương ứng rồi mới so khoảng cách, góc hoặc độ giống nhau. Không phải cứ làm cho số chiều bằng nhau là tự nhiên so được; các trục cũng phải mang ý nghĩa tương thích nữa.",
+ "words": 278,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 176,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 618,
+   "output_tokens_details": {
+    "reasoning_tokens": 251
+   },
+   "total_tokens": 794
+  }
+ ]
+}

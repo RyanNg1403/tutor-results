@@ -1,0 +1,23 @@
+{
+ "text": "Khi đặt tên hàm, các em nhớ là tên phải nói lên hàm đó làm việc gì, nhìn vào là đoán được tương đối, chứ đừng đặt kiểu như `x`, `abc`, hay `ham1`, vì vài tuần sau chính mình cũng không nhớ. Thường thì tên hàm nên bắt đầu bằng động từ, chẳng hạn `tinhTong`, `kiemTraSoChan`, tức là đọc tên lên nghe như một hành động. À, nếu hàm chỉ kiểm tra điều kiện thì có thể dùng những từ như `is`, `has`, `check`, nhưng phải thống nhất cách đặt tên trong cả chương trình. Còn các thành phần của hàm, mình cũng cần đặt tên tham số cho rõ ý nghĩa, ví dụ `chieuDai`, `chieuRong`, thay vì `a`, `b`. Giá trị trả về, nếu có, thì phải đúng với điều tên hàm hứa sẽ làm. Nói lại nhé, tên hàm, tham số và kết quả phải ăn khớp với nhau. Đừng đặt tên quá chung chung, cũng đừng dài dòng không cần thiết; rõ ràng, nhất quán là được.",
+ "words": 170,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 175,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 340,
+   "output_tokens_details": {
+    "reasoning_tokens": 87
+   },
+   "total_tokens": 515
+  }
+ ]
+}

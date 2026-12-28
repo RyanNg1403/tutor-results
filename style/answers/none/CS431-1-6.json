@@ -1,0 +1,23 @@
+{
+ "text": "Các em chú ý chỗ này nhé, khi nói attention phân bổ sự chú ý trên câu nguồn, mình đừng hình dung là mô hình chọn đúng một từ rồi bỏ hết các từ còn lại. Không phải vậy đâu. Ở mỗi bước tạo ra từ tiếp theo, mô hình thường tính một trọng số cho từng vị trí trong câu nguồn; những trọng số này thể hiện vị trí nào hữu ích hơn cho bước hiện tại. Sau đó, các biểu diễn ở những vị trí ấy được kết hợp lại thành một véc-tơ ngữ cảnh. Nghĩa là mô hình có thể chú ý nhiều vị trí cùng lúc, chỉ là mức độ chú ý khác nhau. Mình nói lại nhé: attention không phải cái đèn pin chỉ rọi vào một từ duy nhất, rồi cứ thế đi tuần tự từ trái sang phải. Trọng số có thể thay đổi theo từng từ đầu ra, và mô hình cũng có thể quay lại chú ý một từ đã gặp trước đó. Ví dụ, lúc dịch một đại từ, nó có thể cần nhìn lại danh từ xuất hiện xa hơn trong câu; còn lúc dịch một từ khác, nó lại dựa nhiều vào vùng khác. Với cách tính phổ biến, các trọng số thường được chuẩn hóa để tổng bằng một, nhưng điều đó không có nghĩa là mô hình chia đều sự chú ý. Vậy nhầm lẫn cần tránh là nghĩ attention cố định, đồng đều, hoặc chỉ chọn một từ. Thực chất, nó là phân phối trọng số thay đổi theo ngữ cảnh và theo bước tạo từ, các em nhớ ý đó nhé.",
+ "words": 277,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 171,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 459,
+   "output_tokens_details": {
+    "reasoning_tokens": 128
+   },
+   "total_tokens": 630
+  }
+ ]
+}

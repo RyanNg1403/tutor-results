@@ -1,0 +1,23 @@
+{
+ "text": "Các em nhìn vào feature map thấy một vùng sáng lên, thì khoan kết luận ngay là “à, bộ lọc này nhận diện con mèo”, hay nhận diện một đối tượng chung nào đó nhé. Không phải cứ sáng là nó đã hiểu đối tượng như con người mình hiểu đâu. Feature map chỉ cho biết rằng ở vị trí đó, đầu ra của một bộ lọc có giá trị lớn, tức là đầu vào trong vùng mà nó nhìn thấy khớp với một số mẫu mà bộ lọc nhạy với. Mà mẫu đó có thể rất nhỏ, rất cụ thể: một cạnh cong, một đường chéo, một mảng lông có kết cấu nhất định, hay thậm chí là chỗ giao nhau giữa vài đường nét. Nói cách khác, nó có thể đang phản ứng với một dấu hiệu của con mèo, chứ không hề nhận diện cả con mèo. Với những tầng sâu hơn thì các dấu hiệu có thể phức tạp hơn, nhưng mình vẫn phải cẩn thận: vùng sáng đó có thể được kích hoạt bởi một tổ hợp hình dạng, màu sắc, kết cấu, hoặc bối cảnh thường đi cùng nhau trong dữ liệu huấn luyện. Ví dụ, mình tưởng bộ lọc nhận ra chim, nhưng có khi nó nhạy với nền trời xanh cộng với một mảng lông, hoặc chỉ nhạy với cái mỏ có hình dáng nào đó. Đổi nền đi, che một phần ảnh đi, hoặc đưa cho nó một vật khác có kết cấu tương tự, vùng đó vẫn có thể sáng. Thế nên bản đồ kích hoạt chỉ là manh mối, không phải bằng chứng đủ để đặt tên cho bộ lọc. Muốn kiểm tra thì mình xem nhiều ảnh làm nó kích hoạt, thử che từng vùng, hoặc tìm cách tạo ra đầu vào khiến nó phản ứng mạnh. Rồi mình so sánh: yếu tố nào lặp đi lặp lại? Cạnh, màu, kết cấu, hay một bộ phận cụ thể? Và nhớ là một bộ lọc có thể đáp ứng với nhiều thứ khác nhau. Vì vậy, khi diễn giải feature map, hãy nói “nó có vẻ nhạy với…” trước đã, đừng vội nói “nó nhận diện…”.",
+ "words": 367,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 182,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 565,
+   "output_tokens_details": {
+    "reasoning_tokens": 90
+   },
+   "total_tokens": 747
+  }
+ ]
+}

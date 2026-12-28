@@ -1,0 +1,21 @@
+{
+ "reason": "B better matches the lecturer’s repetitive, scaffolded phrasing—“thì,” “chúng ta,” and “tương ứng”—and explains in a formal step-by-step cadence. A’s casual “Ừ… nhé” and tidy conversational summary are less characteristic of the transcripts.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 5173,
+  "input_tokens_details": {
+   "cache_write_tokens": 5170,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 5170
+   }
+  },
+  "output_tokens": 432,
+  "output_tokens_details": {
+   "reasoning_tokens": 357
+  },
+  "total_tokens": 5605
+ }
+}

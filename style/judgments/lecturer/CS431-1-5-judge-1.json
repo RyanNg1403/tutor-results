@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer to the lecturer’s procedural, example-led style: it walks through input/output pairs and a blank label using repeated “here” framing, much like the transcripts’ prompting explanation. A is more polished and adds its own nuanced sentiment example and advice.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 7855,
+  "input_tokens_details": {
+   "cache_write_tokens": 7852,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 7852
+   }
+  },
+  "output_tokens": 218,
+  "output_tokens_details": {
+   "reasoning_tokens": 149
+  },
+  "total_tokens": 8073
+ }
+}

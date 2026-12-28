@@ -1,0 +1,21 @@
+{
+ "reason": "A is closer to the lecturer’s habit of walking through the operation step by step with repeated terms like “input,” “output,” and “cộng,” and tying it to training deep networks. B is more polished and adds a fuller explanation of gradient flow and learning the residual.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 11343,
+  "input_tokens_details": {
+   "cache_write_tokens": 11340,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 11340
+   }
+  },
+  "output_tokens": 259,
+  "output_tokens_details": {
+   "reasoning_tokens": 186
+  },
+  "total_tokens": 11602
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, đầu tiên chúng ta nhớ lại self-attention, tức là mỗi từ sẽ nhìn vào các từ khác trong câu để lấy thông tin cần thiết. Nhưng mà một từ có thể có nhiều mối quan hệ cùng lúc, đúng không? Ví dụ trong câu “Con mèo đuổi con chuột vì nó chạy nhanh”, từ “nó” cần liên hệ với đối tượng được nhắc tới, đồng thời cũng cần thông tin về hành động “chạy”. Rồi, một cái attention duy nhất có thể học được vài mối quan hệ, nhưng nó phải gói nhiều kiểu thông tin vào cùng một phép tính. Sau đó, multi-head self-attention, tức là tự chú ý nhiều đầu, giải quyết bằng cách tạo ra các cái head hoạt động song song. Mỗi head có bộ trọng số riêng, nên nó tính query, key, value theo một góc nhìn riêng. Một head có thể chú ý mạnh vào từ chỉ người hay vật, một head khác chú ý vào động từ hoặc quan hệ xa hơn trong câu. Chú ý là mình không gán cứng rằng head nào chỉ làm đúng một việc; các head học điều đó trong quá trình train. Rồi, đầu ra của các head được ghép lại, rồi đưa qua một phép biến đổi để tạo biểu diễn cuối cùng cho mỗi từ. Như vậy, mỗi từ nhận được nhiều luồng thông tin khác nhau cùng lúc. Tóm lại, một head nhìn một kiểu quan hệ, nhiều head giúp chúng ta gom nhiều kiểu quan hệ vào biểu diễn của từ.",
+ "words": 259,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS431",
+    "aspect": "way_of_explaining",
+    "limit": 4
+   },
+   "returned": 4
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1466,
+   "input_tokens_details": {
+    "cache_write_tokens": 125,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 125
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1501
+  },
+  {
+   "input_tokens": 1990,
+   "input_tokens_details": {
+    "cache_write_tokens": 524,
+    "cached_tokens": 1463,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 524
+    }
+   },
+   "output_tokens": 489,
+   "output_tokens_details": {
+    "reasoning_tokens": 162
+   },
+   "total_tokens": 2479
+  }
+ ]
+}

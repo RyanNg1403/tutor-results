@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, đầu tiên chúng ta hiểu Lazy Learning, tức là học lười, trong KNN nghĩa là gì; sau đó mình nối qua chuyện vì sao nó tốn tài nguyên khi triển khai ha. Rồi, với một cái thuật toán học thông thường, mình thường huấn luyện để tìm ra các tham số hay một mô hình gọn gàng. Còn KNN thì sao? Ở bước huấn luyện, nó gần như không học ra một cái công thức riêng, mà chủ yếu lưu lại các điểm dữ liệu huấn luyện và nhãn tương ứng. Gần như không xử lý trước gì nhiều, nên mới gọi là lazy, tức là để việc tính toán đến lúc có yêu cầu dự đoán mới làm. Rồi, giả sử có một điểm mới cần phân loại, KNN phải tính khoảng cách từ điểm đó đến các điểm dữ liệu đã lưu, rồi chọn k láng giềng gần nhất để quyết định nhãn. À, nói “gần nhất” thì ý là dựa trên khoảng cách, chẳng hạn khoảng cách Euclid, chứ không phải nó biết sẵn điểm nào là hàng xóm đâu. Tại sao như vậy lại tốn tài nguyên? Vì dữ liệu càng nhiều thì mình phải lưu càng nhiều điểm trong bộ nhớ, và mỗi lần dự đoán lại phải so sánh với rất nhiều điểm. Tức là chi phí bị dời từ lúc huấn luyện sang lúc sử dụng. Rồi nếu số chiều dữ liệu cũng lớn, các phép tính khoảng cách còn nặng hơn nữa. Như vậy, KNN huấn luyện nhanh, nhưng khi triển khai có thể tốn bộ nhớ và làm dự đoán chậm, nhất là khi dữ liệu lớn.",
+ "words": 277,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "way_of_explaining",
+    "limit": 3
+   },
+   "returned": 3
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1471,
+   "input_tokens_details": {
+    "cache_write_tokens": 1468,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 1468
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1506
+  },
+  {
+   "input_tokens": 1887,
+   "input_tokens_details": {
+    "cache_write_tokens": 416,
+    "cached_tokens": 1468,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 416
+    }
+   },
+   "output_tokens": 532,
+   "output_tokens_details": {
+    "reasoning_tokens": 171
+   },
+   "total_tokens": 2419
+  }
+ ]
+}

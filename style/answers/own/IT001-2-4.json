@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, các em tưởng tượng RAM như một dãy ô nhớ, mỗi ô thường chứa một byte nha. Mình khai báo `char c = 'A';` với `int n = 65;` thì cái biến ký tự `c` thường chiếm một ô byte, còn cái biến số nguyên `n` thường chiếm bốn ô byte trên máy tính hiện nay. Cô vẽ minh họa bằng địa chỉ cho dễ thấy nè: `c` ở ô 1000, còn `n` có thể nằm ở các ô 1004, 1005, 1006, 1007. Lưu ý, địa chỉ với kích thước này chỉ là ví dụ; `int` có thể khác tùy hệ thống. Nghĩa là RAM giữ các byte biểu diễn giá trị, chứ không giữ chữ A hay số 65 theo đúng hình mình nhìn thấy đó.",
+ "words": 128,
+ "reads": [
+  {
+   "args": {
+    "class_code": "IT001",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1343,
+   "input_tokens_details": {
+    "cache_write_tokens": 133,
+    "cached_tokens": 1207,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 133
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1378
+  },
+  {
+   "input_tokens": 2100,
+   "input_tokens_details": {
+    "cache_write_tokens": 757,
+    "cached_tokens": 1340,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 757
+    }
+   },
+   "output_tokens": 359,
+   "output_tokens_details": {
+    "reasoning_tokens": 164
+   },
+   "total_tokens": 2459
+  }
+ ]
+}

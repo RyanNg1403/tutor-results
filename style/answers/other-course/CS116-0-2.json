@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, đầu tiên chúng ta phân biệt filter với wrapper, tức là hai cách chọn đặc trưng, hay feature selection. Với filter, mình chấm điểm từng đặc trưng dựa trên dữ liệu, trước khi đưa vào mô hình. Ví dụ, mình xem đặc trưng nào tương quan với nhãn, hoặc dùng chi-squared, mutual information. Rồi, điểm số cao thì giữ lại, điểm thấp thì bỏ; cái bước này không cần huấn luyện, train nhiều mô hình khác nhau, nên thường nhanh. Nhưng lưu ý là filter thường xét từng đặc trưng riêng lẻ, nên có thể bỏ sót trường hợp hai đặc trưng kết hợp với nhau mới hữu ích. Wrapper thì khác: chúng ta thử các tập đặc trưng khác nhau, mỗi tập đưa qua một mô hình rồi xem kết quả, chẳng hạn độ chính xác trên tập validation. Rồi mình chọn tập nào cho kết quả tốt hơn. Nghĩa là sao? Tức là wrapper hỏi trực tiếp: dùng các đặc trưng này thì mô hình của mình dự đoán ra sao? Cách này có thể xét được sự kết hợp giữa đặc trưng, nhưng phải huấn luyện mô hình lặp đi lặp lại, nên tốn thời gian, và nếu chọn theo kết quả trên dữ liệu không phù hợp thì còn dễ overfit. Tóm lại, filter nhanh, độc lập với mô hình; wrapper sát với mô hình hơn nhưng tốn kém hơn.",
+ "words": 235,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "way_of_explaining",
+    "limit": 3
+   },
+   "returned": 3
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1466,
+   "input_tokens_details": {
+    "cache_write_tokens": 1463,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 1463
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1501
+  },
+  {
+   "input_tokens": 1882,
+   "input_tokens_details": {
+    "cache_write_tokens": 416,
+    "cached_tokens": 1463,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 416
+    }
+   },
+   "output_tokens": 490,
+   "output_tokens_details": {
+    "reasoning_tokens": 182
+   },
+   "total_tokens": 2372
+  }
+ ]
+}

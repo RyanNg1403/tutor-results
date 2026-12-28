@@ -1,0 +1,23 @@
+{
+ "text": "Rồi bây giờ mình nhìn cái vòng lặp while nha. Cái while này kiểm tra điều kiện trước khi chạy thân vòng lặp. Nếu điều kiện đúng, thì chương trình đi vào thân vòng lặp, thực hiện các câu lệnh ở đó. Chạy xong rồi thì nó quay lại đầu vòng, kiểm tra điều kiện đó lại, đúng không? Còn đúng thì làm thêm một lượt nữa, cứ lặp như vậy. Ví dụ, while i nhỏ hơn 3, mỗi lượt tăng i lên một; i còn nhỏ hơn 3 thì thân vòng lặp chạy. Nhưng nếu kiểm tra mà điều kiện sai ngay từ đầu, thì nó không chạy thân vòng lặp lần nào hết, mà đi thẳng tới câu lệnh sau vòng lặp. Nếu đang lặp mà điều kiện trở thành sai, thì nó dừng và đi tiếp. Lưu ý nha, trong thân vòng lặp phải cập nhật dữ liệu liên quan tới điều kiện; không thì điều kiện cứ đúng hoài, vòng lặp không dừng, thành lặp vô hạn đó.",
+ "words": 172,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 1338,
+   "input_tokens_details": {
+    "cache_write_tokens": 128,
+    "cached_tokens": 1207,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 128
+    }
+   },
+   "output_tokens": 1853,
+   "output_tokens_details": {
+    "reasoning_tokens": 1625
+   },
+   "total_tokens": 3191
+  }
+ ]
+}

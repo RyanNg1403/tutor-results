@@ -1,0 +1,21 @@
+{
+ "reason": "A more closely echoes the lecturer’s spoken pattern: it opens with a confirming question, steps through the three attention types with “first/next/finally,” asks and answers “why,” and closes with a recap, using the repeated transitions and explanation style heard throughout the transcripts.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 8891,
+  "input_tokens_details": {
+   "cache_write_tokens": 8888,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8888
+   }
+  },
+  "output_tokens": 583,
+  "output_tokens_details": {
+   "reasoning_tokens": 510
+  },
+  "total_tokens": 9474
+ }
+}

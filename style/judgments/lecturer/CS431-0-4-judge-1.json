@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer: it uses the lecturer’s repeated “đó thì” transitions and explains the difficulty through shared features and fine-grained differences in faces, much like the transcripts. A instead gives a polished USB analogy and a general takeaway not typical of these examples.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 11155,
+  "input_tokens_details": {
+   "cache_write_tokens": 11152,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 11152
+   }
+  },
+  "output_tokens": 132,
+  "output_tokens_details": {
+   "reasoning_tokens": 62
+  },
+  "total_tokens": 11287
+ }
+}

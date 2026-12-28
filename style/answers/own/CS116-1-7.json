@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, khi muốn hạn chế overfitting thì chúng ta cần làm sao để mô hình không học thuộc lòng các điểm nhiễu ha. Đầu tiên, chọn mô hình đơn giản hơn, tức là đừng cho quá nhiều tham số so với lượng dữ liệu. Ví dụ, với cây quyết định, mình giới hạn độ sâu hoặc cắt tỉa nhánh. Tiếp theo thì dùng regularization, như L1, L2, để phạt trọng số quá lớn; còn neural network thì dropout giúp mô hình bớt lệ thuộc vào một vài nơ-ron. Mình cũng có thể dừng train sớm, early stopping, nhưng phải theo dõi validation, chứ không nhìn mỗi kết quả train. Lưu ý, train tốt không có nghĩa là mô hình tổng quát tốt. Và mình chọn các đặc trưng thực sự cần thiết, tránh đưa vào những cái không liên quan. Nếu có thể thì bổ sung dữ liệu hoặc augmentation, rồi đánh giá trên dữ liệu chưa thấy. Như vậy, mình ưu tiên khả năng tổng quát, không phải khớp sát từng điểm, nhất là điểm nhiễu.",
+ "words": 177,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "emphasis",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1591,
+   "input_tokens_details": {
+    "cache_write_tokens": 133,
+    "cached_tokens": 1455,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 133
+    }
+   },
+   "output_tokens": 32,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1623
+  },
+  {
+   "input_tokens": 2254,
+   "input_tokens_details": {
+    "cache_write_tokens": 663,
+    "cached_tokens": 1588,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 663
+    }
+   },
+   "output_tokens": 1879,
+   "output_tokens_details": {
+    "reasoning_tokens": 1634
+   },
+   "total_tokens": 4133
+  }
+ ]
+}

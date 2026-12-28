@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s repeated “thì/ở đây” explanatory style and uses the same bounding-box-versus-pixel contrast and cow example found in the transcripts. A is more polished and adds a separate clarification about distinguishing individual instances, which is not the lecturer’s emphasis here.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 11183,
+  "input_tokens_details": {
+   "cache_write_tokens": 11180,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 11180
+   }
+  },
+  "output_tokens": 160,
+  "output_tokens_details": {
+   "reasoning_tokens": 84
+  },
+  "total_tokens": 11343
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "reason": "B more closely matches the lecturer’s repeated “Rồi” transitions, inclusive “chúng ta” phrasing, step-by-step explanations with examples, and closing recap. A is clear too, but sounds more compressed and conversational.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 8221,
+  "input_tokens_details": {
+   "cache_write_tokens": 8218,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 8218
+   }
+  },
+  "output_tokens": 291,
+  "output_tokens_details": {
+   "reasoning_tokens": 228
+  },
+  "total_tokens": 8512
+ }
+}

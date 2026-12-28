@@ -1,0 +1,21 @@
+{
+ "reason": "B is closer: it uses the lecturer’s repeated “Rồi/ở đây/thì” scaffolding, walks through the vector subtractions, and revisits the same king–queen and man–woman analogy used in Transcript 1. A is more streamlined and introduces a different example.",
+ "winner": "B",
+ "first": "B",
+ "usage": {
+  "input_tokens": 7854,
+  "input_tokens_details": {
+   "cache_write_tokens": 7851,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 7851
+   }
+  },
+  "output_tokens": 383,
+  "output_tokens_details": {
+   "reasoning_tokens": 308
+  },
+  "total_tokens": 8237
+ }
+}

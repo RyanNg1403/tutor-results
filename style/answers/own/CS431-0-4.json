@@ -1,0 +1,23 @@
+{
+ "text": "Rồi, mình lấy ví dụ hai con chó: một Labrador màu vàng, một Golden Retriever màu vàng. Chúng ta thấy cả hai đều có bốn chân, mõm dài, tai cụp, kích thước gần giống nhau; nhìn lướt qua, các bạn có thể nói, ờ, chó vàng thôi mà. Nhưng nếu phải nhận ra đúng giống thì khó rồi. Golden thường lông dài, Labrador lông ngắn; song ảnh chụp xa, ánh sáng yếu, hay con chó nằm khuất một phần thì dấu hiệu này không rõ. Mình định nói—à, chúng ta tưởng tượng hai tấm ảnh chụp ở góc khác nhau. Các đặc điểm chung vẫn còn rất nhiều, nhưng vài điểm phân biệt lại bị che mất. Như vậy, cùng thuộc nhóm chó không có nghĩa là dễ phân biệt: điểm chung nhiều, nhưng khác biệt nhỏ có thể rất quan trọng. Rồi, đó là một minh họa đơn giản.",
+ "words": 150,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 1473,
+   "input_tokens_details": {
+    "cache_write_tokens": 132,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 132
+    }
+   },
+   "output_tokens": 2701,
+   "output_tokens_details": {
+    "reasoning_tokens": 2492
+   },
+   "total_tokens": 4174
+  }
+ ]
+}

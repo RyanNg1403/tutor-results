@@ -1,0 +1,48 @@
+{
+ "text": "Rồi, khi thiết kế CNN, đầu tiên chúng ta nhìn một cái block cơ bản nha: convolution tạo ra feature map, rồi thường đặt ReLU ngay sau convolution, trước pooling. Rồi, nếu có Batch Normalization thì hay gặp thứ tự convolution, Batch Normalization, ReLU, rồi mới pooling. ReLU, tức là hàm kích hoạt, nó giữ các giá trị dương và đưa giá trị âm về không. Như vậy, đặc trưng nào có phản hồi dương thì được giữ lại, còn phản hồi âm thì, ờ, bị chặn lại. Tại sao không để ReLU ở đâu cũng được? Vì vị trí của nó nằm trong từng block, sau phép convolution, để mạng có tính phi tuyến trước khi mình tiếp tục giảm kích thước bằng pooling. Rồi, nếu các bạn chọn sigmoid thay cho ReLU thì sigmoid ép đầu ra vào khoảng từ không đến một. Nghe thì có vẻ ổn, nhưng khi đầu vào lớn hoặc nhỏ quá, đầu ra bão hòa, gradient rất nhỏ; lúc train, tức là huấn luyện, tín hiệu cập nhật có thể yếu đi, mạng học chậm hơn. ReLU thường đỡ gặp vấn đề này. Tóm lại, convolution rồi ReLU, sau đó pooling; sigmoid không phải cấm, nhưng trong CNN sâu thường kém thuận lợi hơn.",
+ "words": 211,
+ "reads": [
+  {
+   "args": {
+    "class_code": "CS116",
+    "aspect": "way_of_explaining",
+    "limit": 5
+   },
+   "returned": 5
+  }
+ ],
+ "usage": [
+  {
+   "input_tokens": 1477,
+   "input_tokens_details": {
+    "cache_write_tokens": 136,
+    "cached_tokens": 1338,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 136
+    }
+   },
+   "output_tokens": 35,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1512
+  },
+  {
+   "input_tokens": 2106,
+   "input_tokens_details": {
+    "cache_write_tokens": 629,
+    "cached_tokens": 1474,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 629
+    }
+   },
+   "output_tokens": 427,
+   "output_tokens_details": {
+    "reasoning_tokens": 141
+   },
+   "total_tokens": 2533
+  }
+ ]
+}

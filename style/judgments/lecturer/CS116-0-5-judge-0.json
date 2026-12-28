@@ -1,0 +1,21 @@
+{
+ "reason": "A follows the lecturer’s graph-based explanation: it asks “what does that mean?”, then repeats how a noisy point pulls the line off course, much like the transcript’s repeated explanations of data points and the fitted line. B’s detailed exam anecdote is less like that teaching pattern.",
+ "winner": "A",
+ "first": "A",
+ "usage": {
+  "input_tokens": 7997,
+  "input_tokens_details": {
+   "cache_write_tokens": 7994,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 7994
+   }
+  },
+  "output_tokens": 517,
+  "output_tokens_details": {
+   "reasoning_tokens": 443
+  },
+  "total_tokens": 8514
+ }
+}

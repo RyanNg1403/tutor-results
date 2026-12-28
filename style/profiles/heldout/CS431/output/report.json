@@ -1,0 +1,121 @@
+{
+ "entries_kept": 45,
+ "entries_dropped": {},
+ "entries_per_aspect": {
+  "communication": 10,
+  "terminology": 7,
+  "way_of_explaining": 13,
+  "examples_and_analogies": 10,
+  "emphasis": 5
+ },
+ "summary_problems": [],
+ "refused": false,
+ "coverage": {
+  "videos_read": 43,
+  "videos_total": 43,
+  "hours_read": 9.44,
+  "hours_total": 9.45
+ },
+ "sentences": {
+  "numbers": {
+   "mean_words_per_sentence": 32.2,
+   "median_words_per_sentence": 24,
+   "share_of_sentences_over_40_words": 0.244,
+   "share_of_sentences_repeating_three_words_in_a_row_from_the_one_before": 0.449,
+   "share_of_three_word_sequences_already_said_in_the_same_250_words": 0.116,
+   "commonest_sentence_openings": [
+    "như vậy (123)",
+    "rồi và (87)",
+    "chúng ta (82)",
+    "rồi thì (60)",
+    "ví dụ (57)",
+    "thì ở (55)",
+    "thì cái (52)",
+    "tại vì (46)",
+    "rồi bây (44)",
+    "do đó (42)",
+    "và cái (38)",
+    "đó thì (38)",
+    "thì chúng (36)",
+    "nó sẽ (35)",
+    "thì đây (34)",
+    "ở đây (31)",
+    "và chúng (31)",
+    "tuy nhiên (30)",
+    "đối với (30)",
+    "nhưng mà (28)"
+   ],
+   "commonest_words_per_10000": [
+    "cái (698)",
+    "là (453)",
+    "sẽ (290)",
+    "thì (284)",
+    "ta (258)",
+    "chúng (255)",
+    "nó (229)",
+    "và (174)",
+    "của (170)",
+    "này (165)",
+    "một (150)",
+    "có (143)",
+    "đó (131)",
+    "đây (114)",
+    "số (97)",
+    "ở (92)",
+    "cho (90)",
+    "mình (83)",
+    "như (82)",
+    "rồi (81)",
+    "các (76)",
+    "với (70)",
+    "hàm (66)",
+    "mà (64)",
+    "không (63)",
+    "trong (58)",
+    "ra (56)",
+    "chính (55)",
+    "để (54)",
+    "từ (49)",
+    "được (47)",
+    "đầu (46)",
+    "lại (43)",
+    "thể (41)",
+    "giá (41)",
+    "trị (40)",
+    "tính (38)",
+    "vào (37)",
+    "khi (37)",
+    "hiện (37)"
+   ]
+  },
+  "written": 4,
+  "dropped": {
+   "excerpt too long": 1
+  }
+ },
+ "entries_verified": 41,
+ "entries_dropped_by_llm": {
+  "shows_habit": 6,
+  "teaching_habit": 1
+ },
+ "verified_per_aspect": {
+  "communication": 13,
+  "way_of_explaining": 9,
+  "terminology": 4,
+  "emphasis": 5,
+  "examples_and_analogies": 10
+ },
+ "sources_per_entry": {
+  "mean": 24.29,
+  "max": 134,
+  "single_source": 8
+ },
+ "summary_rewrites": {
+  "communication": 0,
+  "terminology": 0,
+  "way_of_explaining": 0,
+  "examples_and_analogies": 0,
+  "emphasis": 0
+ },
+ "summaries_unbacked": {}
+}

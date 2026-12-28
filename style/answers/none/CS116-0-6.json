@@ -1,0 +1,23 @@
+{
+ "text": "Rồi, khi đưa ảnh vào predict của CNN, đầu tiên mình phải kiểm tra hình dạng đầu vào, nha. Mô hình thường không nhận một tấm ảnh theo kiểu mình nhìn bằng mắt, mà nhận một mảng số có kích thước cụ thể. Chẳng hạn ảnh màu có thể là chiều cao, chiều rộng, số kênh màu, tức là H, W, 3; ảnh xám thì thường chỉ có một kênh. Nhưng còn tùy thư viện, có mô hình sắp kênh màu lên trước, thành 3, H, W, nên mình phải xem đúng cấu hình lúc huấn luyện. Với predict, nhiều mô hình còn cần thêm chiều batch ở đầu, kể cả chỉ dự đoán một ảnh, ví dụ 1, H, W, 3. Ảnh cũng phải được đổi về đúng kích thước và chuẩn hóa giống lúc train, không là kết quả dễ lệch. Rồi, đọc nhãn đầu ra thì đừng vội nghĩ số lớn nhất chính là tên lớp. Mô hình có thể trả về xác suất cho từng lớp; mình lấy vị trí có giá trị cao nhất, rồi tra vị trí đó trong danh sách ánh xạ lớp sang tên. Nếu bài toán nhị phân dùng sigmoid, thường đặt ngưỡng, như 0,5, nhưng nhớ kiểm tra cách mã hóa nhãn của mình nữa.",
+ "words": 215,
+ "reads": [],
+ "usage": [
+  {
+   "input_tokens": 167,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 381,
+   "output_tokens_details": {
+    "reasoning_tokens": 85
+   },
+   "total_tokens": 548
+  }
+ ]
+}
