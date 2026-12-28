@@ -19,12 +19,15 @@ p{margin:0;text-wrap:pretty}
 .wrap{max-width:1180px;margin:0 auto;padding:0 32px}
 
 /* top bar */
-.top{border-bottom:1px solid var(--rule)}
-.top .wrap{display:flex;align-items:center;gap:28px;min-height:76px}
-.top nav{display:flex;gap:28px;margin-right:auto;font-weight:500;font-size:15px}
-.top nav a{color:var(--soft);padding:6px 0}
-.top nav a:hover{color:var(--ink);text-decoration:none}
-.top nav a[aria-current]{color:var(--ink);box-shadow:0 2px 0 var(--blue)}
+.top{border-bottom:1px solid #cdd5e2}
+.top .wrap{display:flex;align-items:stretch;gap:24px;min-height:72px}
+.top a{display:flex;align-items:center;color:var(--ink);font-weight:500;font-size:15px;white-space:nowrap}
+.top a:hover{color:var(--blue);text-decoration:none}
+.top .brand{font-size:18px;font-weight:700;letter-spacing:-.015em}
+.top nav{display:flex;gap:24px;margin:0 auto 0 4px}
+.top nav a{border-bottom:3px solid transparent;border-top:3px solid transparent;margin-bottom:-1px}
+.top nav a[aria-current]{color:var(--blue);font-weight:600;border-bottom-color:var(--blue)}
+.top .lang{align-self:center}
 .lang{display:flex;font-size:15px;font-weight:500;background:var(--wash);border-radius:8px;padding:3px}
 .lang button{border:0;background:none;border-radius:6px;padding:6px 14px;color:var(--soft);cursor:pointer}
 .lang button[aria-pressed=true]{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgb(23 35 59/.16)}
@@ -255,12 +258,21 @@ dialog[open]{animation:rise .22s ease-out}
 .tip-panel p{font-size:15px;line-height:1.6}
 .tip-panel .btn{margin-top:14px;padding:6px 14px;font-size:14px}
 
+@media (max-width:1179px){
+  .top .wrap{flex-wrap:wrap;gap:0 24px;padding-top:12px}
+  .top .brand{margin-right:auto}
+  .top nav{order:3;flex:1 0 100%;margin:4px 0 0}
+  .top nav a{padding:9px 0 8px}
+}
 @media (max-width:900px){
   .wrap{padding:0 20px}
-  .top .wrap{flex-wrap:wrap;gap:0 12px;padding-top:12px;padding-bottom:4px;justify-content:flex-end}
-  .top nav{order:3;flex:1 0 100%;gap:13px;overflow-x:auto;scrollbar-width:none;white-space:nowrap}
-  .top nav a{padding:12px 0 10px;font-size:14px}
-  .top nav a[href*="github.com"]{display:none}
+  .top nav{flex-direction:column;gap:0}
+  .top nav a{padding:6px 0;border:0;margin:0}
+  .top .repo{display:none}
+  .top .wrap{column-gap:10px}
+  .top .brand{font-size:17px}
+  .top .lang{font-size:14px}
+  .top .lang button{padding:5px 8px}
   main{padding:32px 0 60px}
   .hero h1{font-size:31px}.hero p{font-size:17px}
   .duo,.redo,.pair{grid-template-columns:minmax(0,1fr);gap:56px 0}
