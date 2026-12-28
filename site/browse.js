@@ -74,7 +74,7 @@ async function list(L) {
   await maths();
   app.replaceChildren(
     crumbs([say(L.parent[0]), L.parent[1]], [t("Danh sách", "List")]),
-    h("header.lead", {}, h("div", {}, h("h1", {}, say(L.title)), h("p", {}, say(L.intro)))),
+    h("header.lead", {}, h("div", {}, h("h1", {}, say(L.title), help(page)), h("p", {}, say(L.intro)))),
     h("form.filters", {onsubmit: e => e.preventDefault()},
       h("label.grow", {}, t("Tìm trong câu hỏi", "Search the questions"), h("input", {type: "search", value: param("q"), oninput: change("q")})),
       select("type", t("Loại câu hỏi", "Question type"), [["", t("Tất cả", "All")], ...Object.entries(L.types).map(([k, v]) => [k, say(v)])], param("type")),
@@ -206,7 +206,7 @@ async function sample() {
       if (e.metaKey || e.ctrlKey || e.shiftKey) return;
       e.preventDefault(); setParams({run: k}, true); show(); }}, h("span", {}, say(RUNS[k])), h("span", {}, num(d.runs[k].f1, 1))));
     const keys = Object.keys(RUNS);
-    pick.replaceChildren(h("h2", {}, t("Cấu hình và F1", "Configuration and F1")), h("ul", {}, keys.slice(0, 5).map(item), h("li.sep", {}, t("Phiên bản thay đổi của Tutor", "Modified versions of Tutor")), keys.slice(5).map(item)));
+    pick.replaceChildren(h("h2", {}, t("Cấu hình và F1", "Configuration and F1"), help("configurations")), h("ul", {}, keys.slice(0, 5).map(item), h("li.sep", {}, t("Phiên bản thay đổi của Tutor", "Modified versions of Tutor")), keys.slice(5).map(item)));
     pane.replaceChildren(h("p", {role: "status"}, t("Đang tải log…", "Loading the log…")));
     follow(rows, id, "sample");
     let log;
@@ -216,13 +216,13 @@ async function sample() {
     pane.replaceChildren(
       h("dl.facts", {}, fact("F1", num(r.f1, 1)), fact("Precision", num(r.precision, 1)), fact("Recall", num(r.recall, 1)), fact(t("Trích dẫn đúng", "Correct citations"), `${r.right} / ${r.cited}`),
         fact(t("Input token", "Input tokens"), num(r.input)), fact(t("Output token", "Output tokens"), num(r.output)), fact(t("Lần gọi LLM", "LLM calls"), num(r.calls)), fact("USD", num(r.usd, 4))),
-      h("section.answer", {}, h("h2", {}, t("Câu trả lời", "Answer")), cited(markdown(log.reply), r.links, d.sources, log.link_handles)),
-      h("section.log", {}, h("div.bartop", {}, h("h2", {}, t("Từng bước", "Step by step")), h("a.csv", {href: file, download: `${run}-${id}.json.gz`}, t("Tải log (.json.gz)", "Download the log (.json.gz)"))), h("ol.steps", {}, steps(log))));
+      h("section.answer", {}, h("h2", {}, t("Câu trả lời", "Answer"), help("answer")), cited(markdown(log.reply), r.links, d.sources, log.link_handles)),
+      h("section.log", {}, h("div.bartop", {}, h("h2", {}, t("Từng bước", "Step by step"), help("steps")), h("a.csv", {href: file, download: `${run}-${id}.json.gz`}, t("Tải log (.json.gz)", "Download the log (.json.gz)"))), h("ol.steps", {}, steps(log))));
   };
   app.replaceChildren(
     crumbs([t("Dẫn chứng học liệu", "Citing course materials"), "citations.html"], [t("500 mẫu", "500 samples"), backTo("samples")], [id]),
     h("header.item", {}, h("div.lead", {style: "align-items:flex-start"}, h("div", {}, h("h1", {}, tex(d.question)), h("p.meta", {}, h("span", {}, say(TYPES[d.type])), h("span", {}, t(`Lớp ${d.course}`, `Class ${d.course}`)), h("span", {}, t(`Sinh viên ${d.student}`, `Student ${d.student}`)))), pager(rows, id, "sample"))),
-    h("section.truth", {}, h("h2", {}, t(`Ground truth: ${d.truth.length} minh chứng cần dẫn`, `Ground truth: ${d.truth.length} pieces of evidence to cite`)), truth),
+    h("section.truth", {}, h("h2", {}, t(`Ground truth: ${d.truth.length} minh chứng cần dẫn`, `Ground truth: ${d.truth.length} pieces of evidence to cite`), help("truth")), truth),
     h("div.split", {}, pick, pane));
   document.title = `${id}, ${document.title}`;
   onpopstate = show;
@@ -238,7 +238,7 @@ async function question() {
   if (!sets.includes(param("set"))) setParams({set: ""});
   const show = async () => {
     const set = sets.includes(param("set")) ? param("set") : "own";
-    pick.replaceChildren(h("h2", {}, t("So với Tutor không có hồ sơ", "Against Tutor without a profile")), h("ul", {}, sets.map(k => h("li", {}, h("a", {href: href("question", {...Object.fromEntries(new URLSearchParams(location.search)), set: k}), "aria-current": k === set && "true", onclick: e => {
+    pick.replaceChildren(h("h2", {}, t("So với Tutor không có hồ sơ", "Against Tutor without a profile"), help("versions")), h("ul", {}, sets.map(k => h("li", {}, h("a", {href: href("question", {...Object.fromEntries(new URLSearchParams(location.search)), set: k}), "aria-current": k === set && "true", onclick: e => {
       if (e.metaKey || e.ctrlKey || e.shiftKey) return;
       e.preventDefault(); setParams({set: k}, true); show(); }}, h("span", {}, say(SETS[k])), h("span", {}, say(OUTCOME[row[4][Object.keys(SETS).indexOf(k)]])))))));
     follow(rows, id, "question");
@@ -247,8 +247,8 @@ async function question() {
     if ((sets.includes(param("set")) ? param("set") : "own") !== set) return;
     const reads = a.reads ?? [];
     pane.replaceChildren(
-      h("section.pair", {}, h("div", {}, h("h3", {}, say(SETS[set])), h("div.txt", {}, tex(a.text))), h("div", {}, h("h3", {}, t("Tutor không có hồ sơ", "Tutor without a profile")), h("div.txt", {}, tex(none.text)))),
-      h("section.judged", {}, h("h2", {}, t("Hai lần chấm", "The two judgments")), judged.map((j, n) => {
+      h("section.pair", {}, h("div", {}, h("h3", {}, say(SETS[set]), help("pair")), h("div.txt", {}, tex(a.text))), h("div", {}, h("h3", {}, t("Tutor không có hồ sơ", "Tutor without a profile")), h("div.txt", {}, tex(none.text)))),
+      h("section.judged", {}, h("h2", {}, t("Hai lần chấm", "The two judgments"), help("judgments")), judged.map((j, n) => {
         const other = j.first === "A" ? "B" : "A", name = {[j.first]: say(SETS[set]), [other]: t("Tutor không có hồ sơ", "Tutor without a profile")};
         return h("div.verdict", {}, h("h3", {}, t(`Lần ${n + 1}: `, `Judgment ${n + 1}: `), name[j.winner] ? t(`chọn ${name[j.winner].replace(/^Lời/, "lời")}`, `chose ${name[j.winner].replace(/^The/, "the")}`) : t("không chọn câu nào", "no choice")),
           h("p.ab", {}, `A: ${name.A}. B: ${name.B}.`), h("p", {lang: "en"}, j.reason));

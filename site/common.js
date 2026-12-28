@@ -28,8 +28,6 @@ const setLang = lang => {
   root.lang = lang;
   document.title = document.body.dataset[lang];
   $$(".lang button").forEach(b => b.setAttribute("aria-pressed", b.dataset.lang === lang));
-  document.querySelector(".help").setAttribute("aria-label", t("Hướng dẫn xem trang", "How to use this page"));
-  document.querySelector(".help").title = t("Hướng dẫn xem trang", "How to use this page");
   onLanguage.forEach(f => f());
   carry();
 };

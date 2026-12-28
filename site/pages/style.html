@@ -9,15 +9,15 @@
   <a href="#cach-so-sanh">[[Cách chấm||How it is judged]]</a>
 </nav>
 <section class="tab" data-tab="so-sanh">
-  <div class="block"><header><h3>[[So với Tutor không có hồ sơ||Against Tutor without a profile]]</h3><a class="csv" href="data/so-sanh-dien-dat.csv" download>[[Tải CSV||Download CSV]]</a></header>
+  <div class="block"><header><h3 data-help="comparison">[[So với Tutor không có hồ sơ||Against Tutor without a profile]]</h3><a class="csv" href="data/so-sanh-dien-dat.csv" download>[[Tải CSV||Download CSV]]</a></header>
     <p class="say">[[Mỗi cặp được chấm hai lần, lần sau đảo thứ tự. Được chọn cả hai lần là thắng (100%), một lần là hòa (50%), không lần nào là thua (0%). Lời giảng thật lấy từ transcript, dùng để kiểm tra LLM chấm có đáng tin cậy hay không.||Each pair is judged twice, with the order swapped the second time. Chosen both times is a win (100%), once is a tie (50%), never is a loss (0%). The lecturer’s real words come from the transcripts and test whether the LLM judge is reliable.]]</p>
     {{STYLE}}</div>
 </section>
 <section class="tab" data-tab="ho-so">
-  <div class="block"><header><h3>[[Dữ liệu và kết quả tạo hồ sơ||Inputs and results of building the profiles]]</h3><a class="csv" href="data/ho-so-giang-vien.csv" download>[[Tải CSV||Download CSV]]</a></header>
+  <div class="block"><header><h3 data-help="profiles">[[Dữ liệu và kết quả tạo hồ sơ||Inputs and results of building the profiles]]</h3><a class="csv" href="data/ho-so-giang-vien.csv" download>[[Tải CSV||Download CSV]]</a></header>
     <p class="say">[[Đặc điểm cách giảng được trích từ transcript của toàn bộ video mỗi môn, sau đó LLM kiểm tra lại và loại các đặc điểm không đạt. Chi phí ước tính từ số token và giá API của <span translate="no">gpt-6.2-sol</span>.||Teaching traits are extracted from the transcripts of all videos in each course. An LLM then checks them and drops those that fail. Cost is estimated from token counts and <span translate="no">gpt-6.2-sol</span> API prices.]]</p>
     {{PROFILES}}</div>
-  <div class="block"><header><h3>[[Đặc điểm giữ lại / trích xuất theo khía cạnh||Traits kept / extracted, by aspect]]</h3><a class="csv" href="data/dac-diem-theo-khia-canh.csv" download>[[Tải CSV||Download CSV]]</a></header>
+  <div class="block"><header><h3 data-help="aspects">[[Đặc điểm giữ lại / trích xuất theo khía cạnh||Traits kept / extracted, by aspect]]</h3><a class="csv" href="data/dac-diem-theo-khia-canh.csv" download>[[Tải CSV||Download CSV]]</a></header>
     {{ASPECTS}}</div>
 </section>
 <section class="tab" data-tab="cach-so-sanh">
