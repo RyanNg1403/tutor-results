@@ -15,15 +15,27 @@ a:hover{text-decoration-thickness:2px}
 :focus-visible{outline:3px solid var(--pen);outline-offset:3px;border-radius:2px}
 .page{max-width:1320px;margin:0 auto;padding:0 40px}
 
-.intro{padding:72px 0 56px}
-.intro h1{margin:0 0 22px;max-width:21ch;font-size:50px;line-height:1.16;font-weight:650;font-stretch:112%;letter-spacing:-.022em;text-wrap:balance}
+.lang{display:flex;justify-content:flex-end;gap:4px;padding-top:24px}
+.lang button{font:inherit;font-size:15px;font-weight:550;color:var(--ink-2);background:none;border:0;border-radius:8px;padding:8px 16px;cursor:pointer}
+.lang button:hover{color:var(--ink)}
+.lang button[aria-pressed=true]{background:var(--wash);color:var(--pen)}
+.view[hidden],[data-set][hidden]{display:none}
+.intro{padding:36px 0 64px}
+.intro h1{margin:0 0 22px;max-width:30ch;font-size:50px;line-height:1.16;font-weight:650;font-stretch:112%;letter-spacing:-.022em;text-wrap:balance}
 .intro p{margin:0;max-width:68ch;font-size:18px}
-.intro nav{margin-top:26px;display:flex;flex-wrap:wrap;gap:6px 26px;font-weight:500}
+.intro nav{margin-top:30px;display:grid;gap:12px;font-size:15.5px}
+.intro nav div{display:flex;flex-wrap:wrap;gap:4px 24px}
+.intro nav .lead{flex:0 0 244px;font-weight:650}
+.exp{padding:52px 0 20px;border-top:1.5px solid var(--ink)}
+.exp h2{margin:0 0 14px;font-size:36px;line-height:1.2;font-weight:650;font-stretch:108%;letter-spacing:-.018em;text-wrap:balance}
+.exp p{margin:0;max-width:74ch;font-size:17px}
+.exp + .part{padding-top:36px}
 
 .part{display:grid;grid-template-columns:268px minmax(0,1fr);gap:0 56px;padding:52px 0 60px}
 .part + .part{border-top:1px solid var(--rule)}
+.part + .last{border-top:1.5px solid var(--ink)}
 .note{position:sticky;top:28px;align-self:start}
-.note h2{margin:0 0 14px;font-size:24px;line-height:1.28;font-weight:650;font-stretch:104%;letter-spacing:-.012em;text-wrap:balance}
+.note h2,.note h3{margin:0 0 14px;font-size:24px;line-height:1.28;font-weight:650;font-stretch:104%;letter-spacing:-.012em;text-wrap:balance}
 .note p{margin:0 0 12px;font-size:15px;color:var(--ink-2)}
 .note mark{color:var(--ink)}
 mark{background:var(--marker);color:inherit;padding:.05em .32em;margin-left:-.32em;border-radius:.18em .5em .22em .42em}
@@ -38,8 +50,8 @@ p mark{margin-left:0}
 .switch input:focus-visible + span{outline:3px solid var(--pen);outline-offset:3px}
 
 .scroll{overflow-x:auto}
-.scroll + .scroll,.scroll + h3{margin-top:40px}
-h3{margin:0 0 10px;font-size:17px;font-weight:650}
+.scroll + .scroll:not([data-set]){margin-top:40px}
+h4{margin:0 0 10px;font-size:17px;font-weight:650}
 table{width:100%;table-layout:fixed;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:15px;line-height:1.35}
 caption{text-align:left;font-size:17px;font-weight:650;padding-bottom:12px}
 th{text-align:left;font-weight:500}
@@ -63,9 +75,18 @@ tr.own th{color:var(--pen);font-weight:650}
 .bar.stack{display:flex;gap:2px;height:12px;margin:0;min-width:150px}
 .bar.stack i{position:static;border-radius:0;background:var(--pen-light)}
 .bar.stack i:last-child{background:var(--pen);border-radius:0 3px 3px 0}
+.bar.wtl i{background:var(--pen)}
+.bar.wtl i:nth-child(2){background:#c5cbdc;border-radius:0}
+.bar.wtl i:nth-child(3){background:#c8342b;border-radius:0 3px 3px 0}
+.bar.wtl i:nth-child(1){border-radius:0}
 .key{display:flex;flex-wrap:wrap;gap:4px 24px;margin:0 0 16px;padding:0;list-style:none;font-size:14px;color:var(--ink-2)}
 .key li::before{content:"";display:inline-block;width:18px;height:8px;margin-right:8px;border-radius:0 3px 3px 0;background:var(--pen)}
 .key li.light::before{background:var(--pen-light)}
+.key li.tie::before{background:#c5cbdc}
+.key li.loss::before{background:#c8342b}
+.wtl-table{table-layout:auto}
+.wtl-table tbody th{width:24%}
+.wtl-table td:nth-child(2){width:30%}
 .num{text-align:right}
 .usage{table-layout:auto}
 .usage thead th,.usage td{padding-left:10px;padding-right:10px}
@@ -77,13 +98,13 @@ tr.own th{color:var(--pen);font-weight:650}
 .tip[hidden]{display:none}
 
 .prose{max-width:74ch}
-.prose h3:not(:first-child){margin-top:32px}
+.prose h4:not(:first-child){margin-top:32px}
 .prose p,.prose ul{margin:0 0 12px}
 .prose ul{padding-left:1.15em}
 .prose li{margin-bottom:6px}
 .prose li::marker{color:var(--pen)}
 .formula{font-size:18px;font-weight:500;margin:16px 0 18px !important;display:flex;flex-wrap:wrap;gap:6px 40px}
-.files{list-style:none;padding:0;margin:0;max-width:74ch}
+.prose .files{list-style:none;padding:0;margin:0;max-width:74ch}
 .files li{padding:12px 0;border-top:1px solid var(--rule)}
 .files li:first-child{border-top:0;padding-top:0}
 .files span{display:block;color:var(--ink-2);font-size:15px}
@@ -91,7 +112,11 @@ footer{border-top:1px solid var(--rule);padding:26px 0 56px;color:var(--ink-2);f
 
 @media (max-width:1020px){
   .page{padding:0 20px}
-  .intro{padding:44px 0 36px}
+  .intro{padding:24px 0 44px}
+  .intro nav .lead{flex-basis:100%}
+  .intro nav{gap:18px}
+  .exp{padding:40px 0 12px}
+  .exp h2{font-size:28px}
   .intro h1{font-size:34px}
   .intro p{font-size:17px}
   .part{grid-template-columns:minmax(0,1fr);gap:24px;padding:38px 0 44px}
