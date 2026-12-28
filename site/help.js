@@ -53,7 +53,7 @@ const HELP = {
 const explain = (button, key) => {
   const [area, vi, english] = HELP[key], target = area === ".filters" ? document.querySelector(area) : button.closest(area);
   const spot = h("div.spot"), panel = h("div.tip-panel", {}, h("p", {id: "tip-text"}, t(vi, english)), h("button.btn.main", {type: "button", onclick: () => dialog.close()}, t("Đã hiểu", "Got it")));
-  const dialog = h("dialog.tip", {"aria-labelledby": "tip-text", onclick: e => panel.contains(e.target) || dialog.close(), onclose: () => { removeEventListener("scroll", place); removeEventListener("resize", place); dialog.remove(); }}, spot, panel);
+  const dialog = h("dialog.tip", {"aria-labelledby": "tip-text", onclick: e => panel.contains(e.target) || dialog.close(), onclose: () => { removeEventListener("scroll", follow); removeEventListener("resize", place); dialog.remove(); }}, spot, panel);
   const GAP = 20, EDGE = 12;
   const room = () => {
     const r = target.getBoundingClientRect(), W = root.clientWidth, H = innerHeight, w = panel.offsetWidth, tall = panel.offsetHeight;
@@ -69,12 +69,15 @@ const explain = (button, key) => {
     const y = right || left ? Math.min(r.top, H - tall - EDGE) : below ? r.bottom + GAP : above ? r.top - GAP - tall : H - tall - EDGE;
     Object.assign(panel.style, {left: x + "px", top: y + "px"});
   }
+  let opened;
+  const follow = () => Math.abs(scrollY - opened) > 8 ? dialog.close() : place();  // scrolling away closes the explanation
   document.body.append(dialog);
   dialog.showModal();
   const now = room();
   if (!(now.right || now.left || now.below || now.above)) scrollBy({top: now.r.top - 28, behavior: "instant"});
+  opened = scrollY;
   place();
-  addEventListener("scroll", place, {passive: true});
+  addEventListener("scroll", follow, {passive: true});
   addEventListener("resize", place);
 };
 const help = key => {
