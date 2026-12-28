@@ -196,7 +196,7 @@ td b{font-weight:700;color:var(--blue)}
 .md blockquote{margin-left:0;padding-left:16px;color:var(--soft);box-shadow:inset 1px 0 var(--bar)}
 .keep{white-space:nowrap}
 .katex-display{overflow-x:auto;overflow-y:hidden;padding:2px 0}
-.cite{display:inline;border:0;border-radius:5px;padding:1px 6px 2px;font-size:.92em;line-height:inherit;cursor:pointer;text-align:left;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.cite{display:inline;max-width:100%;overflow-wrap:anywhere;white-space:normal;border:0;border-radius:5px;padding:1px 6px 2px;font-size:.92em;line-height:inherit;cursor:pointer;text-align:left;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .cite.ok{background:var(--good-wash);color:var(--good)}
 .cite.no{background:var(--bad-wash);color:var(--bad)}
 .cite.plain{background:var(--wash);color:var(--ink)}

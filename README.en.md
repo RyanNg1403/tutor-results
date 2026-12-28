@@ -19,7 +19,7 @@ cd tutor-results
 python3 reproduce.py
 ```
 
-The last command scores the 4,000 saved answers again, counts the 720 judgments and compares the results with the nine CSV files in `data/`.
+The last command scores the 4,000 saved answers again, counts the 720 judgments and compares the results with the nine CSV files in `data/`. The one exception is the cost of building the three lecturer profiles, an estimate written in `reproduce.py`.
 
 ## Ask the models again
 
@@ -45,10 +45,12 @@ Tutor and agentic RAG call tools while they answer, so rerunning them also needs
 | `data/*.csv` | The result tables |
 | `data/dataset/` | The 500 samples and their ground truth |
 | `data/corpus/` | The course materials and exams the systems search |
-| `runs/<configuration>/<sample id>.json.gz` | The log of each run: prompt, every tool call, answer, tokens |
+| `runs/<configuration>/<sample id>.json.gz` | The log of each run: every tool call and its result, answer, tokens |
 | `style/` | Questions, answers, judgments and lecturer profiles |
 | `code/` | Code of Tutor, the RAG systems, the scoring and the style experiment |
 | `site/` | Source of the results page |
+
+Tutor's system prompt is in `code/tutor/infrastructure/configs/v1.json` and agentic RAG's is in `code/benchmark/grounding_run.py`. The traditional RAG logs hold the whole prompt.
 
 To read a log: `gunzip -c runs/tutor/rqa-0003.json.gz | python3 -m json.tool`. The original slide files are under [Releases](https://github.com/RyanNg1403/tutor-results/releases/tag/slides).
 

@@ -51,7 +51,8 @@ const LISTS = {
 const plain = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/gi, "d").toLowerCase();
 const wanted = (rows, courses) => {
   const type = param("type"), course = param("course"), words = plain(param("q")).split(/\s+/).filter(Boolean);
-  return rows.filter(r => (!type || r[1] == type) && (!course || r[2] === course) && words.every(w => plain(r[3] + " " + r[0]).includes(w)));
+  const n = page.startsWith("question") ? Object.keys(SETS).indexOf(param("set", "own")) : -1;  // leave out questions without this comparison
+  return rows.filter(r => (n < 0 || r[4][n] != null) && (!type || r[1] == type) && (!course || r[2] === course) && words.every(w => plain(r[3] + " " + r[0]).includes(w)));
 };
 let shown = 40;
 async function list(L) {
@@ -88,6 +89,11 @@ const pager = (rows, id, item) => {
   return h("div.step", {}, link(at - 1, t("Trước", "Previous")), link(at + 1, t("Sau", "Next")));
 };
 const backTo = name => { const o = Object.fromEntries(new URLSearchParams(location.search)); delete o.id; delete o.lang; return href(name, o); };
+const follow = (rows, id, item) => {  // keep the links on the page at the current choice
+  app.querySelector(".step").replaceWith(pager(rows, id, item));
+  $$(".crumbs a", app)[1].href = backTo(item + "s");
+  carry(app);
+};
 
 // ---- Markdown with formulas
 const script = src => cache[src] ??= new Promise((ok, no) => document.head.append(h("script", {src, onload: ok, onerror: no})));
@@ -202,7 +208,7 @@ async function sample() {
     const keys = Object.keys(RUNS);
     pick.replaceChildren(h("h2", {}, t("Cấu hình và F1", "Configuration and F1")), h("ul", {}, keys.slice(0, 5).map(item), h("li.sep", {}, t("Phiên bản thay đổi của Tutor", "Modified versions of Tutor")), keys.slice(5).map(item)));
     pane.replaceChildren(h("p", {role: "status"}, t("Đang tải log…", "Loading the log…")));
-    carry(pick);
+    follow(rows, id, "sample");
     let log;
     try { log = await get(file); } catch { return pane.replaceChildren(h("p", {}, t("Không tải được log. Hãy tải lại trang.", "The log did not load. Reload the page."))); }
     if ((RUNS[param("run")] ? param("run") : "tutor") !== run) return;
@@ -229,12 +235,13 @@ async function question() {
   const [rows, g, titles, none] = await Promise.all([get("site/data/questions.json"), get(`style/questions/${group}.json`), get("site/data/videos.json"), get(`style/answers/none/${id}.json`), maths()]);
   const item = g.items[i], row = rows.find(r => r[0] === id), sets = Object.keys(SETS).filter((k, n) => row[4][n] != null);
   const pane = h("div.pane"), pick = h("div.pick");
+  if (!sets.includes(param("set"))) setParams({set: ""});
   const show = async () => {
     const set = sets.includes(param("set")) ? param("set") : "own";
     pick.replaceChildren(h("h2", {}, t("So với Tutor không có hồ sơ", "Against Tutor without a profile")), h("ul", {}, sets.map(k => h("li", {}, h("a", {href: href("question", {...Object.fromEntries(new URLSearchParams(location.search)), set: k}), "aria-current": k === set && "true", onclick: e => {
       if (e.metaKey || e.ctrlKey || e.shiftKey) return;
       e.preventDefault(); setParams({set: k}, true); show(); }}, h("span", {}, say(SETS[k])), h("span", {}, say(OUTCOME[row[4][Object.keys(SETS).indexOf(k)]])))))));
-    carry(pick);
+    follow(rows, id, "question");
     const files = [0, 1].map(o => `style/judgments/${set}/${id}-judge-${o}.json`), answer = set === "lecturer" ? null : `style/answers/${set}/${id}.json`;
     const [a, ...judged] = await Promise.all([answer ? get(answer) : {text: item.passage}, ...files.map(get)]);
     if ((sets.includes(param("set")) ? param("set") : "own") !== set) return;

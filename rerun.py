@@ -56,6 +56,20 @@ async def gather(work, label):
         sys.exit("Run the same command again to retry the failed ones.")
 
 
+def finished(res):
+    """A cut-off response must not be saved, so that the next run asks again."""
+    if res.status != "completed":
+        raise RuntimeError(f"response {res.status}")
+    return res
+
+
+def positive(text):
+    n = int(text)
+    if n < 1:
+        raise argparse.ArgumentTypeError("must be 1 or more")
+    return n
+
+
 def block(part):
     if part["type"] == "text":
         return {"type": "input_text", "text": part["text"]}
@@ -81,6 +95,8 @@ async def rag(client, limit, workers, search):
                 parts = [{"type": "text", "text": content}] if isinstance(content, str) else content
                 sent.append({"role": {"human": "user"}.get(step["type"], step["type"]), "content": [block(p) for p in parts]})
             res = await client.responses.create(model=MODEL, reasoning={"effort": "medium"}, input=sent, store=False)
+        if not finished(res).output_text.strip():
+            raise RuntimeError("empty answer")
         reply = score.link_guard.expand_handles(res.output_text, log["link_handles"])
         save(path, {"id": row["id"], "reply": reply, "metrics": scorer.reply(row, reply), "saved": log["metrics"], "usage": res.usage.model_dump()})
 
@@ -126,9 +142,11 @@ async def style(client, limit, workers):
                 tools["tool_choice"] = "none" if turn == M.CALLS - 1 or len(reads) >= M.CALLS else "auto"
             async with gate:
                 res = await client.responses.create(model=MODEL, reasoning={"effort": "medium"}, instructions=system, input=chat, store=False, **tools)
-            usage.append(res.usage.model_dump())
+            usage.append(finished(res).usage.model_dump())
             calls = [o for o in res.output if o.type == "function_call"]
             if not calls:
+                if not res.output_text.strip():
+                    raise RuntimeError("empty answer")
                 save(path, {"text": res.output_text, "reads": reads, "usage": usage})
                 return
             chat += [o.model_dump(exclude_none=True) for o in res.output]
@@ -158,6 +176,8 @@ async def style(client, limit, workers):
                 model=MODEL, reasoning={"effort": "high"}, instructions=PROMPT, store=False, text_format=Verdict,
                 input=f"{seen}\n\n{json.dumps(data, ensure_ascii=False)}",
             )
+        if finished(res).output_parsed is None:
+            raise RuntimeError("no judgment")
         save(path, {**res.output_parsed.model_dump(), "first": "AB"[order], "usage": res.usage.model_dump()})
 
     # IT001 has another lecturer, so it has no "other course" comparison.
@@ -167,7 +187,7 @@ async def style(client, limit, workers):
     for kind, chosen in use.items():
         if chosen:
             now, old = (
-                mean(float(j["winner"] == j["first"]) for g, i in chosen for o in (0, 1) for j in [json.loads((base / kind / f"{g}-{i}-judge-{o}.json").read_text(encoding="utf-8"))])
+                mean(reproduce.point(j) for g, i in chosen for o in (0, 1) for j in [json.loads((base / kind / f"{g}-{i}-judge-{o}.json").read_text(encoding="utf-8"))])
                 for base in (out / "judgments", HERE / "style/judgments")
             )
             print(f"{kind:13} new {100 * now:5.1f}   saved {100 * old:5.1f}")
@@ -176,8 +196,8 @@ async def style(client, limit, workers):
 async def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("what", choices=("rag", "style"))
-    p.add_argument("--limit", type=int, help="only the first N samples or questions")
-    p.add_argument("--workers", type=int, default=8, help="requests at the same time")
+    p.add_argument("--limit", type=positive, help="only the first N samples or questions")
+    p.add_argument("--workers", type=positive, default=8, help="requests at the same time")
     p.add_argument("--search", choices=("nemotron", "qwen"), default="nemotron", help="whose saved search results `rag` sends")
     a = p.parse_args()
     async with AsyncOpenAI(max_retries=8) as client:

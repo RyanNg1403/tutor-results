@@ -231,7 +231,8 @@ def chart(rows, own):
     for name, value in rows:
         base, _, rest = name.partition(" (")
         cls = ' class="own"' if name in own else ""
-        out.append(f'<dt{cls}>{T(base)}{f"<small>{rest.rstrip(')')}</small>" if rest else ""}</dt><dd{cls}><i style="--v:{float(value):.2f}"></i>{vi(value, 1)}</dd>')
+        small = f"<small>{rest[:-1]}</small>" if rest else ""
+        out.append(f'<dt{cls}>{T(base)}{small}</dt><dd{cls}><i style="--v:{float(value):.2f}"></i>{vi(value, 1)}</dd>')
     return f'<dl>{"".join(out)}</dl>'
 
 

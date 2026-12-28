@@ -40,6 +40,11 @@ $$(".lang button").forEach(b => b.addEventListener("click", () => {
   setLang(b.dataset.lang);
 }));
 
+addEventListener("popstate", () => {
+  const lang = new URLSearchParams(location.search).get("lang") === "en" ? "en" : "vi";
+  if (lang !== root.lang) setLang(lang);
+});
+
 // ---- tabs: one section at a time, named by the hash
 const tabs = $$(".tab");
 if (tabs.length) {
@@ -58,6 +63,7 @@ if (tabs.length) {
     show();
   }));
   addEventListener("popstate", show);
+  onLanguage.push(show);
   addEventListener("hashchange", show);
   show();
 }

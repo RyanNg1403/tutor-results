@@ -19,7 +19,7 @@ cd tutor-results
 python3 reproduce.py
 ```
 
-Lệnh cuối chấm lại 4.000 câu trả lời đã lưu, đếm lại 720 lượt so sánh rồi đối chiếu với chín tệp CSV trong `data/`.
+Lệnh cuối chấm lại 4.000 câu trả lời đã lưu, đếm lại 720 lượt so sánh rồi đối chiếu với chín tệp CSV trong `data/`. Riêng chi phí tạo ba hồ sơ giảng viên là số ước tính ghi sẵn trong `reproduce.py`.
 
 ## Gọi lại mô hình
 
@@ -45,10 +45,12 @@ Tutor và agentic RAG gọi công cụ trong lúc trả lời, nên chạy lại
 | `data/*.csv` | Các bảng kết quả |
 | `data/dataset/` | 500 mẫu và ground truth |
 | `data/corpus/` | Học liệu và bài thi mà các hệ thống tra cứu |
-| `runs/<cấu hình>/<mã mẫu>.json.gz` | Log của từng lần chạy: prompt, từng lần gọi công cụ, câu trả lời, token |
+| `runs/<cấu hình>/<mã mẫu>.json.gz` | Log của từng lần chạy: từng lần gọi công cụ và kết quả, câu trả lời, token |
 | `style/` | Câu hỏi, câu trả lời, kết quả so sánh và hồ sơ giảng viên |
 | `code/` | Mã nguồn của Tutor, các hệ thống RAG, cách chấm và thực nghiệm diễn đạt |
 | `site/` | Mã nguồn của trang kết quả |
+
+System prompt của Tutor nằm trong `code/tutor/infrastructure/configs/v1.json`, của agentic RAG nằm trong `code/benchmark/grounding_run.py`. Log của RAG truyền thống có sẵn toàn bộ prompt.
 
 Xem một log bằng lệnh `gunzip -c runs/tutor/rqa-0003.json.gz | python3 -m json.tool`. Tệp slide gốc nằm trong mục [Releases](https://github.com/RyanNg1403/tutor-results/releases/tag/slides).
 

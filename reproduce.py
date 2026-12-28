@@ -153,6 +153,11 @@ def interval(groups, k=10000):
     return m[int(0.025 * k)], m[int(0.975 * k)]
 
 
+def point(judgment):
+    """1 if the judge picked the answer being scored, 0.5 for a tie, else 0."""
+    return 0.5 if judgment["winner"] == "tie" else float(judgment["winner"] == judgment["first"])
+
+
 def style():
     """Section 5.3: count the 720 saved judgments again, and the traits in the three profiles."""
     groups = {p.stem: load(p.relative_to(HERE)) for p in sorted((HERE / "style/questions").glob("*.json"))}
@@ -163,10 +168,12 @@ def style():
         points = defaultdict(dict)
         for g, group in groups.items():
             for i in range(len(group["items"])):
-                picks = [load(p.relative_to(HERE)) for p in sorted((HERE / "style/judgments" / folder).glob(f"{g}-{i}-judge-*.json"))]
-                if picks:
-                    points[g][i] = mean(float(p["winner"] == p["first"]) for p in picks)
-                    judged += len(picks)
+                if folder == "other-course" and group["course"] == "IT001":  # its lecturer teaches no other course here
+                    continue
+                picks = [load(f"style/judgments/{folder}/{g}-{i}-judge-{order}.json") for order in (0, 1)]
+                assert [p["first"] for p in picks] == ["A", "B"], f"{folder}/{g}-{i}: the two judgments must swap the order"
+                points[g][i] = mean(map(point, picks))
+                judged += 2
         for part in ("Tất cả", "CS116", "CS431", "IT001", *kinds):
             clusters = [[s for i, s in p.items() if part in ("Tất cả", groups[g]["course"], groups[g]["items"][i]["type"])] for g, p in points.items()]
             clusters = [c for c in clusters if c]
