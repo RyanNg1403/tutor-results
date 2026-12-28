@@ -1,5 +1,6 @@
 """Build the HTML pages at the repository root from data/*.csv. Usage: python3 site/build.py"""
 import csv
+import hashlib
 import re
 from collections import defaultdict
 from decimal import ROUND_HALF_UP, Decimal
@@ -286,4 +287,6 @@ for name, (section, title_vi, title_en) in PAGES.items():
                        "SCRIPTS": "" if template.exists() else '<script src="site/browse.js" defer></script>'}.items():
         shell_page = (shell if key == "PAGE" else shell_page).replace("{{" + key + "}}", value)
     assert "{{" not in shell_page
+    # The link changes with the file, so a browser never pairs a new page with an old cached style or script.
+    shell_page = re.sub(r'"(site/[\w.]+\.(?:css|js))"', lambda m: f'"{m[1]}?v={hashlib.sha256((ROOT / m[1]).read_bytes()).hexdigest()[:8]}"', shell_page)
     (ROOT / f"{name}.html").write_text(shell_page, encoding="utf-8")
