@@ -29,14 +29,6 @@ cd tutor-results
 python3 reproduce.py
 ```
 
-```mermaid
-flowchart LR
-  A["500 samples<br><code>data/dataset/</code>"] -->|eight configurations answer| B["4,000 answers and logs<br><code>runs/</code>"]
-  C["136 questions<br><code>style/questions/</code>"] -->|an LLM compares each pair| D["720 judgments<br><code>style/judgments/</code>"]
-  B -->|score the citations| E["Nine result tables<br><code>data/*.csv</code>"]
-  D -->|count wins, ties, losses| E
-```
-
 The last command scores the 4,000 saved answers again, counts the 720 judgments and compares the results with the nine CSV files in `data/`. The one exception is the cost of building the three lecturer profiles, an estimate written in `reproduce.py`.
 
 ## Ask the models again

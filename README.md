@@ -29,14 +29,6 @@ cd tutor-results
 python3 reproduce.py
 ```
 
-```mermaid
-flowchart LR
-  A["500 mẫu<br><code>data/dataset/</code>"] -->|tám cấu hình trả lời| B["4.000 câu trả lời và log<br><code>runs/</code>"]
-  C["136 câu hỏi<br><code>style/questions/</code>"] -->|LLM so từng cặp câu trả lời| D["720 lượt so sánh<br><code>style/judgments/</code>"]
-  B -->|chấm trích dẫn| E["Chín bảng kết quả<br><code>data/*.csv</code>"]
-  D -->|đếm thắng, hòa, thua| E
-```
-
 Lệnh cuối chấm lại 4.000 câu trả lời đã lưu, đếm lại 720 lượt so sánh rồi đối chiếu với chín tệp CSV trong `data/`. Riêng chi phí tạo ba hồ sơ giảng viên là số ước tính ghi sẵn trong `reproduce.py`.
 
 ## Gọi lại mô hình
