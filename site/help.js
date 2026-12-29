@@ -29,6 +29,10 @@ const HELP = {
     "Compares the same students on test 1 and test 2. The last two columns count only the topics in both tests."],
   "learning-topics": [".block", "Mỗi hàng là điểm trung bình của các sinh viên có điểm chủ đề đó ở cả hai bài, xếp theo chênh lệch giảm dần trong từng môn.",
     "Each row averages the students who have a score for that topic in both tests, sorted by change within each course."],
+  "learning-asked": [".block", "Chỉ xét môn IT001, môn có sinh viên dùng Tutor nhiều nhất. Mỗi điểm là trung bình trên các chủ đề có trong cả hai bài của từng sinh viên.",
+    "Covers only IT001, the course whose students used Tutor the most. Each score averages the topics in both tests over all its students."],
+  "learning-asked-topics": [".block", "Các chủ đề có trong cả hai bài mà sinh viên đã hỏi Tutor giữa hai bài. Bấm vào mã số để xem điểm của sinh viên đó.",
+    "The topics in both tests that each student asked Tutor about between them. Select a code to see that student’s scores."],
   "learning-students": [".block", "Mỗi hàng là một sinh viên với mã số ngẫu nhiên. Bấm vào một hàng để xem điểm từng chủ đề và từng câu của sinh viên đó.",
     "Each row is a student under a random code. Select a row to see that student’s scores by topic and by question."],
 

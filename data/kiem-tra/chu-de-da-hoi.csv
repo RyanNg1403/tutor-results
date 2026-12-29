@@ -1,0 +1,101 @@
+sinh_vien,chu_de
+SV02,"Biểu diễn, khai báo và khởi tạo chuỗi C-string"
+SV02,Theo dõi lời gọi đệ quy bằng stack và cây đệ quy
+SV02,"Độ dài, sao chép và chuyển đổi chuỗi bằng hàm thư viện"
+SV04,"Chèn, xóa và sửa phần tử"
+SV04,Kích thước và phép toán trên con trỏ
+SV04,Phân biệt gán địa chỉ và gán giá trị
+SV04,Theo dõi lời gọi đệ quy bằng stack và cây đệ quy
+SV04,Truyền mảng cho hàm
+SV04,Truyền đối số theo giá trị
+SV04,"Truyền đối số theo tham chiếu, có thể chỉ đọc"
+SV04,"Tìm kiếm và tìm giá trị nhỏ nhất, lớn nhất"
+SV05,"Biểu diễn, khai báo và khởi tạo chuỗi C-string"
+SV05,Theo dõi lời gọi đệ quy bằng stack và cây đệ quy
+SV05,Truyền mảng cho hàm
+SV05,Truyền đối số theo con trỏ
+SV05,Truyền đối số theo giá trị
+SV05,"Truyền đối số theo tham chiếu, có thể chỉ đọc"
+SV05,"Độ dài, sao chép và chuyển đổi chuỗi bằng hàm thư viện"
+SV07,Kích thước và phép toán trên con trỏ
+SV07,Phân biệt gán địa chỉ và gán giá trị
+SV07,Truyền đối số theo con trỏ
+SV09,"Biểu diễn, khai báo và khởi tạo chuỗi C-string"
+SV09,Hàm nhập xuất và phân rã xử lý mảng cấu trúc
+SV09,Khai báo kiểu cấu trúc và định nghĩa bí danh typedef
+SV09,Kích thước và phép toán trên con trỏ
+SV09,Phân biệt gán địa chỉ và gán giá trị
+SV09,Truyền đối số theo con trỏ
+SV09,"Độ dài, sao chép và chuyển đổi chuỗi bằng hàm thư viện"
+SV11,"Biểu diễn, khai báo và khởi tạo chuỗi C-string"
+SV11,Bỏ qua phần còn lại bằng continue
+SV11,"Chèn, xóa và sửa phần tử"
+SV11,Chọn nhánh bằng switch-case
+SV11,Kích thước và phép toán trên con trỏ
+SV11,Phân biệt gán địa chỉ và gán giá trị
+SV11,Phép gán và các biểu thức cập nhật biến
+SV11,Theo dõi lời gọi đệ quy bằng stack và cây đệ quy
+SV11,Thoát vòng lặp bằng break
+SV11,Truyền mảng cho hàm
+SV11,Truyền đối số theo giá trị
+SV11,"Truyền đối số theo tham chiếu, có thể chỉ đọc"
+SV11,"Tìm kiếm và tìm giá trị nhỏ nhất, lớn nhất"
+SV11,"Tìm kiếm, kiểm tra và tính tổng trên ma trận"
+SV11,Ép kiểu trước phép tính số học
+SV11,Đánh giá biểu thức quan hệ và luận lý
+SV11,"Độ dài, sao chép và chuyển đổi chuỗi bằng hàm thư viện"
+SV12,Biểu diễn thuật toán bằng ngôn ngữ tự nhiên và mã giả
+SV12,"Mô hình hóa bài toán bằng đầu vào, đầu ra và ràng buộc"
+SV12,Thoát vòng lặp bằng break
+SV13,Kích thước và phép toán trên con trỏ
+SV13,Truyền đối số theo giá trị
+SV13,Ép kiểu trước phép tính số học
+SV14,"Biểu diễn, khai báo và khởi tạo chuỗi C-string"
+SV14,Bỏ qua phần còn lại bằng continue
+SV14,Kích thước và phép toán trên con trỏ
+SV14,Phân biệt gán địa chỉ và gán giá trị
+SV14,Truyền đối số theo con trỏ
+SV14,"Truyền đối số theo tham chiếu, có thể chỉ đọc"
+SV14,"Độ dài, sao chép và chuyển đổi chuỗi bằng hàm thư viện"
+SV15,"Biểu diễn, khai báo và khởi tạo chuỗi C-string"
+SV15,Hàm nhập xuất và phân rã xử lý mảng cấu trúc
+SV15,Khai báo kiểu cấu trúc và định nghĩa bí danh typedef
+SV15,Xử lý ký tự còn trong bộ đệm
+SV15,"Độ dài, sao chép và chuyển đổi chuỗi bằng hàm thư viện"
+SV18,"Biểu diễn, khai báo và khởi tạo chuỗi C-string"
+SV18,Kích thước và phép toán trên con trỏ
+SV18,Phân biệt gán địa chỉ và gán giá trị
+SV18,Truyền đối số theo con trỏ
+SV18,"Độ dài, sao chép và chuyển đổi chuỗi bằng hàm thư viện"
+SV23,Đánh giá biểu thức quan hệ và luận lý
+SV25,"Biểu diễn, khai báo và khởi tạo chuỗi C-string"
+SV25,Hàm nhập xuất và phân rã xử lý mảng cấu trúc
+SV25,Khai báo kiểu cấu trúc và định nghĩa bí danh typedef
+SV25,Kích thước và phép toán trên con trỏ
+SV25,Phân biệt gán địa chỉ và gán giá trị
+SV25,"Độ dài, sao chép và chuyển đổi chuỗi bằng hàm thư viện"
+SV26,"Biểu diễn, khai báo và khởi tạo chuỗi C-string"
+SV26,Kích thước và phép toán trên con trỏ
+SV26,"Mô hình hóa bài toán bằng đầu vào, đầu ra và ràng buộc"
+SV26,Phân biệt gán địa chỉ và gán giá trị
+SV26,"Độ dài, sao chép và chuyển đổi chuỗi bằng hàm thư viện"
+SV27,Hàm nhập xuất và phân rã xử lý mảng cấu trúc
+SV27,Khai báo kiểu cấu trúc và định nghĩa bí danh typedef
+SV31,"Biểu diễn, khai báo và khởi tạo chuỗi C-string"
+SV31,Kích thước và phép toán trên con trỏ
+SV31,Phân biệt gán địa chỉ và gán giá trị
+SV31,Truyền đối số theo con trỏ
+SV31,"Độ dài, sao chép và chuyển đổi chuỗi bằng hàm thư viện"
+SV33,Biểu diễn thuật toán bằng ngôn ngữ tự nhiên và mã giả
+SV33,"Biểu diễn, khai báo và khởi tạo chuỗi C-string"
+SV33,"Chèn, xóa và sửa phần tử"
+SV33,Hàm nhập xuất và phân rã xử lý mảng cấu trúc
+SV33,Khai báo kiểu cấu trúc và định nghĩa bí danh typedef
+SV33,Kích thước và phép toán trên con trỏ
+SV33,"Mô hình hóa bài toán bằng đầu vào, đầu ra và ràng buộc"
+SV33,Phân biệt gán địa chỉ và gán giá trị
+SV33,Truyền mảng cho hàm
+SV33,"Truyền đối số theo tham chiếu, có thể chỉ đọc"
+SV33,"Tìm kiếm và tìm giá trị nhỏ nhất, lớn nhất"
+SV33,"Độ dài, sao chép và chuyển đổi chuỗi bằng hàm thư viện"
+SV34,"Biểu diễn, khai báo và khởi tạo chuỗi C-string"

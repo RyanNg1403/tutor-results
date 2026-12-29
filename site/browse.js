@@ -303,8 +303,8 @@ async function student() {
   const both = s.chu_de.filter(x => x[1] != null && x[2] != null).map(x => [...x, x[2] - x[1]]).sort((a, b) => b[3] - a[3] || a[0].localeCompare(b[0], "vi")), once = s.chu_de.filter(x => x[1] == null || x[2] == null);
   const fact = (k, v) => h("div", {}, h("dt", {}, k), h("dd", {}, v));
   const score = (v, own) => h(own ? "td.own" : "td", {}, v == null ? "–" : [num(v, 2), bar(10 * v)]);
-  const table = (list, change) => h("div.scroll", {tabindex: 0}, h("table.tests.fit", {}, h("thead", {}, h("tr", {}, h("th", {scope: "col"}, t("Chủ đề", "Topic")), h("th", {scope: "col"}, t("Bài 1", "Test 1")), h("th.own", {scope: "col"}, t("Bài 2", "Test 2")), change && h("th.num", {scope: "col"}, t("Chênh lệch", "Change")))),
-    h("tbody", {}, list.map(x => h("tr", {}, h("th", {scope: "row"}, x[0]), score(x[1]), score(x[2], true), change && h("td.num", {}, signed(x[3])))))));
+  const table = (list, change) => h("div.scroll", {tabindex: 0}, h("table.tests.fit", {}, h("thead", {}, h("tr", {}, h("th", {scope: "col"}, t("Chủ đề", "Topic")), change && s.da_hoi && h("th", {scope: "col"}, t("Hỏi Tutor", "Asked Tutor")), h("th", {scope: "col"}, t("Bài 1", "Test 1")), h("th.own", {scope: "col"}, t("Bài 2", "Test 2")), change && h("th.num", {scope: "col"}, t("Chênh lệch", "Change")))),
+    h("tbody", {}, list.map(x => h("tr", {}, h("th", {scope: "row"}, x[0]), change && s.da_hoi && h("td", {}, s.da_hoi.includes(x[0]) ? t("Đã hỏi", "Yes") : "–"), score(x[1]), score(x[2], true), change && h("td.num", {}, signed(x[3])))))));
   const byTopic = () => h("section", {}, h("h2", {}, t(`${both.length} chủ đề có trong cả hai bài`, `${both.length} topics in both tests`), help("student-topics")), table(both, true),
     once.length > 0 && h("details", {}, h("summary", {}, t(`Xem ${once.length} chủ đề chỉ có trong một bài`, `Show ${once.length} topics in only one test`)), table(once, false)));
   const byQuestion = () => h("section", {}, h("div.papers", {}, [1, 2].map(n => {

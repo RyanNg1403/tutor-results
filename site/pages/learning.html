@@ -7,6 +7,7 @@
   <a href="#ket-qua">[[Kết quả||Results]]</a>
   <a href="#ba-lop">[[Ba lớp||The three classes]]</a>
   <a href="#chu-de">[[Từng chủ đề||By topic]]</a>
+  <a href="#da-hoi">[[Chủ đề đã hỏi Tutor||Topics asked about]]</a>
   <a href="#sinh-vien">[[Từng sinh viên||By student]]</a>
   <a href="#cach-tinh">[[Cách tính và hạn chế||Method and limitations]]</a>
 </nav>
@@ -22,6 +23,12 @@
   <div class="block"><header><h3 data-help="learning-topics">[[Điểm trên 44 chủ đề có trong cả hai bài||Scores on the 44 topics in both tests]]</h3><a class="csv" href="data/diem-tung-chu-de.csv" download>[[Tải CSV||Download CSV]]</a></header>
     {{TOPICS}}</div>
 </section>
+<section class="tab" data-tab="da-hoi">
+  <div class="block"><header><h3 data-help="learning-asked">[[Điểm của sinh viên IT001 trên chủ đề đã hỏi và chưa hỏi Tutor||IT001 scores on topics asked and not asked about]]</h3><a class="csv" href="data/diem-chu-de-da-hoi.csv" download>[[Tải CSV||Download CSV]]</a></header>
+    {{ASKED}}</div>
+  <div class="block"><header><h3 data-help="learning-asked-topics">[[Chủ đề từng sinh viên đã hỏi||Topics each student asked about]]</h3><a class="csv" href="data/kiem-tra/chu-de-da-hoi.csv" download>[[Tải CSV||Download CSV]]</a></header>
+    {{ASKED_TOPICS}}</div>
+</section>
 <section class="tab" data-tab="sinh-vien">
   <div class="block"><header><h3 data-help="learning-students">[[Điểm của từng sinh viên||Scores of each student]]</h3><span class="csv"><a href="data/diem-tung-sinh-vien.csv" download>[[CSV điểm cả bài||Test scores CSV]]</a><a href="data/kiem-tra/diem-cau-hoi.csv" download>[[CSV điểm từng câu||Question scores CSV]]</a><a href="data/kiem-tra/diem-chu-de.csv" download>[[CSV điểm từng chủ đề||Topic scores CSV]]</a></span></header>
     {{STUDENTS}}</div>
@@ -32,6 +39,8 @@
     <p>[[Điểm cả bài là tổng điểm các câu hỏi, tối đa 10. Mỗi dòng trong bảng là trung bình của các sinh viên.||The test score is the sum of the question scores, 10 at most. Each row in the table is an average over students.]]</p>
     <h3>[[Điểm từng chủ đề||Topic score]]</h3>
     <p>[[Với mỗi sinh viên, điểm một chủ đề trong một bài là trung bình điểm chủ đề đó ở các câu hỏi liên quan. Mỗi chủ đề chỉ tính sinh viên có điểm chủ đề đó ở cả hai bài. Các chủ đề có trọng số như nhau khi tính chênh lệch trung bình.||For each student, the score of a topic in one test is the average of that topic’s scores over the related questions. Each topic counts only the students who have a score for it in both tests. All topics weigh the same in the average change.]]</p>
+    <h3>[[Chủ đề đã hỏi Tutor||Topics asked about]]</h3>
+    <p>[[Tác giả đọc tin nhắn sinh viên gửi cho Tutor giữa hai bài kiểm tra rồi ghi lại các chủ đề được hỏi. Chỉ những chủ đề xuất hiện trong cả hai bài được xét. Khi sinh viên hỏi về một câu trong bài 1, các chủ đề của câu đó được tính là đã hỏi. Yêu cầu chung như xem lại lỗi sai hoặc tạo câu hỏi ôn tập không được tính cho chủ đề nào. Nội dung tin nhắn không được công bố.||The author read the messages students sent to Tutor between the two tests and noted the topics they asked about. Only topics that appear in both tests are considered. When a student asked about a question in test 1, the topics of that question count as asked about. General requests, such as going over mistakes or making practice questions, count for no topic. The messages are not published.]]</p>
     <h3>[[Dữ liệu||Data]]</h3>
     <p>[[Dữ liệu chỉ gồm 34 sinh viên đã dùng Tutor, với mã số ngẫu nhiên. Các sinh viên khác, ảnh chụp bài thi, câu trả lời tự luận và nhận xét khi chấm không được công bố.||The data covers only the 34 students who used Tutor, under random codes. Other students, scanned papers, written answers and grading comments are not published.]]</p>
     <h3>[[Hạn chế||Limitations]]</h3>

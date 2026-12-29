@@ -185,6 +185,11 @@ def learning():
         if first and second:  # only students tested on the topic in both exams
             topics[c, topic].append((mean(first), mean(second)))
     change = {k: mean(b - a for a, b in v) for k, v in topics.items()}
+    asked = {(r["sinh_vien"], r["chu_de"]) for r in table("data/kiem-tra/chu-de-da-hoi.csv")}
+    groups = {"Đã hỏi Tutor": [], "Chưa hỏi Tutor": []}
+    for (c, topic, s), (first, second) in marks.items():
+        if c == "IT001" and first and second:
+            groups["Đã hỏi Tutor" if (s, topic) in asked else "Chưa hỏi Tutor"].append((mean(first), mean(second)))
     whole = []
     for name, group in {"CS116": ["CS116"], "IT001": ["IT001"], "Cả ba lớp": ["CS116", "IT001"]}.items():
         pairs = [v for s, v in totals.items() if course[s] in group]
@@ -192,6 +197,8 @@ def learning():
         whole.append([name, len(pairs), *[f"{v:.4f}" for v in (mean(a for a, _ in pairs), mean(b for _, b in pairs), mean(b - a for a, b in pairs))], sum(g > 0 for g in gains), len(gains), f"{mean(gains):.4f}"])
     return ok, {
         "diem-kiem-tra": (["mon", "so_sinh_vien", "diem_bai_1", "diem_bai_2", "chenh_lech", "so_chu_de_tang", "so_chu_de_chung", "chenh_lech_tb_moi_chu_de"], whole),
+        "diem-chu-de-da-hoi": (["nhom_chu_de", "so_diem_chu_de", "diem_bai_1", "diem_bai_2", "chenh_lech"],
+                               [[k, len(v), *[f"{x:.4f}" for x in (mean(a for a, _ in v), mean(b for _, b in v), mean(b - a for a, b in v))]] for k, v in groups.items()]),
         "diem-tung-chu-de": (["mon", "chu_de", "so_sinh_vien", "diem_bai_1", "diem_bai_2", "chenh_lech"],
                              [[*k, len(topics[k]), *[f"{v:.4f}" for v in (mean(a for a, _ in topics[k]), mean(b for _, b in topics[k]), change[k])]] for k in sorted(change, key=lambda k: (k[0], -round(change[k], 6), k[1]))]),
         "diem-tung-sinh-vien": (["sinh_vien", "mon", "diem_bai_1", "diem_bai_2", "chenh_lech"], [[s, course[s], *[f"{v:.4f}" for v in (a, b, b - a)]] for s, (a, b) in sorted(totals.items())]),

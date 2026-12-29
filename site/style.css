@@ -126,6 +126,7 @@ td b{font-weight:700;color:var(--blue)}
 .key .light::before{background:#c3ccdb}.key .win::before{background:var(--blue)}.key .loss::before{background:var(--bad)}
 .narrow{max-width:720px}
 .tests tbody th{white-space:normal}
+.asked th{white-space:nowrap;vertical-align:top}.asked td{text-align:left;white-space:normal}
 .tests .sum th{white-space:nowrap}
 .tests td:has(.bar){width:19%}
 

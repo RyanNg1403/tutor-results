@@ -40,7 +40,7 @@ cd tutor-results
 python3 reproduce.py
 ```
 
-The last command scores the 4,000 saved answers again, works out the test scores again, counts the 720 judgments and compares the results with the 12 CSV files in `data/`. The one exception is the cost of building the three lecturer profiles, an estimate written in `reproduce.py`.
+The last command scores the 4,000 saved answers again, works out the test scores again, counts the 720 judgments and compares the results with the 13 CSV files in `data/`. The one exception is the cost of building the three lecturer profiles, an estimate written in `reproduce.py`.
 
 ## Ask the models again
 
@@ -72,7 +72,7 @@ Tutor and agentic RAG call tools while they answer, so rerunning them also needs
 | `code/` | Code of Tutor, the RAG systems, the scoring and the style experiment |
 | `site/` | Source of the results page |
 
-In `data/kiem-tra/`, `de-thi.json` holds the questions, answer keys and rubrics. The CSV files hold the question scores with the options chosen, the topic scores and the criterion scores. Question `CS116-1A-11` is question 11 of version A of test 1 in CS116. Students have random codes. Scanned papers, written answers and grading comments are not published.
+In `data/kiem-tra/`, `de-thi.json` holds the questions, answer keys and rubrics. The CSV files hold the question scores with the options chosen, the topic scores, the criterion scores and the topics IT001 students asked Tutor about. Question `CS116-1A-11` is question 11 of version A of test 1 in CS116. Students have random codes. Scanned papers, written answers and grading comments are not published.
 
 Tutor's system prompt is in `code/tutor/infrastructure/configs/v1.json` and agentic RAG's is in `code/benchmark/grounding_run.py`. The traditional RAG logs hold the whole prompt.
 
@@ -94,6 +94,8 @@ To read a log: `gunzip -c runs/tutor/rqa-0003.json.gz | python3 -m json.tool`. T
 | `diem-kiem-tra.csv` | course, students, score on test 1, score on test 2, change, topics that improved, topics in both tests, average change per topic |
 | `diem-tung-chu-de.csv` | course, topic, students, score on test 1, score on test 2, change |
 | `diem-tung-sinh-vien.csv` | student, course, score on test 1, score on test 2, change |
+| `diem-chu-de-da-hoi.csv` | topic group (asked or not asked about), topic scores averaged, score on test 1, score on test 2, change |
+| `kiem-tra/chu-de-da-hoi.csv` | student, topic asked about |
 | `kiem-tra/lop-hoc.csv` | class, course, students, took test 1, took test 2, questions in test 1, questions in test 2 |
 | `kiem-tra/diem-cau-hoi.csv` | student, question, score, maximum score, options chosen |
 | `kiem-tra/diem-chu-de.csv` | student, question, topic, score out of 10 |

@@ -272,6 +272,20 @@ def topics():
     return two_tests(T("Điểm từng chủ đề", "Scores by topic"), (T("Chủ đề", "Topic"), [(T("Môn", "Course"), ""), (T("Số sinh viên", "Students"), " class=num")], []), rows)
 
 
+def asked():
+    names = {"Đã hỏi Tutor": T("Các chủ đề sinh viên đã hỏi Tutor", "Topics students asked Tutor about"), "Chưa hỏi Tutor": T("Các chủ đề sinh viên chưa hỏi Tutor", "Topics students did not ask about")}
+    rows = [[names[r["nhom_chu_de"]], [], r["diem_bai_1"], r["diem_bai_2"], r["chenh_lech"], [], ""] for r in read("diem-chu-de-da-hoi")]
+    return two_tests(T("Điểm trên chủ đề đã hỏi và chưa hỏi Tutor", "Scores on topics asked and not asked about"), (T("Chủ đề có trong cả hai bài", "Topics in both tests"), [], []), rows)
+
+
+def asked_topics():
+    d = defaultdict(list)
+    for r in read("kiem-tra/chu-de-da-hoi"):
+        d[r["sinh_vien"]].append(escape(r["chu_de"]))
+    body = "".join(f'<tr><th scope="row"><a href="student.html?id={s}">{s}</a></th><td>{"; ".join(v)}</td></tr>' for s, v in d.items())
+    return f'<div class="scroll" tabindex="0" role="region" aria-label="{T("Chủ đề từng sinh viên đã hỏi", "Topics each student asked about")}"><table class="asked"><thead><tr><th scope="col">{T("Sinh viên", "Student")}</th><th scope="col">{T("Chủ đề đã hỏi", "Topics asked about")}</th></tr></thead><tbody>{body}</tbody></table></div>'
+
+
 def students():
     rows = [[f'<a href="student.html?id={r["sinh_vien"]}">{r["sinh_vien"]}</a>', [f'<td>{r["mon"]}</td>'], r["diem_bai_1"], r["diem_bai_2"], r["chenh_lech"], [], ""] for r in read("diem-tung-sinh-vien")]
     return two_tests(T("Điểm từng sinh viên", "Scores by student"), (T("Sinh viên", "Student"), [(T("Môn", "Course"), "")], []), rows).replace('class="tests"', 'class="tests open"')
@@ -318,7 +332,7 @@ PAGES = {
 }
 TABLES = {"SCORES": lambda: scores(SYSTEMS, "cau-hinh"), "ABLATION": lambda: scores(VERSIONS, "phien-ban"), "DIFF": differences, "EVIDENCE": evidence,
           "RETRIEVAL": retrieval, "USAGE": usage, "STYLE": style, "PROFILES": profiles, "ASPECTS": aspects,
-          "CLASSES": classes, "LEARNING": learning, "TOPICS": topics, "STUDENTS": students, "FRONT_LEARNING": front_learning, "FRONT_SCORES": front_scores, "FRONT_STYLE": front_style}
+          "CLASSES": classes, "LEARNING": learning, "TOPICS": topics, "STUDENTS": students, "ASKED": asked, "ASKED_TOPICS": asked_topics, "FRONT_LEARNING": front_learning, "FRONT_SCORES": front_scores, "FRONT_STYLE": front_style}
 
 
 def render(text):

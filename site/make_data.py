@@ -134,10 +134,13 @@ def students():
     for r in R.table("data/kiem-tra/diem-cau-hoi.csv"):
         q = exams[r["cau_hoi"]]
         answers[r["sinh_vien"]].append([q["ma"], q["bai"], q["de"], q["cau"], q["chu_de"], float(r["diem"]), q["diem_toi_da"]])
+    asked = defaultdict(list)
+    for r in R.table("data/kiem-tra/chu-de-da-hoi.csv"):
+        asked[r["sinh_vien"]].append(r["chu_de"])
     for r in R.table("data/diem-tung-sinh-vien.csv"):
         s = r["sinh_vien"]
         topics = [[name, *[round(R.mean(x), 4) if x else None for x in both]] for name, both in marks[s].items()]
-        write(OUT / "student" / f"{s}.json", {"mon": r["mon"], "diem": [float(r["diem_bai_1"]), float(r["diem_bai_2"])], "chu_de": topics, "cau_hoi": sorted(answers[s], key=lambda x: (x[1], x[3]))})
+        write(OUT / "student" / f"{s}.json", {"mon": r["mon"], "diem": [float(r["diem_bai_1"]), float(r["diem_bai_2"])], "chu_de": topics, **({"da_hoi": asked[s]} if r["mon"] == "IT001" else {}), "cau_hoi": sorted(answers[s], key=lambda x: (x[1], x[3]))})
         rows.append([s, "", r["mon"], s])
     write(OUT / "students.json", rows)
     return len(rows)

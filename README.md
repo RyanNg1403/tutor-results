@@ -40,7 +40,7 @@ cd tutor-results
 python3 reproduce.py
 ```
 
-Lệnh cuối chấm lại 4.000 câu trả lời đã lưu, tính lại điểm hai bài kiểm tra, đếm lại 720 lượt so sánh rồi đối chiếu với 12 tệp CSV trong `data/`. Riêng chi phí tạo ba hồ sơ giảng viên là số ước tính ghi sẵn trong `reproduce.py`.
+Lệnh cuối chấm lại 4.000 câu trả lời đã lưu, tính lại điểm hai bài kiểm tra, đếm lại 720 lượt so sánh rồi đối chiếu với 13 tệp CSV trong `data/`. Riêng chi phí tạo ba hồ sơ giảng viên là số ước tính ghi sẵn trong `reproduce.py`.
 
 ## Gọi lại mô hình
 
@@ -72,7 +72,7 @@ Tutor và agentic RAG gọi công cụ trong lúc trả lời, nên chạy lại
 | `code/` | Mã nguồn của Tutor, các hệ thống RAG, cách chấm và thực nghiệm diễn đạt |
 | `site/` | Mã nguồn của trang kết quả |
 
-Trong `data/kiem-tra/`, `de-thi.json` chứa câu hỏi, đáp án và barem. Các tệp CSV chứa điểm từng câu kèm phương án đã chọn, điểm từng chủ đề và điểm từng tiêu chí. Mã câu hỏi `CS116-1A-11` là câu 11, đề A, bài 1 của môn CS116. Sinh viên được thay bằng mã số ngẫu nhiên. Ảnh chụp bài thi, câu trả lời tự luận và nhận xét khi chấm không được công bố.
+Trong `data/kiem-tra/`, `de-thi.json` chứa câu hỏi, đáp án và barem. Các tệp CSV chứa điểm từng câu kèm phương án đã chọn, điểm từng chủ đề, điểm từng tiêu chí và các chủ đề sinh viên IT001 đã hỏi Tutor. Mã câu hỏi `CS116-1A-11` là câu 11, đề A, bài 1 của môn CS116. Sinh viên được thay bằng mã số ngẫu nhiên. Ảnh chụp bài thi, câu trả lời tự luận và nhận xét khi chấm không được công bố.
 
 System prompt của Tutor nằm trong `code/tutor/infrastructure/configs/v1.json`, của agentic RAG nằm trong `code/benchmark/grounding_run.py`. Log của RAG truyền thống có sẵn toàn bộ prompt.
 
