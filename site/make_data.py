@@ -6,7 +6,7 @@ import json
 import re
 import shutil
 import sys
-from collections import Counter
+from collections import defaultdict
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
@@ -105,10 +105,48 @@ def questions():
     write(OUT / "videos.json", videos)
 
 
+def exam_questions():
+    questions = R.load("data/kiem-tra/de-thi.json")
+    essays = {q["ma"] for q in questions if q["loai"] == "tu_luan"}
+    taken, parts = defaultdict(list), defaultdict(dict)
+    for r in R.table("data/kiem-tra/diem-tieu-chi.csv"):
+        parts[r["sinh_vien"], r["cau_hoi"]][int(r["tieu_chi"])] = float(r["diem"])
+    for r in R.table("data/kiem-tra/diem-cau-hoi.csv"):
+        marks = parts.get((r["sinh_vien"], r["cau_hoi"]), {})
+        taken[r["cau_hoi"]].append([r["sinh_vien"], float(r["diem"]), [marks.get(i + 1) for i in range(max(marks, default=0))] if r["cau_hoi"] in essays else r["lua_chon"]])
+    rows = []
+    for q in questions:
+        scores = taken[q["ma"]]
+        text = re.sub(r"\s+", " ", re.sub(r"```.*?```", " ", q["noi_dung"], flags=re.S)).replace("`", "").strip()
+        average = sum(s for _, s, _ in scores) / len(scores)
+        rows.append([q["ma"], q["loai"], q["mon"], text, [q["bai"], round(average, 4), q["diem_toi_da"]]])
+        write(OUT / "exam" / f"{q['ma']}.json", {**q, "ket_qua": scores})
+    write(OUT / "exam-questions.json", rows)
+    return len(rows)
+
+
+def students():
+    """One file per student: topic scores in each test (null when the test did not cover the topic) and question scores."""
+    exams = {q["ma"]: q for q in R.load("data/kiem-tra/de-thi.json")}
+    marks, answers, rows = defaultdict(lambda: defaultdict(lambda: ([], []))), defaultdict(list), []
+    for r in R.table("data/kiem-tra/diem-chu-de.csv"):
+        marks[r["sinh_vien"]][r["chu_de"]][exams[r["cau_hoi"]]["bai"] - 1].append(float(r["diem_thang_10"]))
+    for r in R.table("data/kiem-tra/diem-cau-hoi.csv"):
+        q = exams[r["cau_hoi"]]
+        answers[r["sinh_vien"]].append([q["ma"], q["bai"], q["de"], q["cau"], q["chu_de"], float(r["diem"]), q["diem_toi_da"]])
+    for r in R.table("data/diem-tung-sinh-vien.csv"):
+        s = r["sinh_vien"]
+        topics = [[name, *[round(R.mean(x), 4) if x else None for x in both]] for name, both in marks[s].items()]
+        write(OUT / "student" / f"{s}.json", {"mon": r["mon"], "diem": [float(r["diem_bai_1"]), float(r["diem_bai_2"])], "chu_de": topics, "cau_hoi": sorted(answers[s], key=lambda x: (x[1], x[3]))})
+        rows.append([s, "", r["mon"], s])
+    write(OUT / "students.json", rows)
+    return len(rows)
+
+
 if __name__ == "__main__":
     shutil.rmtree(OUT, ignore_errors=True)
     rows = [json.loads(x) for x in (R.HERE / "data/dataset/dataset.jsonl").read_text(encoding="utf-8").splitlines()]
     with ProcessPoolExecutor(initializer=start) as pool:
         write(OUT / "samples.json", sorted(pool.map(sample, rows, chunksize=20)))
     questions()
-    print(len(rows), "samples, 136 questions")
+    print(len(rows), "samples, 136 style questions,", exam_questions(), "exam questions,", students(), "students")

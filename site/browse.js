@@ -1,4 +1,4 @@
-// The four pages that read the saved data: samples, sample, questions, question.
+// The seven pages that read the saved data: samples, sample, questions, question, exam-questions, exam-question, student.
 const app = document.getElementById("app"), REPO = "https://github.com/RyanNg1403/tutor-results";
 const param = (k, d = "") => new URLSearchParams(location.search).get(k) ?? d;
 const setParams = (o, push) => {
@@ -27,7 +27,10 @@ const KINDS = {topics: ["Chủ đề", "Topic"], answers: ["Câu trả lời đ�
 const ASPECTS = {way_of_explaining: ["Giải thích", "Explanation"], terminology: ["Thuật ngữ", "Terminology"], examples_and_analogies: ["Ví dụ", "Example"], emphasis: ["Điểm cần nhấn mạnh", "Emphasis"]};
 const SETS = {"own": ["Tutor dùng hồ sơ của chính môn học", "Tutor with the course’s own profile"], "other-course": ["Tutor dùng hồ sơ môn khác của cùng giảng viên", "Tutor with the profile of the lecturer’s other course"], "lecturer": ["Lời giảng thật của giảng viên", "The lecturer’s real words"]};
 const OUTCOME = [["Thua", "Loss"], ["Hòa", "Tie"], ["Thắng", "Win"]];
+const FORMS = {trac_nghiem: ["Trắc nghiệm", "Multiple choice"], tu_luan: ["Tự luận", "Essay"]};
+const TESTS = {"": ["Tất cả", "All"], 1: ["Bài 1", "Test 1"], 2: ["Bài 2", "Test 2"]};
 const say = pair => t(pair[0], pair[1] ?? pair[0]);
+const paper = id => { const [, course, test, version, n] = id.match(/^(\w+)-(\d)(\w)-(\d+)$/); return t(`${course}, bài ${test}, đề ${version}, câu ${+n}`, `${course}, test ${test}, version ${version}, question ${+n}`); };
 const crumbs = (...links) => h("nav.crumbs", {}, links.map(([text, to]) => to ? h("a", {href: to}, text) : h("span", {}, text)));
 const bar = v => h("span.bar", {}, h("i", {style: `--v:${v}`}));
 
@@ -35,24 +38,30 @@ const bar = v => h("span.bar", {}, h("i", {style: `--v:${v}`}));
 const LISTS = {
   samples: {
     file: "site/data/samples.json", item: "sample", unit: ["mẫu", "samples"], title: ["500 mẫu của bộ dữ liệu gốc", "The 500 Source Grounding samples"],
-    parent: [["Dẫn chứng học liệu", "Citing course materials"], "citations.html"],
-    intro: ["Chọn một mẫu để xem câu trả lời và từng bước của cả tám cấu hình.", "Pick a sample to see the answers and every step of all eight configurations."],
+    parent: [["Dẫn chứng học liệu của Tutor", "Tutor’s citations of course materials"], "citations.html"],
     types: TYPES, third: {name: "run", label: ["Điểm F1 của", "F1 of"], options: RUNS, first: "tutor"},
     value: (row, run) => { const v = row[4][ORDER.indexOf(run)]; return ["F1 " + num(v, 1), bar(v)]; },
   },
   questions: {
     file: "site/data/questions.json", item: "question", unit: ["câu hỏi", "questions"], title: ["136 câu hỏi so sánh cách diễn đạt", "The 136 style questions"],
-    parent: [["Cách diễn đạt theo giảng viên", "Matching the lecturer’s style"], "style.html"],
-    intro: ["Chọn một câu hỏi để xem các câu trả lời và lý do LLM chọn.", "Pick a question to see the answers and why the LLM chose one."],
+    parent: [["Đánh giá cách diễn đạt của Tutor", "Evaluation of Tutor’s wording"], "style.html"],
     types: ASPECTS, third: {name: "set", label: ["Kết quả của", "Result of"], options: SETS, first: "own"},
     value: (row, set) => { const v = row[4][Object.keys(SETS).indexOf(set)]; return [v == null ? t("Không so", "Not run") : say(OUTCOME[v])]; },
+  },
+  "exam-questions": {
+    file: "site/data/exam-questions.json", item: "exam-question", unit: ["câu hỏi", "questions"], title: ["164 câu hỏi của hai bài kiểm tra", "The 164 test questions"],
+    parent: [["Đánh giá triển khai", "Pilot evaluation"], "learning.html"],
+    types: FORMS, third: {name: "test", label: ["Bài kiểm tra", "Test"], options: TESTS, first: ""},
+    where: row => paper(row[0]),
+    value: row => { const [, got, max] = row[4]; return [`${num(got, 2)} / ${num(max, 2)}`, bar(100 * got / max)]; },
   },
 };
 const plain = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/gi, "d").toLowerCase();
 const wanted = (rows, courses) => {
   const type = param("type"), course = param("course"), words = plain(param("q")).split(/\s+/).filter(Boolean);
   const n = page.startsWith("question") ? Object.keys(SETS).indexOf(param("set", "own")) : -1;  // leave out questions without this comparison
-  return rows.filter(r => (n < 0 || r[4][n] != null) && (!type || r[1] == type) && (!course || r[2] === course) && words.every(w => plain(r[3] + " " + r[0]).includes(w)));
+  const test = page.startsWith("exam") && param("test");
+  return rows.filter(r => (n < 0 || r[4][n] != null) && (!test || r[4][0] == test) && (!type || r[1] == type) && (!course || r[2] === course) && words.every(w => plain(r[3] + " " + r[0]).includes(w)));
 };
 let shown = 40;
 async function list(L) {
@@ -63,7 +72,7 @@ async function list(L) {
     body.replaceChildren(
       h("p.count", {role: "status"}, `${found.length} ${say(L.unit)}`),
       found.length ? h("ul.rows", {}, found.slice(0, shown).map(r => h("li", {}, h("a", {href: href(L.item, {id: r[0], ...keep})},
-        h("span.q", {}, tex(r[3])), h("span.m", {}, say(L.types[r[1]])), h("span.m", {}, r[2]), h("span.v", {}, L.value(r, third))))))
+        h("span.q", {}, tex(r[3])), h("span.m", {}, say(L.types[r[1]])), h("span.m", {}, L.where ? L.where(r) : r[2]), h("span.v", {}, L.value(r, third))))))
         : h("p.empty", {}, t("Không có kết quả. Hãy bỏ bớt bộ lọc.", "Nothing matches. Remove a filter.")),
       found.length > shown ? h("p.more", {}, h("button.btn", {type: "button", onclick: () => { shown += 60; draw(); }}, t("Hiện thêm", "Show more"))) : "");
     carry(body);
@@ -74,12 +83,12 @@ async function list(L) {
   await maths();
   app.replaceChildren(
     crumbs([say(L.parent[0]), L.parent[1]], [t("Danh sách", "List")]),
-    h("header.lead", {}, h("div", {}, h("h1", {}, say(L.title), help(page)), h("p", {}, say(L.intro)))),
+    h("header.lead", {}, h("div", {}, h("h1", {}, say(L.title), help(page)))),
     h("form.filters", {onsubmit: e => e.preventDefault()},
       h("label.grow", {}, t("Tìm trong câu hỏi", "Search the questions"), h("input", {type: "search", value: param("q"), oninput: change("q")})),
       select("type", t("Loại câu hỏi", "Question type"), [["", t("Tất cả", "All")], ...Object.entries(L.types).map(([k, v]) => [k, say(v)])], param("type")),
       select("course", page === "samples" ? t("Lớp", "Class") : t("Môn", "Course"), [["", t("Tất cả", "All")], ...courses.map(c => [c, c])], param("course")),
-      select(T3.name, say(T3.label), Object.entries(T3.options).map(([k, v]) => [k, say(v)]), param(T3.name, T3.first), T3.first)),
+      select(T3.name, say(T3.label), Object.entries(T3.options).sort(([a], [b]) => (b === "") - (a === "")).map(([k, v]) => [k, say(v)]), param(T3.name, T3.first), T3.first)),
     body);
   draw();
 }
@@ -117,10 +126,10 @@ const tex = text => {  // plain text that may hold formulas
   out.append(text.slice(at));
   return out;
 };
-const markdown = text => {
+const markdown = (text, breaks = false) => {
   const kept = [];
   const safe = text.replace(PIECES, (all, code, a, b, c, d) => code ? all : `\uE000${kept.push([a ?? b ?? c ?? d, a != null || b != null]) - 1}\uE001`);
-  const html = DOMPurify.sanitize(marked.parse(safe), {FORBID_TAGS: ["style", "form", "input"], FORBID_ATTR: ["style"]});
+  const html = DOMPurify.sanitize(marked.parse(safe, {breaks}), {FORBID_TAGS: ["style", "form", "input"], FORBID_ATTR: ["style"]});
   return h("div.md", {html: html.replace(/\uE000(\d+)\uE001([.,;:!?)]*)/g, (_, i, after) => kept[i][1] ? formula(kept[i][0], true) + after : inline(kept[i][0], after))});
 };
 
@@ -220,7 +229,7 @@ async function sample() {
       h("section.log", {}, h("div.bartop", {}, h("h2", {}, t("Từng bước", "Step by step"), help("steps")), h("a.csv", {href: file, download: `${run}-${id}.json.gz`}, t("Tải log (.json.gz)", "Download the log (.json.gz)"))), h("ol.steps", {}, steps(log))));
   };
   app.replaceChildren(
-    crumbs([t("Dẫn chứng học liệu", "Citing course materials"), "citations.html"], [t("500 mẫu", "500 samples"), backTo("samples")], [id]),
+    crumbs([t("Dẫn chứng học liệu của Tutor", "Tutor’s citations of course materials"), "citations.html"], [t("500 mẫu", "500 samples"), backTo("samples")], [id]),
     h("header.item", {}, h("div.lead", {style: "align-items:flex-start"}, h("div", {}, h("h1", {}, tex(d.question)), h("p.meta", {}, h("span", {}, say(TYPES[d.type])), h("span", {}, t(`Lớp ${d.course}`, `Class ${d.course}`)), h("span", {}, t(`Sinh viên ${d.student}`, `Student ${d.student}`)))), pager(rows, id, "sample"))),
     h("section.truth", {}, h("h2", {}, t(`Ground truth: ${d.truth.length} minh chứng cần dẫn`, `Ground truth: ${d.truth.length} pieces of evidence to cite`), help("truth")), truth),
     h("div.split", {}, pick, pane));
@@ -260,18 +269,76 @@ async function question() {
         h("p.files", {style: "margin-top:18px"}, [[`style/questions/${group}.json`, t("Câu hỏi và transcript", "Question and transcripts")], ...(answer ? [[answer, t("Câu trả lời có hồ sơ", "Answer with a profile")]] : []), [`style/answers/none/${id}.json`, t("Câu trả lời không có hồ sơ", "Answer without a profile")], ...files.map((f, n) => [f, t(`Lần chấm ${n + 1}`, `Judgment ${n + 1}`)])].map(([f, text]) => h("a", {href: f, download: true}, `${text} (JSON)`)))));
   };
   app.replaceChildren(
-    crumbs([t("Cách diễn đạt theo giảng viên", "Matching the lecturer’s style"), "style.html"], [t("136 câu hỏi", "136 questions"), backTo("questions")], [id]),
+    crumbs([t("Đánh giá cách diễn đạt của Tutor", "Evaluation of Tutor’s wording"), "style.html"], [t("136 câu hỏi", "136 questions"), backTo("questions")], [id]),
     h("header.item", {}, h("div.lead", {style: "align-items:flex-start"}, h("div", {}, h("h1", {}, tex(item.question)), h("p.meta", {}, h("span", {}, say(ASPECTS[item.type])), h("span", {}, t(`Môn ${g.course}`, `Course ${g.course}`)))), pager(rows, id, "question"))),
     h("div.split", {}, pick, pane));
   onpopstate = show;
   await show();
 }
 
+// ---- one test question
+const points = v => num(v, 4).replace(/([.,]\d\d)(\d*?)0+$/, "$1$2");  // at least two decimals
+async function examQuestion() {
+  const id = param("id"), [rows, q] = await Promise.all([get("site/data/exam-questions.json"), get(`site/data/exam/${id}.json`), maths()]);
+  const mean = xs => xs.reduce((a, b) => a + b, 0) / xs.length, top = q.diem_toi_da, taken = q.ket_qua, essay = q.loai === "tu_luan";
+  const picked = c => taken.filter(r => r[2].split(";").includes(c)).length;
+  const name = paper(id);
+  app.replaceChildren(
+    crumbs([t("Đánh giá triển khai", "Pilot evaluation"), "learning.html"], [t("164 câu hỏi", "164 questions"), backTo("exam-questions")], [id]),
+    h("header.item", {}, h("div.lead", {style: "align-items:flex-start"}, h("div", {}, h("h1", {}, name), h("p.meta", {}, h("span", {}, say(FORMS[q.loai])), h("span", {}, t(`Tối đa ${points(top)} điểm`, `${points(top)} points`)),
+      h("span", {}, t(`Điểm trung bình ${num(mean(taken.map(r => r[1])), 2)}`, `Average ${num(mean(taken.map(r => r[1])), 2)}`)), h("span", {}, t("Chủ đề: ", "Topics: ") + q.chu_de.join("; ")))), pager(rows, id, "exam-question"))),
+    h("div.qa", {},
+      h("section", {}, h("h2", {}, t("Câu hỏi", "Question")), markdown(q.noi_dung, true), q.hinh && h("img.figure", {src: `data/kiem-tra/${q.hinh}`, alt: t(`Hình trong ${name}`, `Figure in ${name}`)})),
+      essay ? h("section", {}, h("h2", {}, t("Đáp án mẫu", "Sample answer")), markdown(q.dap_an_mau, true))
+        : h("section", {}, h("h2", {}, t("Các phương án", "Options"), help("exam-choices")), h("ul.choices", {}, q.lua_chon.map(c => h(`li${c.dung ? ".ok" : ""}`, {}, h("b", {}, c.ky_hieu), markdown(c.noi_dung), h("span.n", {}, picked(c.ky_hieu), c.dung && h("span.tick", {"aria-label": t("đáp án đúng", "correct")}, " ✓"))))))),
+    !essay ? "" : h("section.key-table", {}, h("h2", {}, t("Barem", "Rubric"), help("exam-rubric")), h("div.scroll", {tabindex: 0}, h("table.rubric", {}, h("thead", {}, h("tr", {}, h("th", {}, t("Tiêu chí", "Criterion")), h("th", {}, t("Điểm trung bình", "Average")))),
+      h("tbody", {}, q.barem.map((c, i) => { const got = mean(taken.map(r => r[2][i] ?? 0)); return h("tr", {}, h("th", {scope: "row"}, markdown(`${c.tieu_chi}\\. ${c.noi_dung}`)), h("td", {}, `${num(got, 3)} / ${points(c.diem_toi_da)}`, bar(100 * got / c.diem_toi_da))); }))))));
+  document.title = `${id}, ${document.title}`;
+}
+
+// ---- one student
+async function student() {
+  const id = param("id"), [rows, s] = await Promise.all([get("site/data/students.json"), get(`site/data/student/${id}.json`)]);
+  const signed = v => { const x = num(Math.abs(v), 2); return +Math.abs(v).toFixed(2) ? (v > 0 ? "+" : "−") + x : x; };
+  const both = s.chu_de.filter(x => x[1] != null && x[2] != null).map(x => [...x, x[2] - x[1]]).sort((a, b) => b[3] - a[3] || a[0].localeCompare(b[0], "vi")), once = s.chu_de.filter(x => x[1] == null || x[2] == null);
+  const fact = (k, v) => h("div", {}, h("dt", {}, k), h("dd", {}, v));
+  const score = (v, own) => h(own ? "td.own" : "td", {}, v == null ? "–" : [num(v, 2), bar(10 * v)]);
+  const table = (list, change) => h("div.scroll", {tabindex: 0}, h("table.tests.fit", {}, h("thead", {}, h("tr", {}, h("th", {scope: "col"}, t("Chủ đề", "Topic")), h("th", {scope: "col"}, t("Bài 1", "Test 1")), h("th.own", {scope: "col"}, t("Bài 2", "Test 2")), change && h("th.num", {scope: "col"}, t("Chênh lệch", "Change")))),
+    h("tbody", {}, list.map(x => h("tr", {}, h("th", {scope: "row"}, x[0]), score(x[1]), score(x[2], true), change && h("td.num", {}, signed(x[3])))))));
+  const byTopic = () => h("section", {}, h("h2", {}, t(`${both.length} chủ đề có trong cả hai bài`, `${both.length} topics in both tests`), help("student-topics")), table(both, true),
+    once.length > 0 && h("details", {}, h("summary", {}, t(`Xem ${once.length} chủ đề chỉ có trong một bài`, `Show ${once.length} topics in only one test`)), table(once, false)));
+  const byQuestion = () => h("section", {}, h("div.papers", {}, [1, 2].map(n => {
+    const list = s.cau_hoi.filter(q => q[1] === n);
+    return h("div", {}, h("h3", {}, t(`Bài ${n}, đề ${list[0][2]}`, `Test ${n}, version ${list[0][2]}`), n === 1 && help("student-questions")), h("ul.rows", {}, list.map(([code, , , at, topics, got, max]) => h("li", {}, h("a", {href: href("exam-question", {id: code})},
+      h("span", {}, t(`Câu ${at}`, `Q${at}`)), h("span.t", {}, topics.join("; ")), h("span.v", {}, `${points(got)} / ${points(max)}`, bar(100 * got / max)))))));
+  })));
+  const VIEWS = {topics: [t("Từng chủ đề", "By topic"), byTopic], questions: [t("Từng câu hỏi", "By question"), byQuestion]};
+  const nav = h("nav.tabs"), pane = h("div");
+  const show = () => {
+    const now = VIEWS[param("view")] ? param("view") : "topics";
+    nav.replaceChildren(...Object.entries(VIEWS).map(([k, [text]]) => h("a", {href: href("student", {id, view: k}), "aria-current": k === now && "true", onclick: e => {
+      if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+      e.preventDefault(); setParams({view: k}, true); show(); }}, text)));
+    pane.replaceChildren(VIEWS[now][1]());
+    app.querySelector(".step").replaceWith(pager(rows, id, "student"));  // previous and next keep the current tab
+    carry(app);
+  };
+  app.replaceChildren(
+    crumbs([t("Đánh giá triển khai", "Pilot evaluation"), "learning.html"], [t("34 sinh viên", "34 students"), "learning.html#sinh-vien"], [id]),
+    h("header.item", {}, h("div.lead", {style: "align-items:flex-start"}, h("div", {}, h("h1", {}, t(`Sinh viên ${id}, môn ${s.mon}`, `Student ${id}, ${s.mon}`)),
+      h("dl.facts", {}, fact(t("Bài 1", "Test 1"), num(s.diem[0], 2)), fact(t("Bài 2", "Test 2"), num(s.diem[1], 2)), fact(t("Chênh lệch", "Change"), signed(s.diem[1] - s.diem[0])),
+        fact(t("Chủ đề tăng điểm", "Topics that improved"), `${both.filter(x => x[3] > 1e-6).length} / ${both.length}`))), pager(rows, id, "student"))),
+    h("div.student", {}, nav, pane));
+  document.title = `${id}, ${document.title}`;
+  onpopstate = show;
+  show();
+}
+
 const draw = async () => {
-  try { await (LISTS[page] ? list(LISTS[page]) : page === "sample" ? sample() : question()); }
+  try { await (LISTS[page] ? list(LISTS[page]) : page === "sample" ? sample() : page === "question" ? question() : page === "student" ? student() : examQuestion()); }
   catch (e) {
     console.error(e);
-    app.replaceChildren(h("p.empty", {}, t("Không tìm thấy dữ liệu của trang này. ", "The data for this page was not found. "), h("a", {href: page === "question" ? "questions.html" : "samples.html"}, t("Về danh sách", "Back to the list"))));
+    app.replaceChildren(h("p.empty", {}, t("Không tìm thấy dữ liệu của trang này. ", "The data for this page was not found. "), h("a", {href: {question: "questions.html", "exam-question": "exam-questions.html", student: "learning.html#sinh-vien"}[page] ?? "samples.html"}, t("Về danh sách", "Back to the list"))));
   }
   carry(app);
 };

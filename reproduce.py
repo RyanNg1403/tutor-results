@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Tính lại mọi số liệu của mục 5.1 và 5.3 từ log, rồi đối chiếu với data/*.csv.
-Recompute every figure of sections 5.1 and 5.3 from the saved logs and compare with data/*.csv.
+"""Tính lại mọi số liệu của mục 5.1, 5.2 và 5.3 từ log và điểm bài kiểm tra, rồi đối chiếu với data/*.csv.
+Recompute every figure of sections 5.1, 5.2 and 5.3 from the saved logs and test scores and compare with data/*.csv.
 
     python3 reproduce.py            compare
     python3 reproduce.py --write    write the recomputed CSV files into data/
@@ -153,6 +153,51 @@ def interval(groups, k=10000):
     return m[int(0.025 * k)], m[int(0.975 * k)]
 
 
+def table(path):
+    with open(HERE / path, encoding="utf-8") as f:
+        return list(csv.DictReader(f))
+
+
+def learning():
+    """Section 5.2: add up the question scores of the 34 students who used Tutor, and average them by topic."""
+    exams = {q["ma"]: q for q in load("data/kiem-tra/de-thi.json")}
+    answers = table("data/kiem-tra/diem-cau-hoi.csv")
+    parts, ok = defaultdict(float), True
+    for r in table("data/kiem-tra/diem-tieu-chi.csv"):
+        parts[r["sinh_vien"], r["cau_hoi"]] += float(r["diem"])
+    totals, course = defaultdict(lambda: [0.0, 0.0]), {}
+    for r in answers:
+        q, score = exams[r["cau_hoi"]], float(r["diem"])
+        if q["loai"] == "trac_nghiem":  # full marks only for exactly the right options
+            right = ";".join(c["ky_hieu"] for c in q["lua_chon"] if c["dung"])
+            ok &= (score == q["diem_toi_da"]) == (r["lua_chon"] == right)
+        else:
+            ok &= abs(parts[r["sinh_vien"], r["cau_hoi"]] - score) < 0.002  # the grading data itself is rounded
+        totals[r["sinh_vien"]][q["bai"] - 1] += score
+        course[r["sinh_vien"]] = q["mon"]
+    print(f"5.2  {len(answers):,} question scores {'agree' if ok else 'DO NOT agree'} with the answer keys and rubrics")
+    marks = defaultdict(lambda: ([], []))
+    for r in table("data/kiem-tra/diem-chu-de.csv"):
+        q = exams[r["cau_hoi"]]
+        marks[q["mon"], r["chu_de"], r["sinh_vien"]][q["bai"] - 1].append(float(r["diem_thang_10"]))
+    topics = defaultdict(list)
+    for (c, topic, _), (first, second) in marks.items():
+        if first and second:  # only students tested on the topic in both exams
+            topics[c, topic].append((mean(first), mean(second)))
+    change = {k: mean(b - a for a, b in v) for k, v in topics.items()}
+    whole = []
+    for name, group in {"CS116": ["CS116"], "IT001": ["IT001"], "Cả ba lớp": ["CS116", "IT001"]}.items():
+        pairs = [v for s, v in totals.items() if course[s] in group]
+        gains = [v for k, v in change.items() if k[0] in group]
+        whole.append([name, len(pairs), *[f"{v:.4f}" for v in (mean(a for a, _ in pairs), mean(b for _, b in pairs), mean(b - a for a, b in pairs))], sum(g > 0 for g in gains), len(gains), f"{mean(gains):.4f}"])
+    return ok, {
+        "diem-kiem-tra": (["mon", "so_sinh_vien", "diem_bai_1", "diem_bai_2", "chenh_lech", "so_chu_de_tang", "so_chu_de_chung", "chenh_lech_tb_moi_chu_de"], whole),
+        "diem-tung-chu-de": (["mon", "chu_de", "so_sinh_vien", "diem_bai_1", "diem_bai_2", "chenh_lech"],
+                             [[*k, len(topics[k]), *[f"{v:.4f}" for v in (mean(a for a, _ in topics[k]), mean(b for _, b in topics[k]), change[k])]] for k in sorted(change, key=lambda k: (k[0], -round(change[k], 6), k[1]))]),
+        "diem-tung-sinh-vien": (["sinh_vien", "mon", "diem_bai_1", "diem_bai_2", "chenh_lech"], [[s, course[s], *[f"{v:.4f}" for v in (a, b, b - a)]] for s, (a, b) in sorted(totals.items())]),
+    }
+
+
 def point(judgment):
     """1 if the judge picked the answer being scored, 0.5 for a tie, else 0."""
     return 0.5 if judgment["winner"] == "tie" else float(judgment["winner"] == judgment["first"])
@@ -201,7 +246,9 @@ def style():
 
 def main():
     ok, tables = grounding()
-    tables |= style()
+    agree, scores = learning()
+    ok &= agree
+    tables |= scores | style()
     for name, (head, rows) in tables.items():
         text = io.StringIO()
         csv.writer(text, lineterminator="\n").writerows([head, *rows])
@@ -222,6 +269,9 @@ def main():
     print("\nF1 (%), 500 samples")
     for name in RUNS.values():
         print(f"  {float(shown[name, 'Tổng thể'][5]):5.1f}  {name}")
+    print("\nMean test scores of the students who used Tutor (0 to 10)")
+    for r in tables["diem-kiem-tra"][1]:
+        print(f"  {float(r[2]):5.2f} -> {float(r[3]):5.2f}  {r[0]}, {r[1]} students")
     print("\nScore against Tutor without a profile (%)")
     for r in tables["so-sanh-dien-dat"][1]:
         if r[1] == "Tất cả":

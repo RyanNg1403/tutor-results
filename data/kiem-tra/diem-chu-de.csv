@@ -1,0 +1,1961 @@
+sinh_vien,cau_hoi,chu_de,diem_thang_10
+SV01,IT001-1A-01,Phép gán và các biểu thức cập nhật biến,10
+SV01,IT001-1A-01,Ép kiểu trước phép tính số học,10
+SV01,IT001-1A-02,Câu lệnh if và if-else,10
+SV01,IT001-1A-02,Đánh giá biểu thức quan hệ và luận lý,10
+SV01,IT001-1A-03,Chọn nhánh bằng switch-case,5
+SV01,IT001-1A-04,Bỏ qua phần còn lại bằng continue,10
+SV01,IT001-1A-04,Vòng lặp do-while,10
+SV01,IT001-1A-05,Thoát vòng lặp bằng break,10
+SV01,IT001-1A-06,Truyền đối số theo giá trị,10
+SV01,IT001-1A-06,"Truyền đối số theo tham chiếu, có thể chỉ đọc",5
+SV01,IT001-1A-07,Theo dõi lời gọi đệ quy bằng stack và cây đệ quy,10
+SV01,IT001-1A-07,Truyền đối số theo giá trị,10
+SV01,IT001-1A-08,Kích thước và phép toán trên con trỏ,10
+SV01,IT001-1A-08,Phân biệt gán địa chỉ và gán giá trị,6.667
+SV01,IT001-1A-09,"Chèn, xóa và sửa phần tử",10
+SV01,IT001-1A-10,"Biểu diễn, khai báo và khởi tạo chuỗi C-string",10
+SV01,IT001-1A-10,"Độ dài, sao chép và chuyển đổi chuỗi bằng hàm thư viện",10
+SV01,IT001-1A-11,"Tìm kiếm, kiểm tra và tính tổng trên ma trận",10
+SV01,IT001-1A-12,Con trỏ cấu trúc và cấp phát bộ nhớ động,10
+SV01,IT001-1A-12,Truyền đối số theo con trỏ,10
+SV01,IT001-1A-13,"Chèn, xóa và sửa phần tử",1.667
+SV01,IT001-1A-13,Truyền mảng cho hàm,7.5
+SV01,IT001-1A-13,"Tìm kiếm và tìm giá trị nhỏ nhất, lớn nhất",3.333
+SV01,IT001-1A-14,Hàm nhập xuất và phân rã xử lý mảng cấu trúc,10
+SV01,IT001-1A-14,Khai báo kiểu cấu trúc và định nghĩa bí danh typedef,5
+SV01,IT001-1A-14,Xử lý ký tự còn trong bộ đệm,5
+SV01,IT001-1A-15,Biểu diễn thuật toán bằng ngôn ngữ tự nhiên và mã giả,0
+SV01,IT001-1A-15,"Mô hình hóa bài toán bằng đầu vào, đầu ra và ràng buộc",10
+SV01,IT001-2A-01,Phép gán và các biểu thức cập nhật biến,10
+SV01,IT001-2A-01,Ép kiểu trước phép tính số học,10
+SV01,IT001-2A-02,Câu lệnh if và if-else,10
+SV01,IT001-2A-02,Đánh giá biểu thức quan hệ và luận lý,10
+SV01,IT001-2A-03,Chọn nhánh bằng switch-case,10
+SV01,IT001-2A-04,Bỏ qua phần còn lại bằng continue,0
+SV01,IT001-2A-04,Thoát vòng lặp bằng break,10
+SV01,IT001-2A-05,Bỏ qua phần còn lại bằng continue,0
+SV01,IT001-2A-05,Thoát vòng lặp bằng break,0
+SV01,IT001-2A-06,Truyền đối số theo giá trị,10
+SV01,IT001-2A-06,"Truyền đối số theo tham chiếu, có thể chỉ đọc",0
+SV01,IT001-2A-07,Theo dõi lời gọi đệ quy bằng stack và cây đệ quy,10
+SV01,IT001-2A-07,"Truyền đối số theo tham chiếu, có thể chỉ đọc",10
+SV01,IT001-2A-08,Kích thước và phép toán trên con trỏ,10
+SV01,IT001-2A-08,Phân biệt gán địa chỉ và gán giá trị,10
+SV01,IT001-2A-09,"Chèn, xóa và sửa phần tử",5
+SV01,IT001-2A-10,"Biểu diễn, khai báo và khởi tạo chuỗi C-string",0
+SV01,IT001-2A-10,"Độ dài, sao chép và chuyển đổi chuỗi bằng hàm thư viện",10
+SV01,IT001-2A-11,Đặc trưng và thao tác trên đường chéo ma trận vuông,5
+SV01,IT001-2A-12,Truyền cấu trúc cho hàm và hàm trả về cấu trúc,10
+SV01,IT001-2A-12,Truyền đối số theo con trỏ,10
+SV01,IT001-2A-13,"Chèn, xóa và sửa phần tử",8.333
+SV01,IT001-2A-13,Truyền mảng cho hàm,7.5
+SV01,IT001-2A-13,"Tìm kiếm và tìm giá trị nhỏ nhất, lớn nhất",8.333
+SV01,IT001-2A-14,Hàm nhập xuất và phân rã xử lý mảng cấu trúc,10
+SV01,IT001-2A-14,Khai báo kiểu cấu trúc và định nghĩa bí danh typedef,7.5
+SV01,IT001-2A-14,Xử lý ký tự còn trong bộ đệm,5
+SV01,IT001-2A-15,Biểu diễn thuật toán bằng ngôn ngữ tự nhiên và mã giả,3.75
+SV01,IT001-2A-15,"Mô hình hóa bài toán bằng đầu vào, đầu ra và ràng buộc",8.75
+SV02,IT001-1A-01,Phép gán và các biểu thức cập nhật biến,10
+SV02,IT001-1A-01,Ép kiểu trước phép tính số học,10
+SV02,IT001-1A-02,Câu lệnh if và if-else,10
+SV02,IT001-1A-02,Đánh giá biểu thức quan hệ và luận lý,10
+SV02,IT001-1A-03,Chọn nhánh bằng switch-case,10
+SV02,IT001-1A-04,Bỏ qua phần còn lại bằng continue,10
+SV02,IT001-1A-04,Vòng lặp do-while,10
+SV02,IT001-1A-05,Thoát vòng lặp bằng break,10
+SV02,IT001-1A-06,Truyền đối số theo giá trị,10
+SV02,IT001-1A-06,"Truyền đối số theo tham chiếu, có thể chỉ đọc",10
+SV02,IT001-1A-07,Theo dõi lời gọi đệ quy bằng stack và cây đệ quy,10
+SV02,IT001-1A-07,Truyền đối số theo giá trị,10
+SV02,IT001-1A-08,Kích thước và phép toán trên con trỏ,10
+SV02,IT001-1A-08,Phân biệt gán địa chỉ và gán giá trị,10
+SV02,IT001-1A-09,"Chèn, xóa và sửa phần tử",10
+SV02,IT001-1A-10,"Biểu diễn, khai báo và khởi tạo chuỗi C-string",10
+SV02,IT001-1A-10,"Độ dài, sao chép và chuyển đổi chuỗi bằng hàm thư viện",10
+SV02,IT001-1A-11,"Tìm kiếm, kiểm tra và tính tổng trên ma trận",10
+SV02,IT001-1A-12,Con trỏ cấu trúc và cấp phát bộ nhớ động,10
+SV02,IT001-1A-12,Truyền đối số theo con trỏ,10
+SV02,IT001-1A-13,"Chèn, xóa và sửa phần tử",10
+SV02,IT001-1A-13,Truyền mảng cho hàm,10
+SV02,IT001-1A-13,"Tìm kiếm và tìm giá trị nhỏ nhất, lớn nhất",10
+SV02,IT001-1A-14,Hàm nhập xuất và phân rã xử lý mảng cấu trúc,0
+SV02,IT001-1A-14,Khai báo kiểu cấu trúc và định nghĩa bí danh typedef,0
+SV02,IT001-1A-14,Xử lý ký tự còn trong bộ đệm,0
+SV02,IT001-1A-15,Biểu diễn thuật toán bằng ngôn ngữ tự nhiên và mã giả,10
+SV02,IT001-1A-15,"Mô hình hóa bài toán bằng đầu vào, đầu ra và ràng buộc",0
+SV02,IT001-2A-01,Phép gán và các biểu thức cập nhật biến,10
+SV02,IT001-2A-01,Ép kiểu trước phép tính số học,10
+SV02,IT001-2A-02,Câu lệnh if và if-else,10
+SV02,IT001-2A-02,Đánh giá biểu thức quan hệ và luận lý,10
+SV02,IT001-2A-03,Chọn nhánh bằng switch-case,10
+SV02,IT001-2A-04,Bỏ qua phần còn lại bằng continue,10
+SV02,IT001-2A-04,Thoát vòng lặp bằng break,10
+SV02,IT001-2A-05,Bỏ qua phần còn lại bằng continue,10
+SV02,IT001-2A-05,Thoát vòng lặp bằng break,10
+SV02,IT001-2A-06,Truyền đối số theo giá trị,10
+SV02,IT001-2A-06,"Truyền đối số theo tham chiếu, có thể chỉ đọc",10
+SV02,IT001-2A-07,Theo dõi lời gọi đệ quy bằng stack và cây đệ quy,10
+SV02,IT001-2A-07,"Truyền đối số theo tham chiếu, có thể chỉ đọc",10
+SV02,IT001-2A-08,Kích thước và phép toán trên con trỏ,10
+SV02,IT001-2A-08,Phân biệt gán địa chỉ và gán giá trị,10
+SV02,IT001-2A-09,"Chèn, xóa và sửa phần tử",10
+SV02,IT001-2A-10,"Biểu diễn, khai báo và khởi tạo chuỗi C-string",10
+SV02,IT001-2A-10,"Độ dài, sao chép và chuyển đổi chuỗi bằng hàm thư viện",10
+SV02,IT001-2A-11,Đặc trưng và thao tác trên đường chéo ma trận vuông,10
+SV02,IT001-2A-12,Truyền cấu trúc cho hàm và hàm trả về cấu trúc,10
+SV02,IT001-2A-12,Truyền đối số theo con trỏ,10
+SV02,IT001-2A-13,"Chèn, xóa và sửa phần tử",0
+SV02,IT001-2A-13,Truyền mảng cho hàm,0
+SV02,IT001-2A-13,"Tìm kiếm và tìm giá trị nhỏ nhất, lớn nhất",0
+SV02,IT001-2A-14,Hàm nhập xuất và phân rã xử lý mảng cấu trúc,0
+SV02,IT001-2A-14,Khai báo kiểu cấu trúc và định nghĩa bí danh typedef,0
+SV02,IT001-2A-14,Xử lý ký tự còn trong bộ đệm,0
+SV02,IT001-2A-15,Biểu diễn thuật toán bằng ngôn ngữ tự nhiên và mã giả,0
+SV02,IT001-2A-15,"Mô hình hóa bài toán bằng đầu vào, đầu ra và ràng buộc",0
+SV03,IT001-1B-01,Phép gán và các biểu thức cập nhật biến,10
+SV03,IT001-1B-01,Ép kiểu trước phép tính số học,10
+SV03,IT001-1B-02,Câu lệnh if và if-else,10
+SV03,IT001-1B-02,Đánh giá biểu thức quan hệ và luận lý,10
+SV03,IT001-1B-03,Chọn nhánh bằng switch-case,10
+SV03,IT001-1B-04,Bỏ qua phần còn lại bằng continue,10
+SV03,IT001-1B-04,Cách hoạt động và ứng dụng của for,10
+SV03,IT001-1B-05,Thoát vòng lặp bằng break,0
+SV03,IT001-1B-06,Truyền đối số theo giá trị,10
+SV03,IT001-1B-06,"Truyền đối số theo tham chiếu, có thể chỉ đọc",10
+SV03,IT001-1B-07,Theo dõi lời gọi đệ quy bằng stack và cây đệ quy,10
+SV03,IT001-1B-07,Truyền đối số theo giá trị,10
+SV03,IT001-1B-08,Kích thước và phép toán trên con trỏ,10
+SV03,IT001-1B-08,Phân biệt gán địa chỉ và gán giá trị,3.333
+SV03,IT001-1B-09,"Chèn, xóa và sửa phần tử",5
+SV03,IT001-1B-10,"Biểu diễn, khai báo và khởi tạo chuỗi C-string",10
+SV03,IT001-1B-10,"Độ dài, sao chép và chuyển đổi chuỗi bằng hàm thư viện",10
+SV03,IT001-1B-11,"Tìm kiếm, kiểm tra và tính tổng trên ma trận",5
+SV03,IT001-1B-12,Con trỏ cấu trúc và cấp phát bộ nhớ động,5
+SV03,IT001-1B-12,"Truyền đối số theo tham chiếu, có thể chỉ đọc",10
+SV03,IT001-1B-13,"Chèn, xóa và sửa phần tử",5.833
+SV03,IT001-1B-13,Truyền mảng cho hàm,10
+SV03,IT001-1B-13,"Tìm kiếm và tìm giá trị nhỏ nhất, lớn nhất",5.833
+SV03,IT001-1B-14,Hàm nhập xuất và phân rã xử lý mảng cấu trúc,7.5
+SV03,IT001-1B-14,Khai báo kiểu cấu trúc và định nghĩa bí danh typedef,7.5
+SV03,IT001-1B-14,Xử lý ký tự còn trong bộ đệm,0
+SV03,IT001-1B-15,Biểu diễn thuật toán bằng ngôn ngữ tự nhiên và mã giả,2.5
+SV03,IT001-1B-15,"Mô hình hóa bài toán bằng đầu vào, đầu ra và ràng buộc",7.5
+SV03,IT001-2B-01,Phép gán và các biểu thức cập nhật biến,10
+SV03,IT001-2B-01,Ép kiểu trước phép tính số học,10
+SV03,IT001-2B-02,Toán tử điều kiện ba ngôi,10
+SV03,IT001-2B-02,Đánh giá biểu thức quan hệ và luận lý,10
+SV03,IT001-2B-03,Chọn nhánh bằng switch-case,10
+SV03,IT001-2B-04,Bỏ qua phần còn lại bằng continue,10
+SV03,IT001-2B-04,Vòng lặp while kiểm tra điều kiện trước,10
+SV03,IT001-2B-05,Bỏ qua phần còn lại bằng continue,10
+SV03,IT001-2B-05,Thoát vòng lặp bằng break,10
+SV03,IT001-2B-06,Truyền đối số theo giá trị,10
+SV03,IT001-2B-06,"Truyền đối số theo tham chiếu, có thể chỉ đọc",10
+SV03,IT001-2B-07,Theo dõi lời gọi đệ quy bằng stack và cây đệ quy,10
+SV03,IT001-2B-07,"Truyền đối số theo tham chiếu, có thể chỉ đọc",10
+SV03,IT001-2B-08,Kích thước và phép toán trên con trỏ,10
+SV03,IT001-2B-08,Phân biệt gán địa chỉ và gán giá trị,10
+SV03,IT001-2B-09,"Chèn, xóa và sửa phần tử",10
+SV03,IT001-2B-10,"Biểu diễn, khai báo và khởi tạo chuỗi C-string",10
+SV03,IT001-2B-10,"Độ dài, sao chép và chuyển đổi chuỗi bằng hàm thư viện",10
+SV03,IT001-2B-11,"Tìm kiếm, kiểm tra và tính tổng trên ma trận",10
+SV03,IT001-2B-12,Mảng cấu trúc và cấu trúc phức hợp,10
+SV03,IT001-2B-12,Truyền đối số theo con trỏ,10
+SV03,IT001-2B-13,"Chèn, xóa và sửa phần tử",10
+SV03,IT001-2B-13,Truyền mảng cho hàm,10
+SV03,IT001-2B-13,"Tìm kiếm và tìm giá trị nhỏ nhất, lớn nhất",10
+SV03,IT001-2B-14,Hàm nhập xuất và phân rã xử lý mảng cấu trúc,10
+SV03,IT001-2B-14,Khai báo kiểu cấu trúc và định nghĩa bí danh typedef,10
+SV03,IT001-2B-14,Xử lý ký tự còn trong bộ đệm,10
+SV03,IT001-2B-15,Biểu diễn thuật toán bằng ngôn ngữ tự nhiên và mã giả,3.75
+SV03,IT001-2B-15,"Mô hình hóa bài toán bằng đầu vào, đầu ra và ràng buộc",5
+SV04,IT001-1B-01,Phép gán và các biểu thức cập nhật biến,0
+SV04,IT001-1B-01,Ép kiểu trước phép tính số học,0
+SV04,IT001-1B-02,Câu lệnh if và if-else,0
+SV04,IT001-1B-02,Đánh giá biểu thức quan hệ và luận lý,5
+SV04,IT001-1B-03,Chọn nhánh bằng switch-case,5
+SV04,IT001-1B-04,Bỏ qua phần còn lại bằng continue,0
+SV04,IT001-1B-04,Cách hoạt động và ứng dụng của for,0
+SV04,IT001-1B-05,Thoát vòng lặp bằng break,0
+SV04,IT001-1B-06,Truyền đối số theo giá trị,10
+SV04,IT001-1B-06,"Truyền đối số theo tham chiếu, có thể chỉ đọc",0
+SV04,IT001-1B-07,Theo dõi lời gọi đệ quy bằng stack và cây đệ quy,0
+SV04,IT001-1B-07,Truyền đối số theo giá trị,10
+SV04,IT001-1B-08,Kích thước và phép toán trên con trỏ,0
+SV04,IT001-1B-08,Phân biệt gán địa chỉ và gán giá trị,0
+SV04,IT001-1B-09,"Chèn, xóa và sửa phần tử",2.5
+SV04,IT001-1B-10,"Biểu diễn, khai báo và khởi tạo chuỗi C-string",0
+SV04,IT001-1B-10,"Độ dài, sao chép và chuyển đổi chuỗi bằng hàm thư viện",10
+SV04,IT001-1B-11,"Tìm kiếm, kiểm tra và tính tổng trên ma trận",5
+SV04,IT001-1B-12,Con trỏ cấu trúc và cấp phát bộ nhớ động,0
+SV04,IT001-1B-12,"Truyền đối số theo tham chiếu, có thể chỉ đọc",0
+SV04,IT001-1B-13,"Chèn, xóa và sửa phần tử",0
+SV04,IT001-1B-13,Truyền mảng cho hàm,7.5
+SV04,IT001-1B-13,"Tìm kiếm và tìm giá trị nhỏ nhất, lớn nhất",0
+SV04,IT001-1B-14,Hàm nhập xuất và phân rã xử lý mảng cấu trúc,0
+SV04,IT001-1B-14,Khai báo kiểu cấu trúc và định nghĩa bí danh typedef,5
+SV04,IT001-1B-14,Xử lý ký tự còn trong bộ đệm,0
+SV04,IT001-1B-15,Biểu diễn thuật toán bằng ngôn ngữ tự nhiên và mã giả,0
+SV04,IT001-1B-15,"Mô hình hóa bài toán bằng đầu vào, đầu ra và ràng buộc",5
+SV04,IT001-2B-01,Phép gán và các biểu thức cập nhật biến,10
+SV04,IT001-2B-01,Ép kiểu trước phép tính số học,0
+SV04,IT001-2B-02,Toán tử điều kiện ba ngôi,10
+SV04,IT001-2B-02,Đánh giá biểu thức quan hệ và luận lý,6.667
+SV04,IT001-2B-03,Chọn nhánh bằng switch-case,0
+SV04,IT001-2B-04,Bỏ qua phần còn lại bằng continue,0
+SV04,IT001-2B-04,Vòng lặp while kiểm tra điều kiện trước,0
+SV04,IT001-2B-05,Bỏ qua phần còn lại bằng continue,0
+SV04,IT001-2B-05,Thoát vòng lặp bằng break,0
+SV04,IT001-2B-06,Truyền đối số theo giá trị,10
+SV04,IT001-2B-06,"Truyền đối số theo tham chiếu, có thể chỉ đọc",10
+SV04,IT001-2B-07,Theo dõi lời gọi đệ quy bằng stack và cây đệ quy,0
+SV04,IT001-2B-07,"Truyền đối số theo tham chiếu, có thể chỉ đọc",0
+SV04,IT001-2B-08,Kích thước và phép toán trên con trỏ,10
+SV04,IT001-2B-08,Phân biệt gán địa chỉ và gán giá trị,10
+SV04,IT001-2B-09,"Chèn, xóa và sửa phần tử",10
+SV04,IT001-2B-10,"Biểu diễn, khai báo và khởi tạo chuỗi C-string",10
+SV04,IT001-2B-10,"Độ dài, sao chép và chuyển đổi chuỗi bằng hàm thư viện",10
+SV04,IT001-2B-11,"Tìm kiếm, kiểm tra và tính tổng trên ma trận",10
+SV04,IT001-2B-12,Mảng cấu trúc và cấu trúc phức hợp,10
+SV04,IT001-2B-12,Truyền đối số theo con trỏ,10
+SV04,IT001-2B-13,"Chèn, xóa và sửa phần tử",10
+SV04,IT001-2B-13,Truyền mảng cho hàm,10
+SV04,IT001-2B-13,"Tìm kiếm và tìm giá trị nhỏ nhất, lớn nhất",10
+SV04,IT001-2B-14,Hàm nhập xuất và phân rã xử lý mảng cấu trúc,0
+SV04,IT001-2B-14,Khai báo kiểu cấu trúc và định nghĩa bí danh typedef,2.5
+SV04,IT001-2B-14,Xử lý ký tự còn trong bộ đệm,0
+SV04,IT001-2B-15,Biểu diễn thuật toán bằng ngôn ngữ tự nhiên và mã giả,0
+SV04,IT001-2B-15,"Mô hình hóa bài toán bằng đầu vào, đầu ra và ràng buộc",0
+SV05,IT001-1A-01,Phép gán và các biểu thức cập nhật biến,10
+SV05,IT001-1A-01,Ép kiểu trước phép tính số học,10
+SV05,IT001-1A-02,Câu lệnh if và if-else,10
+SV05,IT001-1A-02,Đánh giá biểu thức quan hệ và luận lý,10
+SV05,IT001-1A-03,Chọn nhánh bằng switch-case,10
+SV05,IT001-1A-04,Bỏ qua phần còn lại bằng continue,10
+SV05,IT001-1A-04,Vòng lặp do-while,10
+SV05,IT001-1A-05,Thoát vòng lặp bằng break,0
+SV05,IT001-1A-06,Truyền đối số theo giá trị,10
+SV05,IT001-1A-06,"Truyền đối số theo tham chiếu, có thể chỉ đọc",10
+SV05,IT001-1A-07,Theo dõi lời gọi đệ quy bằng stack và cây đệ quy,10
+SV05,IT001-1A-07,Truyền đối số theo giá trị,10
+SV05,IT001-1A-08,Kích thước và phép toán trên con trỏ,10
+SV05,IT001-1A-08,Phân biệt gán địa chỉ và gán giá trị,10
+SV05,IT001-1A-09,"Chèn, xóa và sửa phần tử",2.5
+SV05,IT001-1A-10,"Biểu diễn, khai báo và khởi tạo chuỗi C-string",10
+SV05,IT001-1A-10,"Độ dài, sao chép và chuyển đổi chuỗi bằng hàm thư viện",5
+SV05,IT001-1A-11,"Tìm kiếm, kiểm tra và tính tổng trên ma trận",10
+SV05,IT001-1A-12,Con trỏ cấu trúc và cấp phát bộ nhớ động,10
+SV05,IT001-1A-12,Truyền đối số theo con trỏ,10
+SV05,IT001-1A-13,"Chèn, xóa và sửa phần tử",8.333
+SV05,IT001-1A-13,Truyền mảng cho hàm,10
+SV05,IT001-1A-13,"Tìm kiếm và tìm giá trị nhỏ nhất, lớn nhất",8.333
+SV05,IT001-1A-14,Hàm nhập xuất và phân rã xử lý mảng cấu trúc,8.75
+SV05,IT001-1A-14,Khai báo kiểu cấu trúc và định nghĩa bí danh typedef,10
+SV05,IT001-1A-14,Xử lý ký tự còn trong bộ đệm,5
+SV05,IT001-1A-15,Biểu diễn thuật toán bằng ngôn ngữ tự nhiên và mã giả,6.25
+SV05,IT001-1A-15,"Mô hình hóa bài toán bằng đầu vào, đầu ra và ràng buộc",10
+SV05,IT001-2B-01,Phép gán và các biểu thức cập nhật biến,10
+SV05,IT001-2B-01,Ép kiểu trước phép tính số học,10
+SV05,IT001-2B-02,Toán tử điều kiện ba ngôi,0
+SV05,IT001-2B-02,Đánh giá biểu thức quan hệ và luận lý,0
+SV05,IT001-2B-03,Chọn nhánh bằng switch-case,10
+SV05,IT001-2B-04,Bỏ qua phần còn lại bằng continue,10
+SV05,IT001-2B-04,Vòng lặp while kiểm tra điều kiện trước,10
+SV05,IT001-2B-05,Bỏ qua phần còn lại bằng continue,0
+SV05,IT001-2B-05,Thoát vòng lặp bằng break,0
+SV05,IT001-2B-06,Truyền đối số theo giá trị,10
+SV05,IT001-2B-06,"Truyền đối số theo tham chiếu, có thể chỉ đọc",10
+SV05,IT001-2B-07,Theo dõi lời gọi đệ quy bằng stack và cây đệ quy,0
+SV05,IT001-2B-07,"Truyền đối số theo tham chiếu, có thể chỉ đọc",0
+SV05,IT001-2B-08,Kích thước và phép toán trên con trỏ,10
+SV05,IT001-2B-08,Phân biệt gán địa chỉ và gán giá trị,10
+SV05,IT001-2B-09,"Chèn, xóa và sửa phần tử",10
+SV05,IT001-2B-10,"Biểu diễn, khai báo và khởi tạo chuỗi C-string",10
+SV05,IT001-2B-10,"Độ dài, sao chép và chuyển đổi chuỗi bằng hàm thư viện",10
+SV05,IT001-2B-11,"Tìm kiếm, kiểm tra và tính tổng trên ma trận",10
+SV05,IT001-2B-12,Mảng cấu trúc và cấu trúc phức hợp,10
+SV05,IT001-2B-12,Truyền đối số theo con trỏ,0
+SV05,IT001-2B-13,"Chèn, xóa và sửa phần tử",4.167
+SV05,IT001-2B-13,Truyền mảng cho hàm,10
+SV05,IT001-2B-13,"Tìm kiếm và tìm giá trị nhỏ nhất, lớn nhất",6.667
+SV05,IT001-2B-14,Hàm nhập xuất và phân rã xử lý mảng cấu trúc,10
+SV05,IT001-2B-14,Khai báo kiểu cấu trúc và định nghĩa bí danh typedef,10
+SV05,IT001-2B-14,Xử lý ký tự còn trong bộ đệm,10
+SV05,IT001-2B-15,Biểu diễn thuật toán bằng ngôn ngữ tự nhiên và mã giả,0
+SV05,IT001-2B-15,"Mô hình hóa bài toán bằng đầu vào, đầu ra và ràng buộc",10
+SV06,CS116-1A-01,Nối bảng và xử lý giá trị thiếu,10
+SV06,CS116-1A-02,"MAE, MSE, RMSE, RAE và RSE",10
+SV06,CS116-1A-03,Scaling và chuẩn hóa đặc trưng số,10
+SV06,CS116-1A-04,Linear Regression và hàm mất mát MSE,10
+SV06,CS116-1A-05,Gom nhóm và tổng hợp với pivot,0
+SV06,CS116-1A-06,Tổng hợp đặc trưng theo nhóm,10
+SV06,CS116-1A-07,"Chuyển vị, reshape và broadcasting",0
+SV06,CS116-1A-08,Phép toán và tính toán vector hóa,10
+SV06,CS116-1A-09,Phát hiện và xử lý dữ liệu bị thiếu,10
+SV06,CS116-1A-10,K-Fold Cross Validation,0
+SV06,CS116-1A-11,Biến đổi Log Transform,10
+SV06,CS116-1A-12,Phân tích hai biến và đa biến,0
+SV06,CS116-1A-13,"Lasso, Ridge và Elastic Net",0
+SV06,CS116-1A-14,Tạo đặc trưng đa thức cho hồi quy phi tuyến,10
+SV06,CS116-1A-15,"Precision, Recall và F1-score từ confusion matrix",0
+SV06,CS116-1A-16,"Precision, Recall và F1-score từ confusion matrix",0
+SV06,CS116-1A-17,Phát hiện và xử lý giá trị ngoại lệ,10
+SV06,CS116-1A-18,Trung bình theo lớp và độ đo theo mục tiêu thực tế,0
+SV06,CS116-1A-19,"MAE, MSE, RMSE, RAE và RSE",10
+SV06,CS116-1A-20,Grid Search trên không gian tham số,0
+SV06,CS116-1A-21,Train-test split,5
+SV06,CS116-1A-22,Trung bình theo lớp và độ đo theo mục tiêu thực tế,10
+SV06,CS116-1A-23,Tổng hợp đặc trưng theo nhóm,0
+SV06,CS116-1A-24,"Overfitting, underfitting và cách điều chỉnh mô hình",0
+SV06,CS116-1A-25,K-Means: gán điểm theo tâm cụm,0
+SV06,CS116-2A-01,Quản lý index và tên cột trong DataFrame,10
+SV06,CS116-2A-02,Biến đổi Log Transform,10
+SV06,CS116-2A-02,"MAE, MSE, RMSE, RAE và RSE",10
+SV06,CS116-2A-03,Scaling và chuẩn hóa đặc trưng số,10
+SV06,CS116-2A-04,"Bias, variance và khả năng tổng quát hóa",10
+SV06,CS116-2A-05,Gom nhóm và tổng hợp với pivot,10
+SV06,CS116-2A-06,Gom nhóm và tổng hợp với pivot,10
+SV06,CS116-2A-07,Làm sạch bảng dữ liệu,10
+SV06,CS116-2A-08,"Precision, Recall và F1-score từ confusion matrix",10
+SV06,CS116-2A-09,"MAE, MSE, RMSE, RAE và RSE",10
+SV06,CS116-2A-10,Grid Search trên không gian tham số,10
+SV06,CS116-2A-10,K-Fold Cross Validation,10
+SV06,CS116-2A-11,Train-test split,10
+SV06,CS116-2A-12,Trung bình theo lớp và độ đo theo mục tiêu thực tế,10
+SV06,CS116-2A-13,"Chuyển vị, reshape và broadcasting",10
+SV06,CS116-2A-14,Phép toán và tính toán vector hóa,10
+SV06,CS116-2A-15,Phát hiện và xử lý dữ liệu bị thiếu,10
+SV06,CS116-2A-16,Scaling và chuẩn hóa đặc trưng số,10
+SV06,CS116-2A-17,Phát hiện và xử lý giá trị ngoại lệ,10
+SV06,CS116-2A-18,Tạo đặc trưng đa thức cho hồi quy phi tuyến,10
+SV06,CS116-2A-19,"Lasso, Ridge và Elastic Net",10
+SV06,CS116-2A-20,Tạo đặc trưng đa thức cho hồi quy phi tuyến,10
+SV06,CS116-2A-21,"Logistic Regression, sigmoid và Binary Cross Entropy",10
+SV06,CS116-2A-22,Trung bình theo lớp và độ đo theo mục tiêu thực tế,10
+SV06,CS116-2A-23,"Mảng NumPy, kiểu dữ liệu và shape",10
+SV06,CS116-2A-24,Nối bảng và xử lý giá trị thiếu,10
+SV06,CS116-2A-25,Nối bảng và xử lý giá trị thiếu,10
+SV06,CS116-2A-25,Train-test split,7.5
+SV06,CS116-2A-25,Tổng hợp đặc trưng theo nhóm,10
+SV06,CS116-2A-26,"Huấn luyện, đánh giá và kiểm định mô hình",10
+SV06,CS116-2A-26,"Overfitting, underfitting và cách điều chỉnh mô hình",10
+SV06,CS116-2A-27,"Chuyển vị, reshape và broadcasting",10
+SV06,CS116-2A-27,"MAE, MSE, RMSE, RAE và RSE",10
+SV06,CS116-2A-27,Phép toán và tính toán vector hóa,10
+SV07,IT001-1A-01,Phép gán và các biểu thức cập nhật biến,10
+SV07,IT001-1A-01,Ép kiểu trước phép tính số học,5
+SV07,IT001-1A-02,Câu lệnh if và if-else,5
+SV07,IT001-1A-02,Đánh giá biểu thức quan hệ và luận lý,10
+SV07,IT001-1A-03,Chọn nhánh bằng switch-case,5
+SV07,IT001-1A-04,Bỏ qua phần còn lại bằng continue,10
+SV07,IT001-1A-04,Vòng lặp do-while,10
+SV07,IT001-1A-05,Thoát vòng lặp bằng break,0
+SV07,IT001-1A-06,Truyền đối số theo giá trị,10
+SV07,IT001-1A-06,"Truyền đối số theo tham chiếu, có thể chỉ đọc",10
+SV07,IT001-1A-07,Theo dõi lời gọi đệ quy bằng stack và cây đệ quy,10
+SV07,IT001-1A-07,Truyền đối số theo giá trị,10
+SV07,IT001-1A-08,Kích thước và phép toán trên con trỏ,10
+SV07,IT001-1A-08,Phân biệt gán địa chỉ và gán giá trị,10
+SV07,IT001-1A-09,"Chèn, xóa và sửa phần tử",10
+SV07,IT001-1A-10,"Biểu diễn, khai báo và khởi tạo chuỗi C-string",0
+SV07,IT001-1A-10,"Độ dài, sao chép và chuyển đổi chuỗi bằng hàm thư viện",0
+SV07,IT001-1A-11,"Tìm kiếm, kiểm tra và tính tổng trên ma trận",10
+SV07,IT001-1A-12,Con trỏ cấu trúc và cấp phát bộ nhớ động,5
+SV07,IT001-1A-12,Truyền đối số theo con trỏ,0
+SV07,IT001-1A-13,"Chèn, xóa và sửa phần tử",6.667
+SV07,IT001-1A-13,Truyền mảng cho hàm,10
+SV07,IT001-1A-13,"Tìm kiếm và tìm giá trị nhỏ nhất, lớn nhất",0.833
+SV07,IT001-1A-14,Hàm nhập xuất và phân rã xử lý mảng cấu trúc,7.5
+SV07,IT001-1A-14,Khai báo kiểu cấu trúc và định nghĩa bí danh typedef,10
+SV07,IT001-1A-14,Xử lý ký tự còn trong bộ đệm,10
+SV07,IT001-1A-15,Biểu diễn thuật toán bằng ngôn ngữ tự nhiên và mã giả,7.5
+SV07,IT001-1A-15,"Mô hình hóa bài toán bằng đầu vào, đầu ra và ràng buộc",10
+SV07,IT001-2B-01,Phép gán và các biểu thức cập nhật biến,10
+SV07,IT001-2B-01,Ép kiểu trước phép tính số học,10
+SV07,IT001-2B-02,Toán tử điều kiện ba ngôi,10
+SV07,IT001-2B-02,Đánh giá biểu thức quan hệ và luận lý,10
+SV07,IT001-2B-03,Chọn nhánh bằng switch-case,10
+SV07,IT001-2B-04,Bỏ qua phần còn lại bằng continue,10
+SV07,IT001-2B-04,Vòng lặp while kiểm tra điều kiện trước,10
+SV07,IT001-2B-05,Bỏ qua phần còn lại bằng continue,10
+SV07,IT001-2B-05,Thoát vòng lặp bằng break,10
+SV07,IT001-2B-06,Truyền đối số theo giá trị,10
+SV07,IT001-2B-06,"Truyền đối số theo tham chiếu, có thể chỉ đọc",10
+SV07,IT001-2B-07,Theo dõi lời gọi đệ quy bằng stack và cây đệ quy,10
+SV07,IT001-2B-07,"Truyền đối số theo tham chiếu, có thể chỉ đọc",10
+SV07,IT001-2B-08,Kích thước và phép toán trên con trỏ,10
+SV07,IT001-2B-08,Phân biệt gán địa chỉ và gán giá trị,10
+SV07,IT001-2B-09,"Chèn, xóa và sửa phần tử",10
+SV07,IT001-2B-10,"Biểu diễn, khai báo và khởi tạo chuỗi C-string",10
+SV07,IT001-2B-10,"Độ dài, sao chép và chuyển đổi chuỗi bằng hàm thư viện",10
+SV07,IT001-2B-11,"Tìm kiếm, kiểm tra và tính tổng trên ma trận",10
+SV07,IT001-2B-12,Mảng cấu trúc và cấu trúc phức hợp,10
+SV07,IT001-2B-12,Truyền đối số theo con trỏ,10
+SV07,IT001-2B-13,"Chèn, xóa và sửa phần tử",3.333
+SV07,IT001-2B-13,Truyền mảng cho hàm,7.5
+SV07,IT001-2B-13,"Tìm kiếm và tìm giá trị nhỏ nhất, lớn nhất",10
+SV07,IT001-2B-14,Hàm nhập xuất và phân rã xử lý mảng cấu trúc,8.75
+SV07,IT001-2B-14,Khai báo kiểu cấu trúc và định nghĩa bí danh typedef,10
+SV07,IT001-2B-14,Xử lý ký tự còn trong bộ đệm,10
+SV07,IT001-2B-15,Biểu diễn thuật toán bằng ngôn ngữ tự nhiên và mã giả,5
+SV07,IT001-2B-15,"Mô hình hóa bài toán bằng đầu vào, đầu ra và ràng buộc",5
+SV08,CS116-1A-01,Nối bảng và xử lý giá trị thiếu,0
+SV08,CS116-1A-02,"MAE, MSE, RMSE, RAE và RSE",10
+SV08,CS116-1A-03,Scaling và chuẩn hóa đặc trưng số,0
+SV08,CS116-1A-04,Linear Regression và hàm mất mát MSE,10
+SV08,CS116-1A-05,Gom nhóm và tổng hợp với pivot,0
+SV08,CS116-1A-06,Tổng hợp đặc trưng theo nhóm,0
+SV08,CS116-1A-07,"Chuyển vị, reshape và broadcasting",0
+SV08,CS116-1A-08,Phép toán và tính toán vector hóa,10
+SV08,CS116-1A-09,Phát hiện và xử lý dữ liệu bị thiếu,10
+SV08,CS116-1A-10,K-Fold Cross Validation,0
+SV08,CS116-1A-11,Biến đổi Log Transform,10
+SV08,CS116-1A-12,Phân tích hai biến và đa biến,0
+SV08,CS116-1A-13,"Lasso, Ridge và Elastic Net",0
+SV08,CS116-1A-14,Tạo đặc trưng đa thức cho hồi quy phi tuyến,0
+SV08,CS116-1A-15,"Precision, Recall và F1-score từ confusion matrix",0
+SV08,CS116-1A-16,"Precision, Recall và F1-score từ confusion matrix",0
+SV08,CS116-1A-17,Phát hiện và xử lý giá trị ngoại lệ,10
+SV08,CS116-1A-18,Trung bình theo lớp và độ đo theo mục tiêu thực tế,5
+SV08,CS116-1A-19,"MAE, MSE, RMSE, RAE và RSE",0
+SV08,CS116-1A-20,Grid Search trên không gian tham số,0
+SV08,CS116-1A-21,Train-test split,5
+SV08,CS116-1A-22,Trung bình theo lớp và độ đo theo mục tiêu thực tế,7.5
+SV08,CS116-1A-23,Tổng hợp đặc trưng theo nhóm,0
+SV08,CS116-1A-24,"Overfitting, underfitting và cách điều chỉnh mô hình",0
+SV08,CS116-1A-25,K-Means: gán điểm theo tâm cụm,0
+SV08,CS116-2A-01,Quản lý index và tên cột trong DataFrame,10
+SV08,CS116-2A-02,Biến đổi Log Transform,10
+SV08,CS116-2A-02,"MAE, MSE, RMSE, RAE và RSE",10
+SV08,CS116-2A-03,Scaling và chuẩn hóa đặc trưng số,10
+SV08,CS116-2A-04,"Bias, variance và khả năng tổng quát hóa",10
+SV08,CS116-2A-05,Gom nhóm và tổng hợp với pivot,10
+SV08,CS116-2A-06,Gom nhóm và tổng hợp với pivot,10
+SV08,CS116-2A-07,Làm sạch bảng dữ liệu,10
+SV08,CS116-2A-08,"Precision, Recall và F1-score từ confusion matrix",10
+SV08,CS116-2A-09,"MAE, MSE, RMSE, RAE và RSE",0
+SV08,CS116-2A-10,Grid Search trên không gian tham số,10
+SV08,CS116-2A-10,K-Fold Cross Validation,10
+SV08,CS116-2A-11,Train-test split,10
+SV08,CS116-2A-12,Trung bình theo lớp và độ đo theo mục tiêu thực tế,10
+SV08,CS116-2A-13,"Chuyển vị, reshape và broadcasting",10
+SV08,CS116-2A-14,Phép toán và tính toán vector hóa,10
+SV08,CS116-2A-15,Phát hiện và xử lý dữ liệu bị thiếu,10
+SV08,CS116-2A-16,Scaling và chuẩn hóa đặc trưng số,10
+SV08,CS116-2A-17,Phát hiện và xử lý giá trị ngoại lệ,0
+SV08,CS116-2A-18,Tạo đặc trưng đa thức cho hồi quy phi tuyến,10
+SV08,CS116-2A-19,"Lasso, Ridge và Elastic Net",10
+SV08,CS116-2A-20,Tạo đặc trưng đa thức cho hồi quy phi tuyến,10
+SV08,CS116-2A-21,"Logistic Regression, sigmoid và Binary Cross Entropy",10
+SV08,CS116-2A-22,Trung bình theo lớp và độ đo theo mục tiêu thực tế,10
+SV08,CS116-2A-23,"Mảng NumPy, kiểu dữ liệu và shape",10
+SV08,CS116-2A-24,Nối bảng và xử lý giá trị thiếu,10
+SV08,CS116-2A-25,Nối bảng và xử lý giá trị thiếu,8.75
+SV08,CS116-2A-25,Train-test split,7.5
+SV08,CS116-2A-25,Tổng hợp đặc trưng theo nhóm,10
+SV08,CS116-2A-26,"Huấn luyện, đánh giá và kiểm định mô hình",10
+SV08,CS116-2A-26,"Overfitting, underfitting và cách điều chỉnh mô hình",10
+SV08,CS116-2A-27,"Chuyển vị, reshape và broadcasting",10
+SV08,CS116-2A-27,"MAE, MSE, RMSE, RAE và RSE",10
+SV08,CS116-2A-27,Phép toán và tính toán vector hóa,10
+SV09,IT001-1A-01,Phép gán và các biểu thức cập nhật biến,10
+SV09,IT001-1A-01,Ép kiểu trước phép tính số học,10
+SV09,IT001-1A-02,Câu lệnh if và if-else,10
+SV09,IT001-1A-02,Đánh giá biểu thức quan hệ và luận lý,10
+SV09,IT001-1A-03,Chọn nhánh bằng switch-case,10
+SV09,IT001-1A-04,Bỏ qua phần còn lại bằng continue,10
+SV09,IT001-1A-04,Vòng lặp do-while,10
+SV09,IT001-1A-05,Thoát vòng lặp bằng break,10
+SV09,IT001-1A-06,Truyền đối số theo giá trị,10
+SV09,IT001-1A-06,"Truyền đối số theo tham chiếu, có thể chỉ đọc",10
+SV09,IT001-1A-07,Theo dõi lời gọi đệ quy bằng stack và cây đệ quy,10
+SV09,IT001-1A-07,Truyền đối số theo giá trị,10
+SV09,IT001-1A-08,Kích thước và phép toán trên con trỏ,10
+SV09,IT001-1A-08,Phân biệt gán địa chỉ và gán giá trị,10
+SV09,IT001-1A-09,"Chèn, xóa và sửa phần tử",10
+SV09,IT001-1A-10,"Biểu diễn, khai báo và khởi tạo chuỗi C-string",10
+SV09,IT001-1A-10,"Độ dài, sao chép và chuyển đổi chuỗi bằng hàm thư viện",10
+SV09,IT001-1A-11,"Tìm kiếm, kiểm tra và tính tổng trên ma trận",10
+SV09,IT001-1A-12,Con trỏ cấu trúc và cấp phát bộ nhớ động,10
+SV09,IT001-1A-12,Truyền đối số theo con trỏ,10
+SV09,IT001-1A-13,"Chèn, xóa và sửa phần tử",10
+SV09,IT001-1A-13,Truyền mảng cho hàm,8.75
+SV09,IT001-1A-13,"Tìm kiếm và tìm giá trị nhỏ nhất, lớn nhất",10
+SV09,IT001-1A-14,Hàm nhập xuất và phân rã xử lý mảng cấu trúc,10
+SV09,IT001-1A-14,Khai báo kiểu cấu trúc và định nghĩa bí danh typedef,10
+SV09,IT001-1A-14,Xử lý ký tự còn trong bộ đệm,7.5
+SV09,IT001-1A-15,Biểu diễn thuật toán bằng ngôn ngữ tự nhiên và mã giả,7.5
+SV09,IT001-1A-15,"Mô hình hóa bài toán bằng đầu vào, đầu ra và ràng buộc",10
+SV09,IT001-2A-01,Phép gán và các biểu thức cập nhật biến,10
+SV09,IT001-2A-01,Ép kiểu trước phép tính số học,10
+SV09,IT001-2A-02,Câu lệnh if và if-else,10
+SV09,IT001-2A-02,Đánh giá biểu thức quan hệ và luận lý,10
+SV09,IT001-2A-03,Chọn nhánh bằng switch-case,10
+SV09,IT001-2A-04,Bỏ qua phần còn lại bằng continue,0
+SV09,IT001-2A-04,Thoát vòng lặp bằng break,0
+SV09,IT001-2A-05,Bỏ qua phần còn lại bằng continue,10
+SV09,IT001-2A-05,Thoát vòng lặp bằng break,10
+SV09,IT001-2A-06,Truyền đối số theo giá trị,10
+SV09,IT001-2A-06,"Truyền đối số theo tham chiếu, có thể chỉ đọc",10
+SV09,IT001-2A-07,Theo dõi lời gọi đệ quy bằng stack và cây đệ quy,10
+SV09,IT001-2A-07,"Truyền đối số theo tham chiếu, có thể chỉ đọc",10
+SV09,IT001-2A-08,Kích thước và phép toán trên con trỏ,10
+SV09,IT001-2A-08,Phân biệt gán địa chỉ và gán giá trị,10
+SV09,IT001-2A-09,"Chèn, xóa và sửa phần tử",10
+SV09,IT001-2A-10,"Biểu diễn, khai báo và khởi tạo chuỗi C-string",10
+SV09,IT001-2A-10,"Độ dài, sao chép và chuyển đổi chuỗi bằng hàm thư viện",10
+SV09,IT001-2A-11,Đặc trưng và thao tác trên đường chéo ma trận vuông,10
+SV09,IT001-2A-12,Truyền cấu trúc cho hàm và hàm trả về cấu trúc,10
+SV09,IT001-2A-12,Truyền đối số theo con trỏ,10
+SV09,IT001-2A-13,"Chèn, xóa và sửa phần tử",10
+SV09,IT001-2A-13,Truyền mảng cho hàm,10
+SV09,IT001-2A-13,"Tìm kiếm và tìm giá trị nhỏ nhất, lớn nhất",0
+SV09,IT001-2A-14,Hàm nhập xuất và phân rã xử lý mảng cấu trúc,10
+SV09,IT001-2A-14,Khai báo kiểu cấu trúc và định nghĩa bí danh typedef,10
+SV09,IT001-2A-14,Xử lý ký tự còn trong bộ đệm,10
+SV09,IT001-2A-15,Biểu diễn thuật toán bằng ngôn ngữ tự nhiên và mã giả,0
+SV09,IT001-2A-15,"Mô hình hóa bài toán bằng đầu vào, đầu ra và ràng buộc",2.5
+SV10,CS116-1A-01,Nối bảng và xử lý giá trị thiếu,0
+SV10,CS116-1A-02,"MAE, MSE, RMSE, RAE và RSE",0
+SV10,CS116-1A-03,Scaling và chuẩn hóa đặc trưng số,10
+SV10,CS116-1A-04,Linear Regression và hàm mất mát MSE,10
+SV10,CS116-1A-05,Gom nhóm và tổng hợp với pivot,0
+SV10,CS116-1A-06,Tổng hợp đặc trưng theo nhóm,10
+SV10,CS116-1A-07,"Chuyển vị, reshape và broadcasting",0
+SV10,CS116-1A-08,Phép toán và tính toán vector hóa,10
+SV10,CS116-1A-09,Phát hiện và xử lý dữ liệu bị thiếu,10
+SV10,CS116-1A-10,K-Fold Cross Validation,0
+SV10,CS116-1A-11,Biến đổi Log Transform,10
+SV10,CS116-1A-12,Phân tích hai biến và đa biến,0
+SV10,CS116-1A-13,"Lasso, Ridge và Elastic Net",0
+SV10,CS116-1A-14,Tạo đặc trưng đa thức cho hồi quy phi tuyến,0
+SV10,CS116-1A-15,"Precision, Recall và F1-score từ confusion matrix",0
+SV10,CS116-1A-16,"Precision, Recall và F1-score từ confusion matrix",0
+SV10,CS116-1A-17,Phát hiện và xử lý giá trị ngoại lệ,10
+SV10,CS116-1A-18,Trung bình theo lớp và độ đo theo mục tiêu thực tế,5
+SV10,CS116-1A-19,"MAE, MSE, RMSE, RAE và RSE",10
+SV10,CS116-1A-20,Grid Search trên không gian tham số,0
+SV10,CS116-1A-21,Train-test split,5
+SV10,CS116-1A-22,Trung bình theo lớp và độ đo theo mục tiêu thực tế,5
+SV10,CS116-1A-23,Tổng hợp đặc trưng theo nhóm,0
+SV10,CS116-1A-24,"Overfitting, underfitting và cách điều chỉnh mô hình",10
+SV10,CS116-1A-25,K-Means: gán điểm theo tâm cụm,0
+SV10,CS116-2A-01,Quản lý index và tên cột trong DataFrame,10
+SV10,CS116-2A-02,Biến đổi Log Transform,10
+SV10,CS116-2A-02,"MAE, MSE, RMSE, RAE và RSE",10
+SV10,CS116-2A-03,Scaling và chuẩn hóa đặc trưng số,10
+SV10,CS116-2A-04,"Bias, variance và khả năng tổng quát hóa",10
+SV10,CS116-2A-05,Gom nhóm và tổng hợp với pivot,0
+SV10,CS116-2A-06,Gom nhóm và tổng hợp với pivot,0
+SV10,CS116-2A-07,Làm sạch bảng dữ liệu,10
+SV10,CS116-2A-08,"Precision, Recall và F1-score từ confusion matrix",10
+SV10,CS116-2A-09,"MAE, MSE, RMSE, RAE và RSE",0
+SV10,CS116-2A-10,Grid Search trên không gian tham số,10
+SV10,CS116-2A-10,K-Fold Cross Validation,10
+SV10,CS116-2A-11,Train-test split,10
+SV10,CS116-2A-12,Trung bình theo lớp và độ đo theo mục tiêu thực tế,10
+SV10,CS116-2A-13,"Chuyển vị, reshape và broadcasting",10
+SV10,CS116-2A-14,Phép toán và tính toán vector hóa,10
+SV10,CS116-2A-15,Phát hiện và xử lý dữ liệu bị thiếu,10
+SV10,CS116-2A-16,Scaling và chuẩn hóa đặc trưng số,10
+SV10,CS116-2A-17,Phát hiện và xử lý giá trị ngoại lệ,10
+SV10,CS116-2A-18,Tạo đặc trưng đa thức cho hồi quy phi tuyến,0
+SV10,CS116-2A-19,"Lasso, Ridge và Elastic Net",10
+SV10,CS116-2A-20,Tạo đặc trưng đa thức cho hồi quy phi tuyến,0
+SV10,CS116-2A-21,"Logistic Regression, sigmoid và Binary Cross Entropy",0
+SV10,CS116-2A-22,Trung bình theo lớp và độ đo theo mục tiêu thực tế,10
+SV10,CS116-2A-23,"Mảng NumPy, kiểu dữ liệu và shape",10
+SV10,CS116-2A-24,Nối bảng và xử lý giá trị thiếu,0
+SV10,CS116-2A-25,Nối bảng và xử lý giá trị thiếu,0
+SV10,CS116-2A-25,Train-test split,0
+SV10,CS116-2A-25,Tổng hợp đặc trưng theo nhóm,2.5
+SV10,CS116-2A-26,"Huấn luyện, đánh giá và kiểm định mô hình",10
+SV10,CS116-2A-26,"Overfitting, underfitting và cách điều chỉnh mô hình",6.667
+SV10,CS116-2A-27,"Chuyển vị, reshape và broadcasting",10
+SV10,CS116-2A-27,"MAE, MSE, RMSE, RAE và RSE",0
+SV10,CS116-2A-27,Phép toán và tính toán vector hóa,10
+SV11,IT001-1B-01,Phép gán và các biểu thức cập nhật biến,10
+SV11,IT001-1B-01,Ép kiểu trước phép tính số học,5
+SV11,IT001-1B-02,Câu lệnh if và if-else,10
+SV11,IT001-1B-02,Đánh giá biểu thức quan hệ và luận lý,10
+SV11,IT001-1B-03,Chọn nhánh bằng switch-case,10
+SV11,IT001-1B-04,Bỏ qua phần còn lại bằng continue,10
+SV11,IT001-1B-04,Cách hoạt động và ứng dụng của for,10
+SV11,IT001-1B-05,Thoát vòng lặp bằng break,10
+SV11,IT001-1B-06,Truyền đối số theo giá trị,10
+SV11,IT001-1B-06,"Truyền đối số theo tham chiếu, có thể chỉ đọc",10
+SV11,IT001-1B-07,Theo dõi lời gọi đệ quy bằng stack và cây đệ quy,0
+SV11,IT001-1B-07,Truyền đối số theo giá trị,10
+SV11,IT001-1B-08,Kích thước và phép toán trên con trỏ,0
+SV11,IT001-1B-08,Phân biệt gán địa chỉ và gán giá trị,0
+SV11,IT001-1B-09,"Chèn, xóa và sửa phần tử",10
+SV11,IT001-1B-10,"Biểu diễn, khai báo và khởi tạo chuỗi C-string",0
+SV11,IT001-1B-10,"Độ dài, sao chép và chuyển đổi chuỗi bằng hàm thư viện",5
+SV11,IT001-1B-11,"Tìm kiếm, kiểm tra và tính tổng trên ma trận",5
+SV11,IT001-1B-12,Con trỏ cấu trúc và cấp phát bộ nhớ động,5
+SV11,IT001-1B-12,"Truyền đối số theo tham chiếu, có thể chỉ đọc",10
+SV11,IT001-1B-13,"Chèn, xóa và sửa phần tử",3.333
+SV11,IT001-1B-13,Truyền mảng cho hàm,0
+SV11,IT001-1B-13,"Tìm kiếm và tìm giá trị nhỏ nhất, lớn nhất",8.333
+SV11,IT001-1B-14,Hàm nhập xuất và phân rã xử lý mảng cấu trúc,7.5
+SV11,IT001-1B-14,Khai báo kiểu cấu trúc và định nghĩa bí danh typedef,10
+SV11,IT001-1B-14,Xử lý ký tự còn trong bộ đệm,10
+SV11,IT001-1B-15,Biểu diễn thuật toán bằng ngôn ngữ tự nhiên và mã giả,5
+SV11,IT001-1B-15,"Mô hình hóa bài toán bằng đầu vào, đầu ra và ràng buộc",10
+SV11,IT001-2B-01,Phép gán và các biểu thức cập nhật biến,5
+SV11,IT001-2B-01,Ép kiểu trước phép tính số học,10
+SV11,IT001-2B-02,Toán tử điều kiện ba ngôi,10
+SV11,IT001-2B-02,Đánh giá biểu thức quan hệ và luận lý,6.667
+SV11,IT001-2B-03,Chọn nhánh bằng switch-case,10
+SV11,IT001-2B-04,Bỏ qua phần còn lại bằng continue,10
+SV11,IT001-2B-04,Vòng lặp while kiểm tra điều kiện trước,10
+SV11,IT001-2B-05,Bỏ qua phần còn lại bằng continue,10
+SV11,IT001-2B-05,Thoát vòng lặp bằng break,10
+SV11,IT001-2B-06,Truyền đối số theo giá trị,10
+SV11,IT001-2B-06,"Truyền đối số theo tham chiếu, có thể chỉ đọc",10
+SV11,IT001-2B-07,Theo dõi lời gọi đệ quy bằng stack và cây đệ quy,0
+SV11,IT001-2B-07,"Truyền đối số theo tham chiếu, có thể chỉ đọc",0
+SV11,IT001-2B-08,Kích thước và phép toán trên con trỏ,10
+SV11,IT001-2B-08,Phân biệt gán địa chỉ và gán giá trị,10
+SV11,IT001-2B-09,"Chèn, xóa và sửa phần tử",10
+SV11,IT001-2B-10,"Biểu diễn, khai báo và khởi tạo chuỗi C-string",10
+SV11,IT001-2B-10,"Độ dài, sao chép và chuyển đổi chuỗi bằng hàm thư viện",10
+SV11,IT001-2B-11,"Tìm kiếm, kiểm tra và tính tổng trên ma trận",5
+SV11,IT001-2B-12,Mảng cấu trúc và cấu trúc phức hợp,0
+SV11,IT001-2B-12,Truyền đối số theo con trỏ,10
+SV11,IT001-2B-13,"Chèn, xóa và sửa phần tử",2.5
+SV11,IT001-2B-13,Truyền mảng cho hàm,7.5
+SV11,IT001-2B-13,"Tìm kiếm và tìm giá trị nhỏ nhất, lớn nhất",8.333
+SV11,IT001-2B-14,Hàm nhập xuất và phân rã xử lý mảng cấu trúc,8.75
+SV11,IT001-2B-14,Khai báo kiểu cấu trúc và định nghĩa bí danh typedef,10
+SV11,IT001-2B-14,Xử lý ký tự còn trong bộ đệm,10
+SV11,IT001-2B-15,Biểu diễn thuật toán bằng ngôn ngữ tự nhiên và mã giả,5
+SV11,IT001-2B-15,"Mô hình hóa bài toán bằng đầu vào, đầu ra và ràng buộc",5
+SV12,IT001-1B-01,Phép gán và các biểu thức cập nhật biến,0
+SV12,IT001-1B-01,Ép kiểu trước phép tính số học,5
+SV12,IT001-1B-02,Câu lệnh if và if-else,5
+SV12,IT001-1B-02,Đánh giá biểu thức quan hệ và luận lý,10
+SV12,IT001-1B-03,Chọn nhánh bằng switch-case,10
+SV12,IT001-1B-04,Bỏ qua phần còn lại bằng continue,10
+SV12,IT001-1B-04,Cách hoạt động và ứng dụng của for,10
+SV12,IT001-1B-05,Thoát vòng lặp bằng break,10
+SV12,IT001-1B-06,Truyền đối số theo giá trị,10
+SV12,IT001-1B-06,"Truyền đối số theo tham chiếu, có thể chỉ đọc",10
+SV12,IT001-1B-07,Theo dõi lời gọi đệ quy bằng stack và cây đệ quy,10
+SV12,IT001-1B-07,Truyền đối số theo giá trị,10
+SV12,IT001-1B-08,Kích thước và phép toán trên con trỏ,10
+SV12,IT001-1B-08,Phân biệt gán địa chỉ và gán giá trị,10
+SV12,IT001-1B-09,"Chèn, xóa và sửa phần tử",7.5
+SV12,IT001-1B-10,"Biểu diễn, khai báo và khởi tạo chuỗi C-string",10
+SV12,IT001-1B-10,"Độ dài, sao chép và chuyển đổi chuỗi bằng hàm thư viện",10
+SV12,IT001-1B-11,"Tìm kiếm, kiểm tra và tính tổng trên ma trận",10
+SV12,IT001-1B-12,Con trỏ cấu trúc và cấp phát bộ nhớ động,10
+SV12,IT001-1B-12,"Truyền đối số theo tham chiếu, có thể chỉ đọc",0
+SV12,IT001-1B-13,"Chèn, xóa và sửa phần tử",10
+SV12,IT001-1B-13,Truyền mảng cho hàm,10
+SV12,IT001-1B-13,"Tìm kiếm và tìm giá trị nhỏ nhất, lớn nhất",5
+SV12,IT001-1B-14,Hàm nhập xuất và phân rã xử lý mảng cấu trúc,7.5
+SV12,IT001-1B-14,Khai báo kiểu cấu trúc và định nghĩa bí danh typedef,5
+SV12,IT001-1B-14,Xử lý ký tự còn trong bộ đệm,10
+SV12,IT001-1B-15,Biểu diễn thuật toán bằng ngôn ngữ tự nhiên và mã giả,6.25
+SV12,IT001-1B-15,"Mô hình hóa bài toán bằng đầu vào, đầu ra và ràng buộc",8.75
+SV12,IT001-2B-01,Phép gán và các biểu thức cập nhật biến,10
+SV12,IT001-2B-01,Ép kiểu trước phép tính số học,10
+SV12,IT001-2B-02,Toán tử điều kiện ba ngôi,10
+SV12,IT001-2B-02,Đánh giá biểu thức quan hệ và luận lý,10
+SV12,IT001-2B-03,Chọn nhánh bằng switch-case,10
+SV12,IT001-2B-04,Bỏ qua phần còn lại bằng continue,10
+SV12,IT001-2B-04,Vòng lặp while kiểm tra điều kiện trước,10
+SV12,IT001-2B-05,Bỏ qua phần còn lại bằng continue,10
+SV12,IT001-2B-05,Thoát vòng lặp bằng break,10
+SV12,IT001-2B-06,Truyền đối số theo giá trị,10
+SV12,IT001-2B-06,"Truyền đối số theo tham chiếu, có thể chỉ đọc",10
+SV12,IT001-2B-07,Theo dõi lời gọi đệ quy bằng stack và cây đệ quy,10
+SV12,IT001-2B-07,"Truyền đối số theo tham chiếu, có thể chỉ đọc",10
+SV12,IT001-2B-08,Kích thước và phép toán trên con trỏ,10
+SV12,IT001-2B-08,Phân biệt gán địa chỉ và gán giá trị,10
+SV12,IT001-2B-09,"Chèn, xóa và sửa phần tử",7.5
+SV12,IT001-2B-10,"Biểu diễn, khai báo và khởi tạo chuỗi C-string",10
+SV12,IT001-2B-10,"Độ dài, sao chép và chuyển đổi chuỗi bằng hàm thư viện",10
+SV12,IT001-2B-11,"Tìm kiếm, kiểm tra và tính tổng trên ma trận",0
+SV12,IT001-2B-12,Mảng cấu trúc và cấu trúc phức hợp,5
+SV12,IT001-2B-12,Truyền đối số theo con trỏ,5
+SV12,IT001-2B-13,"Chèn, xóa và sửa phần tử",6.667
+SV12,IT001-2B-13,Truyền mảng cho hàm,10
+SV12,IT001-2B-13,"Tìm kiếm và tìm giá trị nhỏ nhất, lớn nhất",8.333
+SV12,IT001-2B-14,Hàm nhập xuất và phân rã xử lý mảng cấu trúc,8.75
+SV12,IT001-2B-14,Khai báo kiểu cấu trúc và định nghĩa bí danh typedef,10
+SV12,IT001-2B-14,Xử lý ký tự còn trong bộ đệm,7.5
+SV12,IT001-2B-15,Biểu diễn thuật toán bằng ngôn ngữ tự nhiên và mã giả,3.75
+SV12,IT001-2B-15,"Mô hình hóa bài toán bằng đầu vào, đầu ra và ràng buộc",7.5
+SV13,IT001-1A-01,Phép gán và các biểu thức cập nhật biến,10
+SV13,IT001-1A-01,Ép kiểu trước phép tính số học,5
+SV13,IT001-1A-02,Câu lệnh if và if-else,5
+SV13,IT001-1A-02,Đánh giá biểu thức quan hệ và luận lý,5
+SV13,IT001-1A-03,Chọn nhánh bằng switch-case,10
+SV13,IT001-1A-04,Bỏ qua phần còn lại bằng continue,0
+SV13,IT001-1A-04,Vòng lặp do-while,10
+SV13,IT001-1A-05,Thoát vòng lặp bằng break,10
+SV13,IT001-1A-06,Truyền đối số theo giá trị,0
+SV13,IT001-1A-06,"Truyền đối số theo tham chiếu, có thể chỉ đọc",5
+SV13,IT001-1A-07,Theo dõi lời gọi đệ quy bằng stack và cây đệ quy,10
+SV13,IT001-1A-07,Truyền đối số theo giá trị,10
+SV13,IT001-1A-08,Kích thước và phép toán trên con trỏ,10
+SV13,IT001-1A-08,Phân biệt gán địa chỉ và gán giá trị,10
+SV13,IT001-1A-09,"Chèn, xóa và sửa phần tử",10
+SV13,IT001-1A-10,"Biểu diễn, khai báo và khởi tạo chuỗi C-string",10
+SV13,IT001-1A-10,"Độ dài, sao chép và chuyển đổi chuỗi bằng hàm thư viện",10
+SV13,IT001-1A-11,"Tìm kiếm, kiểm tra và tính tổng trên ma trận",10
+SV13,IT001-1A-12,Con trỏ cấu trúc và cấp phát bộ nhớ động,10
+SV13,IT001-1A-12,Truyền đối số theo con trỏ,0
+SV13,IT001-1A-13,"Chèn, xóa và sửa phần tử",5
+SV13,IT001-1A-13,Truyền mảng cho hàm,10
+SV13,IT001-1A-13,"Tìm kiếm và tìm giá trị nhỏ nhất, lớn nhất",3.333
+SV13,IT001-1A-14,Hàm nhập xuất và phân rã xử lý mảng cấu trúc,7.5
+SV13,IT001-1A-14,Khai báo kiểu cấu trúc và định nghĩa bí danh typedef,10
+SV13,IT001-1A-14,Xử lý ký tự còn trong bộ đệm,5
+SV13,IT001-1A-15,Biểu diễn thuật toán bằng ngôn ngữ tự nhiên và mã giả,7.5
+SV13,IT001-1A-15,"Mô hình hóa bài toán bằng đầu vào, đầu ra và ràng buộc",10
+SV13,IT001-2B-01,Phép gán và các biểu thức cập nhật biến,10
+SV13,IT001-2B-01,Ép kiểu trước phép tính số học,10
+SV13,IT001-2B-02,Toán tử điều kiện ba ngôi,10
+SV13,IT001-2B-02,Đánh giá biểu thức quan hệ và luận lý,10
+SV13,IT001-2B-03,Chọn nhánh bằng switch-case,10
+SV13,IT001-2B-04,Bỏ qua phần còn lại bằng continue,10
+SV13,IT001-2B-04,Vòng lặp while kiểm tra điều kiện trước,10
+SV13,IT001-2B-05,Bỏ qua phần còn lại bằng continue,10
+SV13,IT001-2B-05,Thoát vòng lặp bằng break,10
+SV13,IT001-2B-06,Truyền đối số theo giá trị,10
+SV13,IT001-2B-06,"Truyền đối số theo tham chiếu, có thể chỉ đọc",10
+SV13,IT001-2B-07,Theo dõi lời gọi đệ quy bằng stack và cây đệ quy,10
+SV13,IT001-2B-07,"Truyền đối số theo tham chiếu, có thể chỉ đọc",10
+SV13,IT001-2B-08,Kích thước và phép toán trên con trỏ,10
+SV13,IT001-2B-08,Phân biệt gán địa chỉ và gán giá trị,10
+SV13,IT001-2B-09,"Chèn, xóa và sửa phần tử",10
+SV13,IT001-2B-10,"Biểu diễn, khai báo và khởi tạo chuỗi C-string",10
+SV13,IT001-2B-10,"Độ dài, sao chép và chuyển đổi chuỗi bằng hàm thư viện",10
+SV13,IT001-2B-11,"Tìm kiếm, kiểm tra và tính tổng trên ma trận",10
+SV13,IT001-2B-12,Mảng cấu trúc và cấu trúc phức hợp,10
+SV13,IT001-2B-12,Truyền đối số theo con trỏ,10
+SV13,IT001-2B-13,"Chèn, xóa và sửa phần tử",3.333
+SV13,IT001-2B-13,Truyền mảng cho hàm,10
+SV13,IT001-2B-13,"Tìm kiếm và tìm giá trị nhỏ nhất, lớn nhất",8.333
+SV13,IT001-2B-14,Hàm nhập xuất và phân rã xử lý mảng cấu trúc,8.75
+SV13,IT001-2B-14,Khai báo kiểu cấu trúc và định nghĩa bí danh typedef,10
+SV13,IT001-2B-14,Xử lý ký tự còn trong bộ đệm,10
+SV13,IT001-2B-15,Biểu diễn thuật toán bằng ngôn ngữ tự nhiên và mã giả,7.5
+SV13,IT001-2B-15,"Mô hình hóa bài toán bằng đầu vào, đầu ra và ràng buộc",7.5
+SV14,IT001-1A-01,Phép gán và các biểu thức cập nhật biến,10
+SV14,IT001-1A-01,Ép kiểu trước phép tính số học,10
+SV14,IT001-1A-02,Câu lệnh if và if-else,10
+SV14,IT001-1A-02,Đánh giá biểu thức quan hệ và luận lý,10
+SV14,IT001-1A-03,Chọn nhánh bằng switch-case,10
+SV14,IT001-1A-04,Bỏ qua phần còn lại bằng continue,0
+SV14,IT001-1A-04,Vòng lặp do-while,0
+SV14,IT001-1A-05,Thoát vòng lặp bằng break,0
+SV14,IT001-1A-06,Truyền đối số theo giá trị,10
+SV14,IT001-1A-06,"Truyền đối số theo tham chiếu, có thể chỉ đọc",10
+SV14,IT001-1A-07,Theo dõi lời gọi đệ quy bằng stack và cây đệ quy,10
+SV14,IT001-1A-07,Truyền đối số theo giá trị,0
+SV14,IT001-1A-08,Kích thước và phép toán trên con trỏ,10
+SV14,IT001-1A-08,Phân biệt gán địa chỉ và gán giá trị,10
+SV14,IT001-1A-09,"Chèn, xóa và sửa phần tử",10
+SV14,IT001-1A-10,"Biểu diễn, khai báo và khởi tạo chuỗi C-string",10
+SV14,IT001-1A-10,"Độ dài, sao chép và chuyển đổi chuỗi bằng hàm thư viện",10
+SV14,IT001-1A-11,"Tìm kiếm, kiểm tra và tính tổng trên ma trận",5
+SV14,IT001-1A-12,Con trỏ cấu trúc và cấp phát bộ nhớ động,10
+SV14,IT001-1A-12,Truyền đối số theo con trỏ,0
+SV14,IT001-1A-13,"Chèn, xóa và sửa phần tử",10
+SV14,IT001-1A-13,Truyền mảng cho hàm,7.5
+SV14,IT001-1A-13,"Tìm kiếm và tìm giá trị nhỏ nhất, lớn nhất",10
+SV14,IT001-1A-14,Hàm nhập xuất và phân rã xử lý mảng cấu trúc,7.5
+SV14,IT001-1A-14,Khai báo kiểu cấu trúc và định nghĩa bí danh typedef,10
+SV14,IT001-1A-14,Xử lý ký tự còn trong bộ đệm,5
+SV14,IT001-1A-15,Biểu diễn thuật toán bằng ngôn ngữ tự nhiên và mã giả,1.25
+SV14,IT001-1A-15,"Mô hình hóa bài toán bằng đầu vào, đầu ra và ràng buộc",10
+SV14,IT001-2A-01,Phép gán và các biểu thức cập nhật biến,10
+SV14,IT001-2A-01,Ép kiểu trước phép tính số học,10
+SV14,IT001-2A-02,Câu lệnh if và if-else,5
+SV14,IT001-2A-02,Đánh giá biểu thức quan hệ và luận lý,10
+SV14,IT001-2A-03,Chọn nhánh bằng switch-case,10
+SV14,IT001-2A-04,Bỏ qua phần còn lại bằng continue,10
+SV14,IT001-2A-04,Thoát vòng lặp bằng break,10
+SV14,IT001-2A-05,Bỏ qua phần còn lại bằng continue,10
+SV14,IT001-2A-05,Thoát vòng lặp bằng break,10
+SV14,IT001-2A-06,Truyền đối số theo giá trị,10
+SV14,IT001-2A-06,"Truyền đối số theo tham chiếu, có thể chỉ đọc",10
+SV14,IT001-2A-07,Theo dõi lời gọi đệ quy bằng stack và cây đệ quy,10
+SV14,IT001-2A-07,"Truyền đối số theo tham chiếu, có thể chỉ đọc",10
+SV14,IT001-2A-08,Kích thước và phép toán trên con trỏ,10
+SV14,IT001-2A-08,Phân biệt gán địa chỉ và gán giá trị,10
+SV14,IT001-2A-09,"Chèn, xóa và sửa phần tử",10
+SV14,IT001-2A-10,"Biểu diễn, khai báo và khởi tạo chuỗi C-string",10
+SV14,IT001-2A-10,"Độ dài, sao chép và chuyển đổi chuỗi bằng hàm thư viện",10
+SV14,IT001-2A-11,Đặc trưng và thao tác trên đường chéo ma trận vuông,10
+SV14,IT001-2A-12,Truyền cấu trúc cho hàm và hàm trả về cấu trúc,10
+SV14,IT001-2A-12,Truyền đối số theo con trỏ,10
+SV14,IT001-2A-13,"Chèn, xóa và sửa phần tử",10
+SV14,IT001-2A-13,Truyền mảng cho hàm,6.25
+SV14,IT001-2A-13,"Tìm kiếm và tìm giá trị nhỏ nhất, lớn nhất",6.667
+SV14,IT001-2A-14,Hàm nhập xuất và phân rã xử lý mảng cấu trúc,7.5
+SV14,IT001-2A-14,Khai báo kiểu cấu trúc và định nghĩa bí danh typedef,10
+SV14,IT001-2A-14,Xử lý ký tự còn trong bộ đệm,10
+SV14,IT001-2A-15,Biểu diễn thuật toán bằng ngôn ngữ tự nhiên và mã giả,8.75
+SV14,IT001-2A-15,"Mô hình hóa bài toán bằng đầu vào, đầu ra và ràng buộc",10
+SV15,IT001-1B-01,Phép gán và các biểu thức cập nhật biến,10
+SV15,IT001-1B-01,Ép kiểu trước phép tính số học,10
+SV15,IT001-1B-02,Câu lệnh if và if-else,10
+SV15,IT001-1B-02,Đánh giá biểu thức quan hệ và luận lý,10
+SV15,IT001-1B-03,Chọn nhánh bằng switch-case,10
+SV15,IT001-1B-04,Bỏ qua phần còn lại bằng continue,10
+SV15,IT001-1B-04,Cách hoạt động và ứng dụng của for,10
+SV15,IT001-1B-05,Thoát vòng lặp bằng break,10
+SV15,IT001-1B-06,Truyền đối số theo giá trị,10
+SV15,IT001-1B-06,"Truyền đối số theo tham chiếu, có thể chỉ đọc",10
+SV15,IT001-1B-07,Theo dõi lời gọi đệ quy bằng stack và cây đệ quy,10
+SV15,IT001-1B-07,Truyền đối số theo giá trị,10
+SV15,IT001-1B-08,Kích thước và phép toán trên con trỏ,10
+SV15,IT001-1B-08,Phân biệt gán địa chỉ và gán giá trị,10
+SV15,IT001-1B-09,"Chèn, xóa và sửa phần tử",10
+SV15,IT001-1B-10,"Biểu diễn, khai báo và khởi tạo chuỗi C-string",10
+SV15,IT001-1B-10,"Độ dài, sao chép và chuyển đổi chuỗi bằng hàm thư viện",10
+SV15,IT001-1B-11,"Tìm kiếm, kiểm tra và tính tổng trên ma trận",10
+SV15,IT001-1B-12,Con trỏ cấu trúc và cấp phát bộ nhớ động,5
+SV15,IT001-1B-12,"Truyền đối số theo tham chiếu, có thể chỉ đọc",10
+SV15,IT001-1B-13,"Chèn, xóa và sửa phần tử",8.333
+SV15,IT001-1B-13,Truyền mảng cho hàm,7.5
+SV15,IT001-1B-13,"Tìm kiếm và tìm giá trị nhỏ nhất, lớn nhất",3.333
+SV15,IT001-1B-14,Hàm nhập xuất và phân rã xử lý mảng cấu trúc,7.5
+SV15,IT001-1B-14,Khai báo kiểu cấu trúc và định nghĩa bí danh typedef,10
+SV15,IT001-1B-14,Xử lý ký tự còn trong bộ đệm,10
+SV15,IT001-1B-15,Biểu diễn thuật toán bằng ngôn ngữ tự nhiên và mã giả,7.5
+SV15,IT001-1B-15,"Mô hình hóa bài toán bằng đầu vào, đầu ra và ràng buộc",7.5
+SV15,IT001-2A-01,Phép gán và các biểu thức cập nhật biến,10
+SV15,IT001-2A-01,Ép kiểu trước phép tính số học,10
+SV15,IT001-2A-02,Câu lệnh if và if-else,10
+SV15,IT001-2A-02,Đánh giá biểu thức quan hệ và luận lý,10
+SV15,IT001-2A-03,Chọn nhánh bằng switch-case,10
+SV15,IT001-2A-04,Bỏ qua phần còn lại bằng continue,10
+SV15,IT001-2A-04,Thoát vòng lặp bằng break,10
+SV15,IT001-2A-05,Bỏ qua phần còn lại bằng continue,10
+SV15,IT001-2A-05,Thoát vòng lặp bằng break,10
+SV15,IT001-2A-06,Truyền đối số theo giá trị,10
+SV15,IT001-2A-06,"Truyền đối số theo tham chiếu, có thể chỉ đọc",10
+SV15,IT001-2A-07,Theo dõi lời gọi đệ quy bằng stack và cây đệ quy,10
+SV15,IT001-2A-07,"Truyền đối số theo tham chiếu, có thể chỉ đọc",10
+SV15,IT001-2A-08,Kích thước và phép toán trên con trỏ,10
+SV15,IT001-2A-08,Phân biệt gán địa chỉ và gán giá trị,10
+SV15,IT001-2A-09,"Chèn, xóa và sửa phần tử",10
+SV15,IT001-2A-10,"Biểu diễn, khai báo và khởi tạo chuỗi C-string",10
+SV15,IT001-2A-10,"Độ dài, sao chép và chuyển đổi chuỗi bằng hàm thư viện",10
+SV15,IT001-2A-11,Đặc trưng và thao tác trên đường chéo ma trận vuông,10
+SV15,IT001-2A-12,Truyền cấu trúc cho hàm và hàm trả về cấu trúc,10
+SV15,IT001-2A-12,Truyền đối số theo con trỏ,10
+SV15,IT001-2A-13,"Chèn, xóa và sửa phần tử",10
+SV15,IT001-2A-13,Truyền mảng cho hàm,10
+SV15,IT001-2A-13,"Tìm kiếm và tìm giá trị nhỏ nhất, lớn nhất",10
+SV15,IT001-2A-14,Hàm nhập xuất và phân rã xử lý mảng cấu trúc,8.75
+SV15,IT001-2A-14,Khai báo kiểu cấu trúc và định nghĩa bí danh typedef,10
+SV15,IT001-2A-14,Xử lý ký tự còn trong bộ đệm,10
+SV15,IT001-2A-15,Biểu diễn thuật toán bằng ngôn ngữ tự nhiên và mã giả,7.5
+SV15,IT001-2A-15,"Mô hình hóa bài toán bằng đầu vào, đầu ra và ràng buộc",10
+SV16,CS116-1A-01,Nối bảng và xử lý giá trị thiếu,10
+SV16,CS116-1A-02,"MAE, MSE, RMSE, RAE và RSE",10
+SV16,CS116-1A-03,Scaling và chuẩn hóa đặc trưng số,10
+SV16,CS116-1A-04,Linear Regression và hàm mất mát MSE,10
+SV16,CS116-1A-05,Gom nhóm và tổng hợp với pivot,0
+SV16,CS116-1A-06,Tổng hợp đặc trưng theo nhóm,10
+SV16,CS116-1A-07,"Chuyển vị, reshape và broadcasting",0
+SV16,CS116-1A-08,Phép toán và tính toán vector hóa,10
+SV16,CS116-1A-09,Phát hiện và xử lý dữ liệu bị thiếu,10
+SV16,CS116-1A-10,K-Fold Cross Validation,0
+SV16,CS116-1A-11,Biến đổi Log Transform,10
+SV16,CS116-1A-12,Phân tích hai biến và đa biến,0
+SV16,CS116-1A-13,"Lasso, Ridge và Elastic Net",0
+SV16,CS116-1A-14,Tạo đặc trưng đa thức cho hồi quy phi tuyến,10
+SV16,CS116-1A-15,"Precision, Recall và F1-score từ confusion matrix",0
+SV16,CS116-1A-16,"Precision, Recall và F1-score từ confusion matrix",0
+SV16,CS116-1A-17,Phát hiện và xử lý giá trị ngoại lệ,10
+SV16,CS116-1A-18,Trung bình theo lớp và độ đo theo mục tiêu thực tế,0
+SV16,CS116-1A-19,"MAE, MSE, RMSE, RAE và RSE",10
+SV16,CS116-1A-20,Grid Search trên không gian tham số,0
+SV16,CS116-1A-21,Train-test split,10
+SV16,CS116-1A-22,Trung bình theo lớp và độ đo theo mục tiêu thực tế,0
+SV16,CS116-1A-23,Tổng hợp đặc trưng theo nhóm,0
+SV16,CS116-1A-24,"Overfitting, underfitting và cách điều chỉnh mô hình",0
+SV16,CS116-1A-25,K-Means: gán điểm theo tâm cụm,0
+SV16,CS116-2A-01,Quản lý index và tên cột trong DataFrame,10
+SV16,CS116-2A-02,Biến đổi Log Transform,10
+SV16,CS116-2A-02,"MAE, MSE, RMSE, RAE và RSE",10
+SV16,CS116-2A-03,Scaling và chuẩn hóa đặc trưng số,10
+SV16,CS116-2A-04,"Bias, variance và khả năng tổng quát hóa",10
+SV16,CS116-2A-05,Gom nhóm và tổng hợp với pivot,10
+SV16,CS116-2A-06,Gom nhóm và tổng hợp với pivot,10
+SV16,CS116-2A-07,Làm sạch bảng dữ liệu,10
+SV16,CS116-2A-08,"Precision, Recall và F1-score từ confusion matrix",10
+SV16,CS116-2A-09,"MAE, MSE, RMSE, RAE và RSE",10
+SV16,CS116-2A-10,Grid Search trên không gian tham số,10
+SV16,CS116-2A-10,K-Fold Cross Validation,10
+SV16,CS116-2A-11,Train-test split,10
+SV16,CS116-2A-12,Trung bình theo lớp và độ đo theo mục tiêu thực tế,10
+SV16,CS116-2A-13,"Chuyển vị, reshape và broadcasting",10
+SV16,CS116-2A-14,Phép toán và tính toán vector hóa,10
+SV16,CS116-2A-15,Phát hiện và xử lý dữ liệu bị thiếu,10
+SV16,CS116-2A-16,Scaling và chuẩn hóa đặc trưng số,10
+SV16,CS116-2A-17,Phát hiện và xử lý giá trị ngoại lệ,10
+SV16,CS116-2A-18,Tạo đặc trưng đa thức cho hồi quy phi tuyến,10
+SV16,CS116-2A-19,"Lasso, Ridge và Elastic Net",10
+SV16,CS116-2A-20,Tạo đặc trưng đa thức cho hồi quy phi tuyến,10
+SV16,CS116-2A-21,"Logistic Regression, sigmoid và Binary Cross Entropy",10
+SV16,CS116-2A-22,Trung bình theo lớp và độ đo theo mục tiêu thực tế,10
+SV16,CS116-2A-23,"Mảng NumPy, kiểu dữ liệu và shape",10
+SV16,CS116-2A-24,Nối bảng và xử lý giá trị thiếu,10
+SV16,CS116-2A-25,Nối bảng và xử lý giá trị thiếu,7.5
+SV16,CS116-2A-25,Train-test split,7.5
+SV16,CS116-2A-25,Tổng hợp đặc trưng theo nhóm,7.5
+SV16,CS116-2A-26,"Huấn luyện, đánh giá và kiểm định mô hình",10
+SV16,CS116-2A-26,"Overfitting, underfitting và cách điều chỉnh mô hình",10
+SV16,CS116-2A-27,"Chuyển vị, reshape và broadcasting",10
+SV16,CS116-2A-27,"MAE, MSE, RMSE, RAE và RSE",10
+SV16,CS116-2A-27,Phép toán và tính toán vector hóa,10
+SV17,CS116-1B-01,Nối bảng và xử lý giá trị thiếu,10
+SV17,CS116-1B-02,"MAE, MSE, RMSE, RAE và RSE",0
+SV17,CS116-1B-03,Biến đổi Log Transform,10
+SV17,CS116-1B-04,"Overfitting, underfitting và cách điều chỉnh mô hình",10
+SV17,CS116-1B-05,Gom nhóm và tổng hợp với pivot,10
+SV17,CS116-1B-06,Tổng hợp đặc trưng theo nhóm,0
+SV17,CS116-1B-07,"Chuyển vị, reshape và broadcasting",0
+SV17,CS116-1B-08,Phép toán và tính toán vector hóa,10
+SV17,CS116-1B-09,Mã hóa đặc trưng phân loại,10
+SV17,CS116-1B-10,K-Fold Cross Validation,0
+SV17,CS116-1B-11,Tạo đặc trưng bằng phép toán,10
+SV17,CS116-1B-12,Phân tích hai biến và đa biến,0
+SV17,CS116-1B-13,"Lasso, Ridge và Elastic Net",10
+SV17,CS116-1B-14,Tạo đặc trưng đa thức cho hồi quy phi tuyến,10
+SV17,CS116-1B-15,"Precision, Recall và F1-score từ confusion matrix",0
+SV17,CS116-1B-16,Trung bình theo lớp và độ đo theo mục tiêu thực tế,0
+SV17,CS116-1B-17,Mã hóa đặc trưng phân loại,0
+SV17,CS116-1B-18,"Precision, Recall và F1-score từ confusion matrix",10
+SV17,CS116-1B-19,Log loss cho bài toán phân lớp,10
+SV17,CS116-1B-20,K-Fold Cross Validation,0
+SV17,CS116-1B-21,Train-test split,0
+SV17,CS116-1B-22,Trung bình theo lớp và độ đo theo mục tiêu thực tế,2.5
+SV17,CS116-1B-23,Tổng hợp đặc trưng theo nhóm,0
+SV17,CS116-1B-24,Log loss cho bài toán phân lớp,0
+SV17,CS116-1B-25,KNN Classifier,0
+SV17,CS116-2B-01,Quản lý index và tên cột trong DataFrame,10
+SV17,CS116-2B-02,K-Fold Cross Validation,10
+SV17,CS116-2B-02,"MAE, MSE, RMSE, RAE và RSE",10
+SV17,CS116-2B-03,Scaling và chuẩn hóa đặc trưng số,10
+SV17,CS116-2B-04,"Overfitting, underfitting và cách điều chỉnh mô hình",10
+SV17,CS116-2B-05,Loại bỏ dòng trùng lặp và dòng thiếu,10
+SV17,CS116-2B-06,Tổng hợp đặc trưng theo nhóm,10
+SV17,CS116-2B-07,Loại bỏ dòng trùng lặp và dòng thiếu,10
+SV17,CS116-2B-08,Trung bình theo lớp và độ đo theo mục tiêu thực tế,10
+SV17,CS116-2B-09,"MAE, MSE, RMSE, RAE và RSE",10
+SV17,CS116-2B-10,K-Fold Cross Validation,10
+SV17,CS116-2B-11,Train-test split,10
+SV17,CS116-2B-12,Trung bình theo lớp và độ đo theo mục tiêu thực tế,10
+SV17,CS116-2B-13,"Chuyển vị, reshape và broadcasting",10
+SV17,CS116-2B-14,Phép toán và tính toán vector hóa,10
+SV17,CS116-2B-15,Mã hóa đặc trưng phân loại,10
+SV17,CS116-2B-16,K-Fold Cross Validation,10
+SV17,CS116-2B-16,Phát hiện và xử lý dữ liệu bị thiếu,10
+SV17,CS116-2B-17,Biến đổi Log Transform,10
+SV17,CS116-2B-18,Hàm lỗi và độ đo đánh giá trong hồi quy,10
+SV17,CS116-2B-19,"Lasso, Ridge và Elastic Net",10
+SV17,CS116-2B-20,Tạo đặc trưng bằng phép toán,10
+SV17,CS116-2B-21,"Logistic Regression, sigmoid và Binary Cross Entropy",10
+SV17,CS116-2B-22,Trung bình theo lớp và độ đo theo mục tiêu thực tế,10
+SV17,CS116-2B-23,"Đánh chỉ mục, slicing và lọc mảng",10
+SV17,CS116-2B-24,Nối bảng và xử lý giá trị thiếu,10
+SV17,CS116-2B-25,Nối bảng và xử lý giá trị thiếu,10
+SV17,CS116-2B-25,Train-test split,10
+SV17,CS116-2B-25,Tổng hợp đặc trưng theo nhóm,10
+SV17,CS116-2B-26,"Huấn luyện, đánh giá và kiểm định mô hình",10
+SV17,CS116-2B-26,Mục tiêu tinh chỉnh siêu tham số,10
+SV17,CS116-2B-27,"Chuyển vị, reshape và broadcasting",10
+SV17,CS116-2B-27,Phép toán và tính toán vector hóa,10
+SV18,IT001-1A-01,Phép gán và các biểu thức cập nhật biến,10
+SV18,IT001-1A-01,Ép kiểu trước phép tính số học,10
+SV18,IT001-1A-02,Câu lệnh if và if-else,5
+SV18,IT001-1A-02,Đánh giá biểu thức quan hệ và luận lý,10
+SV18,IT001-1A-03,Chọn nhánh bằng switch-case,10
+SV18,IT001-1A-04,Bỏ qua phần còn lại bằng continue,0
+SV18,IT001-1A-04,Vòng lặp do-while,10
+SV18,IT001-1A-05,Thoát vòng lặp bằng break,10
+SV18,IT001-1A-06,Truyền đối số theo giá trị,10
+SV18,IT001-1A-06,"Truyền đối số theo tham chiếu, có thể chỉ đọc",10
+SV18,IT001-1A-07,Theo dõi lời gọi đệ quy bằng stack và cây đệ quy,10
+SV18,IT001-1A-07,Truyền đối số theo giá trị,10
+SV18,IT001-1A-08,Kích thước và phép toán trên con trỏ,10
+SV18,IT001-1A-08,Phân biệt gán địa chỉ và gán giá trị,10
+SV18,IT001-1A-09,"Chèn, xóa và sửa phần tử",7.5
+SV18,IT001-1A-10,"Biểu diễn, khai báo và khởi tạo chuỗi C-string",0
+SV18,IT001-1A-10,"Độ dài, sao chép và chuyển đổi chuỗi bằng hàm thư viện",10
+SV18,IT001-1A-11,"Tìm kiếm, kiểm tra và tính tổng trên ma trận",5
+SV18,IT001-1A-12,Con trỏ cấu trúc và cấp phát bộ nhớ động,5
+SV18,IT001-1A-12,Truyền đối số theo con trỏ,0
+SV18,IT001-1A-13,"Chèn, xóa và sửa phần tử",10
+SV18,IT001-1A-13,Truyền mảng cho hàm,10
+SV18,IT001-1A-13,"Tìm kiếm và tìm giá trị nhỏ nhất, lớn nhất",3.333
+SV18,IT001-1A-14,Hàm nhập xuất và phân rã xử lý mảng cấu trúc,10
+SV18,IT001-1A-14,Khai báo kiểu cấu trúc và định nghĩa bí danh typedef,10
+SV18,IT001-1A-14,Xử lý ký tự còn trong bộ đệm,5
+SV18,IT001-1A-15,Biểu diễn thuật toán bằng ngôn ngữ tự nhiên và mã giả,0
+SV18,IT001-1A-15,"Mô hình hóa bài toán bằng đầu vào, đầu ra và ràng buộc",10
+SV18,IT001-2B-01,Phép gán và các biểu thức cập nhật biến,10
+SV18,IT001-2B-01,Ép kiểu trước phép tính số học,5
+SV18,IT001-2B-02,Toán tử điều kiện ba ngôi,10
+SV18,IT001-2B-02,Đánh giá biểu thức quan hệ và luận lý,10
+SV18,IT001-2B-03,Chọn nhánh bằng switch-case,10
+SV18,IT001-2B-04,Bỏ qua phần còn lại bằng continue,10
+SV18,IT001-2B-04,Vòng lặp while kiểm tra điều kiện trước,10
+SV18,IT001-2B-05,Bỏ qua phần còn lại bằng continue,10
+SV18,IT001-2B-05,Thoát vòng lặp bằng break,10
+SV18,IT001-2B-06,Truyền đối số theo giá trị,10
+SV18,IT001-2B-06,"Truyền đối số theo tham chiếu, có thể chỉ đọc",10
+SV18,IT001-2B-07,Theo dõi lời gọi đệ quy bằng stack và cây đệ quy,10
+SV18,IT001-2B-07,"Truyền đối số theo tham chiếu, có thể chỉ đọc",10
+SV18,IT001-2B-08,Kích thước và phép toán trên con trỏ,10
+SV18,IT001-2B-08,Phân biệt gán địa chỉ và gán giá trị,10
+SV18,IT001-2B-09,"Chèn, xóa và sửa phần tử",10
+SV18,IT001-2B-10,"Biểu diễn, khai báo và khởi tạo chuỗi C-string",10
+SV18,IT001-2B-10,"Độ dài, sao chép và chuyển đổi chuỗi bằng hàm thư viện",10
+SV18,IT001-2B-11,"Tìm kiếm, kiểm tra và tính tổng trên ma trận",10
+SV18,IT001-2B-12,Mảng cấu trúc và cấu trúc phức hợp,10
+SV18,IT001-2B-12,Truyền đối số theo con trỏ,10
+SV18,IT001-2B-13,"Chèn, xóa và sửa phần tử",1.667
+SV18,IT001-2B-13,Truyền mảng cho hàm,10
+SV18,IT001-2B-13,"Tìm kiếm và tìm giá trị nhỏ nhất, lớn nhất",5
+SV18,IT001-2B-14,Hàm nhập xuất và phân rã xử lý mảng cấu trúc,8.75
+SV18,IT001-2B-14,Khai báo kiểu cấu trúc và định nghĩa bí danh typedef,10
+SV18,IT001-2B-14,Xử lý ký tự còn trong bộ đệm,10
+SV18,IT001-2B-15,Biểu diễn thuật toán bằng ngôn ngữ tự nhiên và mã giả,5
+SV18,IT001-2B-15,"Mô hình hóa bài toán bằng đầu vào, đầu ra và ràng buộc",10
+SV19,IT001-1A-01,Phép gán và các biểu thức cập nhật biến,10
+SV19,IT001-1A-01,Ép kiểu trước phép tính số học,10
+SV19,IT001-1A-02,Câu lệnh if và if-else,0
+SV19,IT001-1A-02,Đánh giá biểu thức quan hệ và luận lý,10
+SV19,IT001-1A-03,Chọn nhánh bằng switch-case,10
+SV19,IT001-1A-04,Bỏ qua phần còn lại bằng continue,10
+SV19,IT001-1A-04,Vòng lặp do-while,10
+SV19,IT001-1A-05,Thoát vòng lặp bằng break,10
+SV19,IT001-1A-06,Truyền đối số theo giá trị,10
+SV19,IT001-1A-06,"Truyền đối số theo tham chiếu, có thể chỉ đọc",10
+SV19,IT001-1A-07,Theo dõi lời gọi đệ quy bằng stack và cây đệ quy,10
+SV19,IT001-1A-07,Truyền đối số theo giá trị,10
+SV19,IT001-1A-08,Kích thước và phép toán trên con trỏ,10
+SV19,IT001-1A-08,Phân biệt gán địa chỉ và gán giá trị,10
+SV19,IT001-1A-09,"Chèn, xóa và sửa phần tử",10
+SV19,IT001-1A-10,"Biểu diễn, khai báo và khởi tạo chuỗi C-string",10
+SV19,IT001-1A-10,"Độ dài, sao chép và chuyển đổi chuỗi bằng hàm thư viện",10
+SV19,IT001-1A-11,"Tìm kiếm, kiểm tra và tính tổng trên ma trận",10
+SV19,IT001-1A-12,Con trỏ cấu trúc và cấp phát bộ nhớ động,10
+SV19,IT001-1A-12,Truyền đối số theo con trỏ,10
+SV19,IT001-1A-13,"Chèn, xóa và sửa phần tử",10
+SV19,IT001-1A-13,Truyền mảng cho hàm,0
+SV19,IT001-1A-13,"Tìm kiếm và tìm giá trị nhỏ nhất, lớn nhất",10
+SV19,IT001-1A-14,Hàm nhập xuất và phân rã xử lý mảng cấu trúc,0
+SV19,IT001-1A-14,Khai báo kiểu cấu trúc và định nghĩa bí danh typedef,7.5
+SV19,IT001-1A-14,Xử lý ký tự còn trong bộ đệm,0
+SV19,IT001-1A-15,Biểu diễn thuật toán bằng ngôn ngữ tự nhiên và mã giả,0
+SV19,IT001-1A-15,"Mô hình hóa bài toán bằng đầu vào, đầu ra và ràng buộc",3.75
+SV19,IT001-2B-01,Phép gán và các biểu thức cập nhật biến,10
+SV19,IT001-2B-01,Ép kiểu trước phép tính số học,10
+SV19,IT001-2B-02,Toán tử điều kiện ba ngôi,10
+SV19,IT001-2B-02,Đánh giá biểu thức quan hệ và luận lý,10
+SV19,IT001-2B-03,Chọn nhánh bằng switch-case,10
+SV19,IT001-2B-04,Bỏ qua phần còn lại bằng continue,10
+SV19,IT001-2B-04,Vòng lặp while kiểm tra điều kiện trước,10
+SV19,IT001-2B-05,Bỏ qua phần còn lại bằng continue,10
+SV19,IT001-2B-05,Thoát vòng lặp bằng break,10
+SV19,IT001-2B-06,Truyền đối số theo giá trị,10
+SV19,IT001-2B-06,"Truyền đối số theo tham chiếu, có thể chỉ đọc",10
+SV19,IT001-2B-07,Theo dõi lời gọi đệ quy bằng stack và cây đệ quy,10
+SV19,IT001-2B-07,"Truyền đối số theo tham chiếu, có thể chỉ đọc",10
+SV19,IT001-2B-08,Kích thước và phép toán trên con trỏ,10
+SV19,IT001-2B-08,Phân biệt gán địa chỉ và gán giá trị,10
+SV19,IT001-2B-09,"Chèn, xóa và sửa phần tử",10
+SV19,IT001-2B-10,"Biểu diễn, khai báo và khởi tạo chuỗi C-string",10
+SV19,IT001-2B-10,"Độ dài, sao chép và chuyển đổi chuỗi bằng hàm thư viện",5
+SV19,IT001-2B-11,"Tìm kiếm, kiểm tra và tính tổng trên ma trận",10
+SV19,IT001-2B-12,Mảng cấu trúc và cấu trúc phức hợp,10
+SV19,IT001-2B-12,Truyền đối số theo con trỏ,10
+SV19,IT001-2B-13,"Chèn, xóa và sửa phần tử",5
+SV19,IT001-2B-13,Truyền mảng cho hàm,10
+SV19,IT001-2B-13,"Tìm kiếm và tìm giá trị nhỏ nhất, lớn nhất",10
+SV19,IT001-2B-14,Hàm nhập xuất và phân rã xử lý mảng cấu trúc,8.75
+SV19,IT001-2B-14,Khai báo kiểu cấu trúc và định nghĩa bí danh typedef,10
+SV19,IT001-2B-14,Xử lý ký tự còn trong bộ đệm,10
+SV19,IT001-2B-15,Biểu diễn thuật toán bằng ngôn ngữ tự nhiên và mã giả,7.5
+SV19,IT001-2B-15,"Mô hình hóa bài toán bằng đầu vào, đầu ra và ràng buộc",10
+SV20,CS116-1A-01,Nối bảng và xử lý giá trị thiếu,0
+SV20,CS116-1A-02,"MAE, MSE, RMSE, RAE và RSE",10
+SV20,CS116-1A-03,Scaling và chuẩn hóa đặc trưng số,0
+SV20,CS116-1A-04,Linear Regression và hàm mất mát MSE,10
+SV20,CS116-1A-05,Gom nhóm và tổng hợp với pivot,10
+SV20,CS116-1A-06,Tổng hợp đặc trưng theo nhóm,10
+SV20,CS116-1A-07,"Chuyển vị, reshape và broadcasting",0
+SV20,CS116-1A-08,Phép toán và tính toán vector hóa,0
+SV20,CS116-1A-09,Phát hiện và xử lý dữ liệu bị thiếu,10
+SV20,CS116-1A-10,K-Fold Cross Validation,0
+SV20,CS116-1A-11,Biến đổi Log Transform,0
+SV20,CS116-1A-12,Phân tích hai biến và đa biến,0
+SV20,CS116-1A-13,"Lasso, Ridge và Elastic Net",0
+SV20,CS116-1A-14,Tạo đặc trưng đa thức cho hồi quy phi tuyến,0
+SV20,CS116-1A-15,"Precision, Recall và F1-score từ confusion matrix",0
+SV20,CS116-1A-16,"Precision, Recall và F1-score từ confusion matrix",0
+SV20,CS116-1A-17,Phát hiện và xử lý giá trị ngoại lệ,10
+SV20,CS116-1A-18,Trung bình theo lớp và độ đo theo mục tiêu thực tế,0
+SV20,CS116-1A-19,"MAE, MSE, RMSE, RAE và RSE",10
+SV20,CS116-1A-20,Grid Search trên không gian tham số,0
+SV20,CS116-1A-21,Train-test split,5
+SV20,CS116-1A-22,Trung bình theo lớp và độ đo theo mục tiêu thực tế,5
+SV20,CS116-1A-23,Tổng hợp đặc trưng theo nhóm,0
+SV20,CS116-1A-24,"Overfitting, underfitting và cách điều chỉnh mô hình",5
+SV20,CS116-1A-25,K-Means: gán điểm theo tâm cụm,0
+SV20,CS116-2A-01,Quản lý index và tên cột trong DataFrame,10
+SV20,CS116-2A-02,Biến đổi Log Transform,10
+SV20,CS116-2A-02,"MAE, MSE, RMSE, RAE và RSE",10
+SV20,CS116-2A-03,Scaling và chuẩn hóa đặc trưng số,10
+SV20,CS116-2A-04,"Bias, variance và khả năng tổng quát hóa",10
+SV20,CS116-2A-05,Gom nhóm và tổng hợp với pivot,0
+SV20,CS116-2A-06,Gom nhóm và tổng hợp với pivot,10
+SV20,CS116-2A-07,Làm sạch bảng dữ liệu,10
+SV20,CS116-2A-08,"Precision, Recall và F1-score từ confusion matrix",0
+SV20,CS116-2A-09,"MAE, MSE, RMSE, RAE và RSE",10
+SV20,CS116-2A-10,Grid Search trên không gian tham số,10
+SV20,CS116-2A-10,K-Fold Cross Validation,10
+SV20,CS116-2A-11,Train-test split,10
+SV20,CS116-2A-12,Trung bình theo lớp và độ đo theo mục tiêu thực tế,10
+SV20,CS116-2A-13,"Chuyển vị, reshape và broadcasting",10
+SV20,CS116-2A-14,Phép toán và tính toán vector hóa,10
+SV20,CS116-2A-15,Phát hiện và xử lý dữ liệu bị thiếu,10
+SV20,CS116-2A-16,Scaling và chuẩn hóa đặc trưng số,10
+SV20,CS116-2A-17,Phát hiện và xử lý giá trị ngoại lệ,10
+SV20,CS116-2A-18,Tạo đặc trưng đa thức cho hồi quy phi tuyến,10
+SV20,CS116-2A-19,"Lasso, Ridge và Elastic Net",10
+SV20,CS116-2A-20,Tạo đặc trưng đa thức cho hồi quy phi tuyến,0
+SV20,CS116-2A-21,"Logistic Regression, sigmoid và Binary Cross Entropy",10
+SV20,CS116-2A-22,Trung bình theo lớp và độ đo theo mục tiêu thực tế,0
+SV20,CS116-2A-23,"Mảng NumPy, kiểu dữ liệu và shape",10
+SV20,CS116-2A-24,Nối bảng và xử lý giá trị thiếu,0
+SV20,CS116-2A-25,Nối bảng và xử lý giá trị thiếu,0
+SV20,CS116-2A-25,Train-test split,0
+SV20,CS116-2A-25,Tổng hợp đặc trưng theo nhóm,0
+SV20,CS116-2A-26,"Huấn luyện, đánh giá và kiểm định mô hình",2.5
+SV20,CS116-2A-26,"Overfitting, underfitting và cách điều chỉnh mô hình",10
+SV20,CS116-2A-27,"Chuyển vị, reshape và broadcasting",10
+SV20,CS116-2A-27,"MAE, MSE, RMSE, RAE và RSE",0
+SV20,CS116-2A-27,Phép toán và tính toán vector hóa,8.75
+SV21,CS116-1A-01,Nối bảng và xử lý giá trị thiếu,0
+SV21,CS116-1A-02,"MAE, MSE, RMSE, RAE và RSE",10
+SV21,CS116-1A-03,Scaling và chuẩn hóa đặc trưng số,0
+SV21,CS116-1A-04,Linear Regression và hàm mất mát MSE,10
+SV21,CS116-1A-05,Gom nhóm và tổng hợp với pivot,10
+SV21,CS116-1A-06,Tổng hợp đặc trưng theo nhóm,10
+SV21,CS116-1A-07,"Chuyển vị, reshape và broadcasting",10
+SV21,CS116-1A-08,Phép toán và tính toán vector hóa,0
+SV21,CS116-1A-09,Phát hiện và xử lý dữ liệu bị thiếu,10
+SV21,CS116-1A-10,K-Fold Cross Validation,10
+SV21,CS116-1A-11,Biến đổi Log Transform,0
+SV21,CS116-1A-12,Phân tích hai biến và đa biến,10
+SV21,CS116-1A-13,"Lasso, Ridge và Elastic Net",10
+SV21,CS116-1A-14,Tạo đặc trưng đa thức cho hồi quy phi tuyến,10
+SV21,CS116-1A-15,"Precision, Recall và F1-score từ confusion matrix",0
+SV21,CS116-1A-16,"Precision, Recall và F1-score từ confusion matrix",10
+SV21,CS116-1A-17,Phát hiện và xử lý giá trị ngoại lệ,10
+SV21,CS116-1A-18,Trung bình theo lớp và độ đo theo mục tiêu thực tế,10
+SV21,CS116-1A-19,"MAE, MSE, RMSE, RAE và RSE",10
+SV21,CS116-1A-20,Grid Search trên không gian tham số,0
+SV21,CS116-1A-21,Train-test split,5
+SV21,CS116-1A-22,Trung bình theo lớp và độ đo theo mục tiêu thực tế,10
+SV21,CS116-1A-23,Tổng hợp đặc trưng theo nhóm,0
+SV21,CS116-1A-24,"Overfitting, underfitting và cách điều chỉnh mô hình",6.25
+SV21,CS116-1A-25,K-Means: gán điểm theo tâm cụm,10
+SV21,CS116-2A-01,Quản lý index và tên cột trong DataFrame,0
+SV21,CS116-2A-02,Biến đổi Log Transform,10
+SV21,CS116-2A-02,"MAE, MSE, RMSE, RAE và RSE",10
+SV21,CS116-2A-03,Scaling và chuẩn hóa đặc trưng số,10
+SV21,CS116-2A-04,"Bias, variance và khả năng tổng quát hóa",0
+SV21,CS116-2A-05,Gom nhóm và tổng hợp với pivot,0
+SV21,CS116-2A-06,Gom nhóm và tổng hợp với pivot,0
+SV21,CS116-2A-07,Làm sạch bảng dữ liệu,10
+SV21,CS116-2A-08,"Precision, Recall và F1-score từ confusion matrix",10
+SV21,CS116-2A-09,"MAE, MSE, RMSE, RAE và RSE",10
+SV21,CS116-2A-10,Grid Search trên không gian tham số,10
+SV21,CS116-2A-10,K-Fold Cross Validation,10
+SV21,CS116-2A-11,Train-test split,10
+SV21,CS116-2A-12,Trung bình theo lớp và độ đo theo mục tiêu thực tế,10
+SV21,CS116-2A-13,"Chuyển vị, reshape và broadcasting",0
+SV21,CS116-2A-14,Phép toán và tính toán vector hóa,10
+SV21,CS116-2A-15,Phát hiện và xử lý dữ liệu bị thiếu,10
+SV21,CS116-2A-16,Scaling và chuẩn hóa đặc trưng số,10
+SV21,CS116-2A-17,Phát hiện và xử lý giá trị ngoại lệ,10
+SV21,CS116-2A-18,Tạo đặc trưng đa thức cho hồi quy phi tuyến,10
+SV21,CS116-2A-19,"Lasso, Ridge và Elastic Net",0
+SV21,CS116-2A-20,Tạo đặc trưng đa thức cho hồi quy phi tuyến,0
+SV21,CS116-2A-21,"Logistic Regression, sigmoid và Binary Cross Entropy",10
+SV21,CS116-2A-22,Trung bình theo lớp và độ đo theo mục tiêu thực tế,0
+SV21,CS116-2A-23,"Mảng NumPy, kiểu dữ liệu và shape",10
+SV21,CS116-2A-24,Nối bảng và xử lý giá trị thiếu,0
+SV21,CS116-2A-25,Nối bảng và xử lý giá trị thiếu,5
+SV21,CS116-2A-25,Train-test split,10
+SV21,CS116-2A-25,Tổng hợp đặc trưng theo nhóm,7.5
+SV21,CS116-2A-26,"Huấn luyện, đánh giá và kiểm định mô hình",10
+SV21,CS116-2A-26,"Overfitting, underfitting và cách điều chỉnh mô hình",6.667
+SV21,CS116-2A-27,"Chuyển vị, reshape và broadcasting",7.5
+SV21,CS116-2A-27,"MAE, MSE, RMSE, RAE và RSE",0
+SV21,CS116-2A-27,Phép toán và tính toán vector hóa,8.75
+SV22,IT001-1A-01,Phép gán và các biểu thức cập nhật biến,10
+SV22,IT001-1A-01,Ép kiểu trước phép tính số học,10
+SV22,IT001-1A-02,Câu lệnh if và if-else,5
+SV22,IT001-1A-02,Đánh giá biểu thức quan hệ và luận lý,10
+SV22,IT001-1A-03,Chọn nhánh bằng switch-case,10
+SV22,IT001-1A-04,Bỏ qua phần còn lại bằng continue,10
+SV22,IT001-1A-04,Vòng lặp do-while,10
+SV22,IT001-1A-05,Thoát vòng lặp bằng break,0
+SV22,IT001-1A-06,Truyền đối số theo giá trị,10
+SV22,IT001-1A-06,"Truyền đối số theo tham chiếu, có thể chỉ đọc",5
+SV22,IT001-1A-07,Theo dõi lời gọi đệ quy bằng stack và cây đệ quy,10
+SV22,IT001-1A-07,Truyền đối số theo giá trị,10
+SV22,IT001-1A-08,Kích thước và phép toán trên con trỏ,10
+SV22,IT001-1A-08,Phân biệt gán địa chỉ và gán giá trị,10
+SV22,IT001-1A-09,"Chèn, xóa và sửa phần tử",10
+SV22,IT001-1A-10,"Biểu diễn, khai báo và khởi tạo chuỗi C-string",10
+SV22,IT001-1A-10,"Độ dài, sao chép và chuyển đổi chuỗi bằng hàm thư viện",10
+SV22,IT001-1A-11,"Tìm kiếm, kiểm tra và tính tổng trên ma trận",10
+SV22,IT001-1A-12,Con trỏ cấu trúc và cấp phát bộ nhớ động,10
+SV22,IT001-1A-12,Truyền đối số theo con trỏ,10
+SV22,IT001-1A-13,"Chèn, xóa và sửa phần tử",5
+SV22,IT001-1A-13,Truyền mảng cho hàm,5
+SV22,IT001-1A-13,"Tìm kiếm và tìm giá trị nhỏ nhất, lớn nhất",4.167
+SV22,IT001-1A-14,Hàm nhập xuất và phân rã xử lý mảng cấu trúc,7.5
+SV22,IT001-1A-14,Khai báo kiểu cấu trúc và định nghĩa bí danh typedef,5
+SV22,IT001-1A-14,Xử lý ký tự còn trong bộ đệm,5
+SV22,IT001-1A-15,Biểu diễn thuật toán bằng ngôn ngữ tự nhiên và mã giả,5
+SV22,IT001-1A-15,"Mô hình hóa bài toán bằng đầu vào, đầu ra và ràng buộc",7.5
+SV22,IT001-2A-01,Phép gán và các biểu thức cập nhật biến,10
+SV22,IT001-2A-01,Ép kiểu trước phép tính số học,10
+SV22,IT001-2A-02,Câu lệnh if và if-else,10
+SV22,IT001-2A-02,Đánh giá biểu thức quan hệ và luận lý,10
+SV22,IT001-2A-03,Chọn nhánh bằng switch-case,10
+SV22,IT001-2A-04,Bỏ qua phần còn lại bằng continue,10
+SV22,IT001-2A-04,Thoát vòng lặp bằng break,0
+SV22,IT001-2A-05,Bỏ qua phần còn lại bằng continue,10
+SV22,IT001-2A-05,Thoát vòng lặp bằng break,10
+SV22,IT001-2A-06,Truyền đối số theo giá trị,10
+SV22,IT001-2A-06,"Truyền đối số theo tham chiếu, có thể chỉ đọc",10
+SV22,IT001-2A-07,Theo dõi lời gọi đệ quy bằng stack và cây đệ quy,10
+SV22,IT001-2A-07,"Truyền đối số theo tham chiếu, có thể chỉ đọc",10
+SV22,IT001-2A-08,Kích thước và phép toán trên con trỏ,10
+SV22,IT001-2A-08,Phân biệt gán địa chỉ và gán giá trị,10
+SV22,IT001-2A-09,"Chèn, xóa và sửa phần tử",10
+SV22,IT001-2A-10,"Biểu diễn, khai báo và khởi tạo chuỗi C-string",0
+SV22,IT001-2A-10,"Độ dài, sao chép và chuyển đổi chuỗi bằng hàm thư viện",10
+SV22,IT001-2A-11,Đặc trưng và thao tác trên đường chéo ma trận vuông,10
+SV22,IT001-2A-12,Truyền cấu trúc cho hàm và hàm trả về cấu trúc,10
+SV22,IT001-2A-12,Truyền đối số theo con trỏ,10
+SV22,IT001-2A-13,"Chèn, xóa và sửa phần tử",10
+SV22,IT001-2A-13,Truyền mảng cho hàm,0
+SV22,IT001-2A-13,"Tìm kiếm và tìm giá trị nhỏ nhất, lớn nhất",10
+SV22,IT001-2A-14,Hàm nhập xuất và phân rã xử lý mảng cấu trúc,10
+SV22,IT001-2A-14,Khai báo kiểu cấu trúc và định nghĩa bí danh typedef,10
+SV22,IT001-2A-14,Xử lý ký tự còn trong bộ đệm,10
+SV22,IT001-2A-15,Biểu diễn thuật toán bằng ngôn ngữ tự nhiên và mã giả,10
+SV22,IT001-2A-15,"Mô hình hóa bài toán bằng đầu vào, đầu ra và ràng buộc",7.5
+SV23,IT001-1A-01,Phép gán và các biểu thức cập nhật biến,10
+SV23,IT001-1A-01,Ép kiểu trước phép tính số học,10
+SV23,IT001-1A-02,Câu lệnh if và if-else,0
+SV23,IT001-1A-02,Đánh giá biểu thức quan hệ và luận lý,10
+SV23,IT001-1A-03,Chọn nhánh bằng switch-case,10
+SV23,IT001-1A-04,Bỏ qua phần còn lại bằng continue,10
+SV23,IT001-1A-04,Vòng lặp do-while,10
+SV23,IT001-1A-05,Thoát vòng lặp bằng break,10
+SV23,IT001-1A-06,Truyền đối số theo giá trị,10
+SV23,IT001-1A-06,"Truyền đối số theo tham chiếu, có thể chỉ đọc",10
+SV23,IT001-1A-07,Theo dõi lời gọi đệ quy bằng stack và cây đệ quy,10
+SV23,IT001-1A-07,Truyền đối số theo giá trị,10
+SV23,IT001-1A-08,Kích thước và phép toán trên con trỏ,10
+SV23,IT001-1A-08,Phân biệt gán địa chỉ và gán giá trị,10
+SV23,IT001-1A-09,"Chèn, xóa và sửa phần tử",10
+SV23,IT001-1A-10,"Biểu diễn, khai báo và khởi tạo chuỗi C-string",0
+SV23,IT001-1A-10,"Độ dài, sao chép và chuyển đổi chuỗi bằng hàm thư viện",5
+SV23,IT001-1A-11,"Tìm kiếm, kiểm tra và tính tổng trên ma trận",10
+SV23,IT001-1A-12,Con trỏ cấu trúc và cấp phát bộ nhớ động,10
+SV23,IT001-1A-12,Truyền đối số theo con trỏ,10
+SV23,IT001-1A-13,"Chèn, xóa và sửa phần tử",6.667
+SV23,IT001-1A-13,Truyền mảng cho hàm,7.5
+SV23,IT001-1A-13,"Tìm kiếm và tìm giá trị nhỏ nhất, lớn nhất",3.333
+SV23,IT001-1A-14,Hàm nhập xuất và phân rã xử lý mảng cấu trúc,10
+SV23,IT001-1A-14,Khai báo kiểu cấu trúc và định nghĩa bí danh typedef,2.5
+SV23,IT001-1A-14,Xử lý ký tự còn trong bộ đệm,5
+SV23,IT001-1A-15,Biểu diễn thuật toán bằng ngôn ngữ tự nhiên và mã giả,1.25
+SV23,IT001-1A-15,"Mô hình hóa bài toán bằng đầu vào, đầu ra và ràng buộc",8.75
+SV23,IT001-2B-01,Phép gán và các biểu thức cập nhật biến,10
+SV23,IT001-2B-01,Ép kiểu trước phép tính số học,10
+SV23,IT001-2B-02,Toán tử điều kiện ba ngôi,10
+SV23,IT001-2B-02,Đánh giá biểu thức quan hệ và luận lý,10
+SV23,IT001-2B-03,Chọn nhánh bằng switch-case,10
+SV23,IT001-2B-04,Bỏ qua phần còn lại bằng continue,10
+SV23,IT001-2B-04,Vòng lặp while kiểm tra điều kiện trước,10
+SV23,IT001-2B-05,Bỏ qua phần còn lại bằng continue,10
+SV23,IT001-2B-05,Thoát vòng lặp bằng break,10
+SV23,IT001-2B-06,Truyền đối số theo giá trị,10
+SV23,IT001-2B-06,"Truyền đối số theo tham chiếu, có thể chỉ đọc",10
+SV23,IT001-2B-07,Theo dõi lời gọi đệ quy bằng stack và cây đệ quy,10
+SV23,IT001-2B-07,"Truyền đối số theo tham chiếu, có thể chỉ đọc",10
+SV23,IT001-2B-08,Kích thước và phép toán trên con trỏ,10
+SV23,IT001-2B-08,Phân biệt gán địa chỉ và gán giá trị,10
+SV23,IT001-2B-09,"Chèn, xóa và sửa phần tử",10
+SV23,IT001-2B-10,"Biểu diễn, khai báo và khởi tạo chuỗi C-string",10
+SV23,IT001-2B-10,"Độ dài, sao chép và chuyển đổi chuỗi bằng hàm thư viện",10
+SV23,IT001-2B-11,"Tìm kiếm, kiểm tra và tính tổng trên ma trận",0
+SV23,IT001-2B-12,Mảng cấu trúc và cấu trúc phức hợp,10
+SV23,IT001-2B-12,Truyền đối số theo con trỏ,10
+SV23,IT001-2B-13,"Chèn, xóa và sửa phần tử",5
+SV23,IT001-2B-13,Truyền mảng cho hàm,7.5
+SV23,IT001-2B-13,"Tìm kiếm và tìm giá trị nhỏ nhất, lớn nhất",9.167
+SV23,IT001-2B-14,Hàm nhập xuất và phân rã xử lý mảng cấu trúc,10
+SV23,IT001-2B-14,Khai báo kiểu cấu trúc và định nghĩa bí danh typedef,10
+SV23,IT001-2B-14,Xử lý ký tự còn trong bộ đệm,7.5
+SV23,IT001-2B-15,Biểu diễn thuật toán bằng ngôn ngữ tự nhiên và mã giả,7.5
+SV23,IT001-2B-15,"Mô hình hóa bài toán bằng đầu vào, đầu ra và ràng buộc",10
+SV24,CS116-1A-01,Nối bảng và xử lý giá trị thiếu,0
+SV24,CS116-1A-02,"MAE, MSE, RMSE, RAE và RSE",0
+SV24,CS116-1A-03,Scaling và chuẩn hóa đặc trưng số,10
+SV24,CS116-1A-04,Linear Regression và hàm mất mát MSE,10
+SV24,CS116-1A-05,Gom nhóm và tổng hợp với pivot,0
+SV24,CS116-1A-06,Tổng hợp đặc trưng theo nhóm,10
+SV24,CS116-1A-07,"Chuyển vị, reshape và broadcasting",10
+SV24,CS116-1A-08,Phép toán và tính toán vector hóa,0
+SV24,CS116-1A-09,Phát hiện và xử lý dữ liệu bị thiếu,10
+SV24,CS116-1A-10,K-Fold Cross Validation,0
+SV24,CS116-1A-11,Biến đổi Log Transform,0
+SV24,CS116-1A-12,Phân tích hai biến và đa biến,0
+SV24,CS116-1A-13,"Lasso, Ridge và Elastic Net",0
+SV24,CS116-1A-14,Tạo đặc trưng đa thức cho hồi quy phi tuyến,0
+SV24,CS116-1A-15,"Precision, Recall và F1-score từ confusion matrix",0
+SV24,CS116-1A-16,"Precision, Recall và F1-score từ confusion matrix",0
+SV24,CS116-1A-17,Phát hiện và xử lý giá trị ngoại lệ,10
+SV24,CS116-1A-18,Trung bình theo lớp và độ đo theo mục tiêu thực tế,5
+SV24,CS116-1A-19,"MAE, MSE, RMSE, RAE và RSE",10
+SV24,CS116-1A-20,Grid Search trên không gian tham số,5
+SV24,CS116-1A-21,Train-test split,0
+SV24,CS116-1A-22,Trung bình theo lớp và độ đo theo mục tiêu thực tế,5
+SV24,CS116-1A-23,Tổng hợp đặc trưng theo nhóm,0
+SV24,CS116-1A-24,"Overfitting, underfitting và cách điều chỉnh mô hình",2.5
+SV24,CS116-1A-25,K-Means: gán điểm theo tâm cụm,0
+SV24,CS116-2A-01,Quản lý index và tên cột trong DataFrame,0
+SV24,CS116-2A-02,Biến đổi Log Transform,0
+SV24,CS116-2A-02,"MAE, MSE, RMSE, RAE và RSE",0
+SV24,CS116-2A-03,Scaling và chuẩn hóa đặc trưng số,10
+SV24,CS116-2A-04,"Bias, variance và khả năng tổng quát hóa",0
+SV24,CS116-2A-05,Gom nhóm và tổng hợp với pivot,10
+SV24,CS116-2A-06,Gom nhóm và tổng hợp với pivot,0
+SV24,CS116-2A-07,Làm sạch bảng dữ liệu,10
+SV24,CS116-2A-08,"Precision, Recall và F1-score từ confusion matrix",10
+SV24,CS116-2A-09,"MAE, MSE, RMSE, RAE và RSE",0
+SV24,CS116-2A-10,Grid Search trên không gian tham số,0
+SV24,CS116-2A-10,K-Fold Cross Validation,0
+SV24,CS116-2A-11,Train-test split,10
+SV24,CS116-2A-12,Trung bình theo lớp và độ đo theo mục tiêu thực tế,10
+SV24,CS116-2A-13,"Chuyển vị, reshape và broadcasting",0
+SV24,CS116-2A-14,Phép toán và tính toán vector hóa,10
+SV24,CS116-2A-15,Phát hiện và xử lý dữ liệu bị thiếu,10
+SV24,CS116-2A-16,Scaling và chuẩn hóa đặc trưng số,10
+SV24,CS116-2A-17,Phát hiện và xử lý giá trị ngoại lệ,0
+SV24,CS116-2A-18,Tạo đặc trưng đa thức cho hồi quy phi tuyến,10
+SV24,CS116-2A-19,"Lasso, Ridge và Elastic Net",0
+SV24,CS116-2A-20,Tạo đặc trưng đa thức cho hồi quy phi tuyến,0
+SV24,CS116-2A-21,"Logistic Regression, sigmoid và Binary Cross Entropy",0
+SV24,CS116-2A-22,Trung bình theo lớp và độ đo theo mục tiêu thực tế,0
+SV24,CS116-2A-23,"Mảng NumPy, kiểu dữ liệu và shape",0
+SV24,CS116-2A-24,Nối bảng và xử lý giá trị thiếu,0
+SV24,CS116-2A-25,Nối bảng và xử lý giá trị thiếu,7.5
+SV24,CS116-2A-25,Train-test split,10
+SV24,CS116-2A-25,Tổng hợp đặc trưng theo nhóm,10
+SV24,CS116-2A-26,"Huấn luyện, đánh giá và kiểm định mô hình",10
+SV24,CS116-2A-26,"Overfitting, underfitting và cách điều chỉnh mô hình",10
+SV24,CS116-2A-27,"Chuyển vị, reshape và broadcasting",10
+SV24,CS116-2A-27,"MAE, MSE, RMSE, RAE và RSE",10
+SV24,CS116-2A-27,Phép toán và tính toán vector hóa,10
+SV25,IT001-1B-01,Phép gán và các biểu thức cập nhật biến,10
+SV25,IT001-1B-01,Ép kiểu trước phép tính số học,10
+SV25,IT001-1B-02,Câu lệnh if và if-else,10
+SV25,IT001-1B-02,Đánh giá biểu thức quan hệ và luận lý,10
+SV25,IT001-1B-03,Chọn nhánh bằng switch-case,10
+SV25,IT001-1B-04,Bỏ qua phần còn lại bằng continue,10
+SV25,IT001-1B-04,Cách hoạt động và ứng dụng của for,10
+SV25,IT001-1B-05,Thoát vòng lặp bằng break,10
+SV25,IT001-1B-06,Truyền đối số theo giá trị,10
+SV25,IT001-1B-06,"Truyền đối số theo tham chiếu, có thể chỉ đọc",10
+SV25,IT001-1B-07,Theo dõi lời gọi đệ quy bằng stack và cây đệ quy,10
+SV25,IT001-1B-07,Truyền đối số theo giá trị,10
+SV25,IT001-1B-08,Kích thước và phép toán trên con trỏ,10
+SV25,IT001-1B-08,Phân biệt gán địa chỉ và gán giá trị,10
+SV25,IT001-1B-09,"Chèn, xóa và sửa phần tử",10
+SV25,IT001-1B-10,"Biểu diễn, khai báo và khởi tạo chuỗi C-string",10
+SV25,IT001-1B-10,"Độ dài, sao chép và chuyển đổi chuỗi bằng hàm thư viện",10
+SV25,IT001-1B-11,"Tìm kiếm, kiểm tra và tính tổng trên ma trận",10
+SV25,IT001-1B-12,Con trỏ cấu trúc và cấp phát bộ nhớ động,10
+SV25,IT001-1B-12,"Truyền đối số theo tham chiếu, có thể chỉ đọc",10
+SV25,IT001-1B-13,"Chèn, xóa và sửa phần tử",5.833
+SV25,IT001-1B-13,Truyền mảng cho hàm,6.25
+SV25,IT001-1B-13,"Tìm kiếm và tìm giá trị nhỏ nhất, lớn nhất",7.5
+SV25,IT001-1B-14,Hàm nhập xuất và phân rã xử lý mảng cấu trúc,7.5
+SV25,IT001-1B-14,Khai báo kiểu cấu trúc và định nghĩa bí danh typedef,5
+SV25,IT001-1B-14,Xử lý ký tự còn trong bộ đệm,10
+SV25,IT001-1B-15,Biểu diễn thuật toán bằng ngôn ngữ tự nhiên và mã giả,7.5
+SV25,IT001-1B-15,"Mô hình hóa bài toán bằng đầu vào, đầu ra và ràng buộc",10
+SV25,IT001-2A-01,Phép gán và các biểu thức cập nhật biến,10
+SV25,IT001-2A-01,Ép kiểu trước phép tính số học,5
+SV25,IT001-2A-02,Câu lệnh if và if-else,0
+SV25,IT001-2A-02,Đánh giá biểu thức quan hệ và luận lý,5
+SV25,IT001-2A-03,Chọn nhánh bằng switch-case,10
+SV25,IT001-2A-04,Bỏ qua phần còn lại bằng continue,10
+SV25,IT001-2A-04,Thoát vòng lặp bằng break,0
+SV25,IT001-2A-05,Bỏ qua phần còn lại bằng continue,10
+SV25,IT001-2A-05,Thoát vòng lặp bằng break,10
+SV25,IT001-2A-06,Truyền đối số theo giá trị,10
+SV25,IT001-2A-06,"Truyền đối số theo tham chiếu, có thể chỉ đọc",0
+SV25,IT001-2A-07,Theo dõi lời gọi đệ quy bằng stack và cây đệ quy,10
+SV25,IT001-2A-07,"Truyền đối số theo tham chiếu, có thể chỉ đọc",10
+SV25,IT001-2A-08,Kích thước và phép toán trên con trỏ,10
+SV25,IT001-2A-08,Phân biệt gán địa chỉ và gán giá trị,10
+SV25,IT001-2A-09,"Chèn, xóa và sửa phần tử",10
+SV25,IT001-2A-10,"Biểu diễn, khai báo và khởi tạo chuỗi C-string",10
+SV25,IT001-2A-10,"Độ dài, sao chép và chuyển đổi chuỗi bằng hàm thư viện",10
+SV25,IT001-2A-11,Đặc trưng và thao tác trên đường chéo ma trận vuông,5
+SV25,IT001-2A-12,Truyền cấu trúc cho hàm và hàm trả về cấu trúc,10
+SV25,IT001-2A-12,Truyền đối số theo con trỏ,10
+SV25,IT001-2A-13,"Chèn, xóa và sửa phần tử",0
+SV25,IT001-2A-13,Truyền mảng cho hàm,0
+SV25,IT001-2A-13,"Tìm kiếm và tìm giá trị nhỏ nhất, lớn nhất",10
+SV25,IT001-2A-14,Hàm nhập xuất và phân rã xử lý mảng cấu trúc,3.75
+SV25,IT001-2A-14,Khai báo kiểu cấu trúc và định nghĩa bí danh typedef,10
+SV25,IT001-2A-14,Xử lý ký tự còn trong bộ đệm,0
+SV25,IT001-2A-15,Biểu diễn thuật toán bằng ngôn ngữ tự nhiên và mã giả,3.75
+SV25,IT001-2A-15,"Mô hình hóa bài toán bằng đầu vào, đầu ra và ràng buộc",10
+SV26,IT001-1B-01,Phép gán và các biểu thức cập nhật biến,10
+SV26,IT001-1B-01,Ép kiểu trước phép tính số học,10
+SV26,IT001-1B-02,Câu lệnh if và if-else,10
+SV26,IT001-1B-02,Đánh giá biểu thức quan hệ và luận lý,10
+SV26,IT001-1B-03,Chọn nhánh bằng switch-case,10
+SV26,IT001-1B-04,Bỏ qua phần còn lại bằng continue,10
+SV26,IT001-1B-04,Cách hoạt động và ứng dụng của for,10
+SV26,IT001-1B-05,Thoát vòng lặp bằng break,0
+SV26,IT001-1B-06,Truyền đối số theo giá trị,10
+SV26,IT001-1B-06,"Truyền đối số theo tham chiếu, có thể chỉ đọc",10
+SV26,IT001-1B-07,Theo dõi lời gọi đệ quy bằng stack và cây đệ quy,0
+SV26,IT001-1B-07,Truyền đối số theo giá trị,10
+SV26,IT001-1B-08,Kích thước và phép toán trên con trỏ,10
+SV26,IT001-1B-08,Phân biệt gán địa chỉ và gán giá trị,6.667
+SV26,IT001-1B-09,"Chèn, xóa và sửa phần tử",7.5
+SV26,IT001-1B-10,"Biểu diễn, khai báo và khởi tạo chuỗi C-string",0
+SV26,IT001-1B-10,"Độ dài, sao chép và chuyển đổi chuỗi bằng hàm thư viện",5
+SV26,IT001-1B-11,"Tìm kiếm, kiểm tra và tính tổng trên ma trận",5
+SV26,IT001-1B-12,Con trỏ cấu trúc và cấp phát bộ nhớ động,10
+SV26,IT001-1B-12,"Truyền đối số theo tham chiếu, có thể chỉ đọc",10
+SV26,IT001-1B-13,"Chèn, xóa và sửa phần tử",10
+SV26,IT001-1B-13,Truyền mảng cho hàm,10
+SV26,IT001-1B-13,"Tìm kiếm và tìm giá trị nhỏ nhất, lớn nhất",10
+SV26,IT001-1B-14,Hàm nhập xuất và phân rã xử lý mảng cấu trúc,7.5
+SV26,IT001-1B-14,Khai báo kiểu cấu trúc và định nghĩa bí danh typedef,5
+SV26,IT001-1B-14,Xử lý ký tự còn trong bộ đệm,5
+SV26,IT001-1B-15,Biểu diễn thuật toán bằng ngôn ngữ tự nhiên và mã giả,0
+SV26,IT001-1B-15,"Mô hình hóa bài toán bằng đầu vào, đầu ra và ràng buộc",2.5
+SV26,IT001-2B-01,Phép gán và các biểu thức cập nhật biến,10
+SV26,IT001-2B-01,Ép kiểu trước phép tính số học,10
+SV26,IT001-2B-02,Toán tử điều kiện ba ngôi,10
+SV26,IT001-2B-02,Đánh giá biểu thức quan hệ và luận lý,10
+SV26,IT001-2B-03,Chọn nhánh bằng switch-case,10
+SV26,IT001-2B-04,Bỏ qua phần còn lại bằng continue,10
+SV26,IT001-2B-04,Vòng lặp while kiểm tra điều kiện trước,10
+SV26,IT001-2B-05,Bỏ qua phần còn lại bằng continue,10
+SV26,IT001-2B-05,Thoát vòng lặp bằng break,10
+SV26,IT001-2B-06,Truyền đối số theo giá trị,10
+SV26,IT001-2B-06,"Truyền đối số theo tham chiếu, có thể chỉ đọc",10
+SV26,IT001-2B-07,Theo dõi lời gọi đệ quy bằng stack và cây đệ quy,10
+SV26,IT001-2B-07,"Truyền đối số theo tham chiếu, có thể chỉ đọc",10
+SV26,IT001-2B-08,Kích thước và phép toán trên con trỏ,10
+SV26,IT001-2B-08,Phân biệt gán địa chỉ và gán giá trị,10
+SV26,IT001-2B-09,"Chèn, xóa và sửa phần tử",10
+SV26,IT001-2B-10,"Biểu diễn, khai báo và khởi tạo chuỗi C-string",10
+SV26,IT001-2B-10,"Độ dài, sao chép và chuyển đổi chuỗi bằng hàm thư viện",10
+SV26,IT001-2B-11,"Tìm kiếm, kiểm tra và tính tổng trên ma trận",10
+SV26,IT001-2B-12,Mảng cấu trúc và cấu trúc phức hợp,10
+SV26,IT001-2B-12,Truyền đối số theo con trỏ,10
+SV26,IT001-2B-13,"Chèn, xóa và sửa phần tử",10
+SV26,IT001-2B-13,Truyền mảng cho hàm,7.5
+SV26,IT001-2B-13,"Tìm kiếm và tìm giá trị nhỏ nhất, lớn nhất",8.333
+SV26,IT001-2B-14,Hàm nhập xuất và phân rã xử lý mảng cấu trúc,6.25
+SV26,IT001-2B-14,Khai báo kiểu cấu trúc và định nghĩa bí danh typedef,10
+SV26,IT001-2B-14,Xử lý ký tự còn trong bộ đệm,7.5
+SV26,IT001-2B-15,Biểu diễn thuật toán bằng ngôn ngữ tự nhiên và mã giả,0
+SV26,IT001-2B-15,"Mô hình hóa bài toán bằng đầu vào, đầu ra và ràng buộc",0
+SV27,IT001-1B-01,Phép gán và các biểu thức cập nhật biến,10
+SV27,IT001-1B-01,Ép kiểu trước phép tính số học,10
+SV27,IT001-1B-02,Câu lệnh if và if-else,0
+SV27,IT001-1B-02,Đánh giá biểu thức quan hệ và luận lý,5
+SV27,IT001-1B-03,Chọn nhánh bằng switch-case,0
+SV27,IT001-1B-04,Bỏ qua phần còn lại bằng continue,10
+SV27,IT001-1B-04,Cách hoạt động và ứng dụng của for,0
+SV27,IT001-1B-05,Thoát vòng lặp bằng break,0
+SV27,IT001-1B-06,Truyền đối số theo giá trị,10
+SV27,IT001-1B-06,"Truyền đối số theo tham chiếu, có thể chỉ đọc",10
+SV27,IT001-1B-07,Theo dõi lời gọi đệ quy bằng stack và cây đệ quy,0
+SV27,IT001-1B-07,Truyền đối số theo giá trị,10
+SV27,IT001-1B-08,Kích thước và phép toán trên con trỏ,10
+SV27,IT001-1B-08,Phân biệt gán địa chỉ và gán giá trị,10
+SV27,IT001-1B-09,"Chèn, xóa và sửa phần tử",5
+SV27,IT001-1B-10,"Biểu diễn, khai báo và khởi tạo chuỗi C-string",10
+SV27,IT001-1B-10,"Độ dài, sao chép và chuyển đổi chuỗi bằng hàm thư viện",10
+SV27,IT001-1B-11,"Tìm kiếm, kiểm tra và tính tổng trên ma trận",0
+SV27,IT001-1B-12,Con trỏ cấu trúc và cấp phát bộ nhớ động,5
+SV27,IT001-1B-12,"Truyền đối số theo tham chiếu, có thể chỉ đọc",10
+SV27,IT001-1B-13,"Chèn, xóa và sửa phần tử",10
+SV27,IT001-1B-13,Truyền mảng cho hàm,0
+SV27,IT001-1B-13,"Tìm kiếm và tìm giá trị nhỏ nhất, lớn nhất",3.333
+SV27,IT001-1B-14,Hàm nhập xuất và phân rã xử lý mảng cấu trúc,2.5
+SV27,IT001-1B-14,Khai báo kiểu cấu trúc và định nghĩa bí danh typedef,5
+SV27,IT001-1B-14,Xử lý ký tự còn trong bộ đệm,5
+SV27,IT001-1B-15,Biểu diễn thuật toán bằng ngôn ngữ tự nhiên và mã giả,0
+SV27,IT001-1B-15,"Mô hình hóa bài toán bằng đầu vào, đầu ra và ràng buộc",5
+SV27,IT001-2B-01,Phép gán và các biểu thức cập nhật biến,10
+SV27,IT001-2B-01,Ép kiểu trước phép tính số học,10
+SV27,IT001-2B-02,Toán tử điều kiện ba ngôi,10
+SV27,IT001-2B-02,Đánh giá biểu thức quan hệ và luận lý,10
+SV27,IT001-2B-03,Chọn nhánh bằng switch-case,10
+SV27,IT001-2B-04,Bỏ qua phần còn lại bằng continue,10
+SV27,IT001-2B-04,Vòng lặp while kiểm tra điều kiện trước,10
+SV27,IT001-2B-05,Bỏ qua phần còn lại bằng continue,0
+SV27,IT001-2B-05,Thoát vòng lặp bằng break,0
+SV27,IT001-2B-06,Truyền đối số theo giá trị,10
+SV27,IT001-2B-06,"Truyền đối số theo tham chiếu, có thể chỉ đọc",10
+SV27,IT001-2B-07,Theo dõi lời gọi đệ quy bằng stack và cây đệ quy,0
+SV27,IT001-2B-07,"Truyền đối số theo tham chiếu, có thể chỉ đọc",0
+SV27,IT001-2B-08,Kích thước và phép toán trên con trỏ,10
+SV27,IT001-2B-08,Phân biệt gán địa chỉ và gán giá trị,10
+SV27,IT001-2B-09,"Chèn, xóa và sửa phần tử",7.5
+SV27,IT001-2B-10,"Biểu diễn, khai báo và khởi tạo chuỗi C-string",10
+SV27,IT001-2B-10,"Độ dài, sao chép và chuyển đổi chuỗi bằng hàm thư viện",0
+SV27,IT001-2B-11,"Tìm kiếm, kiểm tra và tính tổng trên ma trận",5
+SV27,IT001-2B-12,Mảng cấu trúc và cấu trúc phức hợp,10
+SV27,IT001-2B-12,Truyền đối số theo con trỏ,0
+SV27,IT001-2B-13,"Chèn, xóa và sửa phần tử",0
+SV27,IT001-2B-13,Truyền mảng cho hàm,0
+SV27,IT001-2B-13,"Tìm kiếm và tìm giá trị nhỏ nhất, lớn nhất",1.667
+SV27,IT001-2B-14,Hàm nhập xuất và phân rã xử lý mảng cấu trúc,6.25
+SV27,IT001-2B-14,Khai báo kiểu cấu trúc và định nghĩa bí danh typedef,5
+SV27,IT001-2B-14,Xử lý ký tự còn trong bộ đệm,7.5
+SV27,IT001-2B-15,Biểu diễn thuật toán bằng ngôn ngữ tự nhiên và mã giả,0
+SV27,IT001-2B-15,"Mô hình hóa bài toán bằng đầu vào, đầu ra và ràng buộc",3.75
+SV28,CS116-1A-01,Nối bảng và xử lý giá trị thiếu,0
+SV28,CS116-1A-02,"MAE, MSE, RMSE, RAE và RSE",0
+SV28,CS116-1A-03,Scaling và chuẩn hóa đặc trưng số,0
+SV28,CS116-1A-04,Linear Regression và hàm mất mát MSE,10
+SV28,CS116-1A-05,Gom nhóm và tổng hợp với pivot,0
+SV28,CS116-1A-06,Tổng hợp đặc trưng theo nhóm,0
+SV28,CS116-1A-07,"Chuyển vị, reshape và broadcasting",0
+SV28,CS116-1A-08,Phép toán và tính toán vector hóa,0
+SV28,CS116-1A-09,Phát hiện và xử lý dữ liệu bị thiếu,10
+SV28,CS116-1A-10,K-Fold Cross Validation,0
+SV28,CS116-1A-11,Biến đổi Log Transform,10
+SV28,CS116-1A-12,Phân tích hai biến và đa biến,0
+SV28,CS116-1A-13,"Lasso, Ridge và Elastic Net",0
+SV28,CS116-1A-14,Tạo đặc trưng đa thức cho hồi quy phi tuyến,0
+SV28,CS116-1A-15,"Precision, Recall và F1-score từ confusion matrix",0
+SV28,CS116-1A-16,"Precision, Recall và F1-score từ confusion matrix",0
+SV28,CS116-1A-17,Phát hiện và xử lý giá trị ngoại lệ,10
+SV28,CS116-1A-18,Trung bình theo lớp và độ đo theo mục tiêu thực tế,0
+SV28,CS116-1A-19,"MAE, MSE, RMSE, RAE và RSE",10
+SV28,CS116-1A-20,Grid Search trên không gian tham số,0
+SV28,CS116-1A-21,Train-test split,5
+SV28,CS116-1A-22,Trung bình theo lớp và độ đo theo mục tiêu thực tế,10
+SV28,CS116-1A-23,Tổng hợp đặc trưng theo nhóm,0
+SV28,CS116-1A-24,"Overfitting, underfitting và cách điều chỉnh mô hình",0
+SV28,CS116-1A-25,K-Means: gán điểm theo tâm cụm,0
+SV28,CS116-2A-01,Quản lý index và tên cột trong DataFrame,10
+SV28,CS116-2A-02,Biến đổi Log Transform,0
+SV28,CS116-2A-02,"MAE, MSE, RMSE, RAE và RSE",0
+SV28,CS116-2A-03,Scaling và chuẩn hóa đặc trưng số,0
+SV28,CS116-2A-04,"Bias, variance và khả năng tổng quát hóa",10
+SV28,CS116-2A-05,Gom nhóm và tổng hợp với pivot,0
+SV28,CS116-2A-06,Gom nhóm và tổng hợp với pivot,10
+SV28,CS116-2A-07,Làm sạch bảng dữ liệu,10
+SV28,CS116-2A-08,"Precision, Recall và F1-score từ confusion matrix",0
+SV28,CS116-2A-09,"MAE, MSE, RMSE, RAE và RSE",10
+SV28,CS116-2A-10,Grid Search trên không gian tham số,10
+SV28,CS116-2A-10,K-Fold Cross Validation,10
+SV28,CS116-2A-11,Train-test split,10
+SV28,CS116-2A-12,Trung bình theo lớp và độ đo theo mục tiêu thực tế,10
+SV28,CS116-2A-13,"Chuyển vị, reshape và broadcasting",10
+SV28,CS116-2A-14,Phép toán và tính toán vector hóa,10
+SV28,CS116-2A-15,Phát hiện và xử lý dữ liệu bị thiếu,10
+SV28,CS116-2A-16,Scaling và chuẩn hóa đặc trưng số,0
+SV28,CS116-2A-17,Phát hiện và xử lý giá trị ngoại lệ,10
+SV28,CS116-2A-18,Tạo đặc trưng đa thức cho hồi quy phi tuyến,10
+SV28,CS116-2A-19,"Lasso, Ridge và Elastic Net",10
+SV28,CS116-2A-20,Tạo đặc trưng đa thức cho hồi quy phi tuyến,0
+SV28,CS116-2A-21,"Logistic Regression, sigmoid và Binary Cross Entropy",10
+SV28,CS116-2A-22,Trung bình theo lớp và độ đo theo mục tiêu thực tế,0
+SV28,CS116-2A-23,"Mảng NumPy, kiểu dữ liệu và shape",10
+SV28,CS116-2A-24,Nối bảng và xử lý giá trị thiếu,0
+SV28,CS116-2A-25,Nối bảng và xử lý giá trị thiếu,0
+SV28,CS116-2A-25,Train-test split,0
+SV28,CS116-2A-25,Tổng hợp đặc trưng theo nhóm,0
+SV28,CS116-2A-26,"Huấn luyện, đánh giá và kiểm định mô hình",2.5
+SV28,CS116-2A-26,"Overfitting, underfitting và cách điều chỉnh mô hình",10
+SV28,CS116-2A-27,"Chuyển vị, reshape và broadcasting",10
+SV28,CS116-2A-27,"MAE, MSE, RMSE, RAE và RSE",0
+SV28,CS116-2A-27,Phép toán và tính toán vector hóa,3.75
+SV29,CS116-1A-01,Nối bảng và xử lý giá trị thiếu,10
+SV29,CS116-1A-02,"MAE, MSE, RMSE, RAE và RSE",10
+SV29,CS116-1A-03,Scaling và chuẩn hóa đặc trưng số,10
+SV29,CS116-1A-04,Linear Regression và hàm mất mát MSE,10
+SV29,CS116-1A-05,Gom nhóm và tổng hợp với pivot,10
+SV29,CS116-1A-06,Tổng hợp đặc trưng theo nhóm,10
+SV29,CS116-1A-07,"Chuyển vị, reshape và broadcasting",10
+SV29,CS116-1A-08,Phép toán và tính toán vector hóa,10
+SV29,CS116-1A-09,Phát hiện và xử lý dữ liệu bị thiếu,10
+SV29,CS116-1A-10,K-Fold Cross Validation,10
+SV29,CS116-1A-11,Biến đổi Log Transform,10
+SV29,CS116-1A-12,Phân tích hai biến và đa biến,10
+SV29,CS116-1A-13,"Lasso, Ridge và Elastic Net",10
+SV29,CS116-1A-14,Tạo đặc trưng đa thức cho hồi quy phi tuyến,10
+SV29,CS116-1A-15,"Precision, Recall và F1-score từ confusion matrix",0
+SV29,CS116-1A-16,"Precision, Recall và F1-score từ confusion matrix",10
+SV29,CS116-1A-17,Phát hiện và xử lý giá trị ngoại lệ,10
+SV29,CS116-1A-18,Trung bình theo lớp và độ đo theo mục tiêu thực tế,10
+SV29,CS116-1A-19,"MAE, MSE, RMSE, RAE và RSE",10
+SV29,CS116-1A-20,Grid Search trên không gian tham số,10
+SV29,CS116-1A-21,Train-test split,10
+SV29,CS116-1A-22,Trung bình theo lớp và độ đo theo mục tiêu thực tế,7.5
+SV29,CS116-1A-23,Tổng hợp đặc trưng theo nhóm,10
+SV29,CS116-1A-24,"Overfitting, underfitting và cách điều chỉnh mô hình",10
+SV29,CS116-1A-25,K-Means: gán điểm theo tâm cụm,10
+SV29,CS116-2A-01,Quản lý index và tên cột trong DataFrame,10
+SV29,CS116-2A-02,Biến đổi Log Transform,10
+SV29,CS116-2A-02,"MAE, MSE, RMSE, RAE và RSE",10
+SV29,CS116-2A-03,Scaling và chuẩn hóa đặc trưng số,10
+SV29,CS116-2A-04,"Bias, variance và khả năng tổng quát hóa",10
+SV29,CS116-2A-05,Gom nhóm và tổng hợp với pivot,10
+SV29,CS116-2A-06,Gom nhóm và tổng hợp với pivot,10
+SV29,CS116-2A-07,Làm sạch bảng dữ liệu,10
+SV29,CS116-2A-08,"Precision, Recall và F1-score từ confusion matrix",10
+SV29,CS116-2A-09,"MAE, MSE, RMSE, RAE và RSE",0
+SV29,CS116-2A-10,Grid Search trên không gian tham số,10
+SV29,CS116-2A-10,K-Fold Cross Validation,10
+SV29,CS116-2A-11,Train-test split,0
+SV29,CS116-2A-12,Trung bình theo lớp và độ đo theo mục tiêu thực tế,10
+SV29,CS116-2A-13,"Chuyển vị, reshape và broadcasting",10
+SV29,CS116-2A-14,Phép toán và tính toán vector hóa,10
+SV29,CS116-2A-15,Phát hiện và xử lý dữ liệu bị thiếu,10
+SV29,CS116-2A-16,Scaling và chuẩn hóa đặc trưng số,10
+SV29,CS116-2A-17,Phát hiện và xử lý giá trị ngoại lệ,10
+SV29,CS116-2A-18,Tạo đặc trưng đa thức cho hồi quy phi tuyến,10
+SV29,CS116-2A-19,"Lasso, Ridge và Elastic Net",0
+SV29,CS116-2A-20,Tạo đặc trưng đa thức cho hồi quy phi tuyến,10
+SV29,CS116-2A-21,"Logistic Regression, sigmoid và Binary Cross Entropy",10
+SV29,CS116-2A-22,Trung bình theo lớp và độ đo theo mục tiêu thực tế,10
+SV29,CS116-2A-23,"Mảng NumPy, kiểu dữ liệu và shape",10
+SV29,CS116-2A-24,Nối bảng và xử lý giá trị thiếu,10
+SV29,CS116-2A-25,Nối bảng và xử lý giá trị thiếu,5
+SV29,CS116-2A-25,Train-test split,0
+SV29,CS116-2A-25,Tổng hợp đặc trưng theo nhóm,10
+SV29,CS116-2A-26,"Huấn luyện, đánh giá và kiểm định mô hình",0
+SV29,CS116-2A-26,"Overfitting, underfitting và cách điều chỉnh mô hình",0
+SV29,CS116-2A-27,"Chuyển vị, reshape và broadcasting",0
+SV29,CS116-2A-27,"MAE, MSE, RMSE, RAE và RSE",0
+SV29,CS116-2A-27,Phép toán và tính toán vector hóa,0
+SV30,CS116-1A-01,Nối bảng và xử lý giá trị thiếu,0
+SV30,CS116-1A-02,"MAE, MSE, RMSE, RAE và RSE",10
+SV30,CS116-1A-03,Scaling và chuẩn hóa đặc trưng số,10
+SV30,CS116-1A-04,Linear Regression và hàm mất mát MSE,10
+SV30,CS116-1A-05,Gom nhóm và tổng hợp với pivot,0
+SV30,CS116-1A-06,Tổng hợp đặc trưng theo nhóm,10
+SV30,CS116-1A-07,"Chuyển vị, reshape và broadcasting",0
+SV30,CS116-1A-08,Phép toán và tính toán vector hóa,0
+SV30,CS116-1A-09,Phát hiện và xử lý dữ liệu bị thiếu,10
+SV30,CS116-1A-10,K-Fold Cross Validation,0
+SV30,CS116-1A-11,Biến đổi Log Transform,0
+SV30,CS116-1A-12,Phân tích hai biến và đa biến,0
+SV30,CS116-1A-13,"Lasso, Ridge và Elastic Net",0
+SV30,CS116-1A-14,Tạo đặc trưng đa thức cho hồi quy phi tuyến,0
+SV30,CS116-1A-15,"Precision, Recall và F1-score từ confusion matrix",0
+SV30,CS116-1A-16,"Precision, Recall và F1-score từ confusion matrix",0
+SV30,CS116-1A-17,Phát hiện và xử lý giá trị ngoại lệ,10
+SV30,CS116-1A-18,Trung bình theo lớp và độ đo theo mục tiêu thực tế,5
+SV30,CS116-1A-19,"MAE, MSE, RMSE, RAE và RSE",10
+SV30,CS116-1A-20,Grid Search trên không gian tham số,5
+SV30,CS116-1A-21,Train-test split,10
+SV30,CS116-1A-22,Trung bình theo lớp và độ đo theo mục tiêu thực tế,10
+SV30,CS116-1A-23,Tổng hợp đặc trưng theo nhóm,0
+SV30,CS116-1A-24,"Overfitting, underfitting và cách điều chỉnh mô hình",0
+SV30,CS116-1A-25,K-Means: gán điểm theo tâm cụm,0
+SV30,CS116-2A-01,Quản lý index và tên cột trong DataFrame,10
+SV30,CS116-2A-02,Biến đổi Log Transform,10
+SV30,CS116-2A-02,"MAE, MSE, RMSE, RAE và RSE",10
+SV30,CS116-2A-03,Scaling và chuẩn hóa đặc trưng số,10
+SV30,CS116-2A-04,"Bias, variance và khả năng tổng quát hóa",10
+SV30,CS116-2A-05,Gom nhóm và tổng hợp với pivot,10
+SV30,CS116-2A-06,Gom nhóm và tổng hợp với pivot,10
+SV30,CS116-2A-07,Làm sạch bảng dữ liệu,10
+SV30,CS116-2A-08,"Precision, Recall và F1-score từ confusion matrix",10
+SV30,CS116-2A-09,"MAE, MSE, RMSE, RAE và RSE",0
+SV30,CS116-2A-10,Grid Search trên không gian tham số,10
+SV30,CS116-2A-10,K-Fold Cross Validation,10
+SV30,CS116-2A-11,Train-test split,10
+SV30,CS116-2A-12,Trung bình theo lớp và độ đo theo mục tiêu thực tế,10
+SV30,CS116-2A-13,"Chuyển vị, reshape và broadcasting",10
+SV30,CS116-2A-14,Phép toán và tính toán vector hóa,10
+SV30,CS116-2A-15,Phát hiện và xử lý dữ liệu bị thiếu,10
+SV30,CS116-2A-16,Scaling và chuẩn hóa đặc trưng số,10
+SV30,CS116-2A-17,Phát hiện và xử lý giá trị ngoại lệ,10
+SV30,CS116-2A-18,Tạo đặc trưng đa thức cho hồi quy phi tuyến,0
+SV30,CS116-2A-19,"Lasso, Ridge và Elastic Net",10
+SV30,CS116-2A-20,Tạo đặc trưng đa thức cho hồi quy phi tuyến,0
+SV30,CS116-2A-21,"Logistic Regression, sigmoid và Binary Cross Entropy",10
+SV30,CS116-2A-22,Trung bình theo lớp và độ đo theo mục tiêu thực tế,0
+SV30,CS116-2A-23,"Mảng NumPy, kiểu dữ liệu và shape",10
+SV30,CS116-2A-24,Nối bảng và xử lý giá trị thiếu,10
+SV30,CS116-2A-25,Nối bảng và xử lý giá trị thiếu,7.5
+SV30,CS116-2A-25,Train-test split,5
+SV30,CS116-2A-25,Tổng hợp đặc trưng theo nhóm,10
+SV30,CS116-2A-26,"Huấn luyện, đánh giá và kiểm định mô hình",5
+SV30,CS116-2A-26,"Overfitting, underfitting và cách điều chỉnh mô hình",5
+SV30,CS116-2A-27,"Chuyển vị, reshape và broadcasting",10
+SV30,CS116-2A-27,"MAE, MSE, RMSE, RAE và RSE",10
+SV30,CS116-2A-27,Phép toán và tính toán vector hóa,0
+SV31,IT001-1A-01,Phép gán và các biểu thức cập nhật biến,10
+SV31,IT001-1A-01,Ép kiểu trước phép tính số học,0
+SV31,IT001-1A-02,Câu lệnh if và if-else,0
+SV31,IT001-1A-02,Đánh giá biểu thức quan hệ và luận lý,10
+SV31,IT001-1A-03,Chọn nhánh bằng switch-case,10
+SV31,IT001-1A-04,Bỏ qua phần còn lại bằng continue,0
+SV31,IT001-1A-04,Vòng lặp do-while,10
+SV31,IT001-1A-05,Thoát vòng lặp bằng break,10
+SV31,IT001-1A-06,Truyền đối số theo giá trị,10
+SV31,IT001-1A-06,"Truyền đối số theo tham chiếu, có thể chỉ đọc",5
+SV31,IT001-1A-07,Theo dõi lời gọi đệ quy bằng stack và cây đệ quy,0
+SV31,IT001-1A-07,Truyền đối số theo giá trị,0
+SV31,IT001-1A-08,Kích thước và phép toán trên con trỏ,0
+SV31,IT001-1A-08,Phân biệt gán địa chỉ và gán giá trị,6.667
+SV31,IT001-1A-09,"Chèn, xóa và sửa phần tử",7.5
+SV31,IT001-1A-10,"Biểu diễn, khai báo và khởi tạo chuỗi C-string",0
+SV31,IT001-1A-10,"Độ dài, sao chép và chuyển đổi chuỗi bằng hàm thư viện",0
+SV31,IT001-1A-11,"Tìm kiếm, kiểm tra và tính tổng trên ma trận",0
+SV31,IT001-1A-12,Con trỏ cấu trúc và cấp phát bộ nhớ động,10
+SV31,IT001-1A-12,Truyền đối số theo con trỏ,0
+SV31,IT001-1A-13,"Chèn, xóa và sửa phần tử",5
+SV31,IT001-1A-13,Truyền mảng cho hàm,10
+SV31,IT001-1A-13,"Tìm kiếm và tìm giá trị nhỏ nhất, lớn nhất",1.667
+SV31,IT001-1A-14,Hàm nhập xuất và phân rã xử lý mảng cấu trúc,5
+SV31,IT001-1A-14,Khai báo kiểu cấu trúc và định nghĩa bí danh typedef,5
+SV31,IT001-1A-14,Xử lý ký tự còn trong bộ đệm,5
+SV31,IT001-1A-15,Biểu diễn thuật toán bằng ngôn ngữ tự nhiên và mã giả,0
+SV31,IT001-1A-15,"Mô hình hóa bài toán bằng đầu vào, đầu ra và ràng buộc",8.75
+SV31,IT001-2A-01,Phép gán và các biểu thức cập nhật biến,10
+SV31,IT001-2A-01,Ép kiểu trước phép tính số học,10
+SV31,IT001-2A-02,Câu lệnh if và if-else,10
+SV31,IT001-2A-02,Đánh giá biểu thức quan hệ và luận lý,10
+SV31,IT001-2A-03,Chọn nhánh bằng switch-case,10
+SV31,IT001-2A-04,Bỏ qua phần còn lại bằng continue,10
+SV31,IT001-2A-04,Thoát vòng lặp bằng break,10
+SV31,IT001-2A-05,Bỏ qua phần còn lại bằng continue,10
+SV31,IT001-2A-05,Thoát vòng lặp bằng break,10
+SV31,IT001-2A-06,Truyền đối số theo giá trị,10
+SV31,IT001-2A-06,"Truyền đối số theo tham chiếu, có thể chỉ đọc",10
+SV31,IT001-2A-07,Theo dõi lời gọi đệ quy bằng stack và cây đệ quy,10
+SV31,IT001-2A-07,"Truyền đối số theo tham chiếu, có thể chỉ đọc",10
+SV31,IT001-2A-08,Kích thước và phép toán trên con trỏ,10
+SV31,IT001-2A-08,Phân biệt gán địa chỉ và gán giá trị,10
+SV31,IT001-2A-09,"Chèn, xóa và sửa phần tử",10
+SV31,IT001-2A-10,"Biểu diễn, khai báo và khởi tạo chuỗi C-string",10
+SV31,IT001-2A-10,"Độ dài, sao chép và chuyển đổi chuỗi bằng hàm thư viện",5
+SV31,IT001-2A-11,Đặc trưng và thao tác trên đường chéo ma trận vuông,10
+SV31,IT001-2A-12,Truyền cấu trúc cho hàm và hàm trả về cấu trúc,10
+SV31,IT001-2A-12,Truyền đối số theo con trỏ,10
+SV31,IT001-2A-13,"Chèn, xóa và sửa phần tử",10
+SV31,IT001-2A-13,Truyền mảng cho hàm,10
+SV31,IT001-2A-13,"Tìm kiếm và tìm giá trị nhỏ nhất, lớn nhất",6.667
+SV31,IT001-2A-14,Hàm nhập xuất và phân rã xử lý mảng cấu trúc,5
+SV31,IT001-2A-14,Khai báo kiểu cấu trúc và định nghĩa bí danh typedef,7.5
+SV31,IT001-2A-14,Xử lý ký tự còn trong bộ đệm,10
+SV31,IT001-2A-15,Biểu diễn thuật toán bằng ngôn ngữ tự nhiên và mã giả,10
+SV31,IT001-2A-15,"Mô hình hóa bài toán bằng đầu vào, đầu ra và ràng buộc",7.5
+SV32,CS116-1B-01,Nối bảng và xử lý giá trị thiếu,10
+SV32,CS116-1B-02,"MAE, MSE, RMSE, RAE và RSE",10
+SV32,CS116-1B-03,Biến đổi Log Transform,0
+SV32,CS116-1B-04,"Overfitting, underfitting và cách điều chỉnh mô hình",10
+SV32,CS116-1B-05,Gom nhóm và tổng hợp với pivot,10
+SV32,CS116-1B-06,Tổng hợp đặc trưng theo nhóm,0
+SV32,CS116-1B-07,"Chuyển vị, reshape và broadcasting",10
+SV32,CS116-1B-08,Phép toán và tính toán vector hóa,10
+SV32,CS116-1B-09,Mã hóa đặc trưng phân loại,10
+SV32,CS116-1B-10,K-Fold Cross Validation,10
+SV32,CS116-1B-11,Tạo đặc trưng bằng phép toán,10
+SV32,CS116-1B-12,Phân tích hai biến và đa biến,10
+SV32,CS116-1B-13,"Lasso, Ridge và Elastic Net",10
+SV32,CS116-1B-14,Tạo đặc trưng đa thức cho hồi quy phi tuyến,10
+SV32,CS116-1B-15,"Precision, Recall và F1-score từ confusion matrix",10
+SV32,CS116-1B-16,Trung bình theo lớp và độ đo theo mục tiêu thực tế,10
+SV32,CS116-1B-17,Mã hóa đặc trưng phân loại,10
+SV32,CS116-1B-18,"Precision, Recall và F1-score từ confusion matrix",10
+SV32,CS116-1B-19,Log loss cho bài toán phân lớp,5
+SV32,CS116-1B-20,K-Fold Cross Validation,10
+SV32,CS116-1B-21,Train-test split,10
+SV32,CS116-1B-22,Trung bình theo lớp và độ đo theo mục tiêu thực tế,7.5
+SV32,CS116-1B-23,Tổng hợp đặc trưng theo nhóm,10
+SV32,CS116-1B-24,Log loss cho bài toán phân lớp,5
+SV32,CS116-1B-25,KNN Classifier,10
+SV32,CS116-2B-01,Quản lý index và tên cột trong DataFrame,10
+SV32,CS116-2B-02,K-Fold Cross Validation,10
+SV32,CS116-2B-02,"MAE, MSE, RMSE, RAE và RSE",10
+SV32,CS116-2B-03,Scaling và chuẩn hóa đặc trưng số,10
+SV32,CS116-2B-04,"Overfitting, underfitting và cách điều chỉnh mô hình",10
+SV32,CS116-2B-05,Loại bỏ dòng trùng lặp và dòng thiếu,10
+SV32,CS116-2B-06,Tổng hợp đặc trưng theo nhóm,10
+SV32,CS116-2B-07,Loại bỏ dòng trùng lặp và dòng thiếu,10
+SV32,CS116-2B-08,Trung bình theo lớp và độ đo theo mục tiêu thực tế,10
+SV32,CS116-2B-09,"MAE, MSE, RMSE, RAE và RSE",10
+SV32,CS116-2B-10,K-Fold Cross Validation,10
+SV32,CS116-2B-11,Train-test split,10
+SV32,CS116-2B-12,Trung bình theo lớp và độ đo theo mục tiêu thực tế,10
+SV32,CS116-2B-13,"Chuyển vị, reshape và broadcasting",10
+SV32,CS116-2B-14,Phép toán và tính toán vector hóa,10
+SV32,CS116-2B-15,Mã hóa đặc trưng phân loại,10
+SV32,CS116-2B-16,K-Fold Cross Validation,10
+SV32,CS116-2B-16,Phát hiện và xử lý dữ liệu bị thiếu,10
+SV32,CS116-2B-17,Biến đổi Log Transform,10
+SV32,CS116-2B-18,Hàm lỗi và độ đo đánh giá trong hồi quy,10
+SV32,CS116-2B-19,"Lasso, Ridge và Elastic Net",10
+SV32,CS116-2B-20,Tạo đặc trưng bằng phép toán,0
+SV32,CS116-2B-21,"Logistic Regression, sigmoid và Binary Cross Entropy",10
+SV32,CS116-2B-22,Trung bình theo lớp và độ đo theo mục tiêu thực tế,10
+SV32,CS116-2B-23,"Đánh chỉ mục, slicing và lọc mảng",10
+SV32,CS116-2B-24,Nối bảng và xử lý giá trị thiếu,10
+SV32,CS116-2B-25,Nối bảng và xử lý giá trị thiếu,10
+SV32,CS116-2B-25,Train-test split,5
+SV32,CS116-2B-25,Tổng hợp đặc trưng theo nhóm,10
+SV32,CS116-2B-26,"Huấn luyện, đánh giá và kiểm định mô hình",10
+SV32,CS116-2B-26,Mục tiêu tinh chỉnh siêu tham số,10
+SV32,CS116-2B-27,"Chuyển vị, reshape và broadcasting",10
+SV32,CS116-2B-27,Phép toán và tính toán vector hóa,10
+SV33,IT001-1B-01,Phép gán và các biểu thức cập nhật biến,10
+SV33,IT001-1B-01,Ép kiểu trước phép tính số học,10
+SV33,IT001-1B-02,Câu lệnh if và if-else,5
+SV33,IT001-1B-02,Đánh giá biểu thức quan hệ và luận lý,10
+SV33,IT001-1B-03,Chọn nhánh bằng switch-case,10
+SV33,IT001-1B-04,Bỏ qua phần còn lại bằng continue,10
+SV33,IT001-1B-04,Cách hoạt động và ứng dụng của for,10
+SV33,IT001-1B-05,Thoát vòng lặp bằng break,0
+SV33,IT001-1B-06,Truyền đối số theo giá trị,10
+SV33,IT001-1B-06,"Truyền đối số theo tham chiếu, có thể chỉ đọc",10
+SV33,IT001-1B-07,Theo dõi lời gọi đệ quy bằng stack và cây đệ quy,0
+SV33,IT001-1B-07,Truyền đối số theo giá trị,10
+SV33,IT001-1B-08,Kích thước và phép toán trên con trỏ,10
+SV33,IT001-1B-08,Phân biệt gán địa chỉ và gán giá trị,10
+SV33,IT001-1B-09,"Chèn, xóa và sửa phần tử",10
+SV33,IT001-1B-10,"Biểu diễn, khai báo và khởi tạo chuỗi C-string",10
+SV33,IT001-1B-10,"Độ dài, sao chép và chuyển đổi chuỗi bằng hàm thư viện",10
+SV33,IT001-1B-11,"Tìm kiếm, kiểm tra và tính tổng trên ma trận",5
+SV33,IT001-1B-12,Con trỏ cấu trúc và cấp phát bộ nhớ động,10
+SV33,IT001-1B-12,"Truyền đối số theo tham chiếu, có thể chỉ đọc",10
+SV33,IT001-1B-13,"Chèn, xóa và sửa phần tử",6.667
+SV33,IT001-1B-13,Truyền mảng cho hàm,0
+SV33,IT001-1B-13,"Tìm kiếm và tìm giá trị nhỏ nhất, lớn nhất",8.333
+SV33,IT001-1B-14,Hàm nhập xuất và phân rã xử lý mảng cấu trúc,7.5
+SV33,IT001-1B-14,Khai báo kiểu cấu trúc và định nghĩa bí danh typedef,10
+SV33,IT001-1B-14,Xử lý ký tự còn trong bộ đệm,10
+SV33,IT001-1B-15,Biểu diễn thuật toán bằng ngôn ngữ tự nhiên và mã giả,0
+SV33,IT001-1B-15,"Mô hình hóa bài toán bằng đầu vào, đầu ra và ràng buộc",7.5
+SV33,IT001-2A-01,Phép gán và các biểu thức cập nhật biến,10
+SV33,IT001-2A-01,Ép kiểu trước phép tính số học,10
+SV33,IT001-2A-02,Câu lệnh if và if-else,5
+SV33,IT001-2A-02,Đánh giá biểu thức quan hệ và luận lý,10
+SV33,IT001-2A-03,Chọn nhánh bằng switch-case,5
+SV33,IT001-2A-04,Bỏ qua phần còn lại bằng continue,10
+SV33,IT001-2A-04,Thoát vòng lặp bằng break,10
+SV33,IT001-2A-05,Bỏ qua phần còn lại bằng continue,0
+SV33,IT001-2A-05,Thoát vòng lặp bằng break,0
+SV33,IT001-2A-06,Truyền đối số theo giá trị,10
+SV33,IT001-2A-06,"Truyền đối số theo tham chiếu, có thể chỉ đọc",10
+SV33,IT001-2A-07,Theo dõi lời gọi đệ quy bằng stack và cây đệ quy,10
+SV33,IT001-2A-07,"Truyền đối số theo tham chiếu, có thể chỉ đọc",0
+SV33,IT001-2A-08,Kích thước và phép toán trên con trỏ,10
+SV33,IT001-2A-08,Phân biệt gán địa chỉ và gán giá trị,0
+SV33,IT001-2A-09,"Chèn, xóa và sửa phần tử",10
+SV33,IT001-2A-10,"Biểu diễn, khai báo và khởi tạo chuỗi C-string",10
+SV33,IT001-2A-10,"Độ dài, sao chép và chuyển đổi chuỗi bằng hàm thư viện",5
+SV33,IT001-2A-11,Đặc trưng và thao tác trên đường chéo ma trận vuông,5
+SV33,IT001-2A-12,Truyền cấu trúc cho hàm và hàm trả về cấu trúc,10
+SV33,IT001-2A-12,Truyền đối số theo con trỏ,10
+SV33,IT001-2A-13,"Chèn, xóa và sửa phần tử",10
+SV33,IT001-2A-13,Truyền mảng cho hàm,8.75
+SV33,IT001-2A-13,"Tìm kiếm và tìm giá trị nhỏ nhất, lớn nhất",5
+SV33,IT001-2A-14,Hàm nhập xuất và phân rã xử lý mảng cấu trúc,8.75
+SV33,IT001-2A-14,Khai báo kiểu cấu trúc và định nghĩa bí danh typedef,7.5
+SV33,IT001-2A-14,Xử lý ký tự còn trong bộ đệm,10
+SV33,IT001-2A-15,Biểu diễn thuật toán bằng ngôn ngữ tự nhiên và mã giả,2.5
+SV33,IT001-2A-15,"Mô hình hóa bài toán bằng đầu vào, đầu ra và ràng buộc",10
+SV34,IT001-1A-01,Phép gán và các biểu thức cập nhật biến,10
+SV34,IT001-1A-01,Ép kiểu trước phép tính số học,5
+SV34,IT001-1A-02,Câu lệnh if và if-else,10
+SV34,IT001-1A-02,Đánh giá biểu thức quan hệ và luận lý,10
+SV34,IT001-1A-03,Chọn nhánh bằng switch-case,10
+SV34,IT001-1A-04,Bỏ qua phần còn lại bằng continue,0
+SV34,IT001-1A-04,Vòng lặp do-while,0
+SV34,IT001-1A-05,Thoát vòng lặp bằng break,0
+SV34,IT001-1A-06,Truyền đối số theo giá trị,10
+SV34,IT001-1A-06,"Truyền đối số theo tham chiếu, có thể chỉ đọc",5
+SV34,IT001-1A-07,Theo dõi lời gọi đệ quy bằng stack và cây đệ quy,10
+SV34,IT001-1A-07,Truyền đối số theo giá trị,10
+SV34,IT001-1A-08,Kích thước và phép toán trên con trỏ,10
+SV34,IT001-1A-08,Phân biệt gán địa chỉ và gán giá trị,10
+SV34,IT001-1A-09,"Chèn, xóa và sửa phần tử",2.5
+SV34,IT001-1A-10,"Biểu diễn, khai báo và khởi tạo chuỗi C-string",0
+SV34,IT001-1A-10,"Độ dài, sao chép và chuyển đổi chuỗi bằng hàm thư viện",10
+SV34,IT001-1A-11,"Tìm kiếm, kiểm tra và tính tổng trên ma trận",5
+SV34,IT001-1A-12,Con trỏ cấu trúc và cấp phát bộ nhớ động,10
+SV34,IT001-1A-12,Truyền đối số theo con trỏ,10
+SV34,IT001-1A-13,"Chèn, xóa và sửa phần tử",3.333
+SV34,IT001-1A-13,Truyền mảng cho hàm,7.5
+SV34,IT001-1A-13,"Tìm kiếm và tìm giá trị nhỏ nhất, lớn nhất",0
+SV34,IT001-1A-14,Hàm nhập xuất và phân rã xử lý mảng cấu trúc,2.5
+SV34,IT001-1A-14,Khai báo kiểu cấu trúc và định nghĩa bí danh typedef,10
+SV34,IT001-1A-14,Xử lý ký tự còn trong bộ đệm,10
+SV34,IT001-1A-15,Biểu diễn thuật toán bằng ngôn ngữ tự nhiên và mã giả,7.5
+SV34,IT001-1A-15,"Mô hình hóa bài toán bằng đầu vào, đầu ra và ràng buộc",10
+SV34,IT001-2A-01,Phép gán và các biểu thức cập nhật biến,10
+SV34,IT001-2A-01,Ép kiểu trước phép tính số học,5
+SV34,IT001-2A-02,Câu lệnh if và if-else,0
+SV34,IT001-2A-02,Đánh giá biểu thức quan hệ và luận lý,5
+SV34,IT001-2A-03,Chọn nhánh bằng switch-case,10
+SV34,IT001-2A-04,Bỏ qua phần còn lại bằng continue,0
+SV34,IT001-2A-04,Thoát vòng lặp bằng break,0
+SV34,IT001-2A-05,Bỏ qua phần còn lại bằng continue,0
+SV34,IT001-2A-05,Thoát vòng lặp bằng break,0
+SV34,IT001-2A-06,Truyền đối số theo giá trị,10
+SV34,IT001-2A-06,"Truyền đối số theo tham chiếu, có thể chỉ đọc",10
+SV34,IT001-2A-07,Theo dõi lời gọi đệ quy bằng stack và cây đệ quy,10
+SV34,IT001-2A-07,"Truyền đối số theo tham chiếu, có thể chỉ đọc",10
+SV34,IT001-2A-08,Kích thước và phép toán trên con trỏ,10
+SV34,IT001-2A-08,Phân biệt gán địa chỉ và gán giá trị,10
+SV34,IT001-2A-09,"Chèn, xóa và sửa phần tử",7.5
+SV34,IT001-2A-10,"Biểu diễn, khai báo và khởi tạo chuỗi C-string",0
+SV34,IT001-2A-10,"Độ dài, sao chép và chuyển đổi chuỗi bằng hàm thư viện",10
+SV34,IT001-2A-11,Đặc trưng và thao tác trên đường chéo ma trận vuông,5
+SV34,IT001-2A-12,Truyền cấu trúc cho hàm và hàm trả về cấu trúc,10
+SV34,IT001-2A-12,Truyền đối số theo con trỏ,10
+SV34,IT001-2A-13,"Chèn, xóa và sửa phần tử",3.333
+SV34,IT001-2A-13,Truyền mảng cho hàm,0
+SV34,IT001-2A-13,"Tìm kiếm và tìm giá trị nhỏ nhất, lớn nhất",4.167
+SV34,IT001-2A-14,Hàm nhập xuất và phân rã xử lý mảng cấu trúc,2.5
+SV34,IT001-2A-14,Khai báo kiểu cấu trúc và định nghĩa bí danh typedef,10
+SV34,IT001-2A-14,Xử lý ký tự còn trong bộ đệm,5
+SV34,IT001-2A-15,Biểu diễn thuật toán bằng ngôn ngữ tự nhiên và mã giả,2.5
+SV34,IT001-2A-15,"Mô hình hóa bài toán bằng đầu vào, đầu ra và ràng buộc",10

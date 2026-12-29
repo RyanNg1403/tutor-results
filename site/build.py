@@ -28,6 +28,8 @@ EN = {
     "Hỏi về bài thi": "About an exam",
     "Tutor dùng hồ sơ của chính môn học": "Course’s own profile", "Tutor dùng hồ sơ môn khác của cùng giảng viên": "Same lecturer’s other course",
     "Lời giảng thật của giảng viên": "Lecturer’s real words",
+    "Cả ba lớp": "All three classes", "Bài 1": "Test 1", "Bài 2": "Test 2",
+    "Lập trình Python cho máy học": "Python Programming for Machine Learning", "Nhập môn lập trình": "Introduction to Programming",
     "Tất cả": "All questions", "Giải thích": "Explanation", "Thuật ngữ": "Terminology", "Ví dụ": "Example", "Điểm cần nhấn mạnh": "Emphasis",
     "Cách giao tiếp": "Communication", "Cách dùng thuật ngữ": "Use of terminology", "Cách giải thích": "Way of explaining",
     "Ví dụ và phép so sánh": "Examples and analogies",
@@ -233,19 +235,67 @@ def aspects():
     return table(T("Đặc điểm giữ lại / trích xuất theo khía cạnh", "Traits kept / extracted, by aspect"), T("Khía cạnh", "Aspect"), [*courses, T("Tổng", "Total")], rows, total=True)
 
 
-def chart(rows, own):
+def signed(x):
+    s = vi(x, 2)
+    return s if s.startswith("−") or not float(x) else "+" + s
+
+
+def two_tests(caption, first, rows):
+    """Rows of (name, cells before the scores, score 1, score 2, change, cells after, class)."""
+    heads = [first[0], *[f'<th scope="col"{c}>{x}</th>' for x, c in first[1]], f'<th scope="col">{T("Bài 1")}</th>', f'<th scope="col" class="own">{T("Bài 2")}</th>',
+             f'<th scope="col" class="num">{T("Chênh lệch", "Change")}</th>', *[f'<th scope="col" class="num">{x}</th>' for x in first[2]]]
+    body = "".join(
+        f'<tr{f" class={cls}" if cls else ""}><th scope="row">{name}</th>{"".join(before)}<td>{vi(a, 2)}{bar(10 * float(a))}</td><td class="own">{vi(b, 2)}{bar(10 * float(b))}</td><td class="num">{signed(d)}</td>{"".join(f"<td class=num>{x}</td>" for x in after)}</tr>'
+        for name, before, a, b, d, after, cls in rows)
+    return f'<div class="scroll" tabindex="0" role="region" aria-label="{caption}"><table class="tests"><thead><tr><th scope="col">{heads[0]}</th>{"".join(heads[1:])}</tr></thead><tbody>{body}</tbody></table></div>'
+
+
+def classes():
+    rows = [[f'{r["lop"]}<small>{T(r["mon"])}</small>', r["sinh_vien"], r["lam_bai_1"], r["lam_bai_2"]] for r in read("kiem-tra/lop-hoc")]
+    heads = T(["Sinh viên", "Làm bài 1", "Làm bài 2"], ["Students", "Took test 1", "Took test 2"])
+    return table(T("Ba lớp thử nghiệm", "The three classes"), T("Lớp", "Class"), heads, rows)
+
+
+def learning():
+    n = 'class="num"'
+    rows = [[T(r["mon"]) + (f'<small>{T("hai lớp", "two classes")}</small>' if r["mon"] == "CS116" else ""), [f'<td {n}>{r["so_sinh_vien"]}</td>'], r["diem_bai_1"], r["diem_bai_2"], r["chenh_lech"],
+             [f'{r["so_chu_de_tang"]} / {r["so_chu_de_chung"]}', signed(r["chenh_lech_tb_moi_chu_de"])], "sum" if r["mon"] == "Cả ba lớp" else ""] for r in read("diem-kiem-tra")]
+    return two_tests(T("Điểm trung bình hai bài kiểm tra", "Average scores on the two tests"),
+                     (T("Môn", "Course"), [(T("Số sinh viên", "Students"), " class=num")], T(["Số chủ đề tăng&nbsp;điểm", "Chênh lệch trung bình mỗi&nbsp;chủ&nbsp;đề"], ["Topics that improved", "Average change per&nbsp;topic"])), rows)
+
+
+def topics():
+    rows, last = [], None
+    for r in read("diem-tung-chu-de"):
+        rows.append([escape(r["chu_de"]), [f'<td>{r["mon"]}</td>', f'<td class="num">{r["so_sinh_vien"]}</td>'], r["diem_bai_1"], r["diem_bai_2"], r["chenh_lech"], [], "gap" if last and last != r["mon"] else ""])
+        last = r["mon"]
+    return two_tests(T("Điểm từng chủ đề", "Scores by topic"), (T("Chủ đề", "Topic"), [(T("Môn", "Course"), ""), (T("Số sinh viên", "Students"), " class=num")], []), rows)
+
+
+def students():
+    rows = [[f'<a href="student.html?id={r["sinh_vien"]}">{r["sinh_vien"]}</a>', [f'<td>{r["mon"]}</td>'], r["diem_bai_1"], r["diem_bai_2"], r["chenh_lech"], [], ""] for r in read("diem-tung-sinh-vien")]
+    return two_tests(T("Điểm từng sinh viên", "Scores by student"), (T("Sinh viên", "Student"), [(T("Môn", "Course"), "")], []), rows).replace('class="tests"', 'class="tests open"')
+
+
+def chart(rows, own, top=100, digits=1):
     out = []
     for name, value in rows:
         base, _, rest = name.partition(" (")
         cls = ' class="own"' if name in own else ""
-        small = f"<small>{rest[:-1]}</small>" if rest else ""
-        out.append(f'<dt{cls}>{T(base)}{small}</dt><dd{cls}><i style="--v:{float(value):.2f}"></i>{vi(value, 1)}</dd>')
+        small = f"<small>{T(rest[:-1])}</small>" if rest else ""
+        out.append(f'<dt{cls}>{T(base)}{small}</dt><dd{cls}><i style="--v:{100 * float(value) / top:.2f}"></i>{vi(value, digits)}</dd>')
     return f'<dl>{"".join(out)}</dl>'
 
 
 def front_scores():
     f1 = {r["cau_hinh"]: r["f1"] for r in read("diem-trich-dan") if r["loai_cau_hoi"] == "Tổng thể"}
     return chart(sorted(((s, f1[s]) for s in SYSTEMS), key=lambda x: -float(x[1])), {"Tutor"})
+
+
+def front_learning():
+    d = [r for r in read("diem-kiem-tra") if r["mon"] != "Cả ba lớp"]
+    rows = [(f'{r["mon"]} (Bài {i})', r[f"diem_bai_{i}"]) for r in d for i in (1, 2)]
+    return chart(rows, {name for name, _ in rows if name.endswith("2)")}, 10, 2)
 
 
 def front_style():
@@ -255,15 +305,20 @@ def front_style():
 
 PAGES = {
     "index": ("", "Kết quả thực nghiệm của Tutor", "Tutor experiment results"),
-    "citations": ("citations", "Dẫn chứng học liệu", "Citing course materials"),
-    "style": ("style", "Cách diễn đạt theo giảng viên", "Matching the lecturer’s style"),
+    "citations": ("citations", "Dẫn chứng học liệu của Tutor", "Tutor’s citations of course materials"),
+    "style": ("style", "Đánh giá cách diễn đạt của Tutor", "Evaluation of Tutor’s wording"),
+    "learning": ("learning", "Đánh giá triển khai", "Pilot evaluation"),
+    "exam-questions": ("learning", "164 câu hỏi của hai bài kiểm tra", "The 164 test questions"),
+    "exam-question": ("learning", "Câu hỏi, đáp án và điểm", "Question, answer key and scores"),
+    "student": ("learning", "Điểm của một sinh viên", "Scores of one student"),
     "samples": ("citations", "500 mẫu của bộ dữ liệu gốc", "The 500 Source Grounding samples"),
     "sample": ("citations", "Log của từng mẫu", "Logs of one sample"),
     "questions": ("style", "136 câu hỏi so sánh cách diễn đạt", "The 136 style questions"),
     "question": ("style", "Câu trả lời và kết quả chấm", "Answers and judgments"),
 }
 TABLES = {"SCORES": lambda: scores(SYSTEMS, "cau-hinh"), "ABLATION": lambda: scores(VERSIONS, "phien-ban"), "DIFF": differences, "EVIDENCE": evidence,
-          "RETRIEVAL": retrieval, "USAGE": usage, "STYLE": style, "PROFILES": profiles, "ASPECTS": aspects, "FRONT_SCORES": front_scores, "FRONT_STYLE": front_style}
+          "RETRIEVAL": retrieval, "USAGE": usage, "STYLE": style, "PROFILES": profiles, "ASPECTS": aspects,
+          "CLASSES": classes, "LEARNING": learning, "TOPICS": topics, "STUDENTS": students, "FRONT_LEARNING": front_learning, "FRONT_SCORES": front_scores, "FRONT_STYLE": front_style}
 
 
 def render(text):
@@ -283,7 +338,7 @@ for name, (section, title_vi, title_en) in PAGES.items():
     template = HERE / "pages" / f"{name}.html"
     page = render(template.read_text(encoding="utf-8")) if template.exists() else '<div id="app" aria-live="polite"></div>'
     for key, value in {"PAGE": name, "TITLE_VI": title_vi, "TITLE_EN": title_en, "MAIN": page, "REPO": REPO,
-                       "ON_CITATIONS": ' aria-current="page"' if section == "citations" else "", "ON_STYLE": ' aria-current="page"' if section == "style" else "",
+                       **{f"ON_{s.upper()}": ' aria-current="page"' if section == s else "" for s in ("citations", "learning", "style")},
                        "SCRIPTS": "" if template.exists() else '<script src="site/browse.js" defer></script>'}.items():
         shell_page = (shell if key == "PAGE" else shell_page).replace("{{" + key + "}}", value)
     assert "{{" not in shell_page

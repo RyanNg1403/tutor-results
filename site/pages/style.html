@@ -1,5 +1,5 @@
 <header class="lead"><div>
-  <h1>[[Cách diễn đạt theo giảng viên||Matching the lecturer’s style]]</h1>
+  <h1>[[Đánh giá cách diễn đạt của Tutor||Evaluation of Tutor’s wording]]</h1>
   <p>[[Tutor có hồ sơ giảng viên và Tutor không có hồ sơ cùng trả lời 136 câu hỏi của ba môn. Với mỗi câu hỏi, LLM chọn câu trả lời gần với cách giảng của giảng viên hơn.||Tutor with a lecturer profile and Tutor without one answer the same 136 questions from three courses. For each question, an LLM picks the answer closer to how the lecturer teaches.]]</p></div>
   <a class="btn main" href="questions.html">[[Xem 136 câu hỏi||Browse 136 questions]]</a>
 </header>
@@ -10,12 +10,10 @@
 </nav>
 <section class="tab" data-tab="so-sanh">
   <div class="block"><header><h3 data-help="comparison">[[So với Tutor không có hồ sơ||Against Tutor without a profile]]</h3><a class="csv" href="data/so-sanh-dien-dat.csv" download>[[Tải CSV||Download CSV]]</a></header>
-    <p class="say">[[Mỗi cặp được chấm hai lần, lần sau đảo thứ tự. Được chọn cả hai lần là thắng (100%), một lần là hòa (50%), không lần nào là thua (0%). Lời giảng thật lấy từ transcript, dùng để kiểm tra LLM chấm có đáng tin cậy hay không.||Each pair is judged twice, with the order swapped the second time. Chosen both times is a win (100%), once is a tie (50%), never is a loss (0%). The lecturer’s real words come from the transcripts and test whether the LLM judge is reliable.]]</p>
     {{STYLE}}</div>
 </section>
 <section class="tab" data-tab="ho-so">
   <div class="block"><header><h3 data-help="profiles">[[Dữ liệu và kết quả tạo hồ sơ||Inputs and results of building the profiles]]</h3><a class="csv" href="data/ho-so-giang-vien.csv" download>[[Tải CSV||Download CSV]]</a></header>
-    <p class="say">[[Đặc điểm cách giảng được trích từ transcript của toàn bộ video mỗi môn, sau đó LLM kiểm tra lại và loại các đặc điểm không đạt. Chi phí ước tính từ số token và giá API của <span translate="no">gpt-6.2-sol</span>.||Teaching traits are extracted from the transcripts of all videos in each course. An LLM then checks them and drops those that fail. Cost is estimated from token counts and <span translate="no">gpt-6.2-sol</span> API prices.]]</p>
     {{PROFILES}}</div>
   <div class="block"><header><h3 data-help="aspects">[[Đặc điểm giữ lại / trích xuất theo khía cạnh||Traits kept / extracted, by aspect]]</h3><a class="csv" href="data/dac-diem-theo-khia-canh.csv" download>[[Tải CSV||Download CSV]]</a></header>
     {{ASPECTS}}</div>
@@ -26,6 +24,9 @@
     <p>[[Hồ sơ dùng trong phép so sánh được tạo lại từ 156 video. 68 video khác dùng để đặt câu hỏi, chia thành 17 nhóm, mỗi nhóm 3–5 video cùng môn. Với mỗi nhóm, LLM đặt 8 câu hỏi mà giảng viên có giải đáp trong bài giảng, hai câu cho mỗi loại.||The profiles used in the comparison were rebuilt from 156 videos. Another 68 videos supply the questions, in 17 groups of 3–5 videos from the same course. For each group, an LLM writes 8 questions that the lecturer answers in the lectures, two of each type.]]</p>
     <h3>[[Mỗi lần chấm||One judgment]]</h3>
     <p>[[LLM đọc transcript của nhóm video (đã bỏ những đoạn giải đáp câu hỏi), câu hỏi và hai câu trả lời, rồi chọn một câu mà không biết câu nào thuộc phiên bản nào.||The LLM reads the transcripts of the video group (without the passages that answer the questions), the question and the two answers, then picks one without knowing which version wrote it.]]</p>
+    <p>[[Mỗi cặp được chấm hai lần, lần sau đảo thứ tự. Được chọn cả hai lần là thắng (100%), một lần là hòa (50%), không lần nào là thua (0%). Lời giảng thật lấy từ transcript, dùng để kiểm tra LLM chấm có đáng tin cậy hay không.||Each pair is judged twice, with the order swapped the second time. Chosen both times is a win (100%), once is a tie (50%), never is a loss (0%). The lecturer’s real words come from the transcripts and test whether the LLM judge is reliable.]]</p>
+    <h3>[[Tạo hồ sơ||Building the profiles]]</h3>
+    <p>[[Đặc điểm cách giảng được trích từ transcript của toàn bộ video mỗi môn, sau đó LLM kiểm tra lại và loại các đặc điểm không đạt. Chi phí ước tính từ số token và giá API của <span translate="no">gpt-6.2-sol</span>.||Teaching traits are extracted from the transcripts of all videos in each course. An LLM then checks them and drops those that fail. Cost is estimated from token counts and <span translate="no">gpt-6.2-sol</span> API prices.]]</p>
     <h3>[[Hồ sơ môn khác của cùng giảng viên||Profile from the same lecturer’s other course]]</h3>
     <p>[[CS116 và CS431 do cùng một giảng viên dạy. Phép so sánh này trả lời câu hỏi của CS116 bằng hồ sơ của CS431 và ngược lại.||The same lecturer teaches CS116 and CS431. This comparison answers CS116 questions with the CS431 profile, and the reverse.]]</p>
     <h3>[[Thiết lập||Settings]]</h3>
